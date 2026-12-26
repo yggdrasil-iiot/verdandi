@@ -1,0 +1,162 @@
+{
+ "date": "2026-11-16",
+ "engine": "mssqlmes",
+ "parts": [
+  "inventory"
+ ],
+ "seconds": {
+  "inventory": 385.6
+ },
+ "promises": {
+  "1": {
+   "promise": "소비자는 원천에 추가 작업을 유발하지 않는다",
+   "checks": [],
+   "verdict": null
+  },
+  "2": {
+   "promise": "모든 원천 읽기는 강제되는 예산 하에서 수행된다",
+   "checks": [
+    {
+     "part": "inventory",
+     "check": "reconciler_granted_controller_budget",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "reconciler_pass_within_budget",
+     "ok": true
+    }
+   ],
+   "verdict": true
+  },
+  "3": {
+   "promise": "원천 읽기 허가는 연산 모드와 분리된 계약이다",
+   "checks": [
+    {
+     "part": "inventory",
+     "check": "snapshot_granted_before_stream",
+     "ok": true
+    }
+   ],
+   "verdict": true
+  },
+  "4": {
+   "promise": "실패는 항상 가시적이다",
+   "checks": [],
+   "verdict": null
+  },
+  "5": {
+   "promise": "중단·철수 시 제한된 시간 안에 원천 작업과 자원을 해제한다",
+   "checks": [
+    {
+     "part": "inventory",
+     "check": "stop_reconciler_sessions_10s",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "stop_reconciler_lease_free_15s",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "stop_collector_sessions_30s",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "stop_controller_sessions_10s",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "stop_no_source_work_after",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "withdrawal_steps_succeeded",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "withdrawal_nothing_left",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "restored",
+     "ok": true
+    }
+   ],
+   "verdict": true
+  },
+  "6": {
+   "promise": "실행 결과로부터 원천 작업 목록을 생성한다",
+   "checks": [
+    {
+     "part": "inventory",
+     "check": "inventory_three_accounts_only",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "inventory_no_write_statement",
+     "ok": false
+    },
+    {
+     "part": "inventory",
+     "check": "inventory_reads_approved_tables_only",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "inventory_monitor_reads_no_table",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "inventory_no_owned_objects",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "inventory_no_reader_state_by_verdandi",
+     "ok": true
+    }
+   ],
+   "verdict": false
+  },
+  "7": {
+   "promise": "예산을 낮추면 원천 교란이 감소한다 (부분: 원천 읽기 속도만, 지연시간은 단계 4)",
+   "checks": [],
+   "verdict": null
+  }
+ },
+ "part_checks": {
+  "inventory": {
+   "inventory_three_accounts_only": true,
+   "inventory_no_write_statement": false,
+   "inventory_reads_approved_tables_only": true,
+   "inventory_monitor_reads_no_table": true,
+   "inventory_cdc_by_capture_and_monitor_only": false,
+   "inventory_no_reader_state_by_verdandi": true,
+   "inventory_no_owned_objects": true,
+   "snapshot_granted_before_stream": true,
+   "reconciler_granted_controller_budget": true,
+   "reconciler_pass_within_budget": true,
+   "reconciler_no_divergence": true,
+   "stop_reconciler_sessions_10s": true,
+   "stop_reconciler_lease_free_15s": true,
+   "stop_collector_sessions_30s": true,
+   "stop_controller_sessions_10s": true,
+   "stop_no_source_work_after": true,
+   "withdrawal_steps_succeeded": true,
+   "withdrawal_nothing_left": true,
+   "withdrawal_cdc_left_to_dba": true,
+   "restored": true,
+   "pass": false
+  }
+ },
+ "pass": false
+}

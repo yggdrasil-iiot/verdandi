@@ -1,0 +1,7 @@
+# 2026-11-14T17:44:19Z read-only: the two kept_position() queries (slot vs_reconcile) on verdandi-cdc-sink/verdandivs_oracle
+$ SELECT to_regclass('public.sink_cursor') IS NOT NULL
+t
+rc=0
+$ SELECT ('x' || substr(encode(src_pos, 'hex'), 1, 16))::bit(64)::bigint, resume FROM sink_cursor WHERE slot = 'vs_reconcile'
+15552939|15921005
+rc=0

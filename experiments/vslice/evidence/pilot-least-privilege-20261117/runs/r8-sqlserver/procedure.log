@@ -1,0 +1,29 @@
+## 2026-11-17T06:24:11Z verdandi.ps1 check
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58202 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal8>\sqlserver\state
+## exit 0 after 1.1 s
+## 2026-11-17T06:24:12Z verdandi.ps1 approve
+{"approver":"pilot","engine":"sqlserver","fences_lifted":0,"fingerprint":"dfc37b2177f24a62e00fa0bd867dada3924bb030ac0b14b8acfccd4280944e2a","head":"0x00000117000047200003","source":"127.0.0.1:58130/verdandimes","tables":["dbo.defect","dbo.inspection","dbo.lot"],"type":"schema_approved","unapproved_readable":1,"utc":1794896652770501000,"version":1}
+ok    approval recorded in <rehearsal8>\sqlserver\state\catalog.sqlite
+## exit 0 after 0.6 s
+## 2026-11-17T06:24:16Z verdandi.ps1 start
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58202 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal8>\sqlserver\state
+ok    controller PID 21560
+ok    collector PID 6196 (capture_started)
+ok    reconciler PID 19436
+ok    started; logs in <rehearsal8>\sqlserver\state\logs
+## exit 0 after 109 s
+## 2026-11-17T06:45:42Z verdandi.ps1 stop
+ok    reconciler PID 19436 stopped
+ok    collector PID 6196 stopped
+ok    controller PID 21560 stopped
+## exit 0 after 2.2 s

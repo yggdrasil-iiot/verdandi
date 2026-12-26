@@ -1,0 +1,4 @@
+{"cpu_flags":5,"cpu_rate":1000,"exclusive_owner":true,"job":392,"job_name":"Local\\Verdandi-Controller-028b34cac6bfb52d1e1663296b748b9f3932ac89d8de2667728a15897aac9490","memory_mib":1024,"owner":"Go Local Executor","previous_job_found":false,"previous_tree_fenced":true,"type":"local_root_limits","utc":1794894971806940800}
+{"slot":"verdandi_pilot_oracle","source_engine":"oracle","type":"capture_metrics_started","utc":1794894971811216400}
+{"epoch":1,"pending":0,"previous_tree_fenced":true,"tasks":0,"type":"controller_reconciled","utc":1794894971827832700}
+{"capacity":{"memory_mib":768,"cpu_milli":800,"spill_mib":4096,"slots":3},"epoch":1,"slots":3,"type":"controller_ready","url":"http://127.0.0.1:58202","utc":1794894971828371300}

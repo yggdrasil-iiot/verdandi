@@ -1,0 +1,23 @@
+label	trial	outcome	kill_after_check_s	checked	min_lsn	cursor_at_kill	state_equal	audit_txns_not_in_stream	equal_after_s	start_events
+before	0	no_gap_equal	2.16	000000e7:00005d10:0007	0x000000E700005FF80004	000000e7:00007368:0001	True	0	66.8	
+before	1	no_gap_equal	2.25	000000e8:000033e0:0007	0x000000E8000036A00004	000000e8:00004cf0:0015	True	0	67.0	
+before	2	no_gap_equal	2.45	000000ea:00000570:009a	0x000000EA000009C8000D	000000ec:00000430:0008	True	0	67.4	
+before	3	no_gap_equal	2.18	000000ed:00003c70:0006	0x000000ED000040980004	000000ed:000058d8:0008	True	0	69.5	
+before	4	no_gap_equal	2.19	000000ee:00002330:0005	0x000000EE000026780002	000000ee:00003e88:0006	True	0	61.0	
+before	5	no_gap_equal	2.21	000000ef:00000ee8:0004	0x000000EF000010D80007	000000ef:00003140:021a	True	0	60.7	
+before-pause	0	silent_loss	3.66	000000f0:00000f58:0006	0x000000F0000014C00007	000000f0:00003470:0006	False	64	None	
+before-pause	1	silent_loss	3.67	000000f1:00000560:0009	0x000000F100000C200004	000000f1:00002d98:0008	False	127	None	
+before-pause	2	gap_at_start	3.6	000000f2:00000858:0096	0x000000F200000E500004	000000f2:00002c20:0008	None	None	None	
+before-pause	3	no_heartbeat	None	None			None	None	None	
+after-pause	0	gap_at_start	3.66	000000f3:00003788:0005	0x000000F300003D580006	000000f3:00003788:0005	True	0	180.3	resync
+after-pause	1	gap_at_start	3.58	000000f4:00004ef8:0004	0x000000F4000054E00168	000000f4:00004ef8:0004	True	0	193.2	resync
+after-pause	2	gap_at_start	3.76	000000f5:00002aa0:0004	0x000000F5000031300004	000000f5:00002aa0:0004	True	0	204.3	resync
+after-pause	3	gap_at_start	3.99	000000f6:000010f8:0007	0x000000F6000016300007	000000f6:000010f8:0007	True	0	207.7	resync
+after	0	gap_at_start	2.1	000000f7:00000198:0153	0x000000F7000005800008	000000f7:00000198:0153	True	0	149.7	resync
+after	1	gap_at_start	2.2	000000f7:000073d0:0014	0x000000F7000076D00006	000000f7:000073d0:0014	True	0	163.7	resync
+after	2	gap_at_start	2.14	000000f8:00007a08:0006	0x000000F800007C50015A	000000f8:00007a08:0006	True	0	170.0	resync
+outcomes before pause_s=0.0: {"gap_while_streaming": 0, "gap_at_start": 0, "silent_loss": 0, "no_gap_equal": 6, "no_heartbeat": 0}
+outcomes before-pause pause_s=1.5: {"gap_while_streaming": 0, "gap_at_start": 1, "silent_loss": 2, "no_gap_equal": 0, "no_heartbeat": 1}
+outcomes after-pause pause_s=1.5: {"gap_while_streaming": 0, "gap_at_start": 4, "silent_loss": 0, "no_gap_equal": 0, "no_heartbeat": 0}
+outcomes after pause_s=0.0: {"gap_while_streaming": 0, "gap_at_start": 3, "silent_loss": 0, "no_gap_equal": 0, "no_heartbeat": 0}
+regress m2_mssql_collector checks: {"read_only": true, "no_view_server_state": true, "initial_equal": true, "kill_equal": true, "cleanup_gap_resynced": true, "stream_gap_resynced": true, "idle_wait_reached": true} pass: True

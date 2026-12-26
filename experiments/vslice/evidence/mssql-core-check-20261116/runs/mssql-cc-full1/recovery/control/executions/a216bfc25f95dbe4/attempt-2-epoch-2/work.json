@@ -1,0 +1,49 @@
+{
+  "Mode": "ref",
+  "Name": "yield",
+  "Root": "<runs>\\mssql-cc-full1\\recovery\\control\\executions\\a216bfc25f95dbe466238cdd93c317e697ac6bcc1d7a609d0254bc0f1907c46b\\attempt-2-epoch-2",
+  "URL": "",
+  "SQL": "SELECT l.line, l.product, count(*) AS inspections, count(*) FILTER (WHERE i.result = 'PASS') AS passed FROM inspection i JOIN lot l USING (lot_id) GROUP BY l.line, l.product ORDER BY l.line, l.product",
+  "Output": "<runs>\\mssql-cc-full1\\recovery\\control\\executions\\a216bfc25f95dbe466238cdd93c317e697ac6bcc1d7a609d0254bc0f1907c46b\\attempt-2-epoch-2\\output.part.csv",
+  "Fault": "yield",
+  "Attempt": 2,
+  "Managed": true,
+  "Barrier": false,
+  "Inputs": [
+    {
+      "Path": "<runs>\\mssql-cc-full1\\recovery\\store\\snapshots\\000000fd0000b7d00006-a5a859c6\\dbo.inspection.csv",
+      "SHA": "f8eea3d456264a53972011f5def7555b50fec1df12b641c405b75b5394b621a8",
+      "Bytes": 52700888,
+      "Rows": 860274
+    },
+    {
+      "Path": "<runs>\\mssql-cc-full1\\recovery\\store\\snapshots\\000000fd0000b7d00006-a5a859c6\\dbo.lot.csv",
+      "SHA": "6dd30726fb0116ef42bf1c71e5d8bef8c2c9314d173e1ce645e7397e63a989c1",
+      "Bytes": 6852169,
+      "Rows": 128213
+    }
+  ],
+  "Views": [
+    {
+      "Name": "inspection",
+      "Columns": [
+        "insp_id BIGINT",
+        "lot_id VARCHAR",
+        "station VARCHAR",
+        "measured_at VARCHAR",
+        "value DOUBLE",
+        "result VARCHAR"
+      ]
+    },
+    {
+      "Name": "lot",
+      "Columns": [
+        "lot_id VARCHAR",
+        "product VARCHAR",
+        "line VARCHAR",
+        "started_at VARCHAR",
+        "state VARCHAR"
+      ]
+    }
+  ]
+}

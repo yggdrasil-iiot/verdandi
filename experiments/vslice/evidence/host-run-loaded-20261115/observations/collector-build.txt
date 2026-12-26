@@ -1,0 +1,4 @@
+# Collector build check, taken 2026-11-15 after the run (no rebuild since run oracle-hostrun-prE2-1)
+# tree hash = sha256 over 'sha256sum' of every file of src/intake-pg/target/classes, sorted by path (paths relative to target/)
+worktree=serene-zhukovsky-2c7a0a classes_files=19 classes_tree_sha256=4eabfa913e44fa620838740e205e0a61b59d7139d7992470ce1d4c74071ee7a2
+# equal to the classes tree of oracle-hostrun-prE2-1 (host-run-sampler-20261115/observations/collector-build.txt) and of PR #68; bin.sha equal to oracle-hostrun-prE2-1

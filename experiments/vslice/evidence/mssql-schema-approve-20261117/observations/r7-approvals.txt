@@ -1,0 +1,288 @@
+## sqlserver version 1 fingerprint dfc37b2177f24a62e00fa0bd867dada3924bb030ac0b14b8acfccd4280944e2a
+{
+ "version": 1,
+ "approver": "pilot",
+ "approved_utc": 1794892472322307100,
+ "publication": "",
+ "engine": "sqlserver",
+ "source": "127.0.0.1:58130/verdandimes",
+ "schema": {
+  "tables": [
+   {
+    "name": "dbo.defect",
+    "oid": 965578478,
+    "replica_identity": "cdc=dbo_defect(defect_id,lot_id,station,code,qty)",
+    "columns": [
+     {
+      "name": "defect_id",
+      "pos": 1,
+      "type": "bigint",
+      "not_null": true
+     },
+     {
+      "name": "lot_id",
+      "pos": 2,
+      "type": "varchar(16)",
+      "not_null": true
+     },
+     {
+      "name": "station",
+      "pos": 3,
+      "type": "varchar(16)",
+      "not_null": true
+     },
+     {
+      "name": "code",
+      "pos": 4,
+      "type": "varchar(8)",
+      "not_null": true
+     },
+     {
+      "name": "qty",
+      "pos": 5,
+      "type": "int",
+      "not_null": true
+     }
+    ],
+    "pk": [
+     "defect_id"
+    ],
+    "published": null
+   },
+   {
+    "name": "dbo.inspection",
+    "oid": 933578364,
+    "replica_identity": "cdc=dbo_inspection(insp_id,lot_id,station,measured_at,value,result)",
+    "columns": [
+     {
+      "name": "insp_id",
+      "pos": 1,
+      "type": "bigint",
+      "not_null": true
+     },
+     {
+      "name": "lot_id",
+      "pos": 2,
+      "type": "varchar(16)",
+      "not_null": true
+     },
+     {
+      "name": "station",
+      "pos": 3,
+      "type": "varchar(16)",
+      "not_null": true
+     },
+     {
+      "name": "measured_at",
+      "pos": 4,
+      "type": "datetime2(6)",
+      "not_null": true
+     },
+     {
+      "name": "value",
+      "pos": 5,
+      "type": "float",
+      "not_null": true
+     },
+     {
+      "name": "result",
+      "pos": 6,
+      "type": "varchar(8)",
+      "not_null": true
+     }
+    ],
+    "pk": [
+     "insp_id"
+    ],
+    "published": null
+   },
+   {
+    "name": "dbo.lot",
+    "oid": 901578250,
+    "replica_identity": "cdc=dbo_lot(lot_id,product,line,started_at,state)",
+    "columns": [
+     {
+      "name": "lot_id",
+      "pos": 1,
+      "type": "varchar(16)",
+      "not_null": true
+     },
+     {
+      "name": "product",
+      "pos": 2,
+      "type": "varchar(16)",
+      "not_null": true
+     },
+     {
+      "name": "line",
+      "pos": 3,
+      "type": "varchar(16)",
+      "not_null": true
+     },
+     {
+      "name": "started_at",
+      "pos": 4,
+      "type": "datetime2(6)",
+      "not_null": true
+     },
+     {
+      "name": "state",
+      "pos": 5,
+      "type": "varchar(8)",
+      "not_null": true
+     }
+    ],
+    "pk": [
+     "lot_id"
+    ],
+    "published": null
+   }
+  ],
+  "unapproved_published": 0,
+  "unapproved_readable": 1
+ }
+}
+## oracle version 1 fingerprint eda03a24ae407550fd676374e1667eabd78edeab4a6bd5040029eafa0a2f6eb9
+{
+ "version": 1,
+ "approver": "pilot",
+ "approved_utc": 1794892492236224600,
+ "publication": "",
+ "engine": "oracle",
+ "source": "127.0.0.1:58240/FREEPDB1",
+ "schema": {
+  "tables": [
+   {
+    "name": "VERDANDIMES.DEFECT",
+    "oid": 73397,
+    "replica_identity": "all column logging",
+    "columns": [
+     {
+      "name": "DEFECT_ID",
+      "pos": 1,
+      "type": "NUMBER(18)",
+      "not_null": true
+     },
+     {
+      "name": "LOT_ID",
+      "pos": 2,
+      "type": "VARCHAR2(16 BYTE)",
+      "not_null": true
+     },
+     {
+      "name": "STATION",
+      "pos": 3,
+      "type": "VARCHAR2(16 BYTE)",
+      "not_null": true
+     },
+     {
+      "name": "CODE",
+      "pos": 4,
+      "type": "VARCHAR2(8 BYTE)",
+      "not_null": true
+     },
+     {
+      "name": "QTY",
+      "pos": 5,
+      "type": "NUMBER(10)",
+      "not_null": true
+     }
+    ],
+    "pk": [
+     "DEFECT_ID"
+    ],
+    "published": null
+   },
+   {
+    "name": "VERDANDIMES.INSPECTION",
+    "oid": 73395,
+    "replica_identity": "all column logging",
+    "columns": [
+     {
+      "name": "INSP_ID",
+      "pos": 1,
+      "type": "NUMBER(18)",
+      "not_null": true
+     },
+     {
+      "name": "LOT_ID",
+      "pos": 2,
+      "type": "VARCHAR2(16 BYTE)",
+      "not_null": true
+     },
+     {
+      "name": "STATION",
+      "pos": 3,
+      "type": "VARCHAR2(16 BYTE)",
+      "not_null": true
+     },
+     {
+      "name": "MEASURED_AT",
+      "pos": 4,
+      "type": "TIMESTAMP(6)",
+      "not_null": true
+     },
+     {
+      "name": "VALUE",
+      "pos": 5,
+      "type": "BINARY_DOUBLE",
+      "not_null": true
+     },
+     {
+      "name": "RESULT",
+      "pos": 6,
+      "type": "VARCHAR2(8 BYTE)",
+      "not_null": true
+     }
+    ],
+    "pk": [
+     "INSP_ID"
+    ],
+    "published": null
+   },
+   {
+    "name": "VERDANDIMES.LOT",
+    "oid": 73393,
+    "replica_identity": "all column logging",
+    "columns": [
+     {
+      "name": "LOT_ID",
+      "pos": 1,
+      "type": "VARCHAR2(16 BYTE)",
+      "not_null": true
+     },
+     {
+      "name": "PRODUCT",
+      "pos": 2,
+      "type": "VARCHAR2(16 BYTE)",
+      "not_null": true
+     },
+     {
+      "name": "LINE",
+      "pos": 3,
+      "type": "VARCHAR2(16 BYTE)",
+      "not_null": true
+     },
+     {
+      "name": "STARTED_AT",
+      "pos": 4,
+      "type": "TIMESTAMP(6)",
+      "not_null": true
+     },
+     {
+      "name": "STATE",
+      "pos": 5,
+      "type": "VARCHAR2(8 BYTE)",
+      "not_null": true
+     }
+    ],
+    "pk": [
+     "LOT_ID"
+    ],
+    "published": null
+   }
+  ],
+  "unapproved_published": 0,
+  "unapproved_readable": 1
+ }
+}

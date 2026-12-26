@@ -1,0 +1,148 @@
+{
+ "B_joint": {
+  "four-condition (8/12/16/20) | all 0": {
+   "PROTECTED": 1.0,
+   "E[sets]": 9.4
+  },
+  "four-condition (8/12/16/20) | all 0.5 delta": {
+   "PROTECTED": 0.884,
+   "UNKNOWN": 0.116,
+   "E[sets]": 15.5
+  },
+  "four-condition (8/12/16/20) | PG-like (C1-C0 0; C2/C3 p50 0.66, p99 0.36)": {
+   "PROTECTED": 0.929,
+   "UNKNOWN": 0.07,
+   "E[sets]": 14.9
+  },
+  "four-condition (8/12/16/20) | C2 step p50 at delta, rest 0": {
+   "UNKNOWN": 0.963,
+   "NOT_PROTECTED": 0.022,
+   "PROTECTED": 0.015,
+   "E[sets]": 19.7
+  },
+  "four-condition (8/12/16/20) | C2 step p99 at delta, rest 0": {
+   "UNKNOWN": 0.969,
+   "NOT_PROTECTED": 0.015,
+   "PROTECTED": 0.017,
+   "E[sets]": 19.8
+  },
+  "four-condition (8/12/16/20) | C1 step p50 at delta, rest 0": {
+   "UNKNOWN": 0.969,
+   "NOT_PROTECTED": 0.008,
+   "PROTECTED": 0.024,
+   "E[sets]": 19.8
+  },
+  "four-condition (8/12/16/20) | C2 step 1.5 delta": {
+   "NOT_PROTECTED": 1.0,
+   "E[sets]": 9.6
+  },
+  "four-condition (8/12/16/20) | C1 and C2 steps 1.5 delta": {
+   "NOT_PROTECTED": 1.0,
+   "E[sets]": 8.5
+  },
+  "three-condition (9/12/15/18) | all 0": {
+   "PROTECTED": 1.0,
+   "E[sets]": 9.0
+  },
+  "three-condition (9/12/15/18) | all 0.5 delta": {
+   "PROTECTED": 0.91,
+   "UNKNOWN": 0.09,
+   "E[sets]": 12.5
+  },
+  "three-condition (9/12/15/18) | PG-like (C1-C0 0; C2/C3 p50 0.66, p99 0.36)": {
+   "PROTECTED": 0.945,
+   "UNKNOWN": 0.055,
+   "E[sets]": 11.8
+  },
+  "three-condition (9/12/15/18) | C2 step p50 at delta, rest 0": {
+   "UNKNOWN": 0.965,
+   "NOT_PROTECTED": 0.029,
+   "PROTECTED": 0.006,
+   "E[sets]": 17.8
+  },
+  "three-condition (9/12/15/18) | C2 step p99 at delta, rest 0": {
+   "NOT_PROTECTED": 0.013,
+   "PROTECTED": 0.015,
+   "UNKNOWN": 0.971,
+   "E[sets]": 17.8
+  },
+  "three-condition (9/12/15/18) | C1 step p50 at delta, rest 0": {
+   "UNKNOWN": 0.972,
+   "PROTECTED": 0.02,
+   "NOT_PROTECTED": 0.008,
+   "E[sets]": 17.8
+  },
+  "three-condition (9/12/15/18) | C2 step 1.5 delta": {
+   "NOT_PROTECTED": 1.0,
+   "E[sets]": 9.2
+  },
+  "three-condition (9/12/15/18) | C1 and C2 steps 1.5 delta": {
+   "NOT_PROTECTED": 1.0,
+   "E[sets]": 9.0
+  }
+ },
+ "C_warmup_p99_ratio": {
+  "C1": {
+   "0": 0.418,
+   "30": 0.77,
+   "60": 0.847,
+   "90": 0.832,
+   "120": 0.81,
+   "150": 0.996,
+   "180": 0.934,
+   "210": 0.868
+  },
+  "C3": {
+   "0": 0.428,
+   "30": 0.759,
+   "60": 0.992,
+   "90": 0.852,
+   "120": 0.897,
+   "150": 1.013,
+   "180": 0.878,
+   "210": 0.843
+  },
+  "C2": {
+   "0": 0.443,
+   "30": 0.73,
+   "60": 0.858,
+   "90": 0.782,
+   "120": 0.947,
+   "150": 0.946,
+   "180": 0.94,
+   "210": 0.942
+  },
+  "C0": {
+   "0": 0.4,
+   "30": 0.851,
+   "60": 0.835,
+   "90": 0.881,
+   "120": 0.859,
+   "150": 0.896,
+   "180": 0.905,
+   "210": 0.824
+  }
+ },
+ "C_window_30s_p99_ratio": {
+  "C1": {
+   "median": 0.944,
+   "p10": 0.745,
+   "p90": 1.631
+  },
+  "C3": {
+   "median": 0.946,
+   "p10": 0.704,
+   "p90": 2.069
+  },
+  "C2": {
+   "median": 0.951,
+   "p10": 0.723,
+   "p90": 1.904
+  },
+  "C0": {
+   "median": 0.94,
+   "p10": 0.763,
+   "p90": 1.653
+  }
+ }
+}

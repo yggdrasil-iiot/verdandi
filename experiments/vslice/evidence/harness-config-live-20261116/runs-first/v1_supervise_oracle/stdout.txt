@@ -1,0 +1,24 @@
+{"exit": 0, "step": "S1", "t": 3.9}
+{"cut": 0, "step": "S2", "t": 126.6}
+{"pending": "0", "step": "S3", "t": 218.1}
+{"sink_version": "2", "cut": 0, "step": "S4", "t": 222.5}
+{"exit": 0, "step": "S5", "t": 222.7}
+{
+ "S1_approved_oracle": true,
+ "S1_no_credentials": true,
+ "S1_unapproved_readable_1": true,
+ "S2_config_from_catalog": true,
+ "S2_sink_version_1": true,
+ "S2_cut_served": true,
+ "S3_exit_75_restarted_by_supervise": true,
+ "S3_backoff_recorded": true,
+ "S3_request_done": true,
+ "S3_sink_equals_source": true,
+ "S4_version_2_applied": true,
+ "S4_cut_served": true,
+ "S5_changed_columns_refused": false,
+ "S5_catalog_unchanged": false,
+ "S6_mysql_approved": true,
+ "S6_mysql_changed_refused": false
+} 
+passed False

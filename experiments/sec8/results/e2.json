@@ -1,0 +1,68 @@
+{
+  "experiment": "E2",
+  "started_utc": "2026-11-11T12:45:36Z",
+  "replica_settings": "8.4.11\t1\t4\tLOGICAL_CLOCK",
+  "reader_first_select": "1",
+  "source_alter_s": 0.2,
+  "while_held": [
+    {
+      "t": 0.62,
+      "pending_mdl": "sec8\tt\tSHARED_READ\tGRANTED\nsec8\tNULL\tINTENTION_EXCLUSIVE\tGRANTED\nsec8\tt\tSHARED_UPGRADABLE\tGRANTED\nsec8\t#sql-1_a\tEXCLUSIVE\tGRANTED\nsec8\tt\tEXCLUSIVE\tPENDING",
+      "waiting": "",
+      "workers": "1\tON\t5ceb518a-ccd3-11f1-9cfd-0242c0a83002:934348\n2\tON\t\n3\tON\t\n4\tON",
+      "u_applied": false
+    },
+    {
+      "t": 3.47,
+      "pending_mdl": "sec8\tt\tSHARED_READ\tGRANTED\nsec8\tNULL\tINTENTION_EXCLUSIVE\tGRANTED\nsec8\tt\tSHARED_UPGRADABLE\tGRANTED\nsec8\t#sql-1_a\tEXCLUSIVE\tGRANTED\nsec8\tt\tEXCLUSIVE\tPENDING",
+      "waiting": "",
+      "workers": "1\tON\t5ceb518a-ccd3-11f1-9cfd-0242c0a83002:934348\n2\tON\t\n3\tON\t\n4\tON",
+      "u_applied": false
+    },
+    {
+      "t": 6.27,
+      "pending_mdl": "sec8\tt\tSHARED_READ\tGRANTED\nsec8\tNULL\tINTENTION_EXCLUSIVE\tGRANTED\nsec8\tt\tSHARED_UPGRADABLE\tGRANTED\nsec8\t#sql-1_a\tEXCLUSIVE\tGRANTED\nsec8\tt\tEXCLUSIVE\tPENDING",
+      "waiting": "",
+      "workers": "1\tON\t5ceb518a-ccd3-11f1-9cfd-0242c0a83002:934348\n2\tON\t\n3\tON\t\n4\tON",
+      "u_applied": false
+    },
+    {
+      "t": 9.11,
+      "pending_mdl": "sec8\tt\tSHARED_READ\tGRANTED\nsec8\tNULL\tINTENTION_EXCLUSIVE\tGRANTED\nsec8\tt\tSHARED_UPGRADABLE\tGRANTED\nsec8\t#sql-1_a\tEXCLUSIVE\tGRANTED\nsec8\tt\tEXCLUSIVE\tPENDING",
+      "waiting": "",
+      "workers": "1\tON\t5ceb518a-ccd3-11f1-9cfd-0242c0a83002:934348\n2\tON\t\n3\tON\t\n4\tON",
+      "u_applied": false
+    },
+    {
+      "t": 11.9,
+      "pending_mdl": "sec8\tt\tSHARED_READ\tGRANTED\nsec8\tNULL\tINTENTION_EXCLUSIVE\tGRANTED\nsec8\tt\tSHARED_UPGRADABLE\tGRANTED\nsec8\t#sql-1_a\tEXCLUSIVE\tGRANTED\nsec8\tt\tEXCLUSIVE\tPENDING",
+      "waiting": "",
+      "workers": "1\tON\t5ceb518a-ccd3-11f1-9cfd-0242c0a83002:934348\n2\tON\t\n3\tON\t\n4\tON",
+      "u_applied": false
+    },
+    {
+      "t": 14.7,
+      "pending_mdl": "sec8\tt\tSHARED_READ\tGRANTED\nsec8\tNULL\tINTENTION_EXCLUSIVE\tGRANTED\nsec8\tt\tSHARED_UPGRADABLE\tGRANTED\nsec8\t#sql-1_a\tEXCLUSIVE\tGRANTED\nsec8\tt\tEXCLUSIVE\tPENDING",
+      "waiting": "",
+      "workers": "1\tON\t5ceb518a-ccd3-11f1-9cfd-0242c0a83002:934348\n2\tON\t\n3\tON\t\n4\tON",
+      "u_applied": false
+    },
+    {
+      "t": 17.51,
+      "pending_mdl": "sec8\tt\tSHARED_READ\tGRANTED\nsec8\tNULL\tINTENTION_EXCLUSIVE\tGRANTED\nsec8\tt\tSHARED_UPGRADABLE\tGRANTED\nsec8\t#sql-1_a\tEXCLUSIVE\tGRANTED\nsec8\tt\tEXCLUSIVE\tPENDING",
+      "waiting": "",
+      "workers": "1\tON\t5ceb518a-ccd3-11f1-9cfd-0242c0a83002:934348\n2\tON\t\n3\tON\t\n4\tON",
+      "u_applied": false
+    }
+  ],
+  "u_applied_after_release_s": 0.22,
+  "after_release": {
+    "t": 20.67,
+    "pending_mdl": "",
+    "waiting": "",
+    "workers": "1\tON\t\n2\tON\t\n3\tON\t\n4\tON",
+    "u_applied": true
+  },
+  "blocked_while_held": true,
+  "verdict_note": "blocked_while_held recomputed after the run with the corrected rule in e2_mysql_mdl.py (pending EXCLUSIVE MDL on sec8.t)"
+}

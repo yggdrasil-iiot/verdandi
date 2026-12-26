@@ -1,0 +1,12 @@
+loaded exit=78
+mysql killed 429
+mysql killed 430
+t
+after exit=0
+found: MySQL text statement
+found: MySQL prepared statement
+found: PG two-line statement
+found: SQL Server
+found: Oracle
+NEGATIVE CHECK OK (loaded exit 78, after exit 0)
+preflight_check.sh exit=0

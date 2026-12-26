@@ -1,0 +1,778 @@
+{
+ "bundle": "experiments/vslice/evidence/measurement-preflight-20261114",
+ "line_endings": "normalized to LF when copied",
+ "paths": "local user paths replaced by <home>, <repo>, <work>; the host name in host.csv by <host>",
+ "full_run_directories": "D:/Eidos-Reference-Archive/working/runtime/vslice/<run>",
+ "files": [
+  {
+   "path": "observations/mock-failures.txt",
+   "bytes": 1864,
+   "sha256": "62da2a661a27126bc9525e6e3e0a6ff6d635ffc8621306da95f1704aef956cb3"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4073,
+   "sha256": "2fe3a494c358bdb795c3747ac9e8fa2b630e52800d08969c414e4d66d2ba56e4"
+  },
+  {
+   "path": "runs/msys-pathconv/mssql-nopathconv.out",
+   "bytes": 62,
+   "sha256": "8208c041dc3a5ab12781740d6b503f31c96e0a6e49efb541c83196f65ae212b5"
+  },
+  {
+   "path": "runs/msys-pathconv/mssql.out",
+   "bytes": 232,
+   "sha256": "955d00462551c70b5f7ea0e6b7254cb86ab44409b2f72d0d8472500d4fc3af7e"
+  },
+  {
+   "path": "runs/msys-pathconv/oracle-nopathconv.out",
+   "bytes": 28,
+   "sha256": "2982cabfc2de998d9d7a7ee79b8d7a0053d3e481505353d0896fc0f86df33847"
+  },
+  {
+   "path": "runs/msys-pathconv/oracle.out",
+   "bytes": 3749,
+   "sha256": "b6ec820e2da84d19f38517e5231b8486b56ce2734656cf694492be2659577617"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2/catchup.jsonl",
+   "bytes": 353,
+   "sha256": "39a3ce8c7a2a7e3df36140bc513222923076f1842dcfbdb316f6e23ad73b6b18"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2/collector.jsonl",
+   "bytes": 3746,
+   "sha256": "620b015b098971fe925a4c7aa675c0fdd9607b60130ac0d4dec6b1d96caf5b5e"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2/dstats.txt",
+   "bytes": 48882,
+   "sha256": "c1d474b97250575976dc3ed687fee2774892f18a9e63119a888774ae2d7d6f00"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2/preflight.json",
+   "bytes": 1146,
+   "sha256": "129b8bc357645fd38fb8a3e453f70c6b8afbb33cceda7adf303b613eb3e59705"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2/reconcile.jsonl",
+   "bytes": 123975,
+   "sha256": "d1a5a1f10b795171ef6dc8b5d370c8494d5172a8afec25c717ceea3232450e64"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2/run.log",
+   "bytes": 1026,
+   "sha256": "7527a57ad1a872224795fc492ab7a934be3b16874df05a61f51086d664482cbb"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2/steps.json",
+   "bytes": 455,
+   "sha256": "182384733077ae27322d0b82f4bc081169b201b92f0fb89309b0624f63b23f68"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2/summary.json",
+   "bytes": 10761,
+   "sha256": "c5ac01831ac18f3d99fb6e68c67cf5ef1c23e233b97571d6fb8b30bdc7d598b2"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-2/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-2/catchup.jsonl",
+   "bytes": 353,
+   "sha256": "a2e9013897b05663ca8e3f1dd43d8f31941e4510d5dc897c42adede816fde231"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-2/collector.jsonl",
+   "bytes": 3849,
+   "sha256": "bbe08157aa35cd6cc202d19dd5bb59ff6d7dacaa10fce1e4e03fab63ffef8c26"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-2/dstats.txt",
+   "bytes": 50915,
+   "sha256": "9befb642af2285015b008507b49e4216d79635f9107c3647e1bf73e40dcb17bb"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-2/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-2/host.csv",
+   "bytes": 19821,
+   "sha256": "3e7820f59b02071996350ec7f6926946ffc7305b67ff1a1cab253cb5665fac09"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-2/preflight.json",
+   "bytes": 1145,
+   "sha256": "215376380f451aaa823d2f85a60f5b143ff82d78427a33d234c98d001653f20a"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-2/procs-end.txt",
+   "bytes": 786,
+   "sha256": "34f5942357228b6e5fc7d6c53594e758ba4ac0585a3f9e33fb739a1c3f2bbba9"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-2/procs-start.txt",
+   "bytes": 786,
+   "sha256": "5aa68a5a187e024b90251bc84066ff00fa3c43d9d9ab117682d2afbf00fd3e9b"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-2/reconcile.jsonl",
+   "bytes": 123974,
+   "sha256": "847a20b5f1d41034afcdbe078bd45f225bef490233655b5903a4c4fdba8e729d"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-2/run.log",
+   "bytes": 1026,
+   "sha256": "980caf024b8e17fd726d3544679e7124c8fae0453b1659f6ff2afea118b9cd48"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-2/steps.json",
+   "bytes": 455,
+   "sha256": "02ac6febd3cf2918a99571226705aee6d97e1497a796bfaf5a982cc91c673ddf"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-2/summary.json",
+   "bytes": 10765,
+   "sha256": "29c2ca5bad22757f8006ab27c5f50519a82f73d0fd6370138d9beb319ac56bda"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-3/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-3/collector.jsonl",
+   "bytes": 1575,
+   "sha256": "a98635cbfc3341815045cbfe88f78049d0ad58449098b59bdd480a7dbad48531"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-3/dstats.txt",
+   "bytes": 7174,
+   "sha256": "9037d9f7de4bf563dd11425999b25c1268c3fe55dd02842190eb902d4afc7357"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-3/exit.txt",
+   "bytes": 7,
+   "sha256": "cf205dbb8cea84897b488abcc281bf96698d5e94b1096b16657b4caba9082a22"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-3/host.csv",
+   "bytes": 2805,
+   "sha256": "393d4b73922c61608ca5a6151426bd680acfdf8b8644932570490141a3ae4f20"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-3/preflight.json",
+   "bytes": 1165,
+   "sha256": "52fd85edca40442c6707e05bc224355a31eeca6ee4cf3fae23efb486d7a4e5f8"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-3/reconcile.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-3/run.log",
+   "bytes": 1651,
+   "sha256": "3b44be728ccb196deec5319e206b865b2aaff28cf31bbf28b09d12904c24e711"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-4/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-4/catchup.jsonl",
+   "bytes": 353,
+   "sha256": "264df09232bd82bd1a78b0f9d3279e420b8cebbc4aa1631d9d7e0b18cc11e32f"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-4/collector.jsonl",
+   "bytes": 3746,
+   "sha256": "d88b74cc7922ea3114a4082559e19e32da109d3ca42c9dcf6640377f9d8e6236"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-4/dstats.txt",
+   "bytes": 46662,
+   "sha256": "8d02ef8b8f27b9a7b463568b062d6a19868c124182b848368f05c729efef1611"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-4/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-4/host.csv",
+   "bytes": 18166,
+   "sha256": "67befda0c7e1ac9cebf66ee66575f0a0ba2832433cf228ed1a724d053a2cf59f"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-4/preflight.json",
+   "bytes": 1163,
+   "sha256": "9c49c6c4d5872d498fc89134bf27cd7645a481e2d777ca931f11eac857a9c472"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-4/reconcile.jsonl",
+   "bytes": 123778,
+   "sha256": "2ab40a870202829e767da1e963f4bce063472cb6ad8c7682e3bdf5d866388f5c"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-4/run.log",
+   "bytes": 1026,
+   "sha256": "3a2b58f1484c3aad1977ff236e63cb9ea43d82828f4635c79649dec6606d515c"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-4/steps.json",
+   "bytes": 455,
+   "sha256": "710780b59f178cd483fe9c4096e9a946bda6640f373dee9a48ca817db0852157"
+  },
+  {
+   "path": "runs/mysql-preflight-prE2-4/summary.json",
+   "bytes": 10764,
+   "sha256": "8e0dd9d44099c1f2ebd97341422d8a429ed99f22d74ed0c9f8ba0dc026be1340"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2/catchup.jsonl",
+   "bytes": 357,
+   "sha256": "092f4d1fd08cb82a6cafc0eb1aa16e357837d80a39892d660cacc905575a4461"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2/collector.jsonl",
+   "bytes": 31790,
+   "sha256": "384c16f1e46fd689fc5cb894ee8179ddd74809e47791994145c94d10a1e0b51c"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2/dstats.txt",
+   "bytes": 90290,
+   "sha256": "ab9f56d5d1b7dc925f86b29a97d4422cce7fbbbcdbb7607acf0acc976f34bc8e"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2/preflight.json",
+   "bytes": 1395,
+   "sha256": "de776664429862bfe8ead6a3600ae9426724a755b18d4bf2e58b1c219a134010"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2/reconcile.jsonl",
+   "bytes": 137855,
+   "sha256": "0fcb9d145bfdab969ea2188cbe32601797a8b0bfe013cf09d6df6133d0901f50"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2/run.log",
+   "bytes": 987,
+   "sha256": "ce201e24255e090c0ad337acb2a0b920e2bf78b0e88d190724163a72c92d4e12"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2/steps.json",
+   "bytes": 456,
+   "sha256": "bebf54ff38a0cf25fd910e7d4703f2fc42dffbecd3bd9d3c7789d1dca462d453"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2/summary.json",
+   "bytes": 10004,
+   "sha256": "1e22bbb8215ea2356189798aa5954f82ebb9cd0cff92240a44c99231faa3ecb7"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-3/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-3/collector.jsonl",
+   "bytes": 2136,
+   "sha256": "296c7cf08d45cb70751281540ee82aa9aa941ea31bbfb773eadf2ce0c75371d4"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-3/dstats.txt",
+   "bytes": 8692,
+   "sha256": "bb550f724fc1d011921de1e1d1e93f2074ce8a48a6e3fe7f031d53f169809d22"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-3/exit.txt",
+   "bytes": 7,
+   "sha256": "cf205dbb8cea84897b488abcc281bf96698d5e94b1096b16657b4caba9082a22"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-3/host.csv",
+   "bytes": 3374,
+   "sha256": "e37381d658ee8bee4662b9e52e617b8f0c507ac22f09b83dba47b6a7219634e1"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-3/preflight.json",
+   "bytes": 1502,
+   "sha256": "f28ffea5195bb4a1377f2bc8a292d13b05bf4503fb28df78931c8b7dd905a830"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-3/reconcile.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-3/run.log",
+   "bytes": 1657,
+   "sha256": "e81558665bd7c1f0002fa9fc9682aad2a9673a4ec91f00e09eaf72d3a50b7bc1"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-4/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-4/catchup.jsonl",
+   "bytes": 357,
+   "sha256": "6a5b9031b57dd04e4cf6c6757564b33c75c702930cacf83e1d75fbc71edb13ad"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-4/collector.jsonl",
+   "bytes": 32079,
+   "sha256": "3096dcf68c67d2a961d1ce7fd3b215c68f9daacd77ad6afabfd0dd51feacb26f"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-4/dstats.txt",
+   "bytes": 90345,
+   "sha256": "ea349558a92f3e0f78d4a1048f771fe8bba6ceaabfd0706b26da0071ff5c19e4"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-4/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-4/host.csv",
+   "bytes": 34388,
+   "sha256": "af76b7fcc4c8b109c0e1e8f77e0ac719d332e49a6aa25fd5042585e2972642d9"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-4/preflight.json",
+   "bytes": 1502,
+   "sha256": "2eb1fbc48e1ee322b8a3ed70c5347efdd5bd546f12b1d21c17dc9143bb736c70"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-4/reconcile.jsonl",
+   "bytes": 138871,
+   "sha256": "f6db4bcd230450f55af1ca3ef79afe75823f9b3bff5d4d9be05f425e04bcf7fe"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-4/run.log",
+   "bytes": 987,
+   "sha256": "32f4bc5e89f5b2c1cff2db9bd21e004bbb3c67a3c5b1b6e7437041529e25514c"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-4/steps.json",
+   "bytes": 456,
+   "sha256": "3654b12e06f9ff0490f0522de4d96f2b9b858debd517517e33ea5d8dac82197c"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-4/summary.json",
+   "bytes": 10397,
+   "sha256": "9aa54cdfa5d4e15a9cd0073db90b573ee83f0755b70d1db5cfeb9a7849f05b4d"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-5/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-5/catchup.jsonl",
+   "bytes": 357,
+   "sha256": "230c9f86bcf2a59efcab55ba6c0f629e2af54f370c6309103f5052bcfab0bf25"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-5/collector.jsonl",
+   "bytes": 32047,
+   "sha256": "bf7b3f75093156afb6e937b1cc42683444b03af6eecb07fd4d260420817014de"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-5/dstats.txt",
+   "bytes": 91772,
+   "sha256": "c88ab127f808957370d1923c101be6f67a158491b058db5547cc1f3e6933a923"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-5/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-5/host.csv",
+   "bytes": 34895,
+   "sha256": "380c889fd6c532f1ed0674f7e36471ed2823c39f6bc36c1aa78c4ebfbd362276"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-5/preflight.json",
+   "bytes": 1623,
+   "sha256": "0ccbbd7f6b0d148f03432260b156a5be579d3acfe9219c1bfc4714ea6262d6e6"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-5/reconcile.jsonl",
+   "bytes": 138118,
+   "sha256": "3ed8916c96c66e7b3e10aa182662164e27be3b9d84dcdacce646ebfb7fceaa8a"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-5/run.log",
+   "bytes": 987,
+   "sha256": "4ec9aa7acef93d52711d05095b231e9fd4ef0ad60a25a0c329f9e038c1370187"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-5/steps.json",
+   "bytes": 456,
+   "sha256": "0dde04c96ed22845f59d0ee9e2fd3d116a0ea1c9f71479e34058dfa862c50edd"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-5/summary.json",
+   "bytes": 10528,
+   "sha256": "789e088236b82e53b2c685fddfd7356381d754c1221e7f0bafe78c6193e304a8"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-6/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-6/catchup.jsonl",
+   "bytes": 357,
+   "sha256": "10e5475017d340badcf4862a2dfbe412613f2a7d56e7833de31a866c1a638e37"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-6/collector.jsonl",
+   "bytes": 32015,
+   "sha256": "6e448fd1e11b33a1dd4de0e7fb25ef20b915a1e982138032ccc7f3a75823e1db"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-6/dstats.txt",
+   "bytes": 92574,
+   "sha256": "025e6ccf0db013e37f1a5a1fa983108b6ca614b2274454e57dcecb15edbd042a"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-6/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-6/host.csv",
+   "bytes": 35513,
+   "sha256": "cc3249d95348ced335ef2021ebc5c8716380124f928180f7e9416cc1c2bedb78"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-6/preflight.json",
+   "bytes": 1809,
+   "sha256": "bee2141dca8d8342287e7b943ee078b0804feea5def6d8ed299862d421910dca"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-6/reconcile.jsonl",
+   "bytes": 137829,
+   "sha256": "bf3ed7b496503c77e5a5696ff28a805c5f86b6288a67e18e7576c6543df67d83"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-6/run.log",
+   "bytes": 987,
+   "sha256": "72dfc84140f1bb45a680a37a56c24a1cb185636d7de8ba519d6df04ef5ecb193"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-6/steps.json",
+   "bytes": 456,
+   "sha256": "00df152ac0e0c54ca5c1b9f595d8a09622d79e3b8291a34084d6ca29991fe19a"
+  },
+  {
+   "path": "runs/oracle-preflight-prE2-6/summary.json",
+   "bytes": 10425,
+   "sha256": "2032ecbaf7b15808e3d40b86d9cf69cfb2785752443179b3be3de65448d549cd"
+  },
+  {
+   "path": "runs/preflight-check-1/after/preflight.json",
+   "bytes": 1397,
+   "sha256": "32195052b03ddf830f0751a4107e4b2afb307c1903c5977f6c8bbfbff4fc1051"
+  },
+  {
+   "path": "runs/preflight-check-1/loaded/preflight.json",
+   "bytes": 2067,
+   "sha256": "397feafd6d5d39efeba16922536022ccd4ab9d6cdd6b52aa2660096bc3fa384f"
+  },
+  {
+   "path": "runs/preflight-check-1/result.txt",
+   "bytes": 47,
+   "sha256": "ee22ac4d17f738a0e16e1b1f136533059e952405644b882d13f96a00303199f6"
+  },
+  {
+   "path": "runs/preflight-check-2/after/preflight.json",
+   "bytes": 1399,
+   "sha256": "6693b6d5f909ac6c3d67aaa4c30b1ca2407e810f55aaf3478fa4e5231cf35f1a"
+  },
+  {
+   "path": "runs/preflight-check-2/loaded/preflight.json",
+   "bytes": 2551,
+   "sha256": "fedef495d7bc66343b9aa997e38dc0c78f12463e2491ff698f20899302a9148a"
+  },
+  {
+   "path": "runs/preflight-check-2/result.txt",
+   "bytes": 47,
+   "sha256": "b5b7b2256b97e074174427ae5d542acb55f67ef09abcdba5c63c367c3c519b51"
+  },
+  {
+   "path": "runs/preflight-check-3/after/preflight.json",
+   "bytes": 1454,
+   "sha256": "d308c62959c135aeda853bc7c70ce786eea64da6bb6f2ad7b7491450c88efdc2"
+  },
+  {
+   "path": "runs/preflight-check-3/launch-mssql.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/preflight-check-3/launch-mysql-prepared.err",
+   "bytes": 76,
+   "sha256": "00e02bc086e5e6520565d8b5d6bf1630adce2c34878b1fb367392cbb9777df07"
+  },
+  {
+   "path": "runs/preflight-check-3/launch-mysql.err",
+   "bytes": 156,
+   "sha256": "c14423317ae122e2ae87809e9737b87d061821e55b99975fd97825de45c32c93"
+  },
+  {
+   "path": "runs/preflight-check-3/launch-oracle.out",
+   "bytes": 43,
+   "sha256": "263d0018084da037e908f646b9b1868bd125628e2e59b30996f4ac0e2636e9a3"
+  },
+  {
+   "path": "runs/preflight-check-3/launch-pg.err",
+   "bytes": 48,
+   "sha256": "9fc605be94343a62af16db87c545f85b6455e8868d36994cea645ce7aa48f020"
+  },
+  {
+   "path": "runs/preflight-check-3/loaded/preflight.json",
+   "bytes": 3005,
+   "sha256": "cb9c87ca9324d7614dc976895e92933b0ef0fbb84686a8f747e33d7ed5a8ce82"
+  },
+  {
+   "path": "runs/preflight-check-3/result.txt",
+   "bytes": 260,
+   "sha256": "29b76c5eae693b2f68c1bfc038237b9e44eeb311707ca6b689976bc2984a683f"
+  },
+  {
+   "path": "runs/preflight-check-3/verdict.txt",
+   "bytes": 170,
+   "sha256": "b7d4f52f7283b86f3f4aa76cc3f3c45bc3b09734710421a41811bfe9fd0808f9"
+  },
+  {
+   "path": "runs/preflight-check-4/after/preflight.json",
+   "bytes": 1575,
+   "sha256": "f53e5bdd7734a8d852037c2945095173b38880bd95d88d7130c4320a4b9370bd"
+  },
+  {
+   "path": "runs/preflight-check-4/launch-mssql.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/preflight-check-4/launch-mysql-prepared.err",
+   "bytes": 76,
+   "sha256": "ffe0e6867c76101950f541e377522f201ff5f62f5d14a671dd6e3605e699350d"
+  },
+  {
+   "path": "runs/preflight-check-4/launch-mysql.err",
+   "bytes": 156,
+   "sha256": "c14423317ae122e2ae87809e9737b87d061821e55b99975fd97825de45c32c93"
+  },
+  {
+   "path": "runs/preflight-check-4/launch-oracle.out",
+   "bytes": 43,
+   "sha256": "263d0018084da037e908f646b9b1868bd125628e2e59b30996f4ac0e2636e9a3"
+  },
+  {
+   "path": "runs/preflight-check-4/launch-pg.err",
+   "bytes": 48,
+   "sha256": "9fc605be94343a62af16db87c545f85b6455e8868d36994cea645ce7aa48f020"
+  },
+  {
+   "path": "runs/preflight-check-4/launched.txt",
+   "bytes": 54,
+   "sha256": "2bc06417986741f320591124b3fd773f50d92ce0aa3800ab3fe39ead760b4080"
+  },
+  {
+   "path": "runs/preflight-check-4/loaded/preflight.json",
+   "bytes": 3198,
+   "sha256": "ca31a69317a98b91cd45031a9a19bff02e53e134c7047f3e4e7b7e2ff272874d"
+  },
+  {
+   "path": "runs/preflight-check-4/result.txt",
+   "bytes": 277,
+   "sha256": "75621431b539dbf98dd1a25decfe72a4656478ee0a32b86b20fa5b3f94b951e3"
+  },
+  {
+   "path": "runs/preflight-check-4/verdict.txt",
+   "bytes": 170,
+   "sha256": "b7d4f52f7283b86f3f4aa76cc3f3c45bc3b09734710421a41811bfe9fd0808f9"
+  },
+  {
+   "path": "runs/preflight-refuse-mysql/collector.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/preflight-refuse-mysql/exit.txt",
+   "bytes": 19,
+   "sha256": "afc2f2627b6506c413aafa1e1d07f53c094459fd2b7fc184a1973c406dca60ba"
+  },
+  {
+   "path": "runs/preflight-refuse-mysql/files.txt",
+   "bytes": 92,
+   "sha256": "59c6d273db3b253a7e56b81fea8aaab536e9732d5004fe3ef4eb3e206838a348"
+  },
+  {
+   "path": "runs/preflight-refuse-mysql/preflight.json",
+   "bytes": 1364,
+   "sha256": "1190803f8b0b0d9dfbc3a8157f502466e1f88b3e0ca7466ab26df5feb4136bd6"
+  },
+  {
+   "path": "runs/preflight-refuse-mysql/run.log",
+   "bytes": 122,
+   "sha256": "67350e804a858bed2dfcbbe8b496b6c060e0dc9fe67469a2b06f40d080832463"
+  },
+  {
+   "path": "runs/preflight-refuse-v1_reconcile/exit.txt",
+   "bytes": 19,
+   "sha256": "afc2f2627b6506c413aafa1e1d07f53c094459fd2b7fc184a1973c406dca60ba"
+  },
+  {
+   "path": "runs/preflight-refuse-v1_reconcile/files.txt",
+   "bytes": 42,
+   "sha256": "c2243ff9b25ce4e04edf60f69af7323a1b943d45bbadb0489a2ff84dced9f743"
+  },
+  {
+   "path": "runs/preflight-refuse-v1_reconcile/preflight.json",
+   "bytes": 1381,
+   "sha256": "572adfeb5eaa582dff8993d0fc25e3107c42a4b97d62285120a8359df9ecff1f"
+  },
+  {
+   "path": "runs/preflight-refuse-v1_reconcile/run.log",
+   "bytes": 127,
+   "sha256": "0941229194121d80e565f94b785887c6ddc57550ace9a79ef098ad44f33f6075"
+  },
+  {
+   "path": "runs/preflight-refuse-v1_reconcile_mssql/exit.txt",
+   "bytes": 19,
+   "sha256": "afc2f2627b6506c413aafa1e1d07f53c094459fd2b7fc184a1973c406dca60ba"
+  },
+  {
+   "path": "runs/preflight-refuse-v1_reconcile_mssql/files.txt",
+   "bytes": 42,
+   "sha256": "c2243ff9b25ce4e04edf60f69af7323a1b943d45bbadb0489a2ff84dced9f743"
+  },
+  {
+   "path": "runs/preflight-refuse-v1_reconcile_mssql/preflight.json",
+   "bytes": 1384,
+   "sha256": "2190f2b213f578ae1fc9bffef77a785966443e8903593fc9dd5a32bf7ab0905e"
+  },
+  {
+   "path": "runs/preflight-refuse-v1_reconcile_mssql/run.log",
+   "bytes": 127,
+   "sha256": "cee802ce5cae313c76b306bfc8ea5796b1589f87a01eb0f3c78db4a3a2d0a5d2"
+  },
+  {
+   "path": "runs/preflight-refuse-v1_reconcile_mysql/exit.txt",
+   "bytes": 19,
+   "sha256": "afc2f2627b6506c413aafa1e1d07f53c094459fd2b7fc184a1973c406dca60ba"
+  },
+  {
+   "path": "runs/preflight-refuse-v1_reconcile_mysql/files.txt",
+   "bytes": 42,
+   "sha256": "c2243ff9b25ce4e04edf60f69af7323a1b943d45bbadb0489a2ff84dced9f743"
+  },
+  {
+   "path": "runs/preflight-refuse-v1_reconcile_mysql/preflight.json",
+   "bytes": 1385,
+   "sha256": "f4f089d74916df2223a5f3b0f4ab15dc5d5c298154ea4cbfb2310c20c5776d7b"
+  },
+  {
+   "path": "runs/preflight-refuse-v1_reconcile_mysql/run.log",
+   "bytes": 127,
+   "sha256": "9abad1c6b95880d7d567b9e9aeed639b1959759177641a1376aaca54bc8c4db5"
+  },
+  {
+   "path": "runs/preflight-refuse-v1_reconcile_oracle/exit.txt",
+   "bytes": 19,
+   "sha256": "afc2f2627b6506c413aafa1e1d07f53c094459fd2b7fc184a1973c406dca60ba"
+  },
+  {
+   "path": "runs/preflight-refuse-v1_reconcile_oracle/files.txt",
+   "bytes": 42,
+   "sha256": "c2243ff9b25ce4e04edf60f69af7323a1b943d45bbadb0489a2ff84dced9f743"
+  },
+  {
+   "path": "runs/preflight-refuse-v1_reconcile_oracle/preflight.json",
+   "bytes": 1680,
+   "sha256": "cfa2ba28f980c8275e3491d21ac63c92a5174f59eeafb0c2889495e0af50067d"
+  },
+  {
+   "path": "runs/preflight-refuse-v1_reconcile_oracle/run.log",
+   "bytes": 127,
+   "sha256": "ebbc27cedaa91dd1887597122697234dc6914a27da0121fa45d138689f7c17b4"
+  },
+  {
+   "path": "scripts/analyze.py",
+   "bytes": 5825,
+   "sha256": "f208afadd2b2b00fd4d5c73517624927732a9926d58e1242cd95da4ee1367796"
+  },
+  {
+   "path": "scripts/bundle.py",
+   "bytes": 4036,
+   "sha256": "532e2f776b9796dbd07e3d7b973b0e185b82a8ea2973590a0c4ae73682087d1d"
+  },
+  {
+   "path": "scripts/mock-failures.py",
+   "bytes": 6218,
+   "sha256": "b63e802f41ce702addfd636c446862a7c1ba10743cfc48d777c5624bb2509ba8"
+  },
+  {
+   "path": "scripts/run-verify-2.sh",
+   "bytes": 1581,
+   "sha256": "2f216028f5af98e311148412a3ce30ed78f92cf71222a986312f58b910267219"
+  },
+  {
+   "path": "scripts/run-verify-3.sh",
+   "bytes": 3358,
+   "sha256": "7f319105fac6c49eefee892d3f8f677891b80403b4ca2b70f89ba24171c7721e"
+  },
+  {
+   "path": "scripts/run-verify-4.sh",
+   "bytes": 1584,
+   "sha256": "da4bc28882c0fc3661a659a40a476f96b55fb31833a0b9e32160d70e346d217a"
+  },
+  {
+   "path": "scripts/run-verify-5.sh",
+   "bytes": 1498,
+   "sha256": "d3aff6215c0655fbdb1cf86c66f099075d000e50e86b79d71d9c4c82ccda7d9c"
+  },
+  {
+   "path": "scripts/run-verify-6.sh",
+   "bytes": 1275,
+   "sha256": "a59e084d3fc96f75495c62227078457b67e49abf23c3356de087ae445f3a15a1"
+  },
+  {
+   "path": "scripts/run-verify.sh",
+   "bytes": 1935,
+   "sha256": "a4b25812f41ba0151f5b37b796ff38a24c44d06ec54d18cdbf8e1a07ae1d8f64"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "source": "lot=82472 inspection=586873 defect=67610 audit=107283",
+ "initial_sync_s": 60.1,
+ "initial": {
+  "verify": {
+   "audit_txns": 901,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "mysqlmes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 739495,
+   "sink_live_rows": 739024,
+   "sink_txns": 901,
+   "source_rows": 739024,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794508037427336700
+  },
+  "catch_up_s": 18.3
+ },
+ "kill": {
+  "verify": {
+   "audit_txns": 2102,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "mysqlmes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 742892,
+   "sink_live_rows": 741812,
+   "sink_txns": 2102,
+   "source_rows": 741812,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794508094942925500
+  },
+  "catch_up_s": 17.4,
+  "starts": 2
+ },
+ "purge": {
+  "gtid_purged": "49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-361710",
+  "verify": {
+   "audit_txns": 0,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "mysqlmes",
+   "extra": 0,
+   "gap_resynced": 1,
+   "gaps": 1,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 1485768,
+   "sink_live_rows": 742837,
+   "sink_txns": 2102,
+   "source_rows": 742837,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794508195269784400
+  },
+  "catch_up_s": 20.3,
+  "coverage": "GAP_RESYNCED",
+  "states": "INITIAL_SNAPSHOT,GAP,GAP_RESYNCED"
+ },
+ "idle": {
+  "head": 361711,
+  "cursor": 361711,
+  "reached_s": 0.2,
+  "via": "cursor"
+ },
+ "checks": {
+  "initial_equal": true,
+  "kill_equal": true,
+  "purge_gap_resynced": true,
+  "idle_wait_reached": true
+ },
+ "pass": true
+}

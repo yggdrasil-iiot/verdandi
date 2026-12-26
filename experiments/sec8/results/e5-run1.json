@@ -1,0 +1,26 @@
+{
+  "experiment": "E5",
+  "started_utc": "2026-11-11T13:10:27Z",
+  "version": "Microsoft SQL Server 2022 (RTM-CU27-GDR) (KB5126934) - 16.0.4305.5 (X64) ",
+  "jobs_primary": "capture 5\ncleanup 0",
+  "synced_after_capture": true,
+  "max_lsn_synced": {
+    "ag1": "0x0000002B000005C00022",
+    "ag2": "0x0000002B000005C00022"
+  },
+  "secondary_reads_changes": "2",
+  "while_suspended": {
+    "primary_advanced": false,
+    "ag1": "0x0000002B000005C00022",
+    "ag2": "0x0000002B000005C00022",
+    "ag2_rows": "2",
+    "ag2_state": "NOT SYNCHRONIZING 1\n\n(1 rows affected)",
+    "ag2_secondary_lag_s": "128\n\n(1 rows affected)"
+  },
+  "resynced_after_resume": true,
+  "after_resume": {
+    "ag1": "0x0000002B000005C00022",
+    "ag2": "0x0000002B000005C00022"
+  },
+  "secondary_held_own_end_point": false
+}

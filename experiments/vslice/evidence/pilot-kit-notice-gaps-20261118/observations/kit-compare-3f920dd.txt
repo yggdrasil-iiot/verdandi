@@ -1,0 +1,22 @@
+# Kit 9ccf005 compared with kit 3f920dd (PR #96), from their MANIFEST.json
+only in 9ccf005: licenses/Javassist-License.html
+only in 3f920dd: 
+different: THIRD-PARTY.txt
+
+# THIRD-PARTY.txt diff
+--- 3f920dd
++++ 9ccf005
+@@ -546,4 +546,4 @@
+   source: https://repo1.maven.org/maven2/org/javassist/javassist/3.30.2-GA/javassist-3.30.2-GA-sources.jar
+-  texts: licenses/Apache-2.0.txt, licenses/LGPL-2.1.txt
+-  note: Offered under any one of the three licenses; the Apache-2.0 and LGPL-2.1 texts are included, the MPL-1.1 text is not.
++  texts: licenses/Apache-2.0.txt, licenses/Javassist-License.html, licenses/LGPL-2.1.txt
++  note: Offered under any one of MPL-1.1, LGPL-2.1 or Apache-2.0; licenses/Javassist-License.html is the License.html of its project at tag rel_3_30_2_ga (https://github.com/jboss-javassist/javassist/blob/rel_3_30_2_ga/License.html): the MPL-1.1 text and the three-license terms.
+ 
+@@ -1220,4 +1220,5 @@
+   license: BSD-2-Clause
++  Copyright (c) 2015-present, Luben Karavelov/ All rights reserved
+   source: https://repo1.maven.org/maven2/com/github/luben/zstd-jni/1.5.0-2/zstd-jni-1.5.0-2-sources.jar
+   texts: licenses/BSD-2-Clause.txt
+-  note: No copyright line in the file headers of its -sources.jar; the copyright notice of its project is not included.
++  note: Copyright line from the LICENSE of its project (https://github.com/luben/zstd-jni/blob/v1.5.0-2/LICENSE). Its native libraries also contain the Zstandard library, whose own copyright notice is not included.

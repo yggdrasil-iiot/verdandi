@@ -1,0 +1,15 @@
+third_party.py: duckdb.exe: config/native-dependencies.json pins version v9.9.9 sha256 2c6a856516a9efb863482a9146242eba5ad919029a082ff773f4770ae0a7816b, components.json describes {'version': 'v1.5.6 (Variegata) 069cc9f9b5', 'sha256': '2c6a856516a9efb863482a9146242eba5ad919029a082ff773f4770ae0a7816b'}; update the notice data
+third_party.py: Go module replacements are not covered by the notices: =>	example.com/fork	v0.0.1	h1:x
+### A as built: exit 0
+THIRD-PARTY.txt: 166 jars, 29 Go modules, 2 native files; licenses/: 141 files
+THIRD-PARTY.txt written: True
+### B extra jar: exit 1
+third_party.py: collector/lib jars differ from pilot/third-party/components.json: only staged ['extra-1.0.jar'], only listed []; regenerate components.json
+THIRD-PARTY.txt written: False
+### C listed jar missing: exit 1
+third_party.py: collector/lib jars differ from pilot/third-party/components.json: only staged [], only listed ['gson-2.8.9.jar']; regenerate components.json
+THIRD-PARTY.txt written: False
+### D other DuckDB pin: exit 1
+THIRD-PARTY.txt written: False
+### E Go module replacement: exit 1
+THIRD-PARTY.txt written: False

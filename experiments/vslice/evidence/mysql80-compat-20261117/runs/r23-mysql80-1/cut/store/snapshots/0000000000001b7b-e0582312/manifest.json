@@ -1,0 +1,70 @@
+{
+  "id": "0000000000001b7b-e0582312",
+  "slot": "vs_s2",
+  "position": "0000000000001b7b",
+  "source_lsn": "c4642896-e21f-11f1-bea1-0242c0a81005:1-7035",
+  "spec_sha": "e0582312bb554bb83da133ab75705678acaa40d23baedb60a286836ae009bd51",
+  "tables": [
+    {
+      "name": "verdandimes.lot",
+      "key": "lot_id",
+      "columns": [
+        "lot_id",
+        "product",
+        "line",
+        "started_at",
+        "state"
+      ]
+    },
+    {
+      "name": "verdandimes.inspection",
+      "key": "insp_id",
+      "columns": [
+        "insp_id",
+        "lot_id",
+        "station",
+        "measured_at",
+        "value",
+        "result"
+      ]
+    },
+    {
+      "name": "verdandimes.defect",
+      "key": "defect_id",
+      "columns": [
+        "defect_id",
+        "lot_id",
+        "station",
+        "code",
+        "qty"
+      ]
+    }
+  ],
+  "coverage": "GAP_RESYNCED",
+  "coverage_seq": 4,
+  "sink_txns": 6999,
+  "objects": [
+    {
+      "table": "verdandimes.lot",
+      "Path": "<runs>\\r23-mysql80-1\\cut\\store\\snapshots\\0000000000001b7b-e0582312\\verdandimes.lot.csv",
+      "SHA": "4fa9941ff69aff85f86527a2ada56d35da507e6cddc5eefefbbe9c1a7c398595",
+      "Bytes": 2813814,
+      "Rows": 52162
+    },
+    {
+      "table": "verdandimes.inspection",
+      "Path": "<runs>\\r23-mysql80-1\\cut\\store\\snapshots\\0000000000001b7b-e0582312\\verdandimes.inspection.csv",
+      "SHA": "0a680cf8500ed287a28020a0951e9655e2f660758a16f4d8af84cd8e85f22e27",
+      "Bytes": 24807962,
+      "Rows": 405922
+    },
+    {
+      "table": "verdandimes.defect",
+      "Path": "<runs>\\r23-mysql80-1\\cut\\store\\snapshots\\0000000000001b7b-e0582312\\verdandimes.defect.csv",
+      "SHA": "cd6ee2353dd9871130386f8e58e6ff77ee344ee82b828e69b027438f79fc735e",
+      "Bytes": 1233165,
+      "Rows": 46079
+    }
+  ],
+  "created_utc": 1794876749368150900
+}

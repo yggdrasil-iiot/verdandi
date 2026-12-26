@@ -1,0 +1,379 @@
+{
+    "cumulative_cardinality": 508098,
+    "attach_load_storage_latency": 0.0,
+    "attach_replay_wal_latency": 0.0,
+    "blocked_thread_time": 0.0,
+    "checkpoint_latency": 0.0,
+    "cumulative_rows_scanned": 996385,
+    "commit_local_storage_latency": 0.0,
+    "cpu_time": 0.17169389999999995,
+    "extra_info": {},
+    "latency": 0.3555701,
+    "query_name": " COPY (SELECT 'lot' AS kind, lot_id AS id, '' AS station, state AS detail FROM lot WHERE lot_id = 'L0000042' UNION ALL SELECT 'inspection', insp_id::VARCHAR, station, result FROM inspection WHERE lot_id = 'L0000042' UNION ALL SELECT 'defect', defect_id::VARCHAR, station, code || ':' || qty FROM defect WHERE lot_id = 'L0000042' ORDER BY kind, id) TO '<runs>/r23-mysql80-1/recovery/control/executions/076efb3c29a32ed837246fffd52ffd4928f5aa4093407365a5db54c3718731d5/attempt-2-epoch-1/output.part.csv' (FORMAT CSV, HEADER false);",
+    "result_set_size": 8,
+    "rows_returned": 1,
+    "system_peak_buffer_memory": 13156352,
+    "system_peak_temp_dir_size": 0,
+    "total_bytes_read": 29074898,
+    "total_bytes_written": 0,
+    "total_memory_allocated": 32886784,
+    "waiting_to_attach_latency": 0.0,
+    "wal_replay_entry_count": 0,
+    "write_to_wal_latency": 0.0,
+    "children": [
+        {
+            "cumulative_cardinality": 508098,
+            "cumulative_rows_scanned": 996385,
+            "cpu_time": 0.17168729999999996,
+            "extra_info": {},
+            "operator_cardinality": 1,
+            "operator_name": "COPY_TO_FILE",
+            "operator_rows_scanned": 0,
+            "operator_timing": 0.000013599999999999999,
+            "operator_type": "COPY_TO_FILE",
+            "result_set_size": 8,
+            "system_peak_buffer_memory": 0,
+            "system_peak_temp_dir_size": 0,
+            "children": [
+                {
+                    "cumulative_cardinality": 508097,
+                    "cumulative_rows_scanned": 996385,
+                    "cpu_time": 0.17167369999999996,
+                    "extra_info": {
+                        "Projections": [
+                            "__internal_decompress_string(#0)",
+                            "#1",
+                            "#2",
+                            "#3"
+                        ],
+                        "Estimated Cardinality": "0"
+                    },
+                    "operator_cardinality": 10,
+                    "operator_name": "PROJECTION",
+                    "operator_rows_scanned": 0,
+                    "operator_timing": 0.0000053,
+                    "operator_type": "PROJECTION",
+                    "result_set_size": 640,
+                    "system_peak_buffer_memory": 0,
+                    "system_peak_temp_dir_size": 0,
+                    "children": [
+                        {
+                            "cumulative_cardinality": 508087,
+                            "cumulative_rows_scanned": 996385,
+                            "cpu_time": 0.17166839999999994,
+                            "extra_info": {
+                                "Order By": [
+                                    "kind ASC",
+                                    "id ASC"
+                                ]
+                            },
+                            "operator_cardinality": 10,
+                            "operator_name": "ORDER_BY",
+                            "operator_rows_scanned": 0,
+                            "operator_timing": 0.0004495,
+                            "operator_type": "ORDER_BY",
+                            "result_set_size": 640,
+                            "system_peak_buffer_memory": 0,
+                            "system_peak_temp_dir_size": 0,
+                            "children": [
+                                {
+                                    "cumulative_cardinality": 508077,
+                                    "cumulative_rows_scanned": 996385,
+                                    "cpu_time": 0.17121889999999995,
+                                    "extra_info": {
+                                        "Projections": [
+                                            "__internal_compress_string_uhugeint(#0)",
+                                            "#1",
+                                            "#2",
+                                            "#3"
+                                        ],
+                                        "Estimated Cardinality": "199276"
+                                    },
+                                    "operator_cardinality": 10,
+                                    "operator_name": "PROJECTION",
+                                    "operator_rows_scanned": 0,
+                                    "operator_timing": 0.0000289,
+                                    "operator_type": "PROJECTION",
+                                    "result_set_size": 640,
+                                    "system_peak_buffer_memory": 0,
+                                    "system_peak_temp_dir_size": 0,
+                                    "children": [
+                                        {
+                                            "cumulative_cardinality": 508067,
+                                            "cumulative_rows_scanned": 996385,
+                                            "cpu_time": 0.17118999999999995,
+                                            "extra_info": {},
+                                            "operator_cardinality": 10,
+                                            "operator_name": "UNION",
+                                            "operator_rows_scanned": 0,
+                                            "operator_timing": 0.0,
+                                            "operator_type": "UNION",
+                                            "result_set_size": 0,
+                                            "system_peak_buffer_memory": 0,
+                                            "system_peak_temp_dir_size": 0,
+                                            "children": [
+                                                {
+                                                    "cumulative_cardinality": 52660,
+                                                    "cumulative_rows_scanned": 113597,
+                                                    "cpu_time": 0.012830000000000001,
+                                                    "extra_info": {
+                                                        "Projections": [
+                                                            "kind",
+                                                            "id",
+                                                            "station",
+                                                            "detail"
+                                                        ],
+                                                        "Estimated Cardinality": "22719"
+                                                    },
+                                                    "operator_cardinality": 1,
+                                                    "operator_name": "PROJECTION",
+                                                    "operator_rows_scanned": 0,
+                                                    "operator_timing": 0.0000018,
+                                                    "operator_type": "PROJECTION",
+                                                    "result_set_size": 64,
+                                                    "system_peak_buffer_memory": 0,
+                                                    "system_peak_temp_dir_size": 0,
+                                                    "children": [
+                                                        {
+                                                            "cumulative_cardinality": 52659,
+                                                            "cumulative_rows_scanned": 113597,
+                                                            "cpu_time": 0.012828200000000001,
+                                                            "extra_info": {
+                                                                "Expression": "(lot_id = 'L0000042')",
+                                                                "Estimated Cardinality": "22719"
+                                                            },
+                                                            "operator_cardinality": 1,
+                                                            "operator_name": "FILTER",
+                                                            "operator_rows_scanned": 0,
+                                                            "operator_timing": 0.00021349999999999999,
+                                                            "operator_type": "FILTER",
+                                                            "result_set_size": 32,
+                                                            "system_peak_buffer_memory": 0,
+                                                            "system_peak_temp_dir_size": 0,
+                                                            "children": [
+                                                                {
+                                                                    "cumulative_cardinality": 52658,
+                                                                    "cumulative_rows_scanned": 113597,
+                                                                    "cpu_time": 0.012614700000000001,
+                                                                    "extra_info": {
+                                                                        "Function": "READ_CSV",
+                                                                        "Projections": [
+                                                                            "lot_id",
+                                                                            "state"
+                                                                        ],
+                                                                        "Estimated Cardinality": "113597",
+                                                                        "Total Files Read": "1",
+                                                                        "Filename(s)": "<runs>/r23-mysql80-1/recovery/store/snapshots/0000000000002205-e0582312/verdandimes.lot.csv"
+                                                                    },
+                                                                    "operator_cardinality": 52658,
+                                                                    "operator_name": "READ_CSV",
+                                                                    "operator_rows_scanned": 113597,
+                                                                    "operator_timing": 0.012614700000000001,
+                                                                    "operator_type": "TABLE_SCAN",
+                                                                    "result_set_size": 1685056,
+                                                                    "system_peak_buffer_memory": 0,
+                                                                    "system_peak_temp_dir_size": 0,
+                                                                    "children": []
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "cumulative_cardinality": 408936,
+                                                    "cumulative_rows_scanned": 833051,
+                                                    "cpu_time": 0.14576009999999995,
+                                                    "extra_info": {
+                                                        "Projections": [
+                                                            "'inspection'",
+                                                            "CAST(insp_id AS VARCHAR)",
+                                                            "station",
+                                                            "result"
+                                                        ],
+                                                        "Estimated Cardinality": "166610"
+                                                    },
+                                                    "operator_cardinality": 8,
+                                                    "operator_name": "PROJECTION",
+                                                    "operator_rows_scanned": 0,
+                                                    "operator_timing": 0.0000262,
+                                                    "operator_type": "PROJECTION",
+                                                    "result_set_size": 512,
+                                                    "system_peak_buffer_memory": 0,
+                                                    "system_peak_temp_dir_size": 0,
+                                                    "children": [
+                                                        {
+                                                            "cumulative_cardinality": 408928,
+                                                            "cumulative_rows_scanned": 833051,
+                                                            "cpu_time": 0.14573389999999994,
+                                                            "extra_info": {
+                                                                "Projections": [
+                                                                    "#0",
+                                                                    "#2",
+                                                                    "#3"
+                                                                ],
+                                                                "Estimated Cardinality": "166610"
+                                                            },
+                                                            "operator_cardinality": 8,
+                                                            "operator_name": "PROJECTION",
+                                                            "operator_rows_scanned": 0,
+                                                            "operator_timing": 0.0000011,
+                                                            "operator_type": "PROJECTION",
+                                                            "result_set_size": 320,
+                                                            "system_peak_buffer_memory": 0,
+                                                            "system_peak_temp_dir_size": 0,
+                                                            "children": [
+                                                                {
+                                                                    "cumulative_cardinality": 408920,
+                                                                    "cumulative_rows_scanned": 833051,
+                                                                    "cpu_time": 0.14573279999999994,
+                                                                    "extra_info": {
+                                                                        "Expression": "(lot_id = 'L0000042')",
+                                                                        "Estimated Cardinality": "166610"
+                                                                    },
+                                                                    "operator_cardinality": 8,
+                                                                    "operator_name": "FILTER",
+                                                                    "operator_rows_scanned": 0,
+                                                                    "operator_timing": 0.0019127999999999992,
+                                                                    "operator_type": "FILTER",
+                                                                    "result_set_size": 448,
+                                                                    "system_peak_buffer_memory": 0,
+                                                                    "system_peak_temp_dir_size": 0,
+                                                                    "children": [
+                                                                        {
+                                                                            "cumulative_cardinality": 408912,
+                                                                            "cumulative_rows_scanned": 833051,
+                                                                            "cpu_time": 0.14381999999999995,
+                                                                            "extra_info": {
+                                                                                "Function": "READ_CSV",
+                                                                                "Projections": [
+                                                                                    "insp_id",
+                                                                                    "lot_id",
+                                                                                    "station",
+                                                                                    "result"
+                                                                                ],
+                                                                                "Estimated Cardinality": "833051",
+                                                                                "Total Files Read": "1",
+                                                                                "Filename(s)": "<runs>/r23-mysql80-1/recovery/store/snapshots/0000000000002205-e0582312/verdandimes.inspection.csv"
+                                                                            },
+                                                                            "operator_cardinality": 408912,
+                                                                            "operator_name": "READ_CSV",
+                                                                            "operator_rows_scanned": 833051,
+                                                                            "operator_timing": 0.14381999999999995,
+                                                                            "operator_type": "TABLE_SCAN",
+                                                                            "result_set_size": 22899072,
+                                                                            "system_peak_buffer_memory": 0,
+                                                                            "system_peak_temp_dir_size": 0,
+                                                                            "children": []
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "cumulative_cardinality": 46461,
+                                                    "cumulative_rows_scanned": 49737,
+                                                    "cpu_time": 0.012599899999999999,
+                                                    "extra_info": {
+                                                        "Projections": [
+                                                            "'defect'",
+                                                            "CAST(defect_id AS VARCHAR)",
+                                                            "station",
+                                                            "((code || ':') || CAST(qty AS VARCHAR))"
+                                                        ],
+                                                        "Estimated Cardinality": "9947"
+                                                    },
+                                                    "operator_cardinality": 1,
+                                                    "operator_name": "PROJECTION",
+                                                    "operator_rows_scanned": 0,
+                                                    "operator_timing": 0.0000413,
+                                                    "operator_type": "PROJECTION",
+                                                    "result_set_size": 64,
+                                                    "system_peak_buffer_memory": 0,
+                                                    "system_peak_temp_dir_size": 0,
+                                                    "children": [
+                                                        {
+                                                            "cumulative_cardinality": 46460,
+                                                            "cumulative_rows_scanned": 49737,
+                                                            "cpu_time": 0.0125586,
+                                                            "extra_info": {
+                                                                "Projections": [
+                                                                    "#0",
+                                                                    "#2",
+                                                                    "#3",
+                                                                    "#4"
+                                                                ],
+                                                                "Estimated Cardinality": "9947"
+                                                            },
+                                                            "operator_cardinality": 1,
+                                                            "operator_name": "PROJECTION",
+                                                            "operator_rows_scanned": 0,
+                                                            "operator_timing": 0.0000012,
+                                                            "operator_type": "PROJECTION",
+                                                            "result_set_size": 44,
+                                                            "system_peak_buffer_memory": 0,
+                                                            "system_peak_temp_dir_size": 0,
+                                                            "children": [
+                                                                {
+                                                                    "cumulative_cardinality": 46459,
+                                                                    "cumulative_rows_scanned": 49737,
+                                                                    "cpu_time": 0.0125574,
+                                                                    "extra_info": {
+                                                                        "Expression": "(lot_id = 'L0000042')",
+                                                                        "Estimated Cardinality": "9947"
+                                                                    },
+                                                                    "operator_cardinality": 1,
+                                                                    "operator_name": "FILTER",
+                                                                    "operator_rows_scanned": 0,
+                                                                    "operator_timing": 0.00020189999999999997,
+                                                                    "operator_type": "FILTER",
+                                                                    "result_set_size": 60,
+                                                                    "system_peak_buffer_memory": 0,
+                                                                    "system_peak_temp_dir_size": 0,
+                                                                    "children": [
+                                                                        {
+                                                                            "cumulative_cardinality": 46458,
+                                                                            "cumulative_rows_scanned": 49737,
+                                                                            "cpu_time": 0.0123555,
+                                                                            "extra_info": {
+                                                                                "Function": "READ_CSV",
+                                                                                "Projections": [
+                                                                                    "defect_id",
+                                                                                    "lot_id",
+                                                                                    "station",
+                                                                                    "code",
+                                                                                    "qty"
+                                                                                ],
+                                                                                "Estimated Cardinality": "49737",
+                                                                                "Total Files Read": "1",
+                                                                                "Filename(s)": "<runs>/r23-mysql80-1/recovery/store/snapshots/0000000000002205-e0582312/verdandimes.defect.csv"
+                                                                            },
+                                                                            "operator_cardinality": 46458,
+                                                                            "operator_name": "READ_CSV",
+                                                                            "operator_rows_scanned": 49737,
+                                                                            "operator_timing": 0.0123555,
+                                                                            "operator_type": "TABLE_SCAN",
+                                                                            "result_set_size": 2787480,
+                                                                            "system_peak_buffer_memory": 0,
+                                                                            "system_peak_temp_dir_size": 0,
+                                                                            "children": []
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

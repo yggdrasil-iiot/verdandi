@@ -1,0 +1,465 @@
+{
+ "node": "source",
+ "chunk": "5000",
+ "steps": "R2,R3",
+ "budget": 20000,
+ "preflight": {
+  "passed": true,
+  "problems": [],
+  "oracle_fra": {
+   "before": {
+    "limit_mb": 8192.0,
+    "used_mb": 2625.3,
+    "reclaimable_mb": 0.0,
+    "files": 16
+   },
+   "other_sessions": [],
+   "consumer_positions": {
+    "positions": [
+     {
+      "container": "verdandi-cdc-sink",
+      "db": "verdandivs_oracle",
+      "slot": "vs_reconcile",
+      "commit_scn": 23717993,
+      "restart_scn": 24183370,
+      "scn": 23717993
+     }
+    ],
+    "absent": [
+     "verdandi-prot-sink: no container"
+    ]
+   },
+   "cleanup": {
+    "bound_scn": 23717993,
+    "through_sequence": 298,
+    "deleted": 5
+   },
+   "after": {
+    "limit_mb": 8192.0,
+    "used_mb": 1750.2,
+    "reclaimable_mb": 0.0,
+    "files": 11
+   }
+  },
+  "host_before": {
+   "utc": 1794751756368549200,
+   "scheme": "381b4222-f694-41f0-9685-ff5bb260df2e",
+   "overlay": "ded574b5-45a0-4f42-8737-46345c09c238",
+   "ac_line": "ac",
+   "processor_performance_pct_median": 286.157,
+   "processor_time_pct_median": 3.924,
+   "errors": [],
+   "py_lcg": {
+    "wall_ms_median": 453.62,
+    "cpu_ms_median": 453.12,
+    "cpu_per_wall": 1.0005,
+    "spread_pct": 12.64,
+    "check_ok": true
+   },
+   "sha256_1mib": {
+    "wall_ms_median": 515.42,
+    "cpu_ms_median": 515.62,
+    "cpu_per_wall": 0.9987,
+    "spread_pct": 1.47,
+    "check_ok": true
+   }
+  },
+  "host_run": {
+   "start_utc": 1794751766734844400,
+   "end_utc": 1794753125209363000,
+   "n": 269,
+   "processor_time_pct_mean": 8.36,
+   "processor_time_pct_p90": 11.73,
+   "processor_performance_pct_mean": 302.95,
+   "other_processes_pct_mean": 47.55,
+   "quiet": false,
+   "quiet_basis": "provisional, Oracle R2+R3 only: run-wide % Processor Time mean <= 8.33, the top of the fast-group band 7.07-8.33 % of docs/CALIBRATED-R3-REPEAT-20261115.md \u00a76, chosen after the results were seen; that band came from host.csv windows that also covered the preflight and host_after",
+   "errors": []
+  },
+  "host_after": {
+   "utc": 1794753125286806800,
+   "scheme": "381b4222-f694-41f0-9685-ff5bb260df2e",
+   "overlay": "ded574b5-45a0-4f42-8737-46345c09c238",
+   "ac_line": "ac",
+   "processor_performance_pct_median": 276.188,
+   "processor_time_pct_median": 2.894,
+   "errors": [],
+   "py_lcg": {
+    "wall_ms_median": 471.46,
+    "cpu_ms_median": 453.12,
+    "cpu_per_wall": 0.9888,
+    "spread_pct": 4.92,
+    "check_ok": true
+   },
+   "sha256_1mib": {
+    "wall_ms_median": 524.05,
+    "cpu_ms_median": 515.62,
+    "cpu_per_wall": 1.0,
+    "spread_pct": 2.09,
+    "check_ok": true
+   }
+  }
+ },
+ "source": "lot=131835 inspection=879767 defect=106128 mes_audit=270592",
+ "initial_sync_s": 100.0,
+ "R2": {
+  "seconds": 390.2,
+  "partial": {
+   "seconds": 43.3,
+   "cut_without": {
+    "coverage": "INITIAL_SNAPSHOT",
+    "id": "000000000171133b-cd10e03f",
+    "manifest": "D:\\Eidos-Reference-Archive\\working\\runtime\\vslice\\oracle-hostrun-attr-prE2-6\\store\\snapshots\\000000000171133b-cd10e03f\\manifest.json",
+    "manifest_sha": "9d71110f86651a7943bbaa1f8203475572c282bc060a7cae4b0e5dcd95608cc8",
+    "objects": {
+     "VERDANDIMES.DEFECT": {
+      "bytes": 2898506,
+      "rows": 106128,
+      "sha": "b6912088e62d99e9035bdd234e40347209897fcc5e98bbb4ad8089ff7a75e524"
+     },
+     "VERDANDIMES.LOT": {
+      "bytes": 7044841,
+      "rows": 131835,
+      "sha": "d47fa1e74b7235a7aca8afa796eece1be45409cabf55d5570a1b5ea3e9226c00"
+     }
+    },
+    "position": "000000000171133b",
+    "sink_txns": 0,
+    "source_lsn": "24213598",
+    "type": "cut",
+    "utc": 1794751928742835300,
+    "exit": 0,
+    "seconds": 3.5
+   },
+   "cut_with": {
+    "reason": "reconcile_diverged",
+    "slot": "vs_reconcile",
+    "tables": [
+     "VERDANDIMES.INSPECTION"
+    ],
+    "type": "cut_refused",
+    "utc": 1794751928796514600,
+    "exit": 3,
+    "seconds": 0.05
+   }
+  },
+  "nologging": {
+   "defect_logging": [
+    [
+     "YES"
+    ]
+   ],
+   "force_logging": [
+    [
+     "NO"
+    ]
+   ],
+   "inserted": "3",
+   "collector_errors": []
+  },
+  "diverged": [
+   {
+    "keys": 3,
+    "l1": "scn 24214156",
+    "pass": 1,
+    "sample": [
+     "sink_state:1",
+     "sink_state:2",
+     "sink_state:3"
+    ],
+    "snapshot": "oracle:scn=24214156",
+    "table": "VERDANDIMES.INSPECTION",
+    "type": "reconcile_diverged",
+    "utc": 1794751924814764900
+   },
+   {
+    "keys": 3,
+    "l1": "scn 24292454",
+    "pass": 1,
+    "sample": [
+     "sink_state:L0000001",
+     "sink_state:L0000002",
+     "sink_state:L0000003"
+    ],
+    "snapshot": "oracle:scn=24292454",
+    "table": "VERDANDIMES.LOT",
+    "type": "reconcile_diverged",
+    "utc": 1794752202641368900
+   },
+   {
+    "keys": 3,
+    "l1": "scn 24313149",
+    "pass": 2,
+    "sample": [
+     "missing:900007160",
+     "missing:900007161",
+     "missing:900007162"
+    ],
+    "snapshot": "oracle:scn=24313149",
+    "table": "VERDANDIMES.DEFECT",
+    "type": "reconcile_diverged",
+    "utc": 1794752271492488200
+   }
+  ],
+  "kinds": [
+   "VERDANDIMES.DEFECT:missing:3",
+   "VERDANDIMES.INSPECTION:sink_state:3",
+   "VERDANDIMES.LOT:sink_state:3"
+  ],
+  "coverage": "INITIAL_SNAPSHOT",
+  "cut": {
+   "reason": "reconcile_diverged",
+   "slot": "vs_reconcile",
+   "tables": [
+    "VERDANDIMES.LOT",
+    "VERDANDIMES.INSPECTION",
+    "VERDANDIMES.DEFECT"
+   ],
+   "type": "cut_refused",
+   "utc": 1794752272166239900,
+   "exit": 3,
+   "seconds": 0.14
+  },
+  "states": [
+   "VERDANDIMES.DEFECT:DIVERGED:3",
+   "VERDANDIMES.INSPECTION:DIVERGED:3",
+   "VERDANDIMES.LOT:DIVERGED:3"
+  ]
+ },
+ "R3": {
+  "seconds": 781.5,
+  "request": "{\"seq\":1,\"slot\":\"vs_reconcile\",\"tables\":\"VERDANDIMES.DEFECT,VERDANDIMES.INSPECTION,VERDANDIMES.LOT\",\"type\":\"resync_request\",\"utc\":1794752272799709900}",
+  "restarts": 1,
+  "restart": [
+   {
+    "seq": 1,
+    "tables": "VERDANDIMES.DEFECT,VERDANDIMES.INSPECTION,VERDANDIMES.LOT",
+    "type": "resync_restart",
+    "utc": 1794752277055000000
+   }
+  ],
+  "requested": [
+   {
+    "seq": 1,
+    "tables": "VERDANDIMES.DEFECT,VERDANDIMES.INSPECTION,VERDANDIMES.LOT",
+    "type": "resync_requested",
+    "utc": 1794752279694000000
+   }
+  ],
+  "signaled": [
+   {
+    "tables": "VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT",
+    "type": "resync_snapshot_signaled",
+    "utc": 1794752285596000000
+   }
+  ],
+  "applied": [
+   {
+    "version": 1,
+    "snapshot": true,
+    "tables": "VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT",
+    "rows": 1117733,
+    "point": "000000000171133b",
+    "consistent": "0000000001732c77",
+    "type": "approval_applied",
+    "utc": 1794752387081000000
+   }
+  ],
+  "consistent": [
+   {
+    "consistent": "0000000001732c77",
+    "read_through": 24329923,
+    "type": "approval_consistent",
+    "utc": 1794752387259000000
+   }
+  ],
+  "released": [
+   {
+    "pass": 2,
+    "table": "VERDANDIMES.LOT",
+    "type": "reconcile_released",
+    "utc": 1794752735578553200
+   },
+   {
+    "pass": 3,
+    "table": "VERDANDIMES.DEFECT",
+    "type": "reconcile_released",
+    "utc": 1794752772170379000
+   },
+   {
+    "pass": 3,
+    "table": "VERDANDIMES.INSPECTION",
+    "type": "reconcile_released",
+    "utc": 1794753053636736700
+   }
+  ],
+  "times": {
+   "chunks": 401,
+   "via": {
+    "quiet": 401
+   },
+   "read_ms": {
+    "median": 44,
+    "max": 185,
+    "sum": 18448
+   },
+   "wait_ms": {
+    "median": 0,
+    "max": 5443,
+    "sum": 332041
+   },
+   "judge_ms": {
+    "median": 200,
+    "max": 339,
+    "sum": 80747
+   },
+   "behind": {
+    "median": 243457,
+    "max": 333695,
+    "sum": 97482807
+   }
+  },
+  "pending_requests": "0",
+  "coverage": "INITIAL_SNAPSHOT:initial sync; snapshot rows=1117730 tombstoned=0\nAPPROVAL_RESYNCED:operator resync VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT; approval version 1; tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT; snapshot rows=1117733; tombstoned=0",
+  "diverged_after": [
+   {
+    "keys": 3,
+    "l1": "scn 24314793",
+    "pass": 2,
+    "sample": [
+     "sink_state:1",
+     "sink_state:2",
+     "sink_state:3"
+    ],
+    "snapshot": "oracle:scn=24314793",
+    "table": "VERDANDIMES.INSPECTION",
+    "type": "reconcile_diverged",
+    "utc": 1794752282499478300
+   }
+  ],
+  "verify": {
+   "audit_txns": 0,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "oraclemes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 2235463,
+   "sink_live_rows": 1117733,
+   "sink_txns": 0,
+   "source_rows": 1117733,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794753099299788700
+  },
+  "catch_up_s": 44.7,
+  "cut": {
+   "coverage": "APPROVAL_RESYNCED",
+   "id": "000000000171133b-ff40e63a",
+   "manifest": "D:\\Eidos-Reference-Archive\\working\\runtime\\vslice\\oracle-hostrun-attr-prE2-6\\store\\snapshots\\000000000171133b-ff40e63a\\manifest.json",
+   "manifest_sha": "f71066a22fcf31f423b2dfe8cb9f2a439c6f387c2ff5f94fac69127213c5afa7",
+   "objects": {
+    "VERDANDIMES.DEFECT": {
+     "bytes": 2898605,
+     "rows": 106131,
+     "sha": "110a58955dcbf7a866b7aa4ba54907c309dce2247c8d6196a545e882a854579d"
+    },
+    "VERDANDIMES.INSPECTION": {
+     "bytes": 53897909,
+     "rows": 879767,
+     "sha": "7adb85745de79270f25c8ccc4c655bb7b247889e0d57c8bfc11e365baa6ede74"
+    },
+    "VERDANDIMES.LOT": {
+     "bytes": 7044841,
+     "rows": 131835,
+     "sha": "d47fa1e74b7235a7aca8afa796eece1be45409cabf55d5570a1b5ea3e9226c00"
+    }
+   },
+   "position": "000000000171133b",
+   "sink_txns": 0,
+   "source_lsn": "24532448",
+   "type": "cut",
+   "utc": 1794753115644656800,
+   "exit": 0,
+   "seconds": 16.27
+  }
+ },
+ "reconciler_statements": 1391,
+ "reconciler_shapes": [
+  "ALTER SESSION: ALTER SESSION SET NLS_LANGUAGE='AMERICAN' NLS_TERRITORY='AMERICA'  TIME_ZONE='+?:?'",
+  "ALTER SESSION: ALTER SESSION SET NLS_SORT = BINARY NLS_COMP = BINARY TIME_ZONE = '+?:?'",
+  "SELECT: SELECT COLUMN_NAME, DATA_TYPE FROM ALL_TAB_COLUMNS \t\t\tWHERE OWNER = :? AND TABLE_NAME = :? AND (DATA_TYPE = 'DATE' OR DATA_TYPE LIKE 'TIMESTAMP%')",
+  "SELECT: SELECT CURRENT_SCN FROM V$DATABASE",
+  "SELECT: SELECT SYSTIMESTAMP FROM DUAL",
+  "SELECT: SELECT TO_CHAR(\"DEFECT_ID\"), JSON_OBJECT('CODE' VALUE \"CODE\", 'DEFECT_ID' VALUE \"DEFECT_ID\", 'LOT_ID' VALUE \"LOT_ID\", 'QTY' VALUE \"QTY\", 'STATION' VALUE \"STATION\" RETURNING CLOB) FROM \"VERDAND",
+  "SELECT: SELECT TO_CHAR(\"INSP_ID\"), JSON_OBJECT('INSP_ID' VALUE \"INSP_ID\", 'LOT_ID' VALUE \"LOT_ID\", 'MEASURED_AT' VALUE TO_CHAR(CAST(\"MEASURED_AT\" AS TIMESTAMP(?)), 'YYYY-MM-DD\"T\"HH24:MI:SS.FF6\"Z\"'), '",
+  "SELECT: SELECT TO_CHAR(\"LOT_ID\"), JSON_OBJECT('LINE' VALUE \"LINE\", 'LOT_ID' VALUE \"LOT_ID\", 'PRODUCT' VALUE \"PRODUCT\", 'STARTED_AT' VALUE TO_CHAR(CAST(\"STARTED_AT\" AS TIMESTAMP(?)), 'YYYY-MM-DD\"T\"HH24",
+  "SELECT: SELECT cc.COLUMN_NAME, tc.DATA_TYPE, NVL(tc.DATA_PRECISION, -?), NVL(tc.DATA_SCALE, ?) \t\t\tFROM ALL_CONSTRAINTS k JOIN ALL_CONS_COLUMNS cc ON cc.OWNER = k.OWNER AND cc.CONSTRAINT_NAME = k.CONST"
+ ],
+ "reconciler_writes": [],
+ "gaps": "0",
+ "collector_fatal": [],
+ "checks": {
+  "no_reconciler_writes": true,
+  "no_gap": true,
+  "collector_ok": true,
+  "no_read_overran_lease": true,
+  "R2_three_tables": true,
+  "R2_three_keys_each": true,
+  "R2_other_tables_served": true,
+  "R2_partial_refused": true,
+  "R2_cut_refused": true,
+  "R3_released": true,
+  "R3_sink_equals_source": true,
+  "R3_cut_served": true,
+  "permit_snapshot_seen": true,
+  "permit_last_snapshot_completed": true,
+  "permit_snapshot_not_passed": true,
+  "permit_snapshot_wait_bounded": true,
+  "permit_no_grant_while_held": true,
+  "permit_reconciler_resumed": true
+ },
+ "reads_overran_lease": [],
+ "reads_cut_at_lease": [],
+ "permit_order": {
+  "audit_format": 2,
+  "ttl_s": 10.0,
+  "since": 1794752272.79971,
+  "snapshots": [
+   {
+    "wait_s": 0.0,
+    "held_s": 97.14,
+    "ended_by": "released",
+    "passed_by": 0,
+    "grants_while_held": 0,
+    "resumed_s": 3.222,
+    "snapshot_waiting": 0,
+    "priority": "no_contention"
+   },
+   {
+    "wait_s": 0.0,
+    "held_s": 107.322,
+    "ended_by": "released",
+    "passed_by": 0,
+    "grants_while_held": 0,
+    "resumed_s": 0.975,
+    "snapshot_waiting": 0,
+    "priority": "no_contention"
+   }
+  ],
+  "checks": {
+   "permit_snapshot_seen": true,
+   "permit_last_snapshot_completed": true,
+   "permit_snapshot_not_passed": true,
+   "permit_snapshot_wait_bounded": true,
+   "permit_no_grant_while_held": true,
+   "permit_reconciler_resumed": true
+  },
+  "uncertain": []
+ },
+ "passed": true
+}

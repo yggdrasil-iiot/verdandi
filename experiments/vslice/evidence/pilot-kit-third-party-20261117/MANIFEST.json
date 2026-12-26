@@ -1,0 +1,78 @@
+{
+ "bundle": "experiments/vslice/evidence/pilot-kit-third-party-20261117",
+ "note": "code paths are relative to the repository root",
+ "files": [
+  {
+   "path": "inventory.json",
+   "bytes": 112505,
+   "sha256": "a4c7c249f35298eb6c2f91ade30171f755bc152b008cdc2d7e6b19128101ddf2"
+  },
+  {
+   "path": "inventory.tsv",
+   "bytes": 30496,
+   "sha256": "56e82855d6c55a1fc66cc93c87124ec48135d7b80ff7687b2c1527dab70eb460"
+  },
+  {
+   "path": "observations/embedded-licenses.txt",
+   "bytes": 861,
+   "sha256": "aa7fee9e048e3dc56a290088f48c17114be983ab55e5794a661998794f3f0fde"
+  },
+  {
+   "path": "observations/sources.txt",
+   "bytes": 925,
+   "sha256": "80f0ae1690a10a4f1148e104130a8e956f8103c0ada82d36531363c070e963d7"
+  },
+  {
+   "path": "README.md",
+   "bytes": 1758,
+   "sha256": "20986f9f44fdd80a8498ea14f4f8c36d079a9b3499090520b933d0dafb89e800"
+  },
+  {
+   "path": "scripts/embedded.py",
+   "bytes": 858,
+   "sha256": "3787f41fb1209c3b532ff0a8c991a61e41a957c19f3f69d267cbd6d20777c94e"
+  },
+  {
+   "path": "scripts/inventory.py",
+   "bytes": 5967,
+   "sha256": "ce8cf75ccad93b6190ddf48f1b0985c6e48cc16c9e5feba49ef74abddd842859"
+  },
+  {
+   "path": "scripts/manifest.py",
+   "bytes": 1720,
+   "sha256": "019f369e8c3fd3965b493e84532a423029a599a3f4d0a8d387e5fa82d3c11230"
+  },
+  {
+   "path": "scripts/table.py",
+   "bytes": 3770,
+   "sha256": "4de558d5088fa72af234b875811d00f5914821afb7573ed96a2ba2392989a2b9"
+  }
+ ],
+ "code": [
+  {
+   "path": "docs/PILOT-KIT-THIRD-PARTY-20261117.md",
+   "bytes": 16420,
+   "sha256": "a631b2f5ac5e164e15eae50952a12ffb4cd1addc45c606c1b792150cbf469479"
+  },
+  {
+   "path": "docs/PILOT-KIT-GUIDE.md",
+   "bytes": 14371,
+   "sha256": "d6b40e97cd429792a32a70610217e560416448bef2bbfaa5703f7abf62f1df58"
+  },
+  {
+   "path": "tools/package.ps1",
+   "bytes": 7186,
+   "sha256": "449973c924de8b47622bc5b257b18e267769a5af188242ffb22b229072abbfc2"
+  },
+  {
+   "path": "src/intake-pg/pom.xml",
+   "bytes": 4015,
+   "sha256": "3c5b7bb5f20bd70613e3801be95a3cefbf134ba549b0e4d5f70cb9cc0097cc79"
+  },
+  {
+   "path": "config/native-dependencies.json",
+   "bytes": 427,
+   "sha256": "3d3a9dc596db73a4279feca934cbf612f11b04742a36346d7f173edccfb843ae"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+﻿FAIL  controller.listen must be a loopback address and port such as 127.0.0.1:58102: 127.999.0.1:58202
+exit 1
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58102 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal5>/pg/state
+exit 0
+{"approver":"pilot","engine":"postgres","fences_lifted":0,"fingerprint":"49c008964cc09bb7309fe125599f7c4164f85bdc8b67daa752a73ec1ebe01997","head":"5/D4D3378","source":"127.0.0.1:58110/verdandimes","tables":["public.defect","public.inspection","public.lot"],"type":"schema_approved","unapproved_published":1,"utc":1794890090856471200,"version":1,"wal_head":"5/D4D3378"}
+ok    approval recorded in <rehearsal5>\pg\state\catalog.sqlite
+exit 0
+## 2026-11-17T04:34:50Z start in the background, then stop and approve of the same state folder while it runs
+FAIL  another approve, start or stop is running on <rehearsal5>/pg/state
+exit 1
+FAIL  another approve, start or stop is running on <rehearsal5>/pg/state
+exit 1
+background start exit 0
+## 2026-11-17T04:37:34Z running: kit processes
+PID 10412 verdandi-fanout.exe
+PID 30388 verdandi-fanout.exe
+PID 7108 java.exe
+PID 23412 verdandi-cdc.exe
+## 2026-11-17T04:37:34Z pids.json removed (a launcher that died before writing it)
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+FAIL  port 58102 is in use by PID 10412
+exit 1
+## 2026-11-17T04:37:35Z stop with no record
+ok    unrecorded verdandi-fanout.exe PID 10412 stopped
+ok    unrecorded verdandi-fanout.exe PID 30388 stopped
+ok    unrecorded java.exe PID 7108 stopped
+ok    unrecorded verdandi-cdc.exe PID 23412 stopped
+exit 0
+kit processes after stop: 0
+state_dir\secrets after stop: absent

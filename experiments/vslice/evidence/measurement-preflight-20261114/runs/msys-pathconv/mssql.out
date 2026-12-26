@@ -1,0 +1,2 @@
+OCI runtime exec failed: exec failed: unable to start container process: exec: "C:/Program Files/Git/opt/mssql-tools18/bin/sqlcmd": stat C:/Program Files/Git/opt/mssql-tools18/bin/sqlcmd: no such file or directory: unknown
+exit=126

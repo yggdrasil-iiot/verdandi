@@ -1,0 +1,10 @@
+# Collector build comparison, taken 2026-11-15T05:15:40Z after the runs (no rebuild in between)
+# tree hash = sha256 over 'sha256sum' of every file of src/intake-pg/target/classes, sorted by path; lib = file names of target/lib
+worktree=vigorous-rubin-f12015 classes_files=19 classes_tree_sha256=b6fac516037963fb2722d6d2edeb44dca355c204fd2099f37a43899b519713a8 lib_files=167
+worktree=quirky-ellis-4cef0f classes_files=19 classes_tree_sha256=b6fac516037963fb2722d6d2edeb44dca355c204fd2099f37a43899b519713a8 lib_files=169
+# lib names only in one worktree (diff of sorted listings):
+21a22
+> debezium-connector-sqlserver-3.7.0.Final.jar
+93a95
+> mssql-jdbc-12.4.2.jre8.jar
+# runs: oracle-calrep-* ran from vigorous-rubin-f12015, oracle-hostcal-prE2-4..6 (PR #67) from quirky-ellis-4cef0f

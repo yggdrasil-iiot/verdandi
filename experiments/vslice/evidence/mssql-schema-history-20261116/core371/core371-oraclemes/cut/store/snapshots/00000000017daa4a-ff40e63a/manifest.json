@@ -1,0 +1,70 @@
+{
+  "id": "00000000017daa4a-ff40e63a",
+  "slot": "vs_s2",
+  "position": "00000000017daa4a",
+  "source_lsn": "25013244",
+  "spec_sha": "ff40e63ac41df5b76974d4290562587ca16bf434f687d95866deb8d17d04e51e",
+  "tables": [
+    {
+      "name": "VERDANDIMES.LOT",
+      "key": "LOT_ID",
+      "columns": [
+        "LOT_ID",
+        "PRODUCT",
+        "LINE",
+        "STARTED_AT",
+        "STATE"
+      ]
+    },
+    {
+      "name": "VERDANDIMES.INSPECTION",
+      "key": "INSP_ID",
+      "columns": [
+        "INSP_ID",
+        "LOT_ID",
+        "STATION",
+        "MEASURED_AT",
+        "VALUE",
+        "RESULT"
+      ]
+    },
+    {
+      "name": "VERDANDIMES.DEFECT",
+      "key": "DEFECT_ID",
+      "columns": [
+        "DEFECT_ID",
+        "LOT_ID",
+        "STATION",
+        "CODE",
+        "QTY"
+      ]
+    }
+  ],
+  "coverage": "GAP_RESYNCED",
+  "coverage_seq": 4,
+  "sink_txns": 7501,
+  "objects": [
+    {
+      "table": "VERDANDIMES.LOT",
+      "Path": "<runs>\\core371-oraclemes\\cut\\store\\snapshots\\00000000017daa4a-ff40e63a\\VERDANDIMES.LOT.csv",
+      "SHA": "7e3934a59f893ce53d7377437119d6acc9d46a1c577562ae0c4650b619bda47f",
+      "Bytes": 7167466,
+      "Rows": 134137
+    },
+    {
+      "table": "VERDANDIMES.INSPECTION",
+      "Path": "<runs>\\core371-oraclemes\\cut\\store\\snapshots\\00000000017daa4a-ff40e63a\\VERDANDIMES.INSPECTION.csv",
+      "SHA": "0daf087f5dbbc2f01d8031cef217ab241db1f5a392cf2a415546d6059d5fbe69",
+      "Bytes": 55195278,
+      "Rows": 893137
+    },
+    {
+      "table": "VERDANDIMES.DEFECT",
+      "Path": "<runs>\\core371-oraclemes\\cut\\store\\snapshots\\00000000017daa4a-ff40e63a\\VERDANDIMES.DEFECT.csv",
+      "SHA": "9fbb7f270dc08cacead60cda4e35a0495c676ac03d35d614ea86f099cec13e17",
+      "Bytes": 2970990,
+      "Rows": 108466
+    }
+  ],
+  "created_utc": 1794843785655791900
+}

@@ -1,0 +1,85 @@
+{
+ "date": "2026-11-16",
+ "engine": "mssqlmes",
+ "parts": [
+  "budget"
+ ],
+ "seconds": {
+  "budget": 380.8
+ },
+ "promises": {
+  "1": {
+   "promise": "소비자는 원천에 추가 작업을 유발하지 않는다",
+   "checks": [],
+   "verdict": null
+  },
+  "2": {
+   "promise": "모든 원천 읽기는 강제되는 예산 하에서 수행된다",
+   "checks": [
+    {
+     "part": "budget",
+     "check": "N_refused_without_slot",
+     "ok": true
+    },
+    {
+     "part": "budget",
+     "check": "L_within_budget",
+     "ok": true
+    },
+    {
+     "part": "budget",
+     "check": "C_controller_rate",
+     "ok": true
+    }
+   ],
+   "verdict": true
+  },
+  "3": {
+   "promise": "원천 읽기 허가는 연산 모드와 분리된 계약이다",
+   "checks": [
+    {
+     "part": "budget",
+     "check": "C_waited_for_lease",
+     "ok": false
+    }
+   ],
+   "verdict": false
+  },
+  "4": {
+   "promise": "실패는 항상 가시적이다",
+   "checks": [],
+   "verdict": null
+  },
+  "5": {
+   "promise": "중단·철수 시 제한된 시간 안에 원천 작업과 자원을 해제한다",
+   "checks": [],
+   "verdict": null
+  },
+  "6": {
+   "promise": "실행 결과로부터 원천 작업 목록을 생성한다",
+   "checks": [],
+   "verdict": null
+  },
+  "7": {
+   "promise": "예산을 낮추면 원천 교란이 감소한다 (부분: 원천 읽기 속도만, 지연시간은 단계 4)",
+   "checks": [
+    {
+     "part": "budget",
+     "check": "peak_order_U_L_C",
+     "ok": true
+    }
+   ],
+   "verdict": true
+  }
+ },
+ "part_checks": {
+  "budget": {
+   "N_refused_without_slot": true,
+   "L_within_budget": true,
+   "C_waited_for_lease": false,
+   "C_controller_rate": true,
+   "peak_order_U_L_C": true
+  }
+ },
+ "pass": false
+}

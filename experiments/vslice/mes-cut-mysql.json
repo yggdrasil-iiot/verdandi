@@ -1,0 +1,7 @@
+{
+  "tables": [
+    {"name": "verdandimes.lot", "key": "lot_id", "columns": ["lot_id", "product", "line", "started_at", "state"]},
+    {"name": "verdandimes.inspection", "key": "insp_id", "columns": ["insp_id", "lot_id", "station", "measured_at", "value", "result"]},
+    {"name": "verdandimes.defect", "key": "defect_id", "columns": ["defect_id", "lot_id", "station", "code", "qty"]}
+  ]
+}

@@ -1,0 +1,30 @@
+[
+ {
+  "without": "cut",
+  "with_": "reconcile_diverged",
+  "step": "R2a",
+  "t": 168.8
+ },
+ {
+  "kinds": [
+   "VERDANDIMES.DEFECT:missing:3",
+   "VERDANDIMES.INSPECTION:sink_state:3",
+   "VERDANDIMES.LOT:sink_state:3"
+  ],
+  "cut": "reconcile_diverged",
+  "coverage": "INITIAL_SNAPSHOT",
+  "step": "R2",
+  "t": 525.7
+ },
+ {
+  "exit": 75,
+  "step": "collector_restart",
+  "t": 527.3
+ },
+ {
+  "seconds": 797.6,
+  "cut": 0,
+  "step": "R3",
+  "t": 1390.4
+ }
+]

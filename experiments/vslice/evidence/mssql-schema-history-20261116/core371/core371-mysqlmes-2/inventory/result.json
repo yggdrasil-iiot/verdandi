@@ -1,0 +1,606 @@
+{
+ "source": "lot=128795 inspection=855733 defect=103085 audit=257882",
+ "budget": 20000,
+ "dump_threads_before": [],
+ "initial_sync_s": 90.2,
+ "dump_threads_running": [
+  [
+   "verdandi_capture",
+   "Binlog Dump GTID",
+   "1"
+  ]
+ ],
+ "writer": {
+  "commits": 1501,
+  "failures": 0,
+  "next_id": 129241,
+  "type": "writer_done",
+  "utc": 1794864913133864500
+ },
+ "catch_up": {
+  "audit_txns": 1501,
+  "audit_txns_not_in_stream": 0,
+  "differ": 0,
+  "engine": "mysqlmes",
+  "extra": 0,
+  "gap_resynced": 0,
+  "gaps": 0,
+  "history_mismatch": 0,
+  "history_orphans": 0,
+  "missing": 0,
+  "raw_changes": 1091947,
+  "sink_live_rows": 1091141,
+  "sink_txns": 1501,
+  "source_rows": 1091141,
+  "state_equal": true,
+  "type": "verify",
+  "utc": 1794864943171494300
+ },
+ "catch_up_s": 30.1,
+ "reconciler": {
+  "exit": null,
+  "pass_s": 124.4,
+  "pass": {
+   "pass": 1,
+   "tables": 3,
+   "type": "reconcile_pass",
+   "utc": 1794865067654472200,
+   "version": 1
+  },
+  "granted": [
+   {
+    "after": "",
+    "governor_mode": "NORMAL",
+    "rate": 20000,
+    "reason": "GRANTED",
+    "type": "reconcile_permit_granted",
+    "utc": 1794864943498221100
+   }
+  ],
+  "denied": [],
+  "rows": 1087613,
+  "min_pass_s_at_budget": 54.4,
+  "diverged": []
+ },
+ "collector_permit": [
+  {
+   "holder": "intake-vs_inventory",
+   "reason": "initial sync",
+   "local_rate": 20000.0,
+   "type": "snapshot_permit_wait",
+   "utc": 1794864793574000000
+  },
+  {
+   "reason": "CONTROLLER_STARTING",
+   "governor_mode": "DEGRADED",
+   "type": "snapshot_permit_denied",
+   "utc": 1794864793710000000
+  },
+  {
+   "rate": 20000.0,
+   "reason": "GRANTED",
+   "governor_mode": "NORMAL",
+   "after": "CONTROLLER_STARTING",
+   "type": "snapshot_permit_granted",
+   "utc": 1794864799774000000
+  },
+  {
+   "holder": "intake-vs_inventory",
+   "type": "snapshot_permit_released",
+   "utc": 1794864880910000000
+  }
+ ],
+ "inventory_sessions_running": {
+  "verdandi_capture": 3,
+  "verdandi_monitor": 1,
+  "verdandi_reconcile": 1
+ },
+ "stop": {
+  "reconciler": {
+   "sessions_gone_s": 0.21,
+   "lease_free_s": 9.81,
+   "lease_free_s_after_kill": 10.03
+  },
+  "collector": {
+   "sessions_gone_s": 15.62,
+   "dump_thread_gone_s": 0.22
+  },
+  "controller": {
+   "monitor_sessions_before": 1,
+   "sessions_gone_s": 0.22
+  },
+  "after": {
+   "verdandi_statements_15s": 0,
+   "sessions": {}
+  }
+ },
+ "inventory": {
+  "statements": {
+   "verdandi_monitor": {
+    "connections": 1,
+    "statements": 913,
+    "kinds": {
+     "session": 1,
+     "read": 608,
+     "other": 304
+    },
+    "shapes": {
+     "Prepare: SELECT @@GLOBAL.gtid_executed, GTID_SUBSET(@@GLOBAL.gtid_purged, ?)": {
+      "kind": "read",
+      "count": 304
+     },
+     "Execute: SELECT @@GLOBAL.gtid_executed, GTID_SUBSET(@@GLOBAL.gtid_purged, ?)": {
+      "kind": "read",
+      "count": 304
+     },
+     "Close stmt: ": {
+      "kind": "other",
+      "count": 304
+     },
+     "Connect: verdandi_monitor@?.? on using TCP/IP": {
+      "kind": "session",
+      "count": 1
+     }
+    },
+    "tables_read": [],
+    "read_only_transactions": 0,
+    "threads": 1
+   },
+   "verdandi_capture": {
+    "connections": 5,
+    "statements": 81,
+    "kinds": {
+     "session": 33,
+     "other": 8,
+     "read": 39,
+     "replication": 1
+    },
+    "shapes": {
+     "SET autocommit=?": {
+      "kind": "session",
+      "count": 10
+     },
+     "COMMIT": {
+      "kind": "session",
+      "count": 6
+     },
+     "Connect: verdandi_capture@?.? on using SSL/TLS": {
+      "kind": "session",
+      "count": 5
+     },
+     "SHOW BINARY LOG STATUS": {
+      "kind": "read",
+      "count": 5
+     },
+     "/* mysql-connector-j-?.? (Revision: fac9201148ebe3f84a5754cb86ebbacaf1cdce7f) */SELECT @@session.auto_increment_increment AS auto_increment_increment, @@character_set_client AS character_set_client, @@character_set_connection AS character_s": {
+      "kind": "other",
+      "count": 4
+     },
+     "SHOW GLOBAL VARIABLES LIKE ?": {
+      "kind": "read",
+      "count": 4
+     },
+     "ROLLBACK": {
+      "kind": "session",
+      "count": 3
+     },
+     "USE `verdandimes`": {
+      "kind": "session",
+      "count": 3
+     },
+     "SHOW TABLE STATUS LIKE ?": {
+      "kind": "read",
+      "count": 3
+     },
+     "SELECT CURRENT_TIMESTAMP": {
+      "kind": "read",
+      "count": 3
+     },
+     "Close stmt: ": {
+      "kind": "other",
+      "count": 3
+     },
+     "Quit: ": {
+      "kind": "session",
+      "count": 2
+     },
+     "SELECT version()": {
+      "kind": "read",
+      "count": 1
+     },
+     "SHOW VARIABLES": {
+      "kind": "read",
+      "count": 1
+     },
+     "SELECT ?": {
+      "kind": "read",
+      "count": 1
+     },
+     "SHOW DATABASES": {
+      "kind": "read",
+      "count": 1
+     },
+     "SHOW FULL TABLES IN `information_schema` where Table_Type = ?": {
+      "kind": "read",
+      "count": 1
+     },
+     "SHOW FULL TABLES IN `performance_schema` where Table_Type = ?": {
+      "kind": "read",
+      "count": 1
+     },
+     "SHOW FULL TABLES IN `verdandimes` where Table_Type = ?": {
+      "kind": "read",
+      "count": 1
+     },
+     "SET SESSION TRANSACTION ISOLATION LEVEL REPEATABLE READ": {
+      "kind": "session",
+      "count": 1
+     },
+     "SET SESSION lock_wait_timeout=?": {
+      "kind": "session",
+      "count": 1
+     },
+     "SET SESSION innodb_lock_wait_timeout=?": {
+      "kind": "session",
+      "count": 1
+     },
+     "SHOW VARIABLES WHERE Variable_name IN (?,?)": {
+      "kind": "read",
+      "count": 1
+     },
+     "SHOW VARIABLES WHERE Variable_name = ?": {
+      "kind": "read",
+      "count": 1
+     },
+     "SELECT schema_name, default_character_set_name, default_collation_name FROM information_schema.schemata": {
+      "kind": "read",
+      "count": 1
+     },
+     "SHOW CREATE TABLE `verdandimes`.`defect`": {
+      "kind": "read",
+      "count": 1
+     },
+     "SHOW CREATE TABLE `verdandimes`.`inspection`": {
+      "kind": "read",
+      "count": 1
+     },
+     "SHOW CREATE TABLE `verdandimes`.`lot`": {
+      "kind": "read",
+      "count": 1
+     },
+     "SHOW CREATE TABLE `verdandimes`.`mes_audit`": {
+      "kind": "read",
+      "count": 1
+     },
+     "Prepare: SELECT `lot_id`, `product`, `line`, `started_at`, `state` FROM `verdandimes`.`lot`": {
+      "kind": "read",
+      "count": 1
+     },
+     "Execute: SELECT `lot_id`, `product`, `line`, `started_at`, `state` FROM `verdandimes`.`lot`": {
+      "kind": "read",
+      "count": 1
+     },
+     "Prepare: SELECT `insp_id`, `lot_id`, `station`, `measured_at`, `value`, `result` FROM `verdandimes`.`inspection`": {
+      "kind": "read",
+      "count": 1
+     },
+     "Execute: SELECT `insp_id`, `lot_id`, `station`, `measured_at`, `value`, `result` FROM `verdandimes`.`inspection`": {
+      "kind": "read",
+      "count": 1
+     },
+     "Prepare: SELECT `defect_id`, `lot_id`, `station`, `code`, `qty` FROM `verdandimes`.`defect`": {
+      "kind": "read",
+      "count": 1
+     },
+     "Execute: SELECT `defect_id`, `lot_id`, `station`, `code`, `qty` FROM `verdandimes`.`defect`": {
+      "kind": "read",
+      "count": 1
+     },
+     "SHOW SESSION STATUS LIKE ?": {
+      "kind": "read",
+      "count": 1
+     },
+     "SELECT @@global.gtid_purged": {
+      "kind": "read",
+      "count": 1
+     },
+     "show global variables like ?": {
+      "kind": "read",
+      "count": 1
+     },
+     "set @master_binlog_checksum= @@global.binlog_checksum": {
+      "kind": "other",
+      "count": 1
+     },
+     "select @@server_id": {
+      "kind": "read",
+      "count": 1
+     }
+    },
+    "tables_read": [
+     "verdandimes.defect",
+     "verdandimes.inspection",
+     "verdandimes.lot"
+    ],
+    "read_only_transactions": 0,
+    "threads": 5
+   },
+   "verdandi_reconcile": {
+    "connections": 1,
+    "statements": 1773,
+    "kinds": {
+     "session": 443,
+     "read": 1108,
+     "other": 222
+    },
+    "shapes": {
+     "SELECT @@GLOBAL.gtid_executed": {
+      "kind": "read",
+      "count": 660
+     },
+     "Close stmt: ": {
+      "kind": "other",
+      "count": 222
+     },
+     "START TRANSACTION WITH CONSISTENT SNAPSHOT, READ ONLY": {
+      "kind": "session",
+      "count": 220
+     },
+     "COMMIT": {
+      "kind": "session",
+      "count": 220
+     },
+     "Prepare: SELECT /*+ MAX_EXECUTION_TIME(?) */ CAST(`insp_id` AS CHAR), JSON_OBJECT(?, `insp_id`, ?, `lot_id`, ?, DATE_FORMAT(`measured_at`, ?), ?, `result`, ?, `station`, ?, `value`) FROM `verdandimes`.`inspection` WHERE `insp_id` > ? ORDER BY `insp_": {
+      "kind": "read",
+      "count": 171
+     },
+     "Execute: SELECT /*+ MAX_EXECUTION_TIME(?) */ CAST(`insp_id` AS CHAR), JSON_OBJECT(?, `insp_id`, ?, `lot_id`, ?, DATE_FORMAT(`measured_at`, ?), ?, `result`, ?, `station`, ?, `value`) FROM `verdandimes`.`inspection` WHERE `insp_id` > ? ORDER BY `insp_": {
+      "kind": "read",
+      "count": 171
+     },
+     "Prepare: SELECT /*+ MAX_EXECUTION_TIME(?) */ CAST(`lot_id` AS CHAR), JSON_OBJECT(?, `line`, ?, `lot_id`, ?, `product`, ?, DATE_FORMAT(`started_at`, ?), ?, `state`) FROM `verdandimes`.`lot` WHERE `lot_id` > ? ORDER BY `lot_id` LIMIT ?": {
+      "kind": "read",
+      "count": 25
+     },
+     "Execute: SELECT /*+ MAX_EXECUTION_TIME(?) */ CAST(`lot_id` AS CHAR), JSON_OBJECT(?, `line`, ?, `lot_id`, ?, `product`, ?, DATE_FORMAT(`started_at`, ?), ?, `state`) FROM `verdandimes`.`lot` WHERE `lot_id` > ? ORDER BY `lot_id` LIMIT ?": {
+      "kind": "read",
+      "count": 25
+     },
+     "Prepare: SELECT /*+ MAX_EXECUTION_TIME(?) */ CAST(`defect_id` AS CHAR), JSON_OBJECT(?, `code`, ?, `defect_id`, ?, `lot_id`, ?, `qty`, ?, `station`) FROM `verdandimes`.`defect` WHERE `defect_id` > ? ORDER BY `defect_id` LIMIT ?": {
+      "kind": "read",
+      "count": 20
+     },
+     "Execute: SELECT /*+ MAX_EXECUTION_TIME(?) */ CAST(`defect_id` AS CHAR), JSON_OBJECT(?, `code`, ?, `defect_id`, ?, `lot_id`, ?, `qty`, ?, `station`) FROM `verdandimes`.`defect` WHERE `defect_id` > ? ORDER BY `defect_id` LIMIT ?": {
+      "kind": "read",
+      "count": 20
+     },
+     "Prepare: SELECT k.COLUMN_NAME, c.DATA_TYPE, c.COLUMN_TYPE LIKE ?, COALESCE(c.COLLATION_NAME, ?), COALESCE(co.PAD_ATTRIBUTE, ?) FROM information_schema.KEY_COLUMN_USAGE k JOIN information_schema.COLUMNS c ON c.TABLE_SCHEMA = k.TABLE_SCHEMA AND c.TABL": {
+      "kind": "read",
+      "count": 3
+     },
+     "Execute: SELECT k.COLUMN_NAME, c.DATA_TYPE, c.COLUMN_TYPE LIKE ?, COALESCE(c.COLLATION_NAME, ?), COALESCE(co.PAD_ATTRIBUTE, ?) FROM information_schema.KEY_COLUMN_USAGE k JOIN information_schema.COLUMNS c ON c.TABLE_SCHEMA = k.TABLE_SCHEMA AND c.TABL": {
+      "kind": "read",
+      "count": 3
+     },
+     "Prepare: SELECT COLUMN_NAME FROM information_schema.COLUMNS WHERE TABLE_SCHEMA = ? AND TABLE_NAME = ? AND DATA_TYPE IN (?, ?)": {
+      "kind": "read",
+      "count": 3
+     },
+     "Execute: SELECT COLUMN_NAME FROM information_schema.COLUMNS WHERE TABLE_SCHEMA = ? AND TABLE_NAME = ? AND DATA_TYPE IN (?, ?)": {
+      "kind": "read",
+      "count": 3
+     },
+     "SELECT /*+ MAX_EXECUTION_TIME(?) */ CAST(`defect_id` AS CHAR), JSON_OBJECT(?, `code`, ?, `defect_id`, ?, `lot_id`, ?, `qty`, ?, `station`) FROM `verdandimes`.`defect` ORDER BY `defect_id` LIMIT ?": {
+      "kind": "read",
+      "count": 2
+     },
+     "Connect: verdandi_reconcile@?.? on verdandimes using TCP/IP": {
+      "kind": "session",
+      "count": 1
+     },
+     "SET SESSION time_zone = ?": {
+      "kind": "session",
+      "count": 1
+     },
+     "SET SESSION max_execution_time = ?": {
+      "kind": "session",
+      "count": 1
+     },
+     "SELECT /*+ MAX_EXECUTION_TIME(?) */ CAST(`insp_id` AS CHAR), JSON_OBJECT(?, `insp_id`, ?, `lot_id`, ?, DATE_FORMAT(`measured_at`, ?), ?, `result`, ?, `station`, ?, `value`) FROM `verdandimes`.`inspection` ORDER BY `insp_id` LIMIT ?": {
+      "kind": "read",
+      "count": 1
+     },
+     "SELECT /*+ MAX_EXECUTION_TIME(?) */ CAST(`lot_id` AS CHAR), JSON_OBJECT(?, `line`, ?, `lot_id`, ?, `product`, ?, DATE_FORMAT(`started_at`, ?), ?, `state`) FROM `verdandimes`.`lot` ORDER BY `lot_id` LIMIT ?": {
+      "kind": "read",
+      "count": 1
+     }
+    },
+    "tables_read": [
+     "verdandimes.defect",
+     "verdandimes.inspection",
+     "verdandimes.lot"
+    ],
+    "read_only_transactions": 220,
+    "threads": 1
+   }
+  },
+  "catalog": {
+   "accounts": [
+    [
+     "verdandi_capture",
+     "%",
+     "caching_sha2_password",
+     "4",
+     "N"
+    ],
+    [
+     "verdandi_monitor",
+     "%",
+     "caching_sha2_password",
+     "1",
+     "N"
+    ],
+    [
+     "verdandi_reconcile",
+     "%",
+     "caching_sha2_password",
+     "1",
+     "N"
+    ]
+   ],
+   "grants": {
+    "verdandi_capture@%": [
+     "GRANT REPLICATION SLAVE, REPLICATION CLIENT ON *.* TO `verdandi_capture`@`%`",
+     "GRANT SELECT ON `verdandimes`.`defect` TO `verdandi_capture`@`%`",
+     "GRANT SELECT ON `verdandimes`.`inspection` TO `verdandi_capture`@`%`",
+     "GRANT SELECT ON `verdandimes`.`lot` TO `verdandi_capture`@`%`",
+     "GRANT SELECT ON `verdandimes`.`mes_audit` TO `verdandi_capture`@`%`"
+    ],
+    "verdandi_monitor@%": [
+     "GRANT USAGE ON *.* TO `verdandi_monitor`@`%`",
+     "GRANT REFERENCES ON `verdandimes`.`defect` TO `verdandi_monitor`@`%`",
+     "GRANT REFERENCES ON `verdandimes`.`inspection` TO `verdandi_monitor`@`%`",
+     "GRANT REFERENCES ON `verdandimes`.`lot` TO `verdandi_monitor`@`%`"
+    ],
+    "verdandi_reconcile@%": [
+     "GRANT USAGE ON *.* TO `verdandi_reconcile`@`%`",
+     "GRANT SELECT ON `verdandimes`.`defect` TO `verdandi_reconcile`@`%`",
+     "GRANT SELECT ON `verdandimes`.`inspection` TO `verdandi_reconcile`@`%`",
+     "GRANT SELECT ON `verdandimes`.`lot` TO `verdandi_reconcile`@`%`"
+    ]
+   },
+   "defined_objects": {
+    "routine": 0,
+    "view": 0,
+    "trigger": 0,
+    "event": 0
+   },
+   "settings": [
+    [
+     "binlog_expire_logs_seconds",
+     "2592000"
+    ],
+    [
+     "binlog_format",
+     "ROW"
+    ],
+    [
+     "binlog_row_image",
+     "FULL"
+    ],
+    [
+     "binlog_row_metadata",
+     "FULL"
+    ],
+    [
+     "enforce_gtid_consistency",
+     "ON"
+    ],
+    [
+     "gtid_mode",
+     "ON"
+    ],
+    [
+     "log_bin",
+     "ON"
+    ],
+    [
+     "server_id",
+     "1"
+    ],
+    [
+     "sync_binlog",
+     "1"
+    ]
+   ],
+   "binlog_dump_threads": []
+  }
+ },
+ "first_replication_command": [
+  "Binlog Dump GTID",
+  "Log: '' Pos: 4 GTIDs: '49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-522894'"
+ ],
+ "sessions_before_withdrawal": {
+  "verdandi_capture": 1,
+  "verdandi_monitor": 1,
+  "verdandi_reconcile": 1
+ },
+ "withdrawal_as_written": {
+  "steps": [
+   {
+    "sql": "DROP USER 'verdandi_capture'@'%', 'verdandi_monitor'@'%', 'verdandi_reconcile'@'%'",
+    "exit": 0,
+    "err": ""
+   }
+  ],
+  "residue": {
+   "accounts": [],
+   "sessions": {
+    "verdandi_capture": 1,
+    "verdandi_monitor": 1,
+    "verdandi_reconcile": 1
+   },
+   "defined_objects": 0
+  }
+ },
+ "withdrawal_complete": {
+  "steps": [
+   {
+    "sql": "KILL 80",
+    "exit": 0,
+    "err": ""
+   },
+   {
+    "sql": "KILL 81",
+    "exit": 0,
+    "err": ""
+   },
+   {
+    "sql": "KILL 82",
+    "exit": 0,
+    "err": ""
+   }
+  ],
+  "residue": {
+   "accounts": [],
+   "sessions": {},
+   "defined_objects": 0
+  }
+ },
+ "restored": {
+  "exit": 0,
+  "accounts": [
+   [
+    "verdandi_capture"
+   ],
+   [
+    "verdandi_monitor"
+   ],
+   [
+    "verdandi_reconcile"
+   ]
+  ]
+ },
+ "checks": {
+  "inventory_three_accounts_only": true,
+  "inventory_no_write_statement": true,
+  "inventory_reads_approved_tables_only": true,
+  "inventory_monitor_reads_no_table": true,
+  "inventory_replication_by_capture_only": true,
+  "inventory_one_dump_thread": true,
+  "inventory_no_owned_objects": true,
+  "snapshot_granted_before_stream": true,
+  "reconciler_granted_controller_budget": true,
+  "reconciler_pass_within_budget": true,
+  "reconciler_no_divergence": true,
+  "stop_reconciler_sessions_10s": true,
+  "stop_reconciler_lease_free_15s": true,
+  "stop_collector_sessions_30s": true,
+  "stop_controller_sessions_10s": true,
+  "stop_no_source_work_after": true,
+  "withdrawal_steps_succeeded": true,
+  "withdrawal_nothing_left": true,
+  "restored": true
+ },
+ "pass": true
+}

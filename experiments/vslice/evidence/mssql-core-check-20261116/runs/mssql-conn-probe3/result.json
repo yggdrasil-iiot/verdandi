@@ -1,0 +1,38 @@
+{
+ "initial_sync_s": 102.2,
+ "writer": {
+  "commits": 2001,
+  "failures": 0,
+  "next_id": 124798,
+  "type": "writer_done",
+  "utc": 1794800640251589900
+ },
+ "writer_on": true,
+ "seconds": 40.5,
+ "samples": 79,
+ "distinct_connections": [
+  {
+   "session_id": "60",
+   "login_time": "2026-11-16T03:41:41.143",
+   "connect_time": "2026-11-16T03:41:41.127",
+   "first_seen_s": 0.24,
+   "times_seen": 79
+  },
+  {
+   "session_id": "61",
+   "login_time": "2026-11-16T03:42:34.787",
+   "connect_time": "2026-11-16T03:42:34.770",
+   "first_seen_s": 0.24,
+   "times_seen": 79
+  }
+ ],
+ "xe": {
+  "login": 8,
+  "login_cached": 0,
+  "logout": 8
+ },
+ "xe_login_sessions": [
+  "63"
+ ],
+ "statements": 24101
+}

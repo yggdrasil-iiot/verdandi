@@ -1,0 +1,529 @@
+{
+ "bundle": "experiments/vslice/evidence/host-calibration-20261115",
+ "line_endings": "normalized to LF when copied",
+ "encoding": "runs/hostcal-series-1/*.json transcoded from cp949 to UTF-8 when copied (written before preflight.py fixed its stdout to UTF-8)",
+ "paths": "replaced while copying (scrub()): the worktree path by <repo>, the user home by <home>, the host name by <host>",
+ "full_run_directories": "D:/Eidos-Reference-Archive/working/runtime/vslice/<run>",
+ "files": [
+  {
+   "path": "observations/atexit-demo.txt",
+   "bytes": 312,
+   "sha256": "139be84bea2b49a46570f76b4df987511a9087126475a6d9b8f18c2327409886"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4319,
+   "sha256": "ba9b5de32b13fed64d7e766375016267359ece848c8f464d332269e147604417"
+  },
+  {
+   "path": "runs/hostcal-series-1/dstats.txt",
+   "bytes": 29825,
+   "sha256": "70f721a23380be6af9eef426ee0e4edbca21a6da9ec72b433c8bbe151bcef5c4"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-01.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-01.json",
+   "bytes": 3547,
+   "sha256": "6494790453a2541d0e9bb68eb4d582c7ffda94f93a50eb1c22b1a5ff4b2fe2ec"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-02.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-02.json",
+   "bytes": 3546,
+   "sha256": "66b442e7122de5065484d85306eb534cb348b6243478780a1c89210ac0916417"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-03.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-03.json",
+   "bytes": 3541,
+   "sha256": "6561e85db96bb3051a059e80f6df7572442ae7141bcd9dcb7db220809c9ac873"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-04.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-04.json",
+   "bytes": 3543,
+   "sha256": "6fe1af36225e7e9d4cec12c613861f53496e4e1fe3d9ac03d7afb646bb7efd1e"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-05.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-05.json",
+   "bytes": 3543,
+   "sha256": "623cdbec1a33581aeb6901ee26d5d0038b9b0274b9e50d6214c5c849e58aadaf"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-06.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-06.json",
+   "bytes": 3536,
+   "sha256": "5430a86386465fd8d954068926576706bd9c74fcce55b17a4cbbabaaec31fa30"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-07.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-07.json",
+   "bytes": 3534,
+   "sha256": "0e74be1021cba816fbc7352cfb53ad0ad648df9479f729bbd6ebe98ba8e3f1c5"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-08.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-08.json",
+   "bytes": 3533,
+   "sha256": "cdc34ee514de67f7d3ac60130da90f7e318dc20f375084210525f1f975623314"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-09.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-09.json",
+   "bytes": 3544,
+   "sha256": "7c3ce6cb1cc89ce17bd3d4bbfd9cc88f0229d9fa33f7d0dbfb2b38fed2cc745b"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-10.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-10.json",
+   "bytes": 3546,
+   "sha256": "a90767ece5aa925762400c63b90e07e836fefff649ff3927cd7c5d9fc2fd608b"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-11.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-11.json",
+   "bytes": 3540,
+   "sha256": "613d390a46f26c7d355dedb5a34db3ae1176bd33bf8413eb052741b18d53ea55"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-12.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-12.json",
+   "bytes": 3538,
+   "sha256": "67a98ace336033931aac022196d404c27d13c9b45df0758f5c3453d18b392bc9"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-13.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/hostcal-series-1/idle-13.json",
+   "bytes": 3538,
+   "sha256": "1ee4600fb267f25c5f88f7772d700b8756bd71d248210e6bc16aff2025f4460a"
+  },
+  {
+   "path": "runs/hostcal-series-1/load-01.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/hostcal-series-1/load-01.json",
+   "bytes": 3551,
+   "sha256": "c1261dd53a66dd3341f8ce2afd94c75d9015cb094b034488d6d15d71cf0ebf36"
+  },
+  {
+   "path": "runs/hostcal-series-1/load-02.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/hostcal-series-1/load-02.json",
+   "bytes": 3553,
+   "sha256": "dfcc23899e17c53c025bd89087fcdac598a7ddcc552f0c05378f919937ab49c6"
+  },
+  {
+   "path": "runs/hostcal-series-1/load-03.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/hostcal-series-1/load-03.json",
+   "bytes": 3552,
+   "sha256": "84c06d0c8e90e47b569b1d0c86f85fd5c525a6a7bd3e258e682a74fc7ca7e18d"
+  },
+  {
+   "path": "runs/hostcal-series-1/rest-01.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/hostcal-series-1/rest-01.json",
+   "bytes": 3542,
+   "sha256": "0c4d50326a55f5835b03015419d8d07cdb041f6c6b3a0e4661a52d3a0b1d97bd"
+  },
+  {
+   "path": "runs/hostcal-series-1/rest-02.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/hostcal-series-1/rest-02.json",
+   "bytes": 3546,
+   "sha256": "041bc4fb17029c8b9d69afe2a13049d3f66f905c7ca309ef7de2544e628f2109"
+  },
+  {
+   "path": "runs/hostcal-series-1/rest-03.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/hostcal-series-1/rest-03.json",
+   "bytes": 3544,
+   "sha256": "21bd1a266b707264e0233c222fe48c423b7d7d04624af31df5344f21f7ac07fb"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-1/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-1/collector.err",
+   "bytes": 140,
+   "sha256": "d915c1faab5f0fb946df5f50f07e529c96a54643574c44886205bf771e9f0ec9"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-1/collector.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-1/dstats.txt",
+   "bytes": 3768,
+   "sha256": "6dd5f71aeac385cf37db0816d4918200acefea9018e69117abdac73adedeb801"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-1/exit.txt",
+   "bytes": 7,
+   "sha256": "cf205dbb8cea84897b488abcc281bf96698d5e94b1096b16657b4caba9082a22"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-1/host.csv",
+   "bytes": 1358,
+   "sha256": "aac0e2e7c807969631575aefb0075299f7ceb8ecb82bc05e7f56439d6bbff38f"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-1/preflight.json",
+   "bytes": 5558,
+   "sha256": "35d0615ce4cc9c9ef8d76d145426101a950633906a6fc15e4d413c38df818772"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-1/run.log",
+   "bytes": 390,
+   "sha256": "2ae3d4f50f6b5d0fcac9c170097b7e73c317a088d2a3d4f8cc4a743aa0e9e38f"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-2/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-2/dstats.txt",
+   "bytes": 1884,
+   "sha256": "f4daa1066d159f9c08072f3a13327873e9573802a8c1b96c1b073a935dabbc6d"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-2/exit.txt",
+   "bytes": 8,
+   "sha256": "9af989f6cd46e6487f2be58d2b94b06cbfde5e956a0cbb7e582b4f8851f680fd"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-2/host.csv",
+   "bytes": 595,
+   "sha256": "5b737ee44fa80541dfa9d2da5cc8ec03c9052a2757551a196be00c83ecfbed11"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-2/preflight.json",
+   "bytes": 5787,
+   "sha256": "4341969c6ae421eb99cc0042a9e4aa64698755d5dd6316c23693c4200738f9fd"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-2/run.log",
+   "bytes": 336,
+   "sha256": "3eff7c8c26499058a11318a30a913a58dd995f135d4a4afc6a69ba13c2152852"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-3/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-3/collector.err",
+   "bytes": 83,
+   "sha256": "5fa87c4c71ed3232df727907543f0329813d64de5f514ee172be89c52036bca7"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-3/collector.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-3/dstats.txt",
+   "bytes": 4526,
+   "sha256": "fcf6ae105ad265d9778413553219597bc186857bdfc8d2fc0fb01b4f7510323c"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-3/exit.txt",
+   "bytes": 7,
+   "sha256": "cf205dbb8cea84897b488abcc281bf96698d5e94b1096b16657b4caba9082a22"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-3/host.csv",
+   "bytes": 1577,
+   "sha256": "0e0e5fd44f48e19ecb39d3403861508d84d44c981c1e3627627574ad262a2f44"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-3/preflight.json",
+   "bytes": 9202,
+   "sha256": "6da254c60cd36d3beb3853fd502ef4c10dedf76f4f77aa5252cc032ead46f081"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-3/run.log",
+   "bytes": 390,
+   "sha256": "2ae3d4f50f6b5d0fcac9c170097b7e73c317a088d2a3d4f8cc4a743aa0e9e38f"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-4/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-4/catchup.jsonl",
+   "bytes": 357,
+   "sha256": "514e1d39bc05e2804ab1c51dbbaf0731fb57c8641426403785bd61881ae7204f"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-4/collector.err",
+   "bytes": 55408,
+   "sha256": "495f8b237b694344a95745eef0ed622f2794f0f4ff17d56a03fc5e56a9ddc6b5"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-4/collector.jsonl",
+   "bytes": 31523,
+   "sha256": "4bd2af94415f628e41902de095eabb5ab30cb8ec2c2dd69ab2af23b78eba7b42"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-4/dstats.txt",
+   "bytes": 89151,
+   "sha256": "90b7aab70082b7b9febc8872dea2d854c543d20119a4f31eae1ad4858e8f2b00"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-4/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-4/host.csv",
+   "bytes": 30283,
+   "sha256": "00bee63e24628fcc72348eaeffdade885d5ceee87c6a62a4d2b0d686f186e76a"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-4/preflight.json",
+   "bytes": 9195,
+   "sha256": "412ca6d7580b40e66210ab548e526aa82265bfede8388fe3ad9f6c0fc6eb4d20"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-4/reconcile.jsonl",
+   "bytes": 138010,
+   "sha256": "f3394fd5d8b2888989a541fb3fcb12ec9d74de95f2fdc19d1ef198c42e96a70a"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-4/run.log",
+   "bytes": 987,
+   "sha256": "58cf9b098aed9f23b19e89c88ddc74137f7d1e52a2ea566e6b4aa488e81cbbe2"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-4/steps.json",
+   "bytes": 456,
+   "sha256": "99a6f4021f187c0b934699dfb666c348f5e57dcfedf0981ca97950a8ad70aeec"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-4/summary.json",
+   "bytes": 11767,
+   "sha256": "21280bdaf7e5ff0dd6378ccf1974611b31b3fed1fc2f40b4034e89e0d8a7a8e3"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-5/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-5/catchup.jsonl",
+   "bytes": 357,
+   "sha256": "205e04113f6cbae878711f8b7163d6e317d8cf30fff45ff75c984c26fdcae205"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-5/collector.err",
+   "bytes": 55369,
+   "sha256": "378a920c53602cb08d54387e8412c639caf06769381c953f3446d61635dd1e5c"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-5/collector.jsonl",
+   "bytes": 31791,
+   "sha256": "a52990a705662558474312c401f2c219e07143b098da4a6544b816d7c2c23367"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-5/dstats.txt",
+   "bytes": 91033,
+   "sha256": "307c8759a2d2b8dc498be6ed14fe8ffa14496d349dae1457f8a2bdd4b8f1b9f9"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-5/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-5/host.csv",
+   "bytes": 30906,
+   "sha256": "561abd6bc7d2bb6af4e1d78258aadcbe0dcf5f564bc033dae4dfdfbd08deefa9"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-5/preflight.json",
+   "bytes": 9462,
+   "sha256": "5c8e449f1b9183fa46c109d0a0be1d7ef3d42496f18b4971da4d1836de42e14d"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-5/reconcile.jsonl",
+   "bytes": 137448,
+   "sha256": "92092c171ec3d647c713fb550890685eea87774b8dfacae0703ffa34c662dbad"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-5/run.log",
+   "bytes": 987,
+   "sha256": "0121dd246ae6a910b942c5bc736cc54cb13562bb0ae052750bf974ab9f2df189"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-5/steps.json",
+   "bytes": 456,
+   "sha256": "fa3ad2b83996e77d7ea69b3a478b687472d5245f829e17832838a1e786ff5356"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-5/summary.json",
+   "bytes": 11607,
+   "sha256": "8c5e097acf9bb71765afd069dc8169f12e66146da68675dcb27461794d5464d8"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-6/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-6/catchup.jsonl",
+   "bytes": 357,
+   "sha256": "203a08f8dbe59df1b6a4a98c178001a766e4fcb5c68ea5c395d9ac2de833c827"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-6/collector.err",
+   "bytes": 55364,
+   "sha256": "9c4ceef1575b9d00933f3762c31216372c8c1c4d2a8bdbb1b67659de3c5fbf3f"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-6/collector.jsonl",
+   "bytes": 31415,
+   "sha256": "81f175dc1eb1d7cf12f3570b01275e2533abc0dd7e525054e483a91384feaf66"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-6/dstats.txt",
+   "bytes": 88747,
+   "sha256": "5166932667292810a8c20304c7a7307cdbce2e875f46bf1db071a457df1ad518"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-6/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-6/host.csv",
+   "bytes": 30310,
+   "sha256": "705b3c8ac6326b9183325d4877aa44b403d8dd3efcff8aafa96577e2cc02aebe"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-6/preflight.json",
+   "bytes": 9459,
+   "sha256": "90e60a2e2753cbeac25b032173eebff5efdc316d3633144d7b106b3a1cfffcf5"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-6/reconcile.jsonl",
+   "bytes": 137991,
+   "sha256": "b44159c571fbb34e9cd76eb1230d311f83081c6441b42993ed6b60a77a5aeadb"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-6/run.log",
+   "bytes": 987,
+   "sha256": "d8c286d94ed5aa1593b1a0c366747a58a0b3ec46faac24a9b4aa83f72decd601"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-6/steps.json",
+   "bytes": 456,
+   "sha256": "8abd3fe749e3b83a33bdb65d2c0b110047925a81b0fe510a5a48f39e2879a70d"
+  },
+  {
+   "path": "runs/oracle-hostcal-prE2-6/summary.json",
+   "bytes": 11611,
+   "sha256": "48c0bfbbec355031581fdefff0311b592a4d4918605f7b8d32a7d945a7b6e209"
+  },
+  {
+   "path": "scripts/analyze.py",
+   "bytes": 8748,
+   "sha256": "70ed6c5b200c295048a95e25265b1ff4e929cc4c3e9e4a40a32095adce180a9e"
+  },
+  {
+   "path": "scripts/atexit-demo.sh",
+   "bytes": 1856,
+   "sha256": "e62238d327bbba40784a6882e6800657ad6355a61406783966c4cf70c9920f2e"
+  },
+  {
+   "path": "scripts/bundle.py",
+   "bytes": 3946,
+   "sha256": "b2a86fc28055f2f378101a3bc3b6ae2aee61b8224253a2047faa01e21183722e"
+  },
+  {
+   "path": "scripts/run-harness.sh",
+   "bytes": 1441,
+   "sha256": "7338a850dbec3d542805f62920f8305723280c962c066b1d0867e7ff334b8371"
+  },
+  {
+   "path": "scripts/run-series.sh",
+   "bytes": 1498,
+   "sha256": "28a29fc15706fdf28b22a7d37cbb8a801215f15f7e2aba4b9f220e4b1aedfbcf"
+  }
+ ]
+}

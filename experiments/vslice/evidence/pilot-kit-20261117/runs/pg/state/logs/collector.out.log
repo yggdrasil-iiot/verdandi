@@ -1,0 +1,6 @@
+{"columns":16,"out":"<rehearsal>\\pg\\state\\run\\intake.properties","type":"schema_intake_config","utc":1794883117075760200,"version":1}
+{"approval_version":1,"memory_mib":768,"pid":19440,"type":"collector_job_started","utc":1794883117081065100}
+{"slot":"verdandi_pilot","start":"5/D4D2EA0","type":"capture_started","utc":1794883118515000000}
+{"wait_pos":"000000050d4d2f90","write_lsn":"5/D4D2F90","reply_us":1794883128863000,"heartbeat_ms":1794883129619,"type":"reconcile_quiet","utc":1794883129648000000}
+{"wait_pos":"000000050d4d3040","write_lsn":"5/D4D3078","reply_us":1794883228864000,"heartbeat_ms":1794883229633,"type":"reconcile_quiet","utc":1794883229642000000}
+{"wait_pos":"000000050d4d3078","write_lsn":"5/D4D3078","reply_us":1794883228864000,"heartbeat_ms":1794883231636,"type":"reconcile_quiet","utc":1794883231686000000}

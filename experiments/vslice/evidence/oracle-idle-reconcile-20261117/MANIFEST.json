@@ -1,0 +1,198 @@
+{
+ "bundle": "experiments/vslice/evidence/oracle-idle-reconcile-20261117",
+ "note": "code paths are relative to the repository root",
+ "files": [
+  {
+   "path": "observations/package.log",
+   "bytes": 161,
+   "sha256": "71feb63ff40d9e6efa6d668bf9b7f897c71c8edba2ac326aef90d2794d0f7827"
+  },
+  {
+   "path": "observations/r9-equality.txt",
+   "bytes": 291,
+   "sha256": "3d902b5de47ad42fd8528fe4a0fe6d6225b267f4b4c263f50d024a4025825c07"
+  },
+  {
+   "path": "observations/r9-waits.txt",
+   "bytes": 1451,
+   "sha256": "f15bca88d51531587b57f979c9b58725556a1c11408fe67e0c55cc525282b97c"
+  },
+  {
+   "path": "README.md",
+   "bytes": 2004,
+   "sha256": "69ce84c3253318f0bac4ed67ca5b746011973fcd17511324eb635b85c276c4b8"
+  },
+  {
+   "path": "runs/r9-oracle/collector.properties",
+   "bytes": 890,
+   "sha256": "b45232ff00ab2738b5f86392f6ff38a195a4034871504911e8b216c696ce44ec"
+  },
+  {
+   "path": "runs/r9-oracle/pilot.json",
+   "bytes": 598,
+   "sha256": "2db928788b4e5cc08cc74eb0f96ac2aab2377a0d4901247cfd30dc914f346efc"
+  },
+  {
+   "path": "runs/r9-oracle/procedure.log",
+   "bytes": 3182,
+   "sha256": "7c7ace1a5872dc0ae188b2500da36f8a8fc84b6b6935d1c38abe065c1d39bca7"
+  },
+  {
+   "path": "runs/r9-oracle/secrets.redacted.json",
+   "bytes": 470,
+   "sha256": "32764630abdcff642d272a7ece5116a19a4ac3eccfe831bbe3051d58e69644f2"
+  },
+  {
+   "path": "runs/r9-oracle/state/control/admission.jsonl",
+   "bytes": 19024,
+   "sha256": "75ed46aacf7613b2bce1df024fbfc91a7ea113b1049f8a2032156e8acbdff5e6"
+  },
+  {
+   "path": "runs/r9-oracle/state/control/controller-owner.json",
+   "bytes": 164,
+   "sha256": "b3ba73da061d95eb588b6440fe4960069979845329d7e604fa6221b00d71c81f"
+  },
+  {
+   "path": "runs/r9-oracle/state/logs/20261117-163906/collector.err.log",
+   "bytes": 11449,
+   "sha256": "656b36339c598eac8d909e231a741214fd00b8c5076af8fada7cdca7dd2fee77"
+  },
+  {
+   "path": "runs/r9-oracle/state/logs/20261117-163906/collector.out.log",
+   "bytes": 1595,
+   "sha256": "1462bd4e16dbd99e41cac75c8487a6c6f75f85abcb4ec440b5caff7db56f5523"
+  },
+  {
+   "path": "runs/r9-oracle/state/logs/20261117-163906/controller.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r9-oracle/state/logs/20261117-163906/controller.out.log",
+   "bytes": 739,
+   "sha256": "2e32e20143440a99f42d851b9148255d04d60634a6a09276337bdcd802ffeb59"
+  },
+  {
+   "path": "runs/r9-oracle/state/logs/20261117-163927/collector.err.log",
+   "bytes": 11449,
+   "sha256": "4a1abbd4f95346632051d805c9e9e27e9a2b9d5ddc1e4c4065335c8716e0863a"
+  },
+  {
+   "path": "runs/r9-oracle/state/logs/20261117-163927/collector.out.log",
+   "bytes": 1595,
+   "sha256": "77e04720d5a87cf2abf99759750d5977eb93a0a06ef2954d1551ee3a03b7d7fe"
+  },
+  {
+   "path": "runs/r9-oracle/state/logs/20261117-163927/controller.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r9-oracle/state/logs/20261117-163927/controller.out.log",
+   "bytes": 739,
+   "sha256": "cdfc5655996c757c5abad213272fed6c6f0babbac30f69dc14a827c287f746da"
+  },
+  {
+   "path": "runs/r9-oracle/state/logs/collector.err.log",
+   "bytes": 28096,
+   "sha256": "0069aee66e796d516709f52fbe66b54aca88a38b9eab0c2c9f5c2b153f496859"
+  },
+  {
+   "path": "runs/r9-oracle/state/logs/collector.out.log",
+   "bytes": 9980,
+   "sha256": "71193a956853d53f14dc42d30b6ec4599f2426a69047ac4b3632ed2fa33c9cc9"
+  },
+  {
+   "path": "runs/r9-oracle/state/logs/controller.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r9-oracle/state/logs/controller.out.log",
+   "bytes": 739,
+   "sha256": "a4dc93929716798a3cefcd1e72f826c4bffd72b7f0fc0cb62e3f9c54cc5b11ed"
+  },
+  {
+   "path": "runs/r9-oracle/state/logs/reconciler.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r9-oracle/state/logs/reconciler.out.log",
+   "bytes": 98128,
+   "sha256": "ada478d9992b7d8941817a418631ce1a11539ed08e7a72875e5f32fe98e52279"
+  },
+  {
+   "path": "runs/r9-oracle/state/run/intake.properties",
+   "bytes": 1384,
+   "sha256": "f2e1987be333fb7dc8956f1573cfb7c5f3c4583af63cf64c4198b7176aea3bae"
+  },
+  {
+   "path": "scripts/analyze.py",
+   "bytes": 2360,
+   "sha256": "e39e3be17d7202985753bcda525374ec693c654de74a89d5f8186b49b303780e"
+  },
+  {
+   "path": "scripts/collect.py",
+   "bytes": 2066,
+   "sha256": "cb2b70f90aceee8f805adc1d2dd4801bd5d6c388842095b0c0f81fdb3097ec72"
+  },
+  {
+   "path": "scripts/equality.py",
+   "bytes": 1282,
+   "sha256": "43519cc1975af7137380dc578fbe00a1f21d74c5219cec22796b4fdba0b15b76"
+  },
+  {
+   "path": "scripts/manifest.py",
+   "bytes": 1754,
+   "sha256": "116c5607c5e31399cd15ece54b5316c911575b2fc6ed1d3dbf1dc4905f7a9927"
+  },
+  {
+   "path": "scripts/setup.py",
+   "bytes": 3220,
+   "sha256": "ec195630bc6e5dadcac5d8621b4ea2a034bcb1afd842e418454619751576c8d0"
+  },
+  {
+   "path": "scripts/step.ps1",
+   "bytes": 1825,
+   "sha256": "6ec2647355b244c050e910bd3d89e25145589e0072f25d4a13c63029facd243f"
+  },
+  {
+   "path": "scripts/watch.py",
+   "bytes": 750,
+   "sha256": "19e953099deba998d31e5b2694ae7d296d5469c9527184b668012e0800087b74"
+  }
+ ],
+ "code": [
+  {
+   "path": "src/cdc/reconcile.go",
+   "bytes": 26456,
+   "sha256": "ceb8fc03baacc0058cad28b506943359bf0879a0d55a2e6e2347844d84a3200e"
+  },
+  {
+   "path": "src/cdc/reconcile_oracle.go",
+   "bytes": 11556,
+   "sha256": "42498205ad40905a5ebad6cc4e70e76c3e0d345acbe6e84f11c2ca4ecef242f7"
+  },
+  {
+   "path": "src/cdc/reconcile_wait_test.go",
+   "bytes": 1418,
+   "sha256": "59f64fd37515b87f3adae00bcc13fe1f3d3567b948f1a6078ffda4e06d42b2b5"
+  },
+  {
+   "path": "docs/ORACLE-IDLE-RECONCILE-20261117.md",
+   "bytes": 10877,
+   "sha256": "3e920f6fea66a31ca1764dcf9369f6b626d3771c2a3967be8b95f68a130f28d8"
+  },
+  {
+   "path": "docs/PILOT-KIT-REHEARSAL-20261117.md",
+   "bytes": 17400,
+   "sha256": "a4dd455dbb61f4c40f318a3bbfb8f98900782cb3c67310e0d87065869e80feba"
+  },
+  {
+   "path": "docs/PILOT-KIT-SETTINGS.md",
+   "bytes": 9310,
+   "sha256": "4050902e2433eeaf7058fb81e79af1b34e0888f47b11691df62438ed73895531"
+  }
+ ]
+}

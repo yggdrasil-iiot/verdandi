@@ -1,0 +1,41 @@
+src/intake-pg/target/lib after mvn package: Debezium 3.7.0.Final (left) vs 3.7.1.Final (right), 169 jars each.
+14,30c14,30
+< debezium-api-3.7.0.Final.jar
+< debezium-config-3.7.0.Final.jar
+< debezium-connect-plugins-3.7.0.Final.jar
+< debezium-connector-binlog-3.7.0.Final.jar
+< debezium-connector-common-3.7.0.Final.jar
+< debezium-connector-mysql-3.7.0.Final.jar
+< debezium-connector-oracle-3.7.0.Final.jar
+< debezium-connector-postgres-3.7.0.Final.jar
+< debezium-connector-sqlserver-3.7.0.Final.jar
+< debezium-ddl-parser-3.7.0.Final.jar
+< debezium-embedded-3.7.0.Final.jar
+< debezium-kafka-adapters-3.7.0.Final.jar
+< debezium-openlineage-api-3.7.0.Final.jar
+< debezium-storage-api-3.7.0.Final.jar
+< debezium-storage-file-3.7.0.Final.jar
+< debezium-storage-kafka-3.7.0.Final.jar
+< debezium-util-3.7.0.Final.jar
+---
+> debezium-api-3.7.1.Final.jar
+> debezium-config-3.7.1.Final.jar
+> debezium-connect-plugins-3.7.1.Final.jar
+> debezium-connector-binlog-3.7.1.Final.jar
+> debezium-connector-common-3.7.1.Final.jar
+> debezium-connector-mysql-3.7.1.Final.jar
+> debezium-connector-oracle-3.7.1.Final.jar
+> debezium-connector-postgres-3.7.1.Final.jar
+> debezium-connector-sqlserver-3.7.1.Final.jar
+> debezium-ddl-parser-3.7.1.Final.jar
+> debezium-embedded-3.7.1.Final.jar
+> debezium-kafka-adapters-3.7.1.Final.jar
+> debezium-openlineage-api-3.7.1.Final.jar
+> debezium-storage-api-3.7.1.Final.jar
+> debezium-storage-file-3.7.1.Final.jar
+> debezium-storage-kafka-3.7.1.Final.jar
+> debezium-util-3.7.1.Final.jar
+98c98
+< mysql-connector-j-9.1.0.jar
+---
+> mysql-connector-j-26.10.0.jar

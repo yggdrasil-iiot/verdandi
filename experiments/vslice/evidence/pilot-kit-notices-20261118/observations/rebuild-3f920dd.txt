@@ -1,0 +1,23 @@
+# Kit rebuilt from 3f920dd after the first external review (tools/package.ps1 output, last lines)
+THIRD-PARTY.txt: 166 jars, 29 Go modules, 2 native files; licenses/: 141 files
+kit: D:\vs\pilot kit dist\verdandi-0.1.0-pilot.3f920dd-windows-amd64.zip
+sha256: c42f206bf05eadb00951a136c2c8b9b9affeb8aa4593919cf8692b4ed0c8ea3a
+files: 339
+
+# scripts/check.py on the rebuilt kit
+ok    166 jars in collector/lib
+ok    no Linux-only netty-transport-native-epoll jar
+ok    no MySQL Connector/J
+ok    THIRD-PARTY.txt has one entry per jar (166)
+ok    THIRD-PARTY.txt has one entry per Go module (29)
+ok    entries for duckdb.exe and sqlite3.dll
+ok    141 texts referenced, all in the kit
+ok    141 files under licenses/, all referenced
+ok    licenses/*.txt equal to pilot/third-party/texts/
+ok    licenses/jars/ files equal to the entries inside their jars
+ok    MANIFEST.json lists every other file (339)
+ok    MANIFEST.json hashes match
+kit verdandi-0.1.0-pilot.3f920dd-windows-amd64.zip sha256 c42f206bf05eadb00951a136c2c8b9b9affeb8aa4593919cf8692b4ed0c8ea3a
+ALL OK
+
+# THIRD-PARTY.txt and licenses/ compared with kit 6ffd767: same file names; files that differ: none

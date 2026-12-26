@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:verdandi:openlineage:facets:1-1-0:VerdandiResultMeaningDatasetFacet.json",
+  "$defs": {
+    "VerdandiResultMeaningDatasetFacet": {
+      "allOf": [
+        { "$ref": "https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/DatasetFacet" },
+        {
+          "type": "object",
+          "description": "How a published result relates to the meaning of its inputs: the point-in-time copy it was computed from, its source position and work spec, and whether the SQL between inputs and output was analysed: duckdb-bound-plan when the output's columnLineage facet was read from the bound plan of the engine named by planEngine, sql-unverified otherwise.",
+          "properties": {
+            "snapshotId": { "type": "string" },
+            "snapshotManifestSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+            "sourceLsn": { "type": "string" },
+            "specSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+            "derivation": { "enum": ["sql-unverified", "duckdb-bound-plan"] },
+            "planEngine": { "type": "string" }
+          },
+          "required": ["snapshotId", "snapshotManifestSha256", "sourceLsn", "specSha256", "derivation"],
+          "if": { "properties": { "derivation": { "const": "duckdb-bound-plan" } } },
+          "then": { "required": ["planEngine"] },
+          "else": { "not": { "required": ["planEngine"] } }
+        }
+      ],
+      "type": "object"
+    }
+  },
+  "type": "object",
+  "properties": {
+    "verdandi_resultMeaning": { "$ref": "#/$defs/VerdandiResultMeaningDatasetFacet" }
+  }
+}

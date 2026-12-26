@@ -1,0 +1,177 @@
+{
+    "cumulative_cardinality": 470078,
+    "attach_load_storage_latency": 0.0,
+    "attach_replay_wal_latency": 0.0,
+    "blocked_thread_time": 0.0,
+    "checkpoint_latency": 0.0,
+    "cumulative_rows_scanned": 412596,
+    "commit_local_storage_latency": 0.0,
+    "cpu_time": 0.0579308,
+    "extra_info": {},
+    "latency": 0.1584742,
+    "query_name": " COPY (SELECT l.product, d.code, sum(d.qty) AS qty FROM defect d JOIN lot l USING (lot_id) GROUP BY l.product, d.code ORDER BY l.product, d.code) TO '<runs>/mssql-cc-full2/recovery/control/executions/431630ff32b8d94172ff35fbe28e29771c9bf2082c30066ac1c94d43f4dfca40/attempt-1-epoch-2/output.part.csv' (FORMAT CSV, HEADER false);",
+    "result_set_size": 8,
+    "rows_returned": 1,
+    "system_peak_buffer_memory": 30695424,
+    "system_peak_temp_dir_size": 0,
+    "total_bytes_read": 10314908,
+    "total_bytes_written": 0,
+    "total_memory_allocated": 19963904,
+    "waiting_to_attach_latency": 0.0,
+    "wal_replay_entry_count": 0,
+    "write_to_wal_latency": 0.0,
+    "children": [
+        {
+            "cumulative_cardinality": 470078,
+            "cumulative_rows_scanned": 412596,
+            "cpu_time": 0.057924699999999996,
+            "extra_info": {},
+            "operator_cardinality": 1,
+            "operator_name": "COPY_TO_FILE",
+            "operator_rows_scanned": 0,
+            "operator_timing": 0.0000202,
+            "operator_type": "COPY_TO_FILE",
+            "result_set_size": 8,
+            "system_peak_buffer_memory": 0,
+            "system_peak_temp_dir_size": 0,
+            "children": [
+                {
+                    "cumulative_cardinality": 470077,
+                    "cumulative_rows_scanned": 412596,
+                    "cpu_time": 0.0579045,
+                    "extra_info": {
+                        "Order By": [
+                            "l.product ASC",
+                            "d.code ASC"
+                        ]
+                    },
+                    "operator_cardinality": 33,
+                    "operator_name": "ORDER_BY",
+                    "operator_rows_scanned": 0,
+                    "operator_timing": 0.0001285,
+                    "operator_type": "ORDER_BY",
+                    "result_set_size": 1584,
+                    "system_peak_buffer_memory": 0,
+                    "system_peak_temp_dir_size": 0,
+                    "children": [
+                        {
+                            "cumulative_cardinality": 470044,
+                            "cumulative_rows_scanned": 412596,
+                            "cpu_time": 0.057776,
+                            "extra_info": {
+                                "Groups": [
+                                    "#0",
+                                    "#1"
+                                ],
+                                "Aggregates": "sum(#2)",
+                                "Estimated Cardinality": "288630"
+                            },
+                            "operator_cardinality": 33,
+                            "operator_name": "HASH_GROUP_BY",
+                            "operator_rows_scanned": 0,
+                            "operator_timing": 0.0039534999999999995,
+                            "operator_type": "HASH_GROUP_BY",
+                            "result_set_size": 1584,
+                            "system_peak_buffer_memory": 0,
+                            "system_peak_temp_dir_size": 0,
+                            "children": [
+                                {
+                                    "cumulative_cardinality": 470011,
+                                    "cumulative_rows_scanned": 412596,
+                                    "cpu_time": 0.0538225,
+                                    "extra_info": {
+                                        "Projections": [
+                                            "product",
+                                            "code",
+                                            "qty"
+                                        ],
+                                        "Estimated Cardinality": "288633"
+                                    },
+                                    "operator_cardinality": 111657,
+                                    "operator_name": "PROJECTION",
+                                    "operator_rows_scanned": 0,
+                                    "operator_timing": 0.000024100000000000027,
+                                    "operator_type": "PROJECTION",
+                                    "result_set_size": 4019652,
+                                    "system_peak_buffer_memory": 0,
+                                    "system_peak_temp_dir_size": 0,
+                                    "children": [
+                                        {
+                                            "cumulative_cardinality": 358354,
+                                            "cumulative_rows_scanned": 412596,
+                                            "cpu_time": 0.0537984,
+                                            "extra_info": {
+                                                "Join Type": "INNER",
+                                                "Conditions": "lot_id = lot_id",
+                                                "Estimated Cardinality": "288633"
+                                            },
+                                            "operator_cardinality": 111657,
+                                            "operator_name": "HASH_JOIN",
+                                            "operator_rows_scanned": 0,
+                                            "operator_timing": 0.016467,
+                                            "operator_type": "HASH_JOIN",
+                                            "result_set_size": 4019652,
+                                            "system_peak_buffer_memory": 0,
+                                            "system_peak_temp_dir_size": 0,
+                                            "children": [
+                                                {
+                                                    "cumulative_cardinality": 135040,
+                                                    "cumulative_rows_scanned": 288633,
+                                                    "cpu_time": 0.021665800000000002,
+                                                    "extra_info": {
+                                                        "Function": "READ_CSV",
+                                                        "Projections": [
+                                                            "lot_id",
+                                                            "product"
+                                                        ],
+                                                        "Estimated Cardinality": "288633",
+                                                        "Total Files Read": "1",
+                                                        "Filename(s)": "<runs>/mssql-cc-full2/recovery/store/snapshots/00000100000133880006-a5a859c6/dbo.lot.csv"
+                                                    },
+                                                    "operator_cardinality": 135040,
+                                                    "operator_name": "READ_CSV",
+                                                    "operator_rows_scanned": 288633,
+                                                    "operator_timing": 0.021665800000000002,
+                                                    "operator_type": "TABLE_SCAN",
+                                                    "result_set_size": 4321280,
+                                                    "system_peak_buffer_memory": 0,
+                                                    "system_peak_temp_dir_size": 0,
+                                                    "children": []
+                                                },
+                                                {
+                                                    "cumulative_cardinality": 111657,
+                                                    "cumulative_rows_scanned": 123963,
+                                                    "cpu_time": 0.015665600000000002,
+                                                    "extra_info": {
+                                                        "Function": "READ_CSV",
+                                                        "Projections": [
+                                                            "lot_id",
+                                                            "code",
+                                                            "qty"
+                                                        ],
+                                                        "Estimated Cardinality": "123963",
+                                                        "Total Files Read": "1",
+                                                        "Filename(s)": "<runs>/mssql-cc-full2/recovery/store/snapshots/00000100000133880006-a5a859c6/dbo.defect.csv"
+                                                    },
+                                                    "operator_cardinality": 111657,
+                                                    "operator_name": "READ_CSV",
+                                                    "operator_rows_scanned": 123963,
+                                                    "operator_timing": 0.015665600000000002,
+                                                    "operator_type": "TABLE_SCAN",
+                                                    "result_set_size": 4019652,
+                                                    "system_peak_buffer_memory": 0,
+                                                    "system_peak_temp_dir_size": 0,
+                                                    "children": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

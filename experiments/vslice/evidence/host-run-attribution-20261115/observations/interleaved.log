@@ -1,0 +1,19 @@
+run 3 H=1 begin 2026-11-15T12:37:26Z
+start 3 2026-11-15T12:40:32Z H=1
+end 3 2026-11-15T13:08:01Z exit=0
+run 3 H=1 done 2026-11-15T13:08:01Z rc=0
+run 4 H=0 begin 2026-11-15T13:08:01Z
+start 4 2026-11-15T13:11:07Z H=0
+end 4 2026-11-15T13:35:18Z exit=0
+run 4 H=0 done 2026-11-15T13:35:18Z rc=0
+run 5 H=1 begin 2026-11-15T13:35:18Z
+start 5 2026-11-15T13:38:23Z H=1
+end 5 2026-11-15T14:05:51Z exit=0
+run 5 H=1 done 2026-11-15T14:05:52Z rc=0
+run 6 H=0 begin 2026-11-15T14:05:52Z
+start 6 2026-11-15T14:08:57Z H=0
+end 6 2026-11-15T14:32:16Z exit=0
+run 6 H=0 done 2026-11-15T14:32:17Z rc=0
+INTERLEAVED-DONE
+after end: D:/vs/measure.lock absent, 0 typeperf.exe processes (Get-CimInstance Win32_Process)
+session activity: the agent session that started run-interleaved.sh made no tool calls and wrote no output from the start (12:37 UTC) until the completion notification after 14:32 UTC

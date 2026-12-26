@@ -1,0 +1,18 @@
+[
+ {
+  "initial_sync_s": 98.0,
+  "step": "S1",
+  "t": 120.5
+ },
+ {
+  "supervise_exit": 78,
+  "seconds": 24.0,
+  "step": "S2",
+  "t": 145.3
+ },
+ {
+  "equal": true,
+  "step": "S3",
+  "t": 374.8
+ }
+]

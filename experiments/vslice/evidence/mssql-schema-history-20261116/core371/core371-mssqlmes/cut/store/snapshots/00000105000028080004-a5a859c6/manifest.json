@@ -1,0 +1,70 @@
+{
+  "id": "00000105000028080004-a5a859c6",
+  "slot": "vs_s2",
+  "position": "00000105000028080004",
+  "source_lsn": "00000105:000022b0:0004",
+  "spec_sha": "a5a859c6bca91fad66d0535a0cc100261c1db139e386577436136fb7138ac589",
+  "tables": [
+    {
+      "name": "dbo.lot",
+      "key": "lot_id",
+      "columns": [
+        "lot_id",
+        "product",
+        "line",
+        "started_at",
+        "state"
+      ]
+    },
+    {
+      "name": "dbo.inspection",
+      "key": "insp_id",
+      "columns": [
+        "insp_id",
+        "lot_id",
+        "station",
+        "measured_at",
+        "value",
+        "result"
+      ]
+    },
+    {
+      "name": "dbo.defect",
+      "key": "defect_id",
+      "columns": [
+        "defect_id",
+        "lot_id",
+        "station",
+        "code",
+        "qty"
+      ]
+    }
+  ],
+  "coverage": "INITIAL_SNAPSHOT",
+  "coverage_seq": 1,
+  "sink_txns": 4613,
+  "objects": [
+    {
+      "table": "dbo.lot",
+      "Path": "<runs>\\core371-mssqlmes\\cut\\store\\snapshots\\00000105000028080004-a5a859c6\\dbo.lot.csv",
+      "SHA": "362ed6ce00a746b5c19263506e367a5369204ea2b6255d084d3542a06aa1e5f8",
+      "Bytes": 7565826,
+      "Rows": 141610
+    },
+    {
+      "table": "dbo.inspection",
+      "Path": "<runs>\\core371-mssqlmes\\cut\\store\\snapshots\\00000105000028080004-a5a859c6\\dbo.inspection.csv",
+      "SHA": "c82fce8f501b0c1eee5975799b49c4d2b8943d621896f467ce7a12283a44aa34",
+      "Bytes": 57483655,
+      "Rows": 938182
+    },
+    {
+      "table": "dbo.defect",
+      "Path": "<runs>\\core371-mssqlmes\\cut\\store\\snapshots\\00000105000028080004-a5a859c6\\dbo.defect.csv",
+      "SHA": "8cc0efbfc28e16038199ff3f4d669d7d8f60b57d58dbb08535cce082093f677c",
+      "Bytes": 3306718,
+      "Rows": 118355
+    }
+  ],
+  "created_utc": 1794835936733849200
+}

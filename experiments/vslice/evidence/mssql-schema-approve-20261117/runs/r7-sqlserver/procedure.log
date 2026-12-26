@@ -1,0 +1,62 @@
+## 2026-11-17T05:14:28Z verdandi.ps1 check
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58102 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal7>\sqlserver\state
+## exit 0 after 1.2 s
+## 2026-11-17T05:14:29Z verdandi.ps1 approve
+{"approver":"pilot","engine":"sqlserver","fences_lifted":0,"fingerprint":"dfc37b2177f24a62e00fa0bd867dada3924bb030ac0b14b8acfccd4280944e2a","head":"0x0000011600003EE00003","source":"127.0.0.1:58130/verdandimes","tables":["dbo.defect","dbo.inspection","dbo.lot"],"type":"schema_approved","unapproved_readable":1,"utc":1794892472323357900,"version":1}
+ok    approval recorded in <rehearsal7>\sqlserver\state\catalog.sqlite
+## exit 0 after 2.4 s
+## 2026-11-17T05:14:41Z verdandi.ps1 start
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58102 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal7>\sqlserver\state
+ok    controller PID 23484
+ok    collector PID 10648 (capture_started)
+ok    reconciler PID 29844
+ok    started; logs in <rehearsal7>\sqlserver\state\logs
+## exit 0 after 113.5 s
+## 2026-11-17T05:51:03Z verdandi.ps1 status
+controller  PID 23484   running
+collector   PID 10648   running
+reconciler  PID 29844   running
+controller  mode=PAUSED capture="NORMAL" streaming=
+collector last event: {"proven":"00000117:000002f0:0003","type":"heartbeat_lsn","utc":1794894659776000000}
+reconciler last event: {"batch":1,"behind":0,"judge_ms":212,"paced_ms":0,"pass":12,"read_ms":56,"rows":5000,"table":"dbo.inspection","type":"reconcile_chunk","utc":1794894664068976400,"via":"cursor","wait_ms":1}
+## exit 0 after 0.8 s
+## 2026-11-17T05:51:04Z verdandi.ps1 stop
+ok    reconciler PID 29844 stopped
+ok    collector PID 10648 stopped
+ok    controller PID 23484 stopped
+## exit 0 after 2.4 s
+## 2026-11-17T05:51:06Z verdandi.ps1 start
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58102 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal7>\sqlserver\state
+ok    controller PID 20544
+ok    collector PID 32176 (capture_started)
+ok    reconciler PID 35428
+ok    started; logs in <rehearsal7>\sqlserver\state\logs
+## exit 0 after 8.5 s
+## 2026-11-17T05:53:38Z verdandi.ps1 status
+controller  PID 20544   running
+collector   PID 32176   running
+reconciler  PID 35428   running
+controller  mode=PAUSED capture="NORMAL" streaming=
+collector last event: {"slot":"verdandi_pilot_mssql","start":"00000117:000002f0:0003","type":"capture_started","utc":1794894671333000000}
+reconciler last event: {"batch":1,"behind":0,"judge_ms":176,"paced_ms":0,"pass":13,"read_ms":67,"rows":5000,"table":"dbo.inspection","type":"reconcile_chunk","utc":1794894818811738000,"via":"cursor","wait_ms":0}
+## exit 0 after 0.7 s
+## 2026-11-17T05:53:39Z verdandi.ps1 stop
+ok    reconciler PID 35428 stopped
+ok    collector PID 32176 stopped
+ok    controller PID 20544 stopped
+## exit 0 after 2 s

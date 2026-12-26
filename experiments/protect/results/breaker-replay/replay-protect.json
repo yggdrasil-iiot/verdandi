@@ -1,0 +1,151 @@
+{
+ "T_q0.95": {
+  "config": {
+   "t_ms": 23.11,
+   "boundary": 0.17,
+   "hard": 0.585,
+   "reduced": 0.3,
+   "window_ns": 20000000000,
+   "hold_ns": 30000000000,
+   "min_fill": 0.9
+  },
+  "groups": {
+   "B-C1": {
+    "blocks": 12,
+    "replay": {
+     "steps": 34800,
+     "intervention": 0.026149425287356323,
+     "reduced": 0.026149425287356323,
+     "zero": 0,
+     "changes": 10
+    },
+    "window_share": {
+     "q0.5": 0.05,
+     "q0.9": 0.11,
+     "q0.99": 0.16
+    }
+   },
+   "B-C2DR": {
+    "blocks": 12,
+    "replay": {
+     "steps": 34800,
+     "intervention": 0.07672413793103448,
+     "reduced": 0.07672413793103448,
+     "zero": 0,
+     "changes": 28
+    },
+    "window_share": {
+     "q0.5": 0.06,
+     "q0.9": 0.12,
+     "q0.99": 0.2
+    }
+   },
+   "main-C1": {
+    "blocks": 12,
+    "replay": {
+     "steps": 34800,
+     "intervention": 0.02867816091954023,
+     "reduced": 0.02867816091954023,
+     "zero": 0,
+     "changes": 12
+    },
+    "window_share": {
+     "q0.5": 0.05,
+     "q0.9": 0.1,
+     "q0.99": 0.15
+    }
+   },
+   "main-C2DR": {
+    "blocks": 12,
+    "replay": {
+     "steps": 34800,
+     "intervention": 0.12198275862068965,
+     "reduced": 0.12198275862068965,
+     "zero": 0,
+     "changes": 38
+    },
+    "window_share": {
+     "q0.5": 0.1,
+     "q0.9": 0.15,
+     "q0.99": 0.22
+    }
+   }
+  }
+ },
+ "T_q0.99": {
+  "config": {
+   "t_ms": 132.002,
+   "boundary": 0.07,
+   "hard": 0.5349999999999999,
+   "reduced": 0.3,
+   "window_ns": 20000000000,
+   "hold_ns": 30000000000,
+   "min_fill": 0.9
+  },
+  "groups": {
+   "B-C1": {
+    "blocks": 12,
+    "replay": {
+     "steps": 34800,
+     "intervention": 0.028304597701149424,
+     "reduced": 0.028304597701149424,
+     "zero": 0,
+     "changes": 8
+    },
+    "window_share": {
+     "q0.5": 0,
+     "q0.9": 0.05,
+     "q0.99": 0.07
+    }
+   },
+   "B-C2DR": {
+    "blocks": 12,
+    "replay": {
+     "steps": 34800,
+     "intervention": 0.06899425287356321,
+     "reduced": 0.06899425287356321,
+     "zero": 0,
+     "changes": 17
+    },
+    "window_share": {
+     "q0.5": 0,
+     "q0.9": 0.05,
+     "q0.99": 0.11
+    }
+   },
+   "main-C1": {
+    "blocks": 12,
+    "replay": {
+     "steps": 34800,
+     "intervention": 0.012442528735632183,
+     "reduced": 0.012442528735632183,
+     "zero": 0,
+     "changes": 4
+    },
+    "window_share": {
+     "q0.5": 0,
+     "q0.9": 0.05,
+     "q0.99": 0.07
+    }
+   },
+   "main-C2DR": {
+    "blocks": 12,
+    "replay": {
+     "steps": 34800,
+     "intervention": 0.08847701149425287,
+     "reduced": 0.08847701149425287,
+     "zero": 0,
+     "changes": 20
+    },
+    "window_share": {
+     "q0.5": 0,
+     "q0.9": 0.05,
+     "q0.99": 0.12
+    }
+   }
+  }
+ },
+ "calibration_group": "B-C1",
+ "mode": "offline replay, descriptive, no verdict",
+ "target": 0.03
+}

@@ -1,0 +1,8 @@
+verdandi-cdc-mysql
+mysqld is alive
+lot=119046 inspection=799004 defect=95491 audit=226077
+=== mysqlmes rerun start 2026-11-16T16:04:38Z
+=== mysqlmes rerun exit 1 2026-11-16T16:31:11Z
+mysql running oom=false
+debezium-connector-sqlserver-3.7.1.Final.jar
+=== done 2026-11-16T16:32:38Z

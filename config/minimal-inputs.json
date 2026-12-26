@@ -1,0 +1,36 @@
+{
+  "Eidos-Admission-20261019/pg-raw": {
+    "A": {
+      "SHA": "2db5537648d84be695328e59a025bfaa7cbc17d45a58adccdcb3a7f1c049f7e0",
+      "Bytes": 65222295,
+      "Rows": 600000
+    },
+    "B": {
+      "SHA": "fef10456292f36727bdb1e4268a5aade46d35ee47c05e422c62c7ae6edf86229",
+      "Bytes": 65222535,
+      "Rows": 600000
+    },
+    "C": {
+      "SHA": "754cecba0394aaba44fa7e291ccea9a6f8bf456a112b64e22986fabab6cadf57",
+      "Bytes": 65222775,
+      "Rows": 600000
+    }
+  },
+  "Eidos-Control-20261019/raw-60000": {
+    "A": {
+      "SHA": "b33bccb0d361dc373c88e81d2a6f6ae5b0a7188b4e0f856b1dbc5c4b0c2324bf",
+      "Rows": 60000,
+      "Bytes": 6462234
+    },
+    "B": {
+      "SHA": "887b1e106fd9122eed1f298011731aa7fc1f80a6a2392afe2fb5d9e542841e65",
+      "Rows": 60000,
+      "Bytes": 6462258
+    },
+    "C": {
+      "SHA": "ca69bad08243c40fae4b1625fe580a59052b9a84ce2a515e4107e0b6ac97c925",
+      "Rows": 60000,
+      "Bytes": 6462282
+    }
+  }
+}

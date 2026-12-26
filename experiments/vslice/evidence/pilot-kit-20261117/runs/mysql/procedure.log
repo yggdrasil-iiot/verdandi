@@ -1,0 +1,51 @@
+﻿## 2026-11-17T02:44:50Z verdandi.ps1 check
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    ports 58100, 58102 free
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal>/mysql/state
+## exit 0 after 1.1 s
+## 2026-11-17T02:44:51Z verdandi.ps1 approve
+{"approver":"pilot","engine":"mysql","fences_lifted":0,"fingerprint":"3ad83de8a3ed81c3203d61cb29d2b3047bf2ecd5120e7b9870f65e7f3a4c7f1b","head":"49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-524414","source":"127.0.0.1:58120/verdandimes","tables":["verdandimes.defect","verdandimes.inspection","verdandimes.lot"],"type":"schema_approved","unapproved_readable":4,"utc":1794883492183378400,"version":1}
+ok    approval recorded in <rehearsal>\mysql\state\catalog.sqlite
+## exit 0 after 0.6 s
+## 2026-11-17T02:44:52Z verdandi.ps1 start
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    ports 58100, 58102 free
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal>/mysql/state
+ok    controller PID 10316
+ok    collector PID 17864 (capture_started)
+ok    reconciler PID 28508
+ok    started; logs in <rehearsal>\mysql\state\logs
+## exit 0 after 97.6 s
+## 2026-11-17T02:46:29Z verdandi.ps1 status
+controller  PID 10316   running
+collector   PID 17864   running
+reconciler  PID 28508   running
+controller  mode=PAUSED capture="NORMAL" streaming=
+collector last event: {"slot":"verdandi_pilot_mysql","start":"49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-524414","type":"capture_started","utc":1794883586370000000}
+reconciler last event: {"batch":1,"behind":0,"judge_ms":150,"paced_ms":0,"pass":1,"read_ms":39,"rows":5000,"table":"verdandimes.defect","type":"reconcile_chunk","utc":1794883589989203500,"via":"cursor","wait_ms":1}
+## exit 0 after 0.6 s
+## 2026-11-17T02:46:52Z verdandi.ps1 stop
+ok    reconciler PID 28508 stopped
+ok    collector PID 17864 stopped
+ok    controller PID 10316 stopped
+## exit 0 after 1 s
+## 2026-11-17T02:47:08Z verdandi.ps1 start
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    ports 58100, 58102 free
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal>/mysql/state
+ok    controller PID 25692
+ok    collector PID 33224 (capture_started)
+ok    reconciler PID 12840
+ok    started; logs in <rehearsal>\mysql\state\logs
+## exit 0 after 7.3 s
+## 2026-11-17T02:49:32Z verdandi.ps1 stop
+ok    reconciler PID 12840 stopped
+ok    collector PID 33224 stopped
+ok    controller PID 25692 stopped
+## exit 0 after 0.9 s

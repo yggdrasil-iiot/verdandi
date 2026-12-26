@@ -1,0 +1,283 @@
+{
+ "schedule_hash": "066108a425d29048043b20cac35453a32695cc4779b4582536705c943ae18ad5",
+ "session": 5,
+ "kind": "scheduled",
+ "units": {
+  "p05": {
+   "attempts": [
+    {
+     "tag": "s5-try0",
+     "status": "complete",
+     "blocks": [
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p05-s5-try0/0-C1",
+       "condition": "C1",
+       "valid": false
+      },
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p05-s5-try0/1-C0",
+       "condition": "C0",
+       "valid": true
+      }
+     ],
+     "utc_start": "2026-10-26T11:44:37Z",
+     "utc_end": "2026-10-26T12:13:20Z"
+    },
+    {
+     "tag": "s5-try1",
+     "status": "complete",
+     "blocks": [
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p05-s5-try1/0-C1",
+       "condition": "C1",
+       "valid": true
+      },
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p05-s5-try1/1-C0",
+       "condition": "C0",
+       "valid": true
+      }
+     ],
+     "utc_start": "2026-10-26T17:18:10Z",
+     "utc_end": "2026-10-26T17:46:56Z"
+    }
+   ],
+   "done": true
+  },
+  "s04": {
+   "attempts": [
+    {
+     "tag": "s5-try0",
+     "status": "complete",
+     "blocks": [
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s04-s5-try0/0-C1",
+       "condition": "C1",
+       "valid": true
+      },
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s04-s5-try0/1-C2",
+       "condition": "C2",
+       "valid": true
+      },
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s04-s5-try0/2-C3",
+       "condition": "C3",
+       "valid": true
+      }
+     ],
+     "utc_start": "2026-10-26T12:13:20Z",
+     "utc_end": "2026-10-26T12:57:06Z"
+    }
+   ],
+   "done": true
+  },
+  "s02": {
+   "attempts": [
+    {
+     "tag": "s5-try0",
+     "status": "complete",
+     "blocks": [
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s02-s5-try0/0-C2",
+       "condition": "C2",
+       "valid": true
+      },
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s02-s5-try0/1-C3",
+       "condition": "C3",
+       "valid": true
+      },
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s02-s5-try0/2-C1",
+       "condition": "C1",
+       "valid": true
+      }
+     ],
+     "utc_start": "2026-10-26T12:57:06Z",
+     "utc_end": "2026-10-26T13:40:48Z"
+    }
+   ],
+   "done": true
+  },
+  "p03": {
+   "attempts": [
+    {
+     "tag": "s5-try0",
+     "status": "complete",
+     "blocks": [
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p03-s5-try0/0-C0",
+       "condition": "C0",
+       "valid": true
+      },
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p03-s5-try0/1-C1",
+       "condition": "C1",
+       "valid": true
+      }
+     ],
+     "utc_start": "2026-10-26T13:40:48Z",
+     "utc_end": "2026-10-26T14:09:36Z"
+    }
+   ],
+   "done": true
+  },
+  "s00": {
+   "attempts": [
+    {
+     "tag": "s5-try0",
+     "status": "complete",
+     "blocks": [
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s00-s5-try0/0-C3",
+       "condition": "C3",
+       "valid": true
+      },
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s00-s5-try0/1-C1",
+       "condition": "C1",
+       "valid": true
+      },
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s00-s5-try0/2-C2",
+       "condition": "C2",
+       "valid": true
+      }
+     ],
+     "utc_start": "2026-10-26T14:09:36Z",
+     "utc_end": "2026-10-26T14:53:15Z"
+    }
+   ],
+   "done": true
+  },
+  "s01": {
+   "attempts": [
+    {
+     "tag": "s5-try0",
+     "status": "complete",
+     "blocks": [
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s01-s5-try0/0-C2",
+       "condition": "C2",
+       "valid": true
+      },
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s01-s5-try0/1-C1",
+       "condition": "C1",
+       "valid": true
+      },
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s01-s5-try0/2-C3",
+       "condition": "C3",
+       "valid": true
+      }
+     ],
+     "utc_start": "2026-10-26T14:53:15Z",
+     "utc_end": "2026-10-26T15:36:55Z"
+    }
+   ],
+   "done": true
+  },
+  "p00": {
+   "attempts": [
+    {
+     "tag": "s5-try0",
+     "status": "complete",
+     "blocks": [
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p00-s5-try0/0-C1",
+       "condition": "C1",
+       "valid": true
+      },
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p00-s5-try0/1-C0",
+       "condition": "C0",
+       "valid": true
+      }
+     ],
+     "utc_start": "2026-10-26T15:36:55Z",
+     "utc_end": "2026-10-26T16:05:42Z"
+    }
+   ],
+   "done": true
+  },
+  "p04": {
+   "attempts": [
+    {
+     "tag": "s5-try0",
+     "status": "complete",
+     "blocks": [
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p04-s5-try0/0-C1",
+       "condition": "C1",
+       "valid": true
+      },
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p04-s5-try0/1-C0",
+       "condition": "C0",
+       "valid": true
+      }
+     ],
+     "utc_start": "2026-10-26T16:05:42Z",
+     "utc_end": "2026-10-26T16:34:30Z"
+    }
+   ],
+   "done": true
+  },
+  "s05": {
+   "attempts": [
+    {
+     "tag": "s5-try0",
+     "status": "complete",
+     "blocks": [
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s05-s5-try0/0-C3",
+       "condition": "C3",
+       "valid": true
+      },
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s05-s5-try0/1-C2",
+       "condition": "C2",
+       "valid": true
+      },
+      {
+       "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s05-s5-try0/2-C1",
+       "condition": "C1",
+       "valid": true
+      }
+     ],
+     "utc_start": "2026-10-26T16:34:30Z",
+     "utc_end": "2026-10-26T17:18:10Z"
+    }
+   ],
+   "done": true
+  }
+ },
+ "runs": [
+  {
+   "utc_start": "2026-10-26T11:44:37Z",
+   "units": [
+    "p05",
+    "s04",
+    "s02",
+    "p03",
+    "s00",
+    "s01",
+    "p00",
+    "p04",
+    "s05"
+   ],
+   "flags": {
+    "skip_preflight": false,
+    "short": false,
+    "preflight": "{\"ac_power\": true, \"best_performance\": true, \"docker_ok\": true, \"other_containers\": [], \"foreign_cpu_cores\": 0.3498867858860142, \"foreign_top\": {\"WUDFHost.exe\": 0.1, \"System\": 0.09, \"dwm.exe\": 0.08, \"svchost.exe\": 0.04, \"MsMpEng.exe\": 0.01, \"WmiPrvSE.exe\": 0.01, \"logi_lamparray_service.AMD64.exe\": 0.0, \"WmiApSrv.exe\": 0.0}, \"watched_running\": [], \"ok\": true}",
+    "stale_probes_killed": 0
+   },
+   "utc_end": "2026-10-26T17:46:56Z"
+  }
+ ],
+ "queue": [],
+ "invalid_share": 0.04,
+ "session_invalid": false
+}

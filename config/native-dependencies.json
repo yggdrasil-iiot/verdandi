@@ -1,0 +1,14 @@
+{
+  "duckdb.exe": {
+    "sha256": "2c6a856516a9efb863482a9146242eba5ad919029a082ff773f4770ae0a7816b",
+    "bytes": 37043496,
+    "archived_path": "dependencies/duckdb.exe",
+    "version": "v1.5.6 (Variegata) 069cc9f9b5"
+  },
+  "sqlite3.dll": {
+    "sha256": "b70b696ed2e198dc338e903df2b7569c4bb732e746af36d74d68687b06ccce68",
+    "bytes": 1623344,
+    "archived_path": "dependencies/sqlite3.dll",
+    "version": "3.53.1"
+  }
+}

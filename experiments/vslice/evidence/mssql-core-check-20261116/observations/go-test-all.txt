@@ -1,0 +1,6 @@
+# src: go test ./... (2026-11-16, after the last code change, external review 1 fixes)
+ok  	verdandifanout	5.220s
+ok  	verdandifanout/internal/control	3.650s
+?   	verdandifanout/internal/local	[no test files]
+# src/cdc: go vet . exit 0; go test ./...:
+ok  	verdandicdc	3.899s

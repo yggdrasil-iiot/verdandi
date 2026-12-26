@@ -1,0 +1,24 @@
+# withdrawal with the optional I-36 step guarded, inside BEGIN ... ROLLBACK (as postgres, database verdandimes, 2026-11-17); docker exec -i verdandi-cdc-primary psql -U postgres -d verdandimes -tA < wd.sql
+## wd.sql
+BEGIN;
+DROP OWNED BY verdandi_capture, verdandi_monitor, verdandi_reconcile;
+DROP ROLE verdandi_capture, verdandi_monitor, verdandi_reconcile;
+DO $$ BEGIN IF EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'verdandi_ops_owner') THEN
+  EXECUTE 'DROP OWNED BY verdandi_ops_owner'; EXECUTE 'DROP ROLE verdandi_ops_owner'; RAISE NOTICE 'verdandi_ops_owner dropped'; END IF; END $$;
+SELECT 'after first run', (SELECT count(*) FROM pg_roles WHERE rolname LIKE 'verdandi_%'), (SELECT count(*) FROM pg_namespace WHERE nspname='verdandi_ops'), (SELECT string_agg(m.rolname, ',') FROM pg_auth_members a JOIN pg_roles r ON r.oid=a.roleid JOIN pg_roles m ON m.oid=a.member WHERE r.rolname='pg_read_all_stats');
+DO $$ BEGIN IF EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'verdandi_ops_owner') THEN
+  EXECUTE 'DROP OWNED BY verdandi_ops_owner'; EXECUTE 'DROP ROLE verdandi_ops_owner'; RAISE NOTICE 'verdandi_ops_owner dropped'; END IF; END $$;
+SELECT 'second run (role absent): no error';
+ROLLBACK;
+SELECT 'after rollback', count(*) FROM pg_roles WHERE rolname LIKE 'verdandi_%';
+## output
+BEGIN
+DROP OWNED
+DROP ROLE
+DO
+NOTICE:  verdandi_ops_owner dropped
+after first run|0|0|pg_monitor
+DO
+second run (role absent): no error
+ROLLBACK
+after rollback|4

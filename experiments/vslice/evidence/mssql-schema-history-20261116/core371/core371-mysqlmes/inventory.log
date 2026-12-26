@@ -1,0 +1,11 @@
+{"counts": "lot=123075 inspection=822335 defect=98605 audit=239141", "step": "source", "t": 2.2}
+Traceback (most recent call last):
+  File "<repo>\experiments\vslice\v2_inventory_withdraw_mysql.py", line 371, in <module>
+    main()
+    ~~~~^^
+  File "<repo>\experiments\vslice\v2_inventory_withdraw_mysql.py", line 243, in main
+    res['catch_up'], res['catch_up_s'] = s.catch_up()
+                                         ~~~~~~~~~~^^
+  File "<repo>\experiments\vslice\vslice.py", line 164, in catch_up
+    raise RuntimeError('sink did not catch up')
+RuntimeError: sink did not catch up

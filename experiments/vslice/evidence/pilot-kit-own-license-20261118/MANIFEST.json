@@ -1,0 +1,88 @@
+{
+ "bundle": "experiments/vslice/evidence/pilot-kit-own-license-20261118",
+ "note": "code paths are relative to the repository root",
+ "files": [
+  {
+   "path": "observations/kit-MANIFEST.json",
+   "bytes": 52254,
+   "sha256": "30521ed431789e5a664e80e5f5ebbf29bbd02d2856b37d2c9e3283a8e60d64de"
+  },
+  {
+   "path": "observations/license-check.txt",
+   "bytes": 498,
+   "sha256": "6065aa31d72996b1c7615beff6c8bd3b5e736e94e1d0156001001e7b015dd7d5"
+  },
+  {
+   "path": "observations/package.log",
+   "bytes": 161,
+   "sha256": "fc3b15d356d14127c385f88b7fa21765d36a14159f2d64e32e1b36baca33ca53"
+  },
+  {
+   "path": "README.md",
+   "bytes": 1054,
+   "sha256": "5d2cbc9f44e6cffb0292f0d3f9f3a1946f2e8253586fc5b60c660544c10d6c5c"
+  },
+  {
+   "path": "runs/pg/pilot.json",
+   "bytes": 550,
+   "sha256": "609d9e18705d125e21f05ce7fed30bae42aa1686d4e7af2d6a608f3426871365"
+  },
+  {
+   "path": "runs/pg/procedure.log",
+   "bytes": 549,
+   "sha256": "a727e80466b1c11cb0daab4bf7d52a3d255542795050561f7c0599467f75151c"
+  },
+  {
+   "path": "scripts/cases.ps1",
+   "bytes": 537,
+   "sha256": "a0fc8a490500e447bd89dd3b73d889220efbc6e22643ae58bbb7b67b332a0529"
+  },
+  {
+   "path": "scripts/collect.py",
+   "bytes": 1769,
+   "sha256": "e4b835fa415e6e1c1c36ffd093bcd102aa69b97ef0d2253e47d0fbd199bc197f"
+  },
+  {
+   "path": "scripts/manifest.py",
+   "bytes": 1720,
+   "sha256": "0a62109004ad3f7f7f86d6c015e9d73aa2ac405d760f017f22e274607c089e79"
+  },
+  {
+   "path": "scripts/step.ps1",
+   "bytes": 1825,
+   "sha256": "6ec2647355b244c050e910bd3d89e25145589e0072f25d4a13c63029facd243f"
+  }
+ ],
+ "code": [
+  {
+   "path": "docs/PILOT-KIT-THIRD-PARTY-20261117.md",
+   "bytes": 29630,
+   "sha256": "54af93201363d7733e4fbf97019fc7b025d8be15a6eb6ff558f515ea8584bc6f"
+  },
+  {
+   "path": "docs/PILOT-KIT-GUIDE.md",
+   "bytes": 17102,
+   "sha256": "958923b31a94c29be1d790ffd5614bad9a10df8586e43f11593cc9af3ba1786c"
+  },
+  {
+   "path": "tools/package.ps1",
+   "bytes": 11606,
+   "sha256": "6e45509990f6ec217e21743802643ca7f10842b6a1edc699bdd6889ffa49b87a"
+  },
+  {
+   "path": "pilot/verdandi.ps1",
+   "bytes": 26655,
+   "sha256": "498fd4ff8111a08c566066505f860107dfa9e8bd985b4ffeaa11b870d6e05954"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 771,
+   "sha256": "61e5124dc89a94f642fc0ad9f7ab2002de5f895ed929db0ef0d9f0561bfabef4"
+  },
+  {
+   "path": "pilot/LICENSE-PILOT.txt",
+   "bytes": 4556,
+   "sha256": "8ac52060c185ed31fb2ed5583bc1954f879fad39cf4ac1f1f8510b79cb7afbeb"
+  }
+ ]
+}

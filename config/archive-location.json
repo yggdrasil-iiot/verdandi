@@ -1,0 +1,5 @@
+{
+  "default_root": "D:/Eidos-Reference-Archive",
+  "environment_override": "EIDOS_ARCHIVE_DIR",
+  "minimal_inputs": "artifacts/replay"
+}

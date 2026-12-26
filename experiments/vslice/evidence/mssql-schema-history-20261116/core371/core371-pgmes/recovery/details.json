@@ -1,0 +1,418 @@
+{
+ "worker_kill": {
+  "id": "lot_trace-worker-kill",
+  "state": "SUCCEEDED",
+  "attempts": 2,
+  "equal_to_python": true
+ },
+ "controller_kill": {
+  "id": "yield-controller-kill",
+  "state": "SUCCEEDED",
+  "attempts": 2,
+  "equal_to_python": true,
+  "resubmit": "IDEMPOTENT"
+ },
+ "kills": {
+  "collector_kills": 3,
+  "verify": {
+   "audit_txns": 7501,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "pgmes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 1839192,
+   "sink_live_rows": 1834347,
+   "sink_txns": 7501,
+   "source_rows": 1834347,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794840011868197900
+  },
+  "catch_up_seconds": 49.8,
+  "snapshots_taken_by_collector": 1,
+  "snapshot_states": [
+   "INITIAL_SNAPSHOT"
+  ],
+  "duplicates_skipped": 78,
+  "source_reads_after_initial_sync": {},
+  "source_log": {
+   "[unknown]|[unknown]|[unknown]": {
+    "statements": 0,
+    "connections": 0,
+    "table_reads": 0,
+    "examples": []
+   },
+   "[unknown]|postgres|verdandimes": {
+    "statements": 0,
+    "connections": 5,
+    "table_reads": 0,
+    "examples": []
+   },
+   "verdandi-test-writer|postgres|verdandimes": {
+    "statements": 45004,
+    "connections": 0,
+    "table_reads": 657,
+    "examples": [
+     "execute stmtcache_54bc431455dd80f5ff8f6f2e64d050bc50ce9369f4c8b148: SELECT count(*) FROM lot",
+     "execute stmtcache_057bcab4ef3c8aaea544bd4ff83ff6e96a08b710f6ac16b6: SELECT COALESCE(MAX(insp_id),0) FROM inspection",
+     "execute stmtcache_aeee69f4a8a25c8836651afa9e7d51db943e10f9e8fb2b85: SELECT COALESCE(MAX(defect_id),0) FROM defect"
+    ]
+   },
+   "Debezium General|verdandi_capture|verdandimes": {
+    "statements": 239,
+    "connections": 0,
+    "table_reads": 0,
+    "examples": [
+     "statement: BEGIN",
+     "execute <unnamed>: SELECT * FROM (SELECT current_database() AS current_database, n.nspname,c.relname,a.attname,a.atttypid,a.attnotnull  OR (t.typtype = 'd' AND ",
+     "execute S_4: SELECT        result.TABLE_CAT AS \"TABLE_CAT\",        result.TABLE_SCHEM AS \"TABLE_SCHEM\",        result.TABLE_NAME AS \"TABLE_NAME\",        result."
+    ]
+   },
+   "verdandi-capture-metrics|verdandi_monitor|verdandimes": {
+    "statements": 366,
+    "connections": 0,
+    "table_reads": 0,
+    "examples": [
+     "execute stmtcache_5d835d4e19201c26872d42935e9f6b100a39e13664a9771b: SELECT (CASE WHEN pg_is_in_recovery() THEN pg_last_wal_replay_lsn() ELSE pg_current_wal_lsn(",
+     "execute stmtcache_ec6cb37f1631158cd24ee9da597e72c4b56986891e20b6b1: SELECT s.slot_name::text, s.slot_type, coalesce(s.plugin::text, ''), coalesce(s.database::te",
+     "execute stmtcache_5d835d4e19201c26872d42935e9f6b100a39e13664a9771b: SELECT (CASE WHEN pg_is_in_recovery() THEN pg_last_wal_replay_lsn() ELSE pg_current_wal_lsn("
+    ]
+   },
+   "Debezium Streaming|verdandi_capture|verdandimes": {
+    "statements": 36,
+    "connections": 0,
+    "table_reads": 0,
+    "examples": [
+     "statement: BEGIN",
+     "statement: select pg_is_in_recovery()",
+     "statement: SELECT puballtables FROM pg_publication WHERE pubname = 'verdandi_mes_pub'"
+    ]
+   },
+   "[unknown]|verdandi_capture|verdandimes": {
+    "statements": 3,
+    "connections": 27,
+    "table_reads": 0,
+    "examples": [
+     "statement: SET application_name = 'PostgreSQL JDBC Driver'"
+    ]
+   },
+   "PostgreSQL JDBC Driver|verdandi_capture|verdandimes": {
+    "statements": 3,
+    "connections": 0,
+    "table_reads": 0,
+    "examples": [
+     "execute <unnamed>: SELECT wal_status, conflicting FROM pg_replication_slots WHERE slot_name=$1"
+    ]
+   },
+   "Debezium Validate Connection|verdandi_capture|verdandimes": {
+    "statements": 12,
+    "connections": 0,
+    "table_reads": 0,
+    "examples": [
+     "execute <unnamed>: SELECT version()",
+     "execute <unnamed>: SELECT version(), current_user, current_database()",
+     "execute <unnamed>: SELECT oid, rolname, rolsuper, rolinherit, rolcreaterole, rolcreatedb, rolcanlogin, rolreplication FROM pg_roles WHERE pg_has_role('verdandi_"
+    ]
+   },
+   "Debezium Slot Info|verdandi_capture|verdandimes": {
+    "statements": 3,
+    "connections": 0,
+    "table_reads": 0,
+    "examples": [
+     "execute <unnamed>: select * from pg_replication_slots where slot_name = $1 and database = $2 and plugin = $3"
+    ]
+   },
+   "[unknown]|verdandi_monitor|verdandimes": {
+    "statements": 0,
+    "connections": 1,
+    "table_reads": 0,
+    "examples": []
+   },
+   "-|-|-": {
+    "statements": 0,
+    "connections": 0,
+    "table_reads": 0,
+    "examples": []
+   },
+   "verdandi-test-verifier|postgres|verdandimes": {
+    "statements": 4,
+    "connections": 0,
+    "table_reads": 4,
+    "examples": [
+     "execute stmtcache_db214890c2dcae4acda350a4db0d4b8c648809588a78cfa8: SELECT to_jsonb(t)::text FROM public.lot t",
+     "execute stmtcache_dfe72d0588613baed9db94050b9e9864be7970d1ed578072: SELECT to_jsonb(t)::text FROM public.inspection t",
+     "execute stmtcache_6ca3c8a0872be62bd2146096dfa68fb6de4ad2020c33027a: SELECT to_jsonb(t)::text FROM public.defect t"
+    ]
+   }
+  }
+ },
+ "windows": {
+  "1": {
+   "seconds": 40.0,
+   "consumers": 1,
+   "all_succeeded_and_equal": true,
+   "source_log": {
+    "verdandi-capture-metrics|verdandi_monitor|verdandimes": {
+     "statements": 80,
+     "connections": 0,
+     "table_reads": 0,
+     "examples": [
+      "execute stmtcache_5d835d4e19201c26872d42935e9f6b100a39e13664a9771b: SELECT (CASE WHEN pg_is_in_recovery() THEN pg_last_wal_replay_lsn() ELSE pg_current_wal_lsn(",
+      "execute stmtcache_ec6cb37f1631158cd24ee9da597e72c4b56986891e20b6b1: SELECT s.slot_name::text, s.slot_type, coalesce(s.plugin::text, ''), coalesce(s.database::te",
+      "execute stmtcache_5d835d4e19201c26872d42935e9f6b100a39e13664a9771b: SELECT (CASE WHEN pg_is_in_recovery() THEN pg_last_wal_replay_lsn() ELSE pg_current_wal_lsn("
+     ]
+    },
+    "[unknown]|[unknown]|[unknown]": {
+     "statements": 0,
+     "connections": 0,
+     "table_reads": 0,
+     "examples": []
+    },
+    "[unknown]|postgres|postgres": {
+     "statements": 0,
+     "connections": 2,
+     "table_reads": 0,
+     "examples": []
+    },
+    "psql|postgres|postgres": {
+     "statements": 2,
+     "connections": 0,
+     "table_reads": 0,
+     "examples": [
+      "statement: SELECT coalesce(application_name,''), coalesce(usename,''), backend_type, count(*) FROM pg_stat_activity WHERE backend_type IN ('client backend','wal",
+      "statement: SELECT count(*) FROM pg_replication_slots WHERE slot_type='logical' AND active"
+     ]
+    },
+    "Debezium General|verdandi_capture|verdandimes": {
+     "statements": 4,
+     "connections": 0,
+     "table_reads": 0,
+     "examples": [
+      "execute S_3: SELECT 1"
+     ]
+    }
+   },
+   "source_sessions": [
+    [
+     "Debezium General",
+     "verdandi_capture",
+     "client backend",
+     "1"
+    ],
+    [
+     "Debezium Streaming",
+     "verdandi_capture",
+     "walsender",
+     "1"
+    ],
+    [
+     "verdandi-capture-metrics",
+     "verdandi_monitor",
+     "client backend",
+     "1"
+    ],
+    [
+     "walreceiver",
+     "repl",
+     "walsender",
+     "1"
+    ]
+   ],
+   "logical_replication_senders": 1
+  },
+  "3": {
+   "seconds": 40.0,
+   "consumers": 3,
+   "all_succeeded_and_equal": true,
+   "source_log": {
+    "verdandi-capture-metrics|verdandi_monitor|verdandimes": {
+     "statements": 80,
+     "connections": 0,
+     "table_reads": 0,
+     "examples": [
+      "execute stmtcache_5d835d4e19201c26872d42935e9f6b100a39e13664a9771b: SELECT (CASE WHEN pg_is_in_recovery() THEN pg_last_wal_replay_lsn() ELSE pg_current_wal_lsn(",
+      "execute stmtcache_ec6cb37f1631158cd24ee9da597e72c4b56986891e20b6b1: SELECT s.slot_name::text, s.slot_type, coalesce(s.plugin::text, ''), coalesce(s.database::te",
+      "execute stmtcache_5d835d4e19201c26872d42935e9f6b100a39e13664a9771b: SELECT (CASE WHEN pg_is_in_recovery() THEN pg_last_wal_replay_lsn() ELSE pg_current_wal_lsn("
+     ]
+    },
+    "Debezium General|verdandi_capture|verdandimes": {
+     "statements": 4,
+     "connections": 0,
+     "table_reads": 0,
+     "examples": [
+      "execute S_3: SELECT 1"
+     ]
+    },
+    "[unknown]|[unknown]|[unknown]": {
+     "statements": 0,
+     "connections": 0,
+     "table_reads": 0,
+     "examples": []
+    },
+    "[unknown]|postgres|postgres": {
+     "statements": 0,
+     "connections": 2,
+     "table_reads": 0,
+     "examples": []
+    },
+    "psql|postgres|postgres": {
+     "statements": 2,
+     "connections": 0,
+     "table_reads": 0,
+     "examples": [
+      "statement: SELECT coalesce(application_name,''), coalesce(usename,''), backend_type, count(*) FROM pg_stat_activity WHERE backend_type IN ('client backend','wal",
+      "statement: SELECT count(*) FROM pg_replication_slots WHERE slot_type='logical' AND active"
+     ]
+    }
+   },
+   "source_sessions": [
+    [
+     "Debezium General",
+     "verdandi_capture",
+     "client backend",
+     "1"
+    ],
+    [
+     "Debezium Streaming",
+     "verdandi_capture",
+     "walsender",
+     "1"
+    ],
+    [
+     "verdandi-capture-metrics",
+     "verdandi_monitor",
+     "client backend",
+     "1"
+    ],
+    [
+     "walreceiver",
+     "repl",
+     "walsender",
+     "1"
+    ]
+   ],
+   "logical_replication_senders": 1
+  },
+  "6": {
+   "seconds": 40.0,
+   "consumers": 6,
+   "all_succeeded_and_equal": true,
+   "source_log": {
+    "verdandi-capture-metrics|verdandi_monitor|verdandimes": {
+     "statements": 80,
+     "connections": 0,
+     "table_reads": 0,
+     "examples": [
+      "execute stmtcache_5d835d4e19201c26872d42935e9f6b100a39e13664a9771b: SELECT (CASE WHEN pg_is_in_recovery() THEN pg_last_wal_replay_lsn() ELSE pg_current_wal_lsn(",
+      "execute stmtcache_ec6cb37f1631158cd24ee9da597e72c4b56986891e20b6b1: SELECT s.slot_name::text, s.slot_type, coalesce(s.plugin::text, ''), coalesce(s.database::te",
+      "execute stmtcache_5d835d4e19201c26872d42935e9f6b100a39e13664a9771b: SELECT (CASE WHEN pg_is_in_recovery() THEN pg_last_wal_replay_lsn() ELSE pg_current_wal_lsn("
+     ]
+    },
+    "Debezium General|verdandi_capture|verdandimes": {
+     "statements": 4,
+     "connections": 0,
+     "table_reads": 0,
+     "examples": [
+      "execute S_3: SELECT 1"
+     ]
+    },
+    "[unknown]|[unknown]|[unknown]": {
+     "statements": 0,
+     "connections": 0,
+     "table_reads": 0,
+     "examples": []
+    },
+    "[unknown]|postgres|postgres": {
+     "statements": 0,
+     "connections": 2,
+     "table_reads": 0,
+     "examples": []
+    },
+    "psql|postgres|postgres": {
+     "statements": 2,
+     "connections": 0,
+     "table_reads": 0,
+     "examples": [
+      "statement: SELECT coalesce(application_name,''), coalesce(usename,''), backend_type, count(*) FROM pg_stat_activity WHERE backend_type IN ('client backend','wal",
+      "statement: SELECT count(*) FROM pg_replication_slots WHERE slot_type='logical' AND active"
+     ]
+    }
+   },
+   "source_sessions": [
+    [
+     "Debezium General",
+     "verdandi_capture",
+     "client backend",
+     "1"
+    ],
+    [
+     "Debezium Streaming",
+     "verdandi_capture",
+     "walsender",
+     "1"
+    ],
+    [
+     "verdandi-capture-metrics",
+     "verdandi_monitor",
+     "client backend",
+     "1"
+    ],
+    [
+     "walreceiver",
+     "repl",
+     "walsender",
+     "1"
+    ]
+   ],
+   "logical_replication_senders": 1
+  }
+ },
+ "reconciliation": {
+  "final": {
+   "equal": true,
+   "files_bad": 0,
+   "history_differ": 0,
+   "history_extra": 0,
+   "history_missing": 0,
+   "id": "000000050aed4b98-7dd93100",
+   "position": "000000050aed4b98",
+   "rows": 1834347,
+   "source_differ": 0,
+   "source_extra": 0,
+   "source_missing": 0,
+   "type": "verify_cut",
+   "utc": 1794840239649679000
+  },
+  "recheck_equal": true,
+  "snapshots": 3
+ },
+ "offline": {
+  "source_ok": false,
+  "mode": "NORMAL",
+  "retained_position": "5/AED4B98",
+  "consumer": {
+   "id": "defect_pareto-offline",
+   "decision": "WITHIN_BUDGET",
+   "state": "SUCCEEDED",
+   "equal_to_python": true
+  },
+  "newer_than_retained": {
+   "required": "5/AED4B99",
+   "outcome": "REJECTED",
+   "reason": "NOT_YET_RETAINED",
+   "detail": "required 5/AED4B99, inputs at 5/AED4B98, retained up to 5/AED4B98"
+  },
+  "older_snapshot": {
+   "required": "5/AED4B98",
+   "snapshot": "5/83D70E0",
+   "outcome": "REJECTED",
+   "reason": "SNAPSHOT_OLDER_THAN_REQUIRED",
+   "detail": "required 5/AED4B98, inputs at 5/83D70E0, retained up to 5/AED4B98"
+  }
+ }
+}

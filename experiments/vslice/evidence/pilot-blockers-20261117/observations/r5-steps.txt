@@ -1,0 +1,11 @@
+﻿## 2026-11-17T04:34:50Z start in the background, then stop and approve of the same state folder while it runs
+background start exit 0
+## 2026-11-17T04:37:34Z running: kit processes
+PID 10412 verdandi-fanout.exe
+PID 30388 verdandi-fanout.exe
+PID 7108 java.exe
+PID 23412 verdandi-cdc.exe
+## 2026-11-17T04:37:34Z pids.json removed (a launcher that died before writing it)
+## 2026-11-17T04:37:35Z stop with no record
+kit processes after stop: 0
+state_dir\secrets after stop: absent

@@ -1,0 +1,4 @@
+package main
+import("bytes";"encoding/json";"fmt";"net/http";"os";"time")
+func sharedCredit(kind string,timeout time.Duration)error{url:=os.Getenv("EIDOS_CONTROL_URL");if url==""{return nil};until:=time.Now().Add(timeout);client:=http.Client{Timeout:200*time.Millisecond};b,_:=json.Marshal(map[string]string{"kind":kind})
+ for time.Now().Before(until){r,e:=client.Post(url+"/credit","application/json",bytes.NewReader(b));if e==nil{var v struct{Allowed bool;Mode string};e=json.NewDecoder(r.Body).Decode(&v);r.Body.Close();if e==nil&&v.Allowed{emit(map[string]any{"type":"shared_credit","kind":kind,"utc":float64(time.Now().UnixNano())/1e9});return nil};if kind=="source"&&v.Mode=="PAUSED"{return fmt.Errorf("permit expired: shared source gate")}};time.Sleep(100*time.Millisecond)};return fmt.Errorf("permit expired: shared %s credit deadline",kind)}

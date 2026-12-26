@@ -1,0 +1,9 @@
+### 2026-11-15T00:10:00Z VERDANDI_PREFLIGHT=off VERDANDI_CALIBRATION_REPS=1
+exit=1
+RuntimeError: set-up failed
+skipped: VERDANDI_PREFLIGHT=off
+host_before: before
+host_after: after at_exit: True errors: []
+### 2026-11-15T00:10:13Z require(str) then after(Path), normal end
+exit=0
+host_after: after at_exit: None

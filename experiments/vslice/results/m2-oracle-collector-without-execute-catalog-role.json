@@ -1,0 +1,66 @@
+{
+ "source": "lot=81658 inspection=586599 defect=67197 mes_audit=106970",
+ "without": [
+  "EXECUTE_CATALOG_ROLE"
+ ],
+ "owned_before": {
+  "root": 0,
+  "pdb": 0
+ },
+ "initial_sync_s": 60.1,
+ "initial": {
+  "verify": {
+   "audit_txns": 901,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "oraclemes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 738103,
+   "sink_live_rows": 737522,
+   "sink_txns": 901,
+   "source_rows": 737522,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794542128048722400
+  },
+  "catch_up_s": 20.1
+ },
+ "kill": {
+  "verify": {
+   "audit_txns": 2102,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "oraclemes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 741654,
+   "sink_live_rows": 740311,
+   "sink_txns": 2102,
+   "source_rows": 740311,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794542188611220100
+  },
+  "catch_up_s": 20.2,
+  "starts": 2
+ },
+ "owned_after": {
+  "root": 0,
+  "pdb": 0
+ },
+ "checks": {
+  "read_only": true,
+  "initial_equal": true,
+  "kill_equal": true
+ },
+ "pass": true
+}

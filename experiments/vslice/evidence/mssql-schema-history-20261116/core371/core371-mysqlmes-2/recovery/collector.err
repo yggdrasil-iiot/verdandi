@@ -1,0 +1,1133 @@
+[main] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = <runs>\core371-mysqlmes-2\recovery\dbz-state\offsets-vs_s5.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING' to 'INITIALIZING'
+[pool-3-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.mysql.MySqlSourceInfoStructMaker
+[pool-3-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component MySqlConnector, id = verdandi named = connection-validation
+[pool-3-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-connection-validation
+[debezium-mysqlconnector-verdandi-connection-validation] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Using 'SHOW BINARY LOG STATUS' to get binary log status
+[debezium-mysqlconnector-verdandi-connection-validation] INFO io.debezium.connector.binlog.BinlogConnector - Successfully tested connection for jdbc:mysql://127.0.0.1:58120/?useInformationSchema=true&nullCatalogMeansCurrent=false&useUnicode=true&characterEncoding=UTF-8&characterSetResults=UTF-8&zeroDateTimeBehavior=CONVERT_TO_NULL&connectTimeout=30000 with user 'verdandi_capture'
+[debezium-mysqlconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[debezium-mysqlconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Found offset store provider 'file' for 'org.apache.kafka.connect.storage.FileOffsetBackingStore'
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = value
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = <runs>\core371-mysqlmes-2\recovery\dbz-state\offsets-vs_s5.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-3-thread-1] INFO org.apache.kafka.connect.storage.FileOffsetBackingStore - Starting FileOffsetBackingStore with file <runs>\core371-mysqlmes-2\recovery\dbz-state\offsets-vs_s5.dat
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Offset store 'org.apache.kafka.connect.storage.FileOffsetBackingStore' successfully started
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'INITIALIZING' to 'CREATING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING_TASKS' to 'STARTING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Waiting max. for 40000 ms for individual source tasks to start.
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.mysql.MySqlSourceInfoStructMaker
+[pool-1-thread-1] INFO io.debezium.openlineage.emitter.NoOpLineageEmitter - You are using a no-op lineage emitter. If you want to emit open lineage event, please set 'openlineage.integration.enabled=true'
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Starting MySqlConnectorTask with configuration:
+   connector.class = io.debezium.connector.mysql.MySqlConnector
+   snapshot.locking.mode = none
+   max.queue.size = 2000
+   record.processing.shutdown.timeout.ms = 1000
+   bootstrap.servers = localhost:9092
+   provide.transaction.metadata = true
+   schema.history.internal.store.only.captured.tables.ddl = false
+   schema.history.internal.store.only.captured.databases.ddl = true
+   include.schema.changes = false
+   record.processing.order = ORDERED
+   schema.history.internal.file.filename = <runs>\core371-mysqlmes-2\recovery\dbz-state\schema-vs_s5.dat
+   tombstones.on.delete = false
+   topic.prefix = verdandi
+   offset.storage.file.filename = <runs>\core371-mysqlmes-2\recovery\dbz-state\offsets-vs_s5.dat
+   poll.interval.ms = 100
+   record.processing.threads = 
+   errors.retry.delay.initial.ms = 300
+   value.converter = org.apache.kafka.connect.json.JsonConverter
+   snapshot.fetch.size = 1000
+   key.converter = org.apache.kafka.connect.json.JsonConverter
+   database.allowPublicKeyRetrieval = false
+   snapshot.include.collection.list = \Qverdandimes\E\.\Qlot\E,\Qverdandimes\E\.\Qinspection\E,\Qverdandimes\E\.\Qdefect\E
+   database.user = verdandi_capture
+   offset.storage = org.apache.kafka.connect.storage.FileOffsetBackingStore
+   database.server.id = 5401
+   offset.flush.timeout.ms = 5000
+   errors.retry.delay.max.ms = 10000
+   heartbeat.interval.ms = 1000
+   database.port = 58120
+   offset.flush.interval.ms = 1000
+   database.ssl.mode = required
+   internal.task.management.timeout.ms = 40000
+   schema.history.internal = io.debezium.storage.file.history.FileSchemaHistory
+   record.processing.with.serial.consumer = false
+   errors.max.retries = -1
+   database.hostname = 127.0.0.1
+   database.password = ********
+   name = verdandi-intake-vs_s5
+   connect.keep.alive.interval.ms = 5000
+   table.include.list = \Qverdandimes\E\.\Qlot\E,\Qverdandimes\E\.\Qinspection\E,\Qverdandimes\E\.\Qdefect\E,\Qverdandimes\E\.\Qmes_audit\E
+   max.batch.size = 500
+   database.include.list = \Qverdandimes\E
+   snapshot.mode = initial
+
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.DefaultTopicNamingStrategy
+[pool-1-thread-1] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Using 'SHOW BINARY LOG STATUS' to get binary log status
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - No previous offsets found
+[pool-1-thread-1] INFO io.debezium.connector.mysql.MySqlDatabaseSchema - Using MySql DdlParserType DEFAULT
+[pool-1-thread-1] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Using 'SHOW BINARY LOG STATUS' to get binary log status
+[pool-1-thread-1] INFO io.debezium.connector.mysql.MySqlConnectorTask - Guardrail validation skipped
+[pool-1-thread-1] INFO io.debezium.connector.mysql.MySqlConnectorTask - Closing connection before starting schema recovery
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[pool-1-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Connector started with no previous offset for partition 'BinlogPartition{serverName='verdandi'} io.debezium.connector.mysql.MySqlPartition@88d77632'
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Database schema history storage was found. Connector will use the pre-existing storage. Checking settings for the same.
+[pool-1-thread-1] INFO io.debezium.connector.mysql.MySqlConnectorTask - Reconnecting after validating schema recovery
+[pool-1-thread-1] INFO io.debezium.connector.base.QueueProviderServiceProvider - Using QueueProvider io.debezium.connector.base.DefaultQueueProvider
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component MySqlConnector, id = verdandi named = SignalProcessor
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.SchemaTopicNamingStrategy
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component MySqlConnector, id = verdandi named = change-event-source-coordinator
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component MySqlConnector, id = verdandi named = blocking-snapshot
+[pool-1-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-change-event-source-coordinator
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - All tasks have started successfully.
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'STARTING_TASKS' to 'POLLING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Using io.debezium.embedded.async.ParallelSmtAndConvertBatchProcessor processor
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Metrics registered
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Context created
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - According to the connector configuration both schema and data will be snapshot.
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 1 - Preparing
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 2 - Determining captured tables
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.jdbc.BinlogConnectorConnection - Read list of available databases
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.jdbc.BinlogConnectorConnection - 	 list of available databases is: [information_schema, performance_schema, verdandimes]
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.jdbc.BinlogConnectorConnection - Read list of available tables in each database
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] WARN io.debezium.connector.binlog.jdbc.BinlogConnectorConnection - 	 skipping database 'performance_schema' due to error reading tables: Access denied for user 'verdandi_capture'@'%' to database 'performance_schema'
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogSnapshotChangeEventSource - 	snapshot continuing with database(s): [verdandimes]
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table verdandimes.inspection to the list of capture schema tables
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table verdandimes.lot to the list of capture schema tables
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table verdandimes.defect to the list of capture schema tables
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table verdandimes.mes_audit to the list of capture schema tables
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Created connection pool with 1 threads
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 3 - Locking captured tables [verdandimes.lot, verdandimes.inspection, verdandimes.defect]
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 4 - Determining snapshot offset
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.MySqlSnapshotChangeEventSource - Read binlog position of MySQL primary server
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.MySqlSnapshotChangeEventSource - 	 using binlog 'binlog.000018' at position '147292' and gtid '49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515393'
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 5 - Reading structure of captured tables
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogSnapshotChangeEventSource - All eligible tables schema should be captured, capturing: [verdandimes.defect, verdandimes.inspection, verdandimes.lot, verdandimes.mes_audit]
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogSnapshotChangeEventSource - Creating schema snapshot worker pool with 1 worker thread(s)
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogSnapshotChangeEventSource - Reading structure of database 'verdandimes'
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 6 - Persisting schema history
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 7 - Snapshotting data
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'verdandimes.lot' using select statement: 'SELECT `lot_id`, `product`, `line`, `started_at`, `state` FROM `verdandimes`.`lot`'
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogSnapshotChangeEventSource - Estimated row count for table verdandimes.lot is OptionalLong[125999]
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'verdandimes.inspection' using select statement: 'SELECT `insp_id`, `lot_id`, `station`, `measured_at`, `value`, `result` FROM `verdandimes`.`inspection`'
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogSnapshotChangeEventSource - Estimated row count for table verdandimes.inspection is OptionalLong[786299]
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'verdandimes.defect' using select statement: 'SELECT `defect_id`, `lot_id`, `station`, `code`, `qty` FROM `verdandimes`.`defect`'
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogSnapshotChangeEventSource - Estimated row count for table verdandimes.defect is OptionalLong[97888]
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Creating snapshot worker pool with 1 worker thread(s)
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'verdandimes.lot' (1 of 3 tables)
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 78000 records sent during previous 00:00:05.011, last recorded offset of {server=verdandi} partition is {ts_sec=1794864315, file=binlog.000018, pos=147292, gtids=49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515393, snapshot=INITIAL}
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 126493 records for table 'verdandimes.lot' (1 of 3 tables); total duration '00:00:06.469'
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'verdandimes.inspection' (2 of 3 tables)
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 188991 records sent during previous 00:00:10.002, last recorded offset of {server=verdandi} partition is {ts_sec=1794864321, file=binlog.000018, pos=147292, gtids=49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515393, snapshot=INITIAL}
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 201502 of 786299 records for table 'verdandimes.inspection' after 00:00:10.638
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 401502 of 786299 records for table 'verdandimes.inspection' after 00:00:20.639
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 400000 records sent during previous 00:00:19.999, last recorded offset of {server=verdandi} partition is {ts_sec=1794864321, file=binlog.000018, pos=147292, gtids=49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515393, snapshot=INITIAL}
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 601563 of 786299 records for table 'verdandimes.inspection' after 00:00:30.64
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 802002 of 786299 records for table 'verdandimes.inspection' after 00:00:40.663
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 842363 records for table 'verdandimes.inspection' (2 of 3 tables); total duration '00:00:42.662'
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'verdandimes.defect' (3 of 3 tables)
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 101307 records for table 'verdandimes.defect' (3 of 3 tables); total duration '00:00:05.075'
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.source.AbstractSnapshotChangeEventSource - Snapshot - Final stage
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.source.AbstractSnapshotChangeEventSource - Snapshot completed
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Snapshot ended with SnapshotResult [status=COMPLETED, offset=BinlogOffsetContext{sourceInfoSchema=Schema{io.debezium.connector.mysql.Source:STRUCT}, sourceInfo=BinlogSourceInfo{currentGtid='null', currentBinlogFilename='binlog.000018', currentBinlogPosition=147292, currentRowNumber=0, serverId=0, sourceTime=2026-11-16T21:26:04Z, threadId=-1, currentQuery='null', tableIds=[verdandimes.defect], databaseName='verdandimes'}, snapshotCompleted=true, transactionContext=TransactionContext [currentTransactionId=null, perTableEventCount={}, totalEventCount=0], restartGtidSet='49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515393', currentGtidSet='49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515393', restartBinlogFilename='binlog.000018', restartBinlogPosition=147292, restartRowsToSkip=0, restartEventsToSkip=0, currentEventLengthInBytes=0, inTransaction=false, transactionId='null', incrementalSnapshotContext=IncrementalSnapshotContext [windowOpened=false, chunkEndPosition=null, dataCollectionsToSnapshot=[], lastEventKeySent=null, maximumKey=null]}]
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Requested thread factory for component MySqlConnector, id = verdandi named = binlog-client
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Enable ssl REQUIRED mode for connector verdandi
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.monitor.DefaultOffsetActivityMonitorService - Offset activity monitoring is disabled.
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.signal.SignalProcessor - SignalProcessor started. Scheduling it every 5000ms
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-SignalProcessor
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Starting streaming
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - GTID set purged on server: '49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515244'
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Attempting to generate a filtered GTID set
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - GTID set from previous recorded offset: 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515393
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - GTID set available on server: 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515393
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Using first available positions for new GTID channels
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Relevant GTID set available on server: 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515393
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Final merged GTID set to use when connecting to MySQL: 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515393
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Registering binlog reader with GTID set: '49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515393'
+11월 17, 2026 6:26:09 오전 com.github.shyiko.mysql.binlog.BinaryLogClient setGtidSet
+INFO: Enabling GTID
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Skip 0 events on streaming start
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Skip 0 rows on streaming start
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-binlog-client
+[blc-127.0.0.1:58120] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-binlog-client
+11월 17, 2026 6:26:09 오전 com.github.shyiko.mysql.binlog.BinaryLogClient resolveDatabaseVersion
+INFO: Database version: 8.4.11 (major=8, minor=4, mariadb=false)
+11월 17, 2026 6:26:09 오전 com.github.shyiko.mysql.binlog.BinaryLogClient tryUpgradeToSSL
+INFO: SSL enabled
+11월 17, 2026 6:26:09 오전 com.github.shyiko.mysql.binlog.BinaryLogClient requestBinaryLogStreamMysql
+INFO: Requesting streaming from position filename: , position: 4, GTID set: 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515393
+11월 17, 2026 6:26:09 오전 com.github.shyiko.mysql.binlog.BinaryLogClient connect
+INFO: Connected to 127.0.0.1:58120 at 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515393 (sid:5401, cid:174)
+[blc-127.0.0.1:58120] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Connected to binlog at 127.0.0.1:58120, starting at BinlogOffsetContext{sourceInfoSchema=Schema{io.debezium.connector.mysql.Source:STRUCT}, sourceInfo=BinlogSourceInfo{currentGtid='null', currentBinlogFilename='binlog.000018', currentBinlogPosition=147292, currentRowNumber=0, serverId=0, sourceTime=2026-11-16T21:26:04Z, threadId=-1, currentQuery='null', tableIds=[verdandimes.defect], databaseName='verdandimes'}, snapshotCompleted=true, transactionContext=TransactionContext [currentTransactionId=null, perTableEventCount={}, totalEventCount=0], restartGtidSet='49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515393', currentGtidSet='49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515393', restartBinlogFilename='binlog.000018', restartBinlogPosition=147292, restartRowsToSkip=0, restartEventsToSkip=0, currentEventLengthInBytes=0, inTransaction=false, transactionId='null', incrementalSnapshotContext=IncrementalSnapshotContext [windowOpened=false, chunkEndPosition=null, dataCollectionsToSnapshot=[], lastEventKeySent=null, maximumKey=null]}
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Waiting for keepalive thread to start
+[blc-127.0.0.1:58120] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-binlog-client
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Keepalive thread is running
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 403180 records sent during previous 00:00:45.582, last recorded offset of {server=verdandi} partition is {ts_sec=1794864364, file=binlog.000018, pos=147292, gtids=49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515393, server_id=1}
+[main] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = <runs>\core371-mysqlmes-2\recovery\dbz-state\offsets-vs_s5.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING' to 'INITIALIZING'
+[pool-3-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.mysql.MySqlSourceInfoStructMaker
+[pool-3-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component MySqlConnector, id = verdandi named = connection-validation
+[pool-3-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-connection-validation
+[debezium-mysqlconnector-verdandi-connection-validation] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Using 'SHOW BINARY LOG STATUS' to get binary log status
+[debezium-mysqlconnector-verdandi-connection-validation] INFO io.debezium.connector.binlog.BinlogConnector - Successfully tested connection for jdbc:mysql://127.0.0.1:58120/?useInformationSchema=true&nullCatalogMeansCurrent=false&useUnicode=true&characterEncoding=UTF-8&characterSetResults=UTF-8&zeroDateTimeBehavior=CONVERT_TO_NULL&connectTimeout=30000 with user 'verdandi_capture'
+[debezium-mysqlconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[debezium-mysqlconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Found offset store provider 'file' for 'org.apache.kafka.connect.storage.FileOffsetBackingStore'
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = value
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = <runs>\core371-mysqlmes-2\recovery\dbz-state\offsets-vs_s5.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-3-thread-1] INFO org.apache.kafka.connect.storage.FileOffsetBackingStore - Starting FileOffsetBackingStore with file <runs>\core371-mysqlmes-2\recovery\dbz-state\offsets-vs_s5.dat
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Offset store 'org.apache.kafka.connect.storage.FileOffsetBackingStore' successfully started
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'INITIALIZING' to 'CREATING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING_TASKS' to 'STARTING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Waiting max. for 40000 ms for individual source tasks to start.
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.mysql.MySqlSourceInfoStructMaker
+[pool-1-thread-1] INFO io.debezium.openlineage.emitter.NoOpLineageEmitter - You are using a no-op lineage emitter. If you want to emit open lineage event, please set 'openlineage.integration.enabled=true'
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Starting MySqlConnectorTask with configuration:
+   connector.class = io.debezium.connector.mysql.MySqlConnector
+   snapshot.locking.mode = none
+   max.queue.size = 2000
+   record.processing.shutdown.timeout.ms = 1000
+   bootstrap.servers = localhost:9092
+   provide.transaction.metadata = true
+   schema.history.internal.store.only.captured.tables.ddl = false
+   schema.history.internal.store.only.captured.databases.ddl = true
+   include.schema.changes = false
+   record.processing.order = ORDERED
+   schema.history.internal.file.filename = <runs>\core371-mysqlmes-2\recovery\dbz-state\schema-vs_s5.dat
+   tombstones.on.delete = false
+   topic.prefix = verdandi
+   offset.storage.file.filename = <runs>\core371-mysqlmes-2\recovery\dbz-state\offsets-vs_s5.dat
+   poll.interval.ms = 100
+   record.processing.threads = 
+   errors.retry.delay.initial.ms = 300
+   value.converter = org.apache.kafka.connect.json.JsonConverter
+   snapshot.fetch.size = 1000
+   key.converter = org.apache.kafka.connect.json.JsonConverter
+   database.allowPublicKeyRetrieval = false
+   snapshot.include.collection.list = \Qverdandimes\E\.\Qlot\E,\Qverdandimes\E\.\Qinspection\E,\Qverdandimes\E\.\Qdefect\E
+   database.user = verdandi_capture
+   offset.storage = org.apache.kafka.connect.storage.FileOffsetBackingStore
+   database.server.id = 5401
+   offset.flush.timeout.ms = 5000
+   errors.retry.delay.max.ms = 10000
+   heartbeat.interval.ms = 1000
+   database.port = 58120
+   offset.flush.interval.ms = 1000
+   database.ssl.mode = required
+   internal.task.management.timeout.ms = 40000
+   schema.history.internal = io.debezium.storage.file.history.FileSchemaHistory
+   record.processing.with.serial.consumer = false
+   errors.max.retries = -1
+   database.hostname = 127.0.0.1
+   database.password = ********
+   name = verdandi-intake-vs_s5
+   connect.keep.alive.interval.ms = 5000
+   table.include.list = \Qverdandimes\E\.\Qlot\E,\Qverdandimes\E\.\Qinspection\E,\Qverdandimes\E\.\Qdefect\E,\Qverdandimes\E\.\Qmes_audit\E
+   max.batch.size = 500
+   database.include.list = \Qverdandimes\E
+   snapshot.mode = no_data
+
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.DefaultTopicNamingStrategy
+[pool-1-thread-1] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Using 'SHOW BINARY LOG STATUS' to get binary log status
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Found previous partition offset BinlogPartition{serverName='verdandi'} io.debezium.connector.mysql.MySqlPartition@88d77632: {transaction_id=49b3f06b-deb4-11f1-b8b3-0242c0a81005:515970, transaction_data_collection_order_verdandimes.mes_audit=1, transaction_data_collection_order_verdandimes.inspection=3, file=binlog.000018, pos=726950, gtids=49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515969, event=9}
+[pool-1-thread-1] INFO io.debezium.connector.mysql.MySqlDatabaseSchema - Using MySql DdlParserType DEFAULT
+[pool-1-thread-1] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Using 'SHOW BINARY LOG STATUS' to get binary log status
+[pool-1-thread-1] INFO io.debezium.connector.mysql.MySqlConnectorTask - Guardrail validation skipped
+[pool-1-thread-1] INFO io.debezium.connector.mysql.MySqlConnectorTask - Closing connection before starting schema recovery
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[pool-1-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-1-thread-1] INFO io.debezium.connector.binlog.jdbc.BinlogConnectorConnection - GTID Set retained: '49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515969'
+[pool-1-thread-1] INFO io.debezium.connector.binlog.jdbc.BinlogConnectorConnection - The server's GTID set '49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-516097' contains the connector's stored GTID set '49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515969'; checking whether any still-needed GTIDs have been purged
+[pool-1-thread-1] INFO io.debezium.connector.binlog.jdbc.BinlogConnectorConnection - Server has already purged '49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515244' GTIDs
+[pool-1-thread-1] INFO io.debezium.connector.binlog.jdbc.BinlogConnectorConnection - GTIDs known by the server but not processed yet '49b3f06b-deb4-11f1-b8b3-0242c0a81005:515970-516097', for replication are available only '49b3f06b-deb4-11f1-b8b3-0242c0a81005:515970-516097'
+[pool-1-thread-1] INFO io.debezium.connector.mysql.MySqlConnectorTask - Reconnecting after validating schema recovery
+[pool-1-thread-1] INFO io.debezium.connector.base.QueueProviderServiceProvider - Using QueueProvider io.debezium.connector.base.DefaultQueueProvider
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component MySqlConnector, id = verdandi named = SignalProcessor
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.SchemaTopicNamingStrategy
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component MySqlConnector, id = verdandi named = change-event-source-coordinator
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component MySqlConnector, id = verdandi named = blocking-snapshot
+[pool-1-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-change-event-source-coordinator
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - All tasks have started successfully.
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'STARTING_TASKS' to 'POLLING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Using io.debezium.embedded.async.ParallelSmtAndConvertBatchProcessor processor
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Metrics registered
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Context created
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.history.SchemaHistoryMetrics - Started database schema history recovery
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.history.SchemaHistoryMetrics - Finished database schema history recovery of 12 change(s) in 347 ms
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - A previous offset indicating a completed snapshot has been found.
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Snapshot ended with SnapshotResult [status=SKIPPED, offset=BinlogOffsetContext{sourceInfoSchema=Schema{io.debezium.connector.mysql.Source:STRUCT}, sourceInfo=BinlogSourceInfo{currentGtid='null', currentBinlogFilename='binlog.000018', currentBinlogPosition=726950, currentRowNumber=0, serverId=0, sourceTime=null, threadId=-1, currentQuery='null', tableIds=[], databaseName='null'}, snapshotCompleted=false, transactionContext=TransactionContext [currentTransactionId=49b3f06b-deb4-11f1-b8b3-0242c0a81005:515970, perTableEventCount={verdandimes.inspection=3, verdandimes.mes_audit=1}, totalEventCount=4], restartGtidSet='49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515969', currentGtidSet='49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515969', restartBinlogFilename='binlog.000018', restartBinlogPosition=726950, restartRowsToSkip=0, restartEventsToSkip=9, currentEventLengthInBytes=0, inTransaction=false, transactionId='null', incrementalSnapshotContext=IncrementalSnapshotContext [windowOpened=false, chunkEndPosition=null, dataCollectionsToSnapshot=[], lastEventKeySent=null, maximumKey=null]}]
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Requested thread factory for component MySqlConnector, id = verdandi named = binlog-client
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Enable ssl REQUIRED mode for connector verdandi
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.monitor.DefaultOffsetActivityMonitorService - Offset activity monitoring is disabled.
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.signal.SignalProcessor - SignalProcessor started. Scheduling it every 5000ms
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-SignalProcessor
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Starting streaming
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - GTID set purged on server: '49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515244'
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Attempting to generate a filtered GTID set
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - GTID set from previous recorded offset: 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515969
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - GTID set available on server: 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-516124
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Using first available positions for new GTID channels
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Relevant GTID set available on server: 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-516124
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Final merged GTID set to use when connecting to MySQL: 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515969
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Registering binlog reader with GTID set: '49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515969'
+11월 17, 2026 6:26:52 오전 com.github.shyiko.mysql.binlog.BinaryLogClient setGtidSet
+INFO: Enabling GTID
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Skip 9 events on streaming start
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Skip 0 rows on streaming start
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-binlog-client
+[blc-127.0.0.1:58120] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-binlog-client
+11월 17, 2026 6:26:52 오전 com.github.shyiko.mysql.binlog.BinaryLogClient resolveDatabaseVersion
+INFO: Database version: 8.4.11 (major=8, minor=4, mariadb=false)
+11월 17, 2026 6:26:52 오전 com.github.shyiko.mysql.binlog.BinaryLogClient tryUpgradeToSSL
+INFO: SSL enabled
+11월 17, 2026 6:26:52 오전 com.github.shyiko.mysql.binlog.BinaryLogClient requestBinaryLogStreamMysql
+INFO: Requesting streaming from position filename: , position: 4, GTID set: 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515969
+11월 17, 2026 6:26:52 오전 com.github.shyiko.mysql.binlog.BinaryLogClient connect
+INFO: Connected to 127.0.0.1:58120 at 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515969 (sid:5401, cid:183)
+[blc-127.0.0.1:58120] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Connected to binlog at 127.0.0.1:58120, starting at BinlogOffsetContext{sourceInfoSchema=Schema{io.debezium.connector.mysql.Source:STRUCT}, sourceInfo=BinlogSourceInfo{currentGtid='null', currentBinlogFilename='binlog.000018', currentBinlogPosition=726950, currentRowNumber=0, serverId=0, sourceTime=null, threadId=-1, currentQuery='null', tableIds=[], databaseName='null'}, snapshotCompleted=false, transactionContext=TransactionContext [currentTransactionId=49b3f06b-deb4-11f1-b8b3-0242c0a81005:515970, perTableEventCount={verdandimes.inspection=3, verdandimes.mes_audit=1}, totalEventCount=4], restartGtidSet='49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515969', currentGtidSet='49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515969', restartBinlogFilename='binlog.000018', restartBinlogPosition=726950, restartRowsToSkip=0, restartEventsToSkip=9, currentEventLengthInBytes=0, inTransaction=false, transactionId='null', incrementalSnapshotContext=IncrementalSnapshotContext [windowOpened=false, chunkEndPosition=null, dataCollectionsToSnapshot=[], lastEventKeySent=null, maximumKey=null]}
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Waiting for keepalive thread to start
+[blc-127.0.0.1:58120] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-binlog-client
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Keepalive thread is running
+[blc-127.0.0.1:58120] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Skipping previously processed row event: Event{header=EventHeaderV4{timestamp=1794864409000, eventType=EXT_WRITE_ROWS, serverId=1, headerLength=19, dataLength=61, nextPosition=727265, flags=0}, data=WriteRowsEventData{tableId=87, includedColumns={0, 1, 2, 3, 4, 5}, rows=[
+    [843426, [B@612bf4ed, [B@2f128796, 2026-11-16T21:26:49.231426, 10.397, [B@15c3cb3]
+]}}
+[blc-127.0.0.1:58120] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Skipping previously processed row event: Event{header=EventHeaderV4{timestamp=1794864409000, eventType=EXT_WRITE_ROWS, serverId=1, headerLength=19, dataLength=61, nextPosition=727486, flags=0}, data=WriteRowsEventData{tableId=87, includedColumns={0, 1, 2, 3, 4, 5}, rows=[
+    [843427, [B@3fee2ce9, [B@47b32b5, 2026-11-16T21:26:49.232374, 10.747, [B@640660e7]
+]}}
+[blc-127.0.0.1:58120] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Skipping previously processed row event: Event{header=EventHeaderV4{timestamp=1794864409000, eventType=EXT_WRITE_ROWS, serverId=1, headerLength=19, dataLength=61, nextPosition=727707, flags=0}, data=WriteRowsEventData{tableId=87, includedColumns={0, 1, 2, 3, 4, 5}, rows=[
+    [843428, [B@45f6170, [B@4a988c76, 2026-11-16T21:26:49.233214, 10.827, [B@172bf10a]
+]}}
+[blc-127.0.0.1:58120] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Skipping previously processed row event: Event{header=EventHeaderV4{timestamp=1794864409000, eventType=EXT_WRITE_ROWS, serverId=1, headerLength=19, dataLength=55, nextPosition=727879, flags=0}, data=WriteRowsEventData{tableId=89, includedColumns={0, 1, 2}, rows=[
+    [[B@40fdaa50, 3, 2026-11-16T21:26:49.234056]
+]}}
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 2126 records sent during previous 00:00:05.015, last recorded offset of {server=verdandi} partition is {transaction_id=49b3f06b-deb4-11f1-b8b3-0242c0a81005:516336, transaction_data_collection_order_verdandimes.mes_audit=1, transaction_data_collection_order_verdandimes.inspection=1, ts_sec=1794864416, file=binlog.000018, pos=1085075, gtids=49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-516335, server_id=1, event=5}
+[main] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = <runs>\core371-mysqlmes-2\recovery\dbz-state\offsets-vs_s5.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING' to 'INITIALIZING'
+[pool-3-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.mysql.MySqlSourceInfoStructMaker
+[pool-3-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component MySqlConnector, id = verdandi named = connection-validation
+[pool-3-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-connection-validation
+[debezium-mysqlconnector-verdandi-connection-validation] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Using 'SHOW BINARY LOG STATUS' to get binary log status
+[debezium-mysqlconnector-verdandi-connection-validation] INFO io.debezium.connector.binlog.BinlogConnector - Successfully tested connection for jdbc:mysql://127.0.0.1:58120/?useInformationSchema=true&nullCatalogMeansCurrent=false&useUnicode=true&characterEncoding=UTF-8&characterSetResults=UTF-8&zeroDateTimeBehavior=CONVERT_TO_NULL&connectTimeout=30000 with user 'verdandi_capture'
+[debezium-mysqlconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[debezium-mysqlconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Found offset store provider 'file' for 'org.apache.kafka.connect.storage.FileOffsetBackingStore'
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = value
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = <runs>\core371-mysqlmes-2\recovery\dbz-state\offsets-vs_s5.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-3-thread-1] INFO org.apache.kafka.connect.storage.FileOffsetBackingStore - Starting FileOffsetBackingStore with file <runs>\core371-mysqlmes-2\recovery\dbz-state\offsets-vs_s5.dat
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Offset store 'org.apache.kafka.connect.storage.FileOffsetBackingStore' successfully started
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'INITIALIZING' to 'CREATING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING_TASKS' to 'STARTING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Waiting max. for 40000 ms for individual source tasks to start.
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.mysql.MySqlSourceInfoStructMaker
+[pool-1-thread-1] INFO io.debezium.openlineage.emitter.NoOpLineageEmitter - You are using a no-op lineage emitter. If you want to emit open lineage event, please set 'openlineage.integration.enabled=true'
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Starting MySqlConnectorTask with configuration:
+   connector.class = io.debezium.connector.mysql.MySqlConnector
+   snapshot.locking.mode = none
+   max.queue.size = 2000
+   record.processing.shutdown.timeout.ms = 1000
+   bootstrap.servers = localhost:9092
+   provide.transaction.metadata = true
+   schema.history.internal.store.only.captured.tables.ddl = false
+   schema.history.internal.store.only.captured.databases.ddl = true
+   include.schema.changes = false
+   record.processing.order = ORDERED
+   schema.history.internal.file.filename = <runs>\core371-mysqlmes-2\recovery\dbz-state\schema-vs_s5.dat
+   tombstones.on.delete = false
+   topic.prefix = verdandi
+   offset.storage.file.filename = <runs>\core371-mysqlmes-2\recovery\dbz-state\offsets-vs_s5.dat
+   poll.interval.ms = 100
+   record.processing.threads = 
+   errors.retry.delay.initial.ms = 300
+   value.converter = org.apache.kafka.connect.json.JsonConverter
+   snapshot.fetch.size = 1000
+   key.converter = org.apache.kafka.connect.json.JsonConverter
+   database.allowPublicKeyRetrieval = false
+   snapshot.include.collection.list = \Qverdandimes\E\.\Qlot\E,\Qverdandimes\E\.\Qinspection\E,\Qverdandimes\E\.\Qdefect\E
+   database.user = verdandi_capture
+   offset.storage = org.apache.kafka.connect.storage.FileOffsetBackingStore
+   database.server.id = 5401
+   offset.flush.timeout.ms = 5000
+   errors.retry.delay.max.ms = 10000
+   heartbeat.interval.ms = 1000
+   database.port = 58120
+   offset.flush.interval.ms = 1000
+   database.ssl.mode = required
+   internal.task.management.timeout.ms = 40000
+   schema.history.internal = io.debezium.storage.file.history.FileSchemaHistory
+   record.processing.with.serial.consumer = false
+   errors.max.retries = -1
+   database.hostname = 127.0.0.1
+   database.password = ********
+   name = verdandi-intake-vs_s5
+   connect.keep.alive.interval.ms = 5000
+   table.include.list = \Qverdandimes\E\.\Qlot\E,\Qverdandimes\E\.\Qinspection\E,\Qverdandimes\E\.\Qdefect\E,\Qverdandimes\E\.\Qmes_audit\E
+   max.batch.size = 500
+   database.include.list = \Qverdandimes\E
+   snapshot.mode = no_data
+
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.DefaultTopicNamingStrategy
+[pool-1-thread-1] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Using 'SHOW BINARY LOG STATUS' to get binary log status
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Found previous partition offset BinlogPartition{serverName='verdandi'} io.debezium.connector.mysql.MySqlPartition@88d77632: {transaction_id=49b3f06b-deb4-11f1-b8b3-0242c0a81005:516573, transaction_data_collection_order_verdandimes.mes_audit=1, transaction_data_collection_order_verdandimes.inspection=2, file=binlog.000018, pos=1323911, gtids=49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-516572, event=11, transaction_data_collection_order_verdandimes.lot=2}
+[pool-1-thread-1] INFO io.debezium.connector.mysql.MySqlDatabaseSchema - Using MySql DdlParserType DEFAULT
+[pool-1-thread-1] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Using 'SHOW BINARY LOG STATUS' to get binary log status
+[pool-1-thread-1] INFO io.debezium.connector.mysql.MySqlConnectorTask - Guardrail validation skipped
+[pool-1-thread-1] INFO io.debezium.connector.mysql.MySqlConnectorTask - Closing connection before starting schema recovery
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[pool-1-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-1-thread-1] INFO io.debezium.connector.binlog.jdbc.BinlogConnectorConnection - GTID Set retained: '49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-516572'
+[pool-1-thread-1] INFO io.debezium.connector.binlog.jdbc.BinlogConnectorConnection - The server's GTID set '49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-516709' contains the connector's stored GTID set '49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-516572'; checking whether any still-needed GTIDs have been purged
+[pool-1-thread-1] INFO io.debezium.connector.binlog.jdbc.BinlogConnectorConnection - Server has already purged '49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515244' GTIDs
+[pool-1-thread-1] INFO io.debezium.connector.binlog.jdbc.BinlogConnectorConnection - GTIDs known by the server but not processed yet '49b3f06b-deb4-11f1-b8b3-0242c0a81005:516573-516709', for replication are available only '49b3f06b-deb4-11f1-b8b3-0242c0a81005:516573-516709'
+[pool-1-thread-1] INFO io.debezium.connector.mysql.MySqlConnectorTask - Reconnecting after validating schema recovery
+[pool-1-thread-1] INFO io.debezium.connector.base.QueueProviderServiceProvider - Using QueueProvider io.debezium.connector.base.DefaultQueueProvider
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component MySqlConnector, id = verdandi named = SignalProcessor
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.SchemaTopicNamingStrategy
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component MySqlConnector, id = verdandi named = change-event-source-coordinator
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component MySqlConnector, id = verdandi named = blocking-snapshot
+[pool-1-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-change-event-source-coordinator
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - All tasks have started successfully.
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'STARTING_TASKS' to 'POLLING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Using io.debezium.embedded.async.ParallelSmtAndConvertBatchProcessor processor
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Metrics registered
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Context created
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.history.SchemaHistoryMetrics - Started database schema history recovery
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.history.SchemaHistoryMetrics - Finished database schema history recovery of 12 change(s) in 401 ms
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - A previous offset indicating a completed snapshot has been found.
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Snapshot ended with SnapshotResult [status=SKIPPED, offset=BinlogOffsetContext{sourceInfoSchema=Schema{io.debezium.connector.mysql.Source:STRUCT}, sourceInfo=BinlogSourceInfo{currentGtid='null', currentBinlogFilename='binlog.000018', currentBinlogPosition=1323911, currentRowNumber=0, serverId=0, sourceTime=null, threadId=-1, currentQuery='null', tableIds=[], databaseName='null'}, snapshotCompleted=false, transactionContext=TransactionContext [currentTransactionId=49b3f06b-deb4-11f1-b8b3-0242c0a81005:516573, perTableEventCount={verdandimes.inspection=2, verdandimes.lot=2, verdandimes.mes_audit=1}, totalEventCount=5], restartGtidSet='49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-516572', currentGtidSet='49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-516572', restartBinlogFilename='binlog.000018', restartBinlogPosition=1323911, restartRowsToSkip=0, restartEventsToSkip=11, currentEventLengthInBytes=0, inTransaction=false, transactionId='null', incrementalSnapshotContext=IncrementalSnapshotContext [windowOpened=false, chunkEndPosition=null, dataCollectionsToSnapshot=[], lastEventKeySent=null, maximumKey=null]}]
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Requested thread factory for component MySqlConnector, id = verdandi named = binlog-client
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Enable ssl REQUIRED mode for connector verdandi
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.monitor.DefaultOffsetActivityMonitorService - Offset activity monitoring is disabled.
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.signal.SignalProcessor - SignalProcessor started. Scheduling it every 5000ms
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-SignalProcessor
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Starting streaming
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - GTID set purged on server: '49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515244'
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Attempting to generate a filtered GTID set
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - GTID set from previous recorded offset: 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-516572
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - GTID set available on server: 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-516739
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Using first available positions for new GTID channels
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Relevant GTID set available on server: 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-516739
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Final merged GTID set to use when connecting to MySQL: 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-516572
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Registering binlog reader with GTID set: '49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-516572'
+11월 17, 2026 6:27:04 오전 com.github.shyiko.mysql.binlog.BinaryLogClient setGtidSet
+INFO: Enabling GTID
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Skip 11 events on streaming start
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Skip 0 rows on streaming start
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-binlog-client
+[blc-127.0.0.1:58120] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-binlog-client
+11월 17, 2026 6:27:04 오전 com.github.shyiko.mysql.binlog.BinaryLogClient resolveDatabaseVersion
+INFO: Database version: 8.4.11 (major=8, minor=4, mariadb=false)
+11월 17, 2026 6:27:04 오전 com.github.shyiko.mysql.binlog.BinaryLogClient tryUpgradeToSSL
+INFO: SSL enabled
+11월 17, 2026 6:27:04 오전 com.github.shyiko.mysql.binlog.BinaryLogClient requestBinaryLogStreamMysql
+INFO: Requesting streaming from position filename: , position: 4, GTID set: 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-516572
+11월 17, 2026 6:27:04 오전 com.github.shyiko.mysql.binlog.BinaryLogClient connect
+INFO: Connected to 127.0.0.1:58120 at 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-516572 (sid:5401, cid:190)
+[blc-127.0.0.1:58120] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Connected to binlog at 127.0.0.1:58120, starting at BinlogOffsetContext{sourceInfoSchema=Schema{io.debezium.connector.mysql.Source:STRUCT}, sourceInfo=BinlogSourceInfo{currentGtid='null', currentBinlogFilename='binlog.000018', currentBinlogPosition=1323911, currentRowNumber=0, serverId=0, sourceTime=null, threadId=-1, currentQuery='null', tableIds=[], databaseName='null'}, snapshotCompleted=false, transactionContext=TransactionContext [currentTransactionId=49b3f06b-deb4-11f1-b8b3-0242c0a81005:516573, perTableEventCount={verdandimes.inspection=2, verdandimes.lot=2, verdandimes.mes_audit=1}, totalEventCount=5], restartGtidSet='49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-516572', currentGtidSet='49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-516572', restartBinlogFilename='binlog.000018', restartBinlogPosition=1323911, restartRowsToSkip=0, restartEventsToSkip=11, currentEventLengthInBytes=0, inTransaction=false, transactionId='null', incrementalSnapshotContext=IncrementalSnapshotContext [windowOpened=false, chunkEndPosition=null, dataCollectionsToSnapshot=[], lastEventKeySent=null, maximumKey=null]}
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Waiting for keepalive thread to start
+[blc-127.0.0.1:58120] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-binlog-client
+[blc-127.0.0.1:58120] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Skipping previously processed row event: Event{header=EventHeaderV4{timestamp=1794864421000, eventType=EXT_WRITE_ROWS, serverId=1, headerLength=19, dataLength=61, nextPosition=1324226, flags=0}, data=WriteRowsEventData{tableId=87, includedColumns={0, 1, 2, 3, 4, 5}, rows=[
+    [844484, [B@2071eef5, [B@7cd5f20f, 2026-11-16T21:27:01.291205, 9.159, [B@523b8093]
+]}}
+[blc-127.0.0.1:58120] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Skipping previously processed row event: Event{header=EventHeaderV4{timestamp=1794864421000, eventType=EXT_UPDATE_ROWS, serverId=1, headerLength=19, dataLength=87, nextPosition=1324452, flags=0}, data=UpdateRowsEventData{tableId=85, includedColumnsBeforeUpdate={0, 1, 2, 3, 4}, includedColumns={0, 1, 2, 3, 4}, rows=[
+    {before=[[B@3a06dd53, [B@5f030d75, [B@4aca3b0, 2026-11-12T17:19:29.962437, [B@68b31beb], after=[[B@64d3afeb, [B@237c6ea1, [B@42ace85d, 2026-11-12T17:19:29.962437, [B@32b0dfa0]}
+]}}
+[blc-127.0.0.1:58120] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Skipping previously processed row event: Event{header=EventHeaderV4{timestamp=1794864421000, eventType=EXT_WRITE_ROWS, serverId=1, headerLength=19, dataLength=61, nextPosition=1324673, flags=0}, data=WriteRowsEventData{tableId=87, includedColumns={0, 1, 2, 3, 4, 5}, rows=[
+    [844485, [B@4be592ea, [B@bacf451, 2026-11-16T21:27:01.293031, 8.185, [B@2ee71b79]
+]}}
+[blc-127.0.0.1:58120] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Skipping previously processed row event: Event{header=EventHeaderV4{timestamp=1794864421000, eventType=EXT_WRITE_ROWS, serverId=1, headerLength=19, dataLength=50, nextPosition=1324862, flags=0}, data=WriteRowsEventData{tableId=85, includedColumns={0, 1, 2, 3, 4}, rows=[
+    [[B@1a9e9cda, [B@7d8b3fa1, [B@11e9523d, 2026-11-16T21:27:01.293894, [B@743afaa]
+]}}
+[blc-127.0.0.1:58120] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Skipping previously processed row event: Event{header=EventHeaderV4{timestamp=1794864421000, eventType=EXT_WRITE_ROWS, serverId=1, headerLength=19, dataLength=55, nextPosition=1325034, flags=0}, data=WriteRowsEventData{tableId=89, includedColumns={0, 1, 2}, rows=[
+    [[B@69559bd4, 4, 2026-11-16T21:27:01.294751]
+]}}
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Keepalive thread is running
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 2271 records sent during previous 00:00:05.166, last recorded offset of {server=verdandi} partition is {transaction_id=49b3f06b-deb4-11f1-b8b3-0242c0a81005:516956, transaction_data_collection_order_verdandimes.mes_audit=1, ts_sec=1794864428, file=binlog.000018, pos=1709072, transaction_data_collection_order_verdandimes.defect=1, gtids=49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-516955, server_id=1, event=5}
+[main] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = <runs>\core371-mysqlmes-2\recovery\dbz-state\offsets-vs_s5.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING' to 'INITIALIZING'
+[pool-3-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.mysql.MySqlSourceInfoStructMaker
+[pool-3-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component MySqlConnector, id = verdandi named = connection-validation
+[pool-3-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-connection-validation
+[debezium-mysqlconnector-verdandi-connection-validation] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Using 'SHOW BINARY LOG STATUS' to get binary log status
+[debezium-mysqlconnector-verdandi-connection-validation] INFO io.debezium.connector.binlog.BinlogConnector - Successfully tested connection for jdbc:mysql://127.0.0.1:58120/?useInformationSchema=true&nullCatalogMeansCurrent=false&useUnicode=true&characterEncoding=UTF-8&characterSetResults=UTF-8&zeroDateTimeBehavior=CONVERT_TO_NULL&connectTimeout=30000 with user 'verdandi_capture'
+[debezium-mysqlconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[debezium-mysqlconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Found offset store provider 'file' for 'org.apache.kafka.connect.storage.FileOffsetBackingStore'
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = value
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = <runs>\core371-mysqlmes-2\recovery\dbz-state\offsets-vs_s5.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-3-thread-1] INFO org.apache.kafka.connect.storage.FileOffsetBackingStore - Starting FileOffsetBackingStore with file <runs>\core371-mysqlmes-2\recovery\dbz-state\offsets-vs_s5.dat
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Offset store 'org.apache.kafka.connect.storage.FileOffsetBackingStore' successfully started
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'INITIALIZING' to 'CREATING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING_TASKS' to 'STARTING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Waiting max. for 40000 ms for individual source tasks to start.
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.mysql.MySqlSourceInfoStructMaker
+[pool-1-thread-1] INFO io.debezium.openlineage.emitter.NoOpLineageEmitter - You are using a no-op lineage emitter. If you want to emit open lineage event, please set 'openlineage.integration.enabled=true'
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Starting MySqlConnectorTask with configuration:
+   connector.class = io.debezium.connector.mysql.MySqlConnector
+   snapshot.locking.mode = none
+   max.queue.size = 2000
+   record.processing.shutdown.timeout.ms = 1000
+   bootstrap.servers = localhost:9092
+   provide.transaction.metadata = true
+   schema.history.internal.store.only.captured.tables.ddl = false
+   schema.history.internal.store.only.captured.databases.ddl = true
+   include.schema.changes = false
+   record.processing.order = ORDERED
+   schema.history.internal.file.filename = <runs>\core371-mysqlmes-2\recovery\dbz-state\schema-vs_s5.dat
+   tombstones.on.delete = false
+   topic.prefix = verdandi
+   offset.storage.file.filename = <runs>\core371-mysqlmes-2\recovery\dbz-state\offsets-vs_s5.dat
+   poll.interval.ms = 100
+   record.processing.threads = 
+   errors.retry.delay.initial.ms = 300
+   value.converter = org.apache.kafka.connect.json.JsonConverter
+   snapshot.fetch.size = 1000
+   key.converter = org.apache.kafka.connect.json.JsonConverter
+   database.allowPublicKeyRetrieval = false
+   snapshot.include.collection.list = \Qverdandimes\E\.\Qlot\E,\Qverdandimes\E\.\Qinspection\E,\Qverdandimes\E\.\Qdefect\E
+   database.user = verdandi_capture
+   offset.storage = org.apache.kafka.connect.storage.FileOffsetBackingStore
+   database.server.id = 5401
+   offset.flush.timeout.ms = 5000
+   errors.retry.delay.max.ms = 10000
+   heartbeat.interval.ms = 1000
+   database.port = 58120
+   offset.flush.interval.ms = 1000
+   database.ssl.mode = required
+   internal.task.management.timeout.ms = 40000
+   schema.history.internal = io.debezium.storage.file.history.FileSchemaHistory
+   record.processing.with.serial.consumer = false
+   errors.max.retries = -1
+   database.hostname = 127.0.0.1
+   database.password = ********
+   name = verdandi-intake-vs_s5
+   connect.keep.alive.interval.ms = 5000
+   table.include.list = \Qverdandimes\E\.\Qlot\E,\Qverdandimes\E\.\Qinspection\E,\Qverdandimes\E\.\Qdefect\E,\Qverdandimes\E\.\Qmes_audit\E
+   max.batch.size = 500
+   database.include.list = \Qverdandimes\E
+   snapshot.mode = no_data
+
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.DefaultTopicNamingStrategy
+[pool-1-thread-1] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Using 'SHOW BINARY LOG STATUS' to get binary log status
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Found previous partition offset BinlogPartition{serverName='verdandi'} io.debezium.connector.mysql.MySqlPartition@88d77632: {transaction_id=49b3f06b-deb4-11f1-b8b3-0242c0a81005:517165, transaction_data_collection_order_verdandimes.mes_audit=1, transaction_data_collection_order_verdandimes.inspection=1, file=binlog.000018, pos=1906196, gtids=49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-517164, event=7, transaction_data_collection_order_verdandimes.lot=1}
+[pool-1-thread-1] INFO io.debezium.connector.mysql.MySqlDatabaseSchema - Using MySql DdlParserType DEFAULT
+[pool-1-thread-1] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Using 'SHOW BINARY LOG STATUS' to get binary log status
+[pool-1-thread-1] INFO io.debezium.connector.mysql.MySqlConnectorTask - Guardrail validation skipped
+[pool-1-thread-1] INFO io.debezium.connector.mysql.MySqlConnectorTask - Closing connection before starting schema recovery
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[pool-1-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-1-thread-1] INFO io.debezium.connector.binlog.jdbc.BinlogConnectorConnection - GTID Set retained: '49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-517164'
+[pool-1-thread-1] INFO io.debezium.connector.binlog.jdbc.BinlogConnectorConnection - The server's GTID set '49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-517788' contains the connector's stored GTID set '49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-517164'; checking whether any still-needed GTIDs have been purged
+[pool-1-thread-1] INFO io.debezium.connector.binlog.jdbc.BinlogConnectorConnection - Server has already purged '49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515244' GTIDs
+[pool-1-thread-1] INFO io.debezium.connector.binlog.jdbc.BinlogConnectorConnection - GTIDs known by the server but not processed yet '49b3f06b-deb4-11f1-b8b3-0242c0a81005:517165-517788', for replication are available only '49b3f06b-deb4-11f1-b8b3-0242c0a81005:517165-517788'
+[pool-1-thread-1] INFO io.debezium.connector.mysql.MySqlConnectorTask - Reconnecting after validating schema recovery
+[pool-1-thread-1] INFO io.debezium.connector.base.QueueProviderServiceProvider - Using QueueProvider io.debezium.connector.base.DefaultQueueProvider
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component MySqlConnector, id = verdandi named = SignalProcessor
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.SchemaTopicNamingStrategy
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component MySqlConnector, id = verdandi named = change-event-source-coordinator
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component MySqlConnector, id = verdandi named = blocking-snapshot
+[pool-1-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-change-event-source-coordinator
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - All tasks have started successfully.
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'STARTING_TASKS' to 'POLLING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Using io.debezium.embedded.async.ParallelSmtAndConvertBatchProcessor processor
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Metrics registered
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Context created
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.history.SchemaHistoryMetrics - Started database schema history recovery
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.history.SchemaHistoryMetrics - Finished database schema history recovery of 12 change(s) in 534 ms
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - A previous offset indicating a completed snapshot has been found.
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Snapshot ended with SnapshotResult [status=SKIPPED, offset=BinlogOffsetContext{sourceInfoSchema=Schema{io.debezium.connector.mysql.Source:STRUCT}, sourceInfo=BinlogSourceInfo{currentGtid='null', currentBinlogFilename='binlog.000018', currentBinlogPosition=1906196, currentRowNumber=0, serverId=0, sourceTime=null, threadId=-1, currentQuery='null', tableIds=[], databaseName='null'}, snapshotCompleted=false, transactionContext=TransactionContext [currentTransactionId=49b3f06b-deb4-11f1-b8b3-0242c0a81005:517165, perTableEventCount={verdandimes.inspection=1, verdandimes.lot=1, verdandimes.mes_audit=1}, totalEventCount=3], restartGtidSet='49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-517164', currentGtidSet='49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-517164', restartBinlogFilename='binlog.000018', restartBinlogPosition=1906196, restartRowsToSkip=0, restartEventsToSkip=7, currentEventLengthInBytes=0, inTransaction=false, transactionId='null', incrementalSnapshotContext=IncrementalSnapshotContext [windowOpened=false, chunkEndPosition=null, dataCollectionsToSnapshot=[], lastEventKeySent=null, maximumKey=null]}]
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Requested thread factory for component MySqlConnector, id = verdandi named = binlog-client
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Enable ssl REQUIRED mode for connector verdandi
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.monitor.DefaultOffsetActivityMonitorService - Offset activity monitoring is disabled.
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.signal.SignalProcessor - SignalProcessor started. Scheduling it every 5000ms
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-SignalProcessor
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Starting streaming
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - GTID set purged on server: '49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-515244'
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Attempting to generate a filtered GTID set
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - GTID set from previous recorded offset: 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-517164
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - GTID set available on server: 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-517821
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Using first available positions for new GTID channels
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Relevant GTID set available on server: 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-517821
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.mysql.jdbc.MySqlConnection - Final merged GTID set to use when connecting to MySQL: 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-517164
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Registering binlog reader with GTID set: '49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-517164'
+11월 17, 2026 6:27:27 오전 com.github.shyiko.mysql.binlog.BinaryLogClient setGtidSet
+INFO: Enabling GTID
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Skip 7 events on streaming start
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Skip 0 rows on streaming start
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-binlog-client
+[blc-127.0.0.1:58120] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-binlog-client
+11월 17, 2026 6:27:27 오전 com.github.shyiko.mysql.binlog.BinaryLogClient resolveDatabaseVersion
+INFO: Database version: 8.4.11 (major=8, minor=4, mariadb=false)
+11월 17, 2026 6:27:27 오전 com.github.shyiko.mysql.binlog.BinaryLogClient tryUpgradeToSSL
+INFO: SSL enabled
+11월 17, 2026 6:27:27 오전 com.github.shyiko.mysql.binlog.BinaryLogClient requestBinaryLogStreamMysql
+INFO: Requesting streaming from position filename: , position: 4, GTID set: 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-517164
+11월 17, 2026 6:27:27 오전 com.github.shyiko.mysql.binlog.BinaryLogClient connect
+INFO: Connected to 127.0.0.1:58120 at 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-517164 (sid:5401, cid:197)
+[blc-127.0.0.1:58120] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Connected to binlog at 127.0.0.1:58120, starting at BinlogOffsetContext{sourceInfoSchema=Schema{io.debezium.connector.mysql.Source:STRUCT}, sourceInfo=BinlogSourceInfo{currentGtid='null', currentBinlogFilename='binlog.000018', currentBinlogPosition=1906196, currentRowNumber=0, serverId=0, sourceTime=null, threadId=-1, currentQuery='null', tableIds=[], databaseName='null'}, snapshotCompleted=false, transactionContext=TransactionContext [currentTransactionId=49b3f06b-deb4-11f1-b8b3-0242c0a81005:517165, perTableEventCount={verdandimes.inspection=1, verdandimes.lot=1, verdandimes.mes_audit=1}, totalEventCount=3], restartGtidSet='49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-517164', currentGtidSet='49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-517164', restartBinlogFilename='binlog.000018', restartBinlogPosition=1906196, restartRowsToSkip=0, restartEventsToSkip=7, currentEventLengthInBytes=0, inTransaction=false, transactionId='null', incrementalSnapshotContext=IncrementalSnapshotContext [windowOpened=false, chunkEndPosition=null, dataCollectionsToSnapshot=[], lastEventKeySent=null, maximumKey=null]}
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Waiting for keepalive thread to start
+[blc-127.0.0.1:58120] INFO io.debezium.util.Threads - Creating thread debezium-mysqlconnector-verdandi-binlog-client
+[blc-127.0.0.1:58120] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Skipping previously processed row event: Event{header=EventHeaderV4{timestamp=1794864433000, eventType=EXT_WRITE_ROWS, serverId=1, headerLength=19, dataLength=61, nextPosition=1906511, flags=0}, data=WriteRowsEventData{tableId=87, includedColumns={0, 1, 2, 3, 4, 5}, rows=[
+    [845520, [B@4ca92f66, [B@3290192a, 2026-11-16T21:27:13.130937, 10.45, [B@562cf4e9]
+]}}
+[blc-127.0.0.1:58120] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Skipping previously processed row event: Event{header=EventHeaderV4{timestamp=1794864433000, eventType=EXT_WRITE_ROWS, serverId=1, headerLength=19, dataLength=50, nextPosition=1906700, flags=0}, data=WriteRowsEventData{tableId=85, includedColumns={0, 1, 2, 3, 4}, rows=[
+    [[B@537b3355, [B@61103959, [B@7e4fb921, 2026-11-16T21:27:13.131922, [B@4ff581bd]
+]}}
+[blc-127.0.0.1:58120] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Skipping previously processed row event: Event{header=EventHeaderV4{timestamp=1794864433000, eventType=EXT_WRITE_ROWS, serverId=1, headerLength=19, dataLength=55, nextPosition=1906872, flags=0}, data=WriteRowsEventData{tableId=89, includedColumns={0, 1, 2}, rows=[
+    [[B@451ef28d, 2, 2026-11-16T21:27:13.132989]
+]}}
+[debezium-mysqlconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.binlog.BinlogStreamingChangeEventSource - Keepalive thread is running
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 2575 records sent during previous 00:00:05.108, last recorded offset of {server=verdandi} partition is {transaction_id=49b3f06b-deb4-11f1-b8b3-0242c0a81005:517601, transaction_data_collection_order_verdandimes.mes_audit=1, transaction_data_collection_order_verdandimes.inspection=2, ts_sec=1794864442, file=binlog.000018, pos=2342254, gtids=49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-517600, row=1, server_id=1, event=6}
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 5672 records sent during previous 00:00:09.943, last recorded offset of {server=verdandi} partition is {transaction_id=49b3f06b-deb4-11f1-b8b3-0242c0a81005:518573, transaction_data_collection_order_verdandimes.mes_audit=1, ts_sec=1794864461, file=binlog.000018, pos=3297571, gtids=49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-518572, server_id=1, event=5, transaction_data_collection_order_verdandimes.lot=1}
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 6046 records sent during previous 00:00:20.039, last recorded offset of {server=verdandi} partition is {transaction_id=49b3f06b-deb4-11f1-b8b3-0242c0a81005:519589, transaction_data_collection_order_verdandimes.mes_audit=1, ts_sec=1794864481, file=binlog.000018, pos=4320025, transaction_data_collection_order_verdandimes.defect=1, gtids=49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-519588, server_id=1, event=5}
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 11775 records sent during previous 00:00:40.051, last recorded offset of {server=verdandi} partition is {transaction_id=49b3f06b-deb4-11f1-b8b3-0242c0a81005:521592, transaction_data_collection_order_verdandimes.mes_audit=1, ts_sec=1794864521, file=binlog.000018, pos=6307267, transaction_data_collection_order_verdandimes.defect=1, gtids=49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-521591, server_id=1, event=5}
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 7640 records sent during previous 00:01:22.113, last recorded offset of {server=verdandi} partition is {ts_sec=1794864547, file=binlog.000018, pos=7592668, gtids=49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-522894, server_id=1}
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 40 records sent during previous 00:02:40.007, last recorded offset of {server=verdandi} partition is {ts_sec=1794864547, file=binlog.000018, pos=7592668, gtids=49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-522894, server_id=1}

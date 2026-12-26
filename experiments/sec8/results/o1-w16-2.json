@@ -1,0 +1,60 @@
+{
+  "commit_scn_vs_commit_record_mismatch": 0,
+  "experiment": "O1",
+  "markers_committed": 70481,
+  "markers_issued": 70481,
+  "markers_mined": 70481,
+  "modes": {
+    "asof": {
+      "statements": 2302,
+      "missed_at_or_below_l0": 0,
+      "seen_above_l1": 0,
+      "max_visible_markers_above_l1": 0,
+      "markers_with_commit_scn_equal_l0": 0,
+      "markers_with_commit_scn_equal_l0_seen": 0,
+      "markers_above_l1_unseen": 132606,
+      "undecided": 0,
+      "undecided_visible": 0,
+      "max_undecided_per_statement": 0,
+      "mean_undecided_per_statement": 0,
+      "statements_with_counted_prefix_above_l0": 0
+    },
+    "back": {
+      "statements": 2161,
+      "missed_at_or_below_l0": 0,
+      "seen_above_l1": 0,
+      "max_visible_markers_above_l1": 0,
+      "markers_with_commit_scn_equal_l0": 948,
+      "markers_with_commit_scn_equal_l0_seen": 948,
+      "markers_above_l1_unseen": 316617,
+      "undecided": 0,
+      "undecided_visible": 0,
+      "max_undecided_per_statement": 0,
+      "mean_undecided_per_statement": 0,
+      "statements_with_counted_prefix_above_l0": 0
+    },
+    "plain": {
+      "statements": 1778,
+      "missed_at_or_below_l0": 0,
+      "seen_above_l1": 0,
+      "max_visible_markers_above_l1": 0,
+      "markers_with_commit_scn_equal_l0": 0,
+      "markers_with_commit_scn_equal_l0_seen": 0,
+      "markers_above_l1_unseen": 16312,
+      "undecided": 118103,
+      "undecided_visible": 18789,
+      "max_undecided_per_statement": 549,
+      "mean_undecided_per_statement": 66.42463442069742,
+      "statements_with_counted_prefix_above_l0": 0
+    }
+  },
+  "readers": 6,
+  "scn_end": 4019354,
+  "scn_start": 3857750,
+  "seconds": 60,
+  "statements": 6241,
+  "undo_retention": "900",
+  "version": "Oracle AI Database 26ai Free Release 23.26.3.0.0 - Develop, Learn, and Run for Free\nVersion 23.26.3.0.0",
+  "write_errors": 0,
+  "writers": 16
+}

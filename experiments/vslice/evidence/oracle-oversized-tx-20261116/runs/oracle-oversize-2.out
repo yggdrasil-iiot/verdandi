@@ -1,0 +1,13 @@
+{"initial_sync_s": 98.0, "step": "S1", "t": 120.5}
+{"supervise_exit": 78, "seconds": 24.0, "step": "S2", "t": 145.3}
+{"equal": true, "step": "S3", "t": 374.8}
+{
+ "S1_initial_sync": true,
+ "S2_job_exit_78": true,
+ "S2_out_of_memory_event": true,
+ "S2_supervise_stopped_out_of_memory": true,
+ "S2_not_started_again": true,
+ "S2_sink_kept_no_gap": true,
+ "S3_remedy_sink_equals_source": true
+} 
+pass True

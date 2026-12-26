@@ -1,0 +1,14 @@
+{"ssl_mode":"disabled","truststore":"","type":"source_tls","utc":1794846728367000000}
+{"running":"1","type":"agent_status","utc":1794846728844000000}
+{"holder":"intake-i18","reason":"initial sync","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794846729030000000}
+{"rate":20000.0,"reason":"LOCAL_BUDGET","governor_mode":"","after":"","type":"snapshot_permit_granted","utc":1794846729031000000}
+{"lsn":"0000002b:00000f78:001c","offset":"{event_serial_no=1, command_id=null, commit_lsn=0000002b:00000f78:001c, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=true}","type":"snapshot_point","utc":1794846730199000000}
+{"state":"INITIAL_SNAPSHOT","point":"0000002b00000f78001c","rows":2,"tombstoned":0,"reason":"initial sync","type":"resync","utc":1794846730226000000}
+{"holder":"intake-i18","type":"snapshot_permit_released","utc":1794846730227000000}
+{"slot":"i18","start":"0000002b:00000f78:001c","type":"capture_started","utc":1794846730227000000}
+{"proven":"0000002b:00000f78:001c","type":"heartbeat_lsn","utc":1794846730262000000}
+{"proven":"0000002c:00000f60:001c","type":"heartbeat_lsn","utc":1794846741338000000}
+{"ssl_mode":"disabled","truststore":"","type":"source_tls","utc":1794846743883000000}
+{"running":"1","type":"agent_status","utc":1794846744380000000}
+{"slot":"i18","start":"0000002c:00000f60:001c","type":"capture_started","utc":1794846745335000000}
+{"proven":"0000002d:00000218:0004","type":"heartbeat_lsn","utc":1794846746367000000}

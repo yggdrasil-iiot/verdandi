@@ -1,0 +1,27 @@
+{"ssl_mode":"disabled","truststore":"","type":"source_tls","utc":1794800493635000000}
+{"running":"1","type":"agent_status","utc":1794800494218000000}
+{"slot":"vs_inventory","type":"unfinished_resync_restarted","utc":1794800494449000000}
+{"holder":"intake-vs_inventory","reason":"resync restarted after crash","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794800494451000000}
+{"reason":"CONTROLLER_STARTING","governor_mode":"DEGRADED","type":"snapshot_permit_denied","utc":1794800494625000000}
+{"rate":20000.0,"reason":"GRANTED","governor_mode":"NORMAL","after":"CONTROLLER_STARTING","type":"snapshot_permit_granted","utc":1794800500646000000}
+{"rows":94001,"rate":20000.0,"rows_per_s":18755,"type":"snapshot_progress","utc":1794800506427000000}
+{"rows":194001,"rate":20000.0,"rows_per_s":19992,"type":"snapshot_progress","utc":1794800511429000000}
+{"rows":294334,"rate":20000.0,"rows_per_s":20042,"type":"snapshot_progress","utc":1794800516436000000}
+{"rows":392895,"rate":20000.0,"rows_per_s":19697,"type":"snapshot_progress","utc":1794800521440000000}
+{"rows":492895,"rate":20000.0,"rows_per_s":19996,"type":"snapshot_progress","utc":1794800526441000000}
+{"rows":592918,"rate":20000.0,"rows_per_s":20003,"type":"snapshot_progress","utc":1794800531441000000}
+{"rows":693001,"rate":20000.0,"rows_per_s":19962,"type":"snapshot_progress","utc":1794800536454000000}
+{"rows":793001,"rate":20000.0,"rows_per_s":19991,"type":"snapshot_progress","utc":1794800541457000000}
+{"rows":893325,"rate":20000.0,"rows_per_s":20048,"type":"snapshot_progress","utc":1794800546461000000}
+{"rows":993369,"rate":20000.0,"rows_per_s":19999,"type":"snapshot_progress","utc":1794800551463000000}
+{"lsn":"000000fb:0001fd80:0004","offset":"{event_serial_no=1, command_id=null, commit_lsn=000000fb:0001fd80:0004, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=true}","type":"snapshot_point","utc":1794800554958000000}
+{"state":"GAP_RESYNCED","point":"000000fb0001fd800004","rows":1061367,"tombstoned":0,"reason":"resync restarted after crash","type":"resync","utc":1794800593142000000}
+{"holder":"intake-vs_inventory","type":"snapshot_permit_released","utc":1794800593142000000}
+{"slot":"vs_inventory","start":"000000fb:0001fd80:0004","type":"capture_started","utc":1794800593184000000}
+{"proven":"000000fb:0001fd80:0004","type":"heartbeat_lsn","utc":1794800593261000000}
+{"proven":"000000fc:00000a90:0005","type":"heartbeat_lsn","utc":1794800604043000000}
+{"proven":"000000fc:00002428:0005","type":"heartbeat_lsn","utc":1794800614042000000}
+{"proven":"000000fc:00003c80:0007","type":"heartbeat_lsn","utc":1794800624069000000}
+{"proven":"000000fc:00005768:0004","type":"heartbeat_lsn","utc":1794800634825000000}
+{"proven":"000000fc:000066f8:0005","type":"heartbeat_lsn","utc":1794800651141000000}
+{"proven":"000000fc:000066f8:0005","type":"heartbeat_lsn","utc":1794800662349000000}

@@ -1,0 +1,7 @@
+# idle Oracle source vs sink verdandipilot9_oracle after rehearsal 9 (kit 9d30a11)
+table|source|sink live rows
+VERDANDIMES.LOT|136885|136885
+VERDANDIMES.INSPECTION|909222|909222
+VERDANDIMES.DEFECT|111286|111286
+sink_reconcile findings: 0
+sink_reconcile_tables rows (DIVERGED/EQUAL marks): 0

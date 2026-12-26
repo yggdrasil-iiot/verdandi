@@ -1,0 +1,4 @@
+{"cpu_flags":5,"cpu_rate":1000,"exclusive_owner":true,"job":380,"job_name":"Local\\Verdandi-Controller-734e55dd36f9bdc8ac2dff4bc8ea2edea5e6769c45dcd20a65218f4cd53ceb30","memory_mib":1024,"owner":"Go Local Executor","previous_job_found":false,"previous_tree_fenced":true,"type":"local_root_limits","utc":1794896767692806200}
+{"expected_slots":[{"name":"verdandi_pilot","type":"logical","plugin":"pgoutput","database":"verdandimes","active":false,"user":""}],"slot":"verdandi_pilot","type":"capture_metrics_started","utc":1794896767701955400}
+{"epoch":1,"pending":0,"previous_tree_fenced":true,"tasks":0,"type":"controller_reconciled","utc":1794896767716727500}
+{"capacity":{"memory_mib":768,"cpu_milli":800,"spill_mib":4096,"slots":3},"epoch":1,"slots":3,"type":"controller_ready","url":"http://127.0.0.1:58102","utc":1794896767717799100}

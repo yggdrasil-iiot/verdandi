@@ -1,0 +1,35 @@
+﻿cmdlines both kits running processes=8 password_hits=0 refs=14
+controller  PID 13388   running
+collector   PID 27664   running
+reconciler  PID 25160   running
+controller  mode=PAUSED capture="NORMAL" streaming=
+collector last event: {"wait_pos":"000000050d4d3378","write_lsn":"5/D4D3378","reply_us":1794887758311000,"heartbeat_ms":1794887767743,"type":"reconcile_quiet","utc":1794887767837000000}
+reconciler last event: {"batch":1,"behind":328,"judge_ms":813,"paced_ms":1,"pass":1,"read_ms":131,"rows":5000,"table":"public.inspection","type":"reconcile_chunk","utc":1794887921538842100,"via":"quiet","wait_ms":2}
+exit 0
+controller  PID 12384   running
+collector   PID 31600   running
+reconciler  PID 26728   running
+controller  mode=PAUSED capture="NORMAL" streaming=
+collector last event: {"slot":"verdandi_pilot_mysql","start":"49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-524417","type":"capture_started","utc":1794887895554000000}
+reconciler last event: {"batch":1,"behind":0,"judge_ms":302,"paced_ms":1,"pass":1,"read_ms":33,"rows":3450,"table":"verdandimes.defect","type":"reconcile_chunk","utc":1794887915619593600,"via":"cursor","wait_ms":1}
+exit 0
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58102 (held by this kit's controller)
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal4>/pg/state
+exit 0
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58202 (held by this kit's controller)
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal4>/mysql/state
+exit 0
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+FAIL  port 58202 is in use by PID 12384
+exit 1
+reconcile pg 717.7
+reconcile mysql 0

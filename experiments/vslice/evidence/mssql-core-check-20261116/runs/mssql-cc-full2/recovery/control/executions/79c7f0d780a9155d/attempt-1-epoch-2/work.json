@@ -1,0 +1,34 @@
+{
+  "Mode": "ref",
+  "Name": "defect_pareto",
+  "Root": "<runs>\\mssql-cc-full2\\recovery\\control\\executions\\79c7f0d780a9155dcf7e499708a5c8123c042088f4b406d0f9fd7c589581417d\\attempt-1-epoch-2",
+  "URL": "",
+  "SQL": "SELECT station, code, sum(qty) AS qty, count(*) AS records FROM defect GROUP BY station, code ORDER BY qty DESC, station, code",
+  "Output": "<runs>\\mssql-cc-full2\\recovery\\control\\executions\\79c7f0d780a9155dcf7e499708a5c8123c042088f4b406d0f9fd7c589581417d\\attempt-1-epoch-2\\output.part.csv",
+  "Fault": "",
+  "Attempt": 1,
+  "Managed": true,
+  "Barrier": false,
+  "Inputs": [
+    {
+      "Path": "<runs>\\mssql-cc-full2\\recovery\\store\\snapshots\\000001020001c3700006-a5a859c6\\dbo.defect.csv",
+      "SHA": "b1d22131e7f5c113e491e190ed59bac30e14cbce1e7024e57d8805ff6a9faf64",
+      "Bytes": 3261892,
+      "Rows": 116909
+    }
+  ],
+  "Views": [
+    {
+      "Name": "defect",
+      "Columns": [
+        "defect_id BIGINT",
+        "lot_id VARCHAR",
+        "station VARCHAR",
+        "code VARCHAR",
+        "qty INTEGER"
+      ]
+    }
+  ],
+  "SourceLSN": "00000102:0001c370:0006",
+  "MinSourceLSN": "00000102:0001c370:0006"
+}

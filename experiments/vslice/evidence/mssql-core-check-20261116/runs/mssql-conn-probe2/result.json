@@ -1,0 +1,28 @@
+{
+ "writer": {
+  "commits": 1867,
+  "failures": 0,
+  "next_id": 124209,
+  "type": "writer_done",
+  "utc": 1794800468585110200
+ },
+ "writer_on": true,
+ "seconds": 40.3,
+ "samples": 74,
+ "distinct_connections": [
+  {
+   "session_id": "60",
+   "login_time": "2026-11-16T03:40:26.877",
+   "connect_time": "2026-11-16T03:40:26.860",
+   "first_seen_s": 0.45,
+   "times_seen": 74
+  }
+ ],
+ "xe": {
+  "login": 0,
+  "login_cached": 0,
+  "logout": 0
+ },
+ "xe_login_sessions": [],
+ "statements": 3
+}

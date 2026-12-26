@@ -1,0 +1,19 @@
+{"ssl_mode":"verify_identity","truststore":"<repo>\\experiments\\vslice\\tls\\oracle-truststore.p12","type":"source_tls","utc":1794669667996000000}
+{"holder":"intake-vs_reconcile","reason":"initial sync","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794669668406000000}
+{"rate":20000.0,"reason":"GRANTED","governor_mode":"NORMAL","after":"","type":"snapshot_permit_granted","utc":1794669668518000000}
+{"rows":99001,"rate":20000.0,"rows_per_s":19786,"type":"snapshot_progress","utc":1794669677594000000}
+{"rows":199001,"rate":20000.0,"rows_per_s":19974,"type":"snapshot_progress","utc":1794669682601000000}
+{"rows":299437,"rate":20000.0,"rows_per_s":20071,"type":"snapshot_progress","utc":1794669687605000000}
+{"rows":399555,"rate":20000.0,"rows_per_s":19999,"type":"snapshot_progress","utc":1794669692611000000}
+{"rows":499603,"rate":20000.0,"rows_per_s":20010,"type":"snapshot_progress","utc":1794669697611000000}
+{"rows":599627,"rate":20000.0,"rows_per_s":19993,"type":"snapshot_progress","utc":1794669702614000000}
+{"rows":699728,"rate":20000.0,"rows_per_s":19998,"type":"snapshot_progress","utc":1794669707620000000}
+{"rows":799849,"rate":20000.0,"rows_per_s":19999,"type":"snapshot_progress","utc":1794669712626000000}
+{"rows":899922,"rate":20000.0,"rows_per_s":20002,"type":"snapshot_progress","utc":1794669717629000000}
+{"rows":999943,"rate":20000.0,"rows_per_s":19996,"type":"snapshot_progress","utc":1794669722631000000}
+{"rows":1099953,"rate":20000.0,"rows_per_s":20002,"type":"snapshot_progress","utc":1794669727631000000}
+{"scn":14793522,"offset":"{commit_scn=null, snapshot_scn=14793522, snapshot=INITIAL, snapshot_completed=true, scn=14793522}","type":"snapshot_point","utc":1794669728759000000}
+{"state":"INITIAL_SNAPSHOT","point":"0000000000e1bb32","rows":1117730,"tombstoned":0,"reason":"initial sync","type":"resync","utc":1794669759348000000}
+{"holder":"intake-vs_reconcile","type":"snapshot_permit_released","utc":1794669759348000000}
+{"slot":"vs_reconcile","start":"14793522","type":"capture_started","utc":1794669759352000000}
+{"read_through":14793522,"type":"heartbeat_scn","utc":1794669759357000000}

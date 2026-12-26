@@ -1,0 +1,270 @@
+{
+ "runs": {
+  "permit-priority-1": {
+   "ttl_s": 10.0,
+   "window_s": 3.0,
+   "cases": {
+    "S1_priority": {
+     "snapshot_first_ask": 5.279,
+     "snapshot_grants": 4,
+     "snapshot_releases": 1,
+     "reconciler_snapshot_waiting": 1,
+     "reconciler_refusals": {
+      "SNAPSHOT_WAITING": 1,
+      "SOURCE_READ_BUSY": 8
+     },
+     "overlaps": [],
+     "snapshot_wait_s": 1.003,
+     "reconciler_back_s": 0.038,
+     "checks": {
+      "no_overlap": true,
+      "snapshot_waiting_fired": true,
+      "snapshot_granted_3s": true,
+      "reconciler_resumes_2s": true
+     },
+     "events": 33
+    },
+    "S2_abandoned": {
+     "snapshot_first_ask": 34.456,
+     "snapshot_grants": 0,
+     "snapshot_releases": 0,
+     "reconciler_snapshot_waiting": 3,
+     "reconciler_refusals": {
+      "SNAPSHOT_WAITING": 3
+     },
+     "overlaps": [],
+     "reconciler_back_s": 3.036,
+     "checks": {
+      "no_overlap": true,
+      "snapshot_waiting_fired": true,
+      "reconciler_back": true
+     },
+     "events": 16
+    },
+    "S3_repeated": {
+     "snapshot_first_ask": 54.529,
+     "snapshot_grants": 6,
+     "snapshot_releases": 3,
+     "reconciler_snapshot_waiting": 1,
+     "reconciler_refusals": {
+      "SNAPSHOT_WAITING": 1,
+      "SOURCE_READ_BUSY": 12
+     },
+     "overlaps": [],
+     "snapshot_wait_s": 1.054,
+     "reconciler_back_s": 0.064,
+     "checks": {
+      "no_overlap": true,
+      "snapshot_granted_3s": true,
+      "reconciler_resumes_2s": true
+     },
+     "events": 41
+    }
+   },
+   "audit": {
+    "SOURCE_PERMIT_GRANTED:reconcile:": 6,
+    "SOURCE_PERMIT_DENIED:snapshot:SOURCE_READ_BUSY": 3,
+    "SOURCE_PERMIT_DENIED:reconcile:SNAPSHOT_WAITING": 3,
+    "SOURCE_PERMIT_GRANTED:snapshot:": 4,
+    "SOURCE_PERMIT_DENIED:reconcile:SOURCE_READ_BUSY": 10,
+    "SOURCE_PERMIT_RELEASED::": 4
+   },
+   "audit_snapshot_waiting": 3,
+   "checks": {
+    "S1_priority.no_overlap": true,
+    "S1_priority.snapshot_waiting_fired": true,
+    "S1_priority.snapshot_granted_3s": true,
+    "S1_priority.reconciler_resumes_2s": true,
+    "S2_abandoned.no_overlap": true,
+    "S2_abandoned.snapshot_waiting_fired": true,
+    "S2_abandoned.reconciler_back": true,
+    "S3_repeated.no_overlap": true,
+    "S3_repeated.snapshot_granted_3s": true,
+    "S3_repeated.reconciler_resumes_2s": true,
+    "audit_has_snapshot_waiting": true
+   },
+   "passed": true
+  },
+  "permit-priority-2": {
+   "ttl_s": 10.0,
+   "window_s": 3.0,
+   "cases": {
+    "S1_priority": {
+     "snapshot_first_ask": 4.241,
+     "snapshot_grants": 4,
+     "snapshot_releases": 1,
+     "reconciler_snapshot_waiting": 1,
+     "reconciler_refusals": {
+      "SOURCE_READ_BUSY": 8,
+      "SNAPSHOT_WAITING": 1
+     },
+     "overlaps": [],
+     "snapshot_wait_s": 1.004,
+     "reconciler_back_s": 0.093,
+     "checks": {
+      "no_overlap": true,
+      "snapshot_waiting_fired": true,
+      "snapshot_granted_3s": true,
+      "reconciler_resumes_2s": true
+     },
+     "events": 33
+    },
+    "S2_abandoned": {
+     "snapshot_first_ask": 33.456,
+     "snapshot_grants": 0,
+     "snapshot_releases": 0,
+     "reconciler_snapshot_waiting": 3,
+     "reconciler_refusals": {
+      "SNAPSHOT_WAITING": 3
+     },
+     "overlaps": [],
+     "reconciler_back_s": 3.104,
+     "checks": {
+      "no_overlap": true,
+      "snapshot_waiting_fired": true,
+      "reconciler_back": true
+     },
+     "events": 16
+    },
+    "S3_repeated": {
+     "snapshot_first_ask": 53.599,
+     "snapshot_grants": 6,
+     "snapshot_releases": 3,
+     "reconciler_snapshot_waiting": 1,
+     "reconciler_refusals": {
+      "SOURCE_READ_BUSY": 12,
+      "SNAPSHOT_WAITING": 1
+     },
+     "overlaps": [],
+     "snapshot_wait_s": 1.017,
+     "reconciler_back_s": 0.005,
+     "checks": {
+      "no_overlap": true,
+      "snapshot_granted_3s": true,
+      "reconciler_resumes_2s": true
+     },
+     "events": 41
+    }
+   },
+   "audit": {
+    "SOURCE_PERMIT_GRANTED:reconcile:": 6,
+    "SOURCE_PERMIT_DENIED:snapshot:SOURCE_READ_BUSY": 3,
+    "SOURCE_PERMIT_DENIED:reconcile:SNAPSHOT_WAITING": 3,
+    "SOURCE_PERMIT_GRANTED:snapshot:": 4,
+    "SOURCE_PERMIT_DENIED:reconcile:SOURCE_READ_BUSY": 10,
+    "SOURCE_PERMIT_RELEASED::": 4
+   },
+   "audit_snapshot_waiting": 3,
+   "checks": {
+    "S1_priority.no_overlap": true,
+    "S1_priority.snapshot_waiting_fired": true,
+    "S1_priority.snapshot_granted_3s": true,
+    "S1_priority.reconciler_resumes_2s": true,
+    "S2_abandoned.no_overlap": true,
+    "S2_abandoned.snapshot_waiting_fired": true,
+    "S2_abandoned.reconciler_back": true,
+    "S3_repeated.no_overlap": true,
+    "S3_repeated.snapshot_granted_3s": true,
+    "S3_repeated.reconciler_resumes_2s": true,
+    "audit_has_snapshot_waiting": true
+   },
+   "passed": true
+  },
+  "permit-priority-3": {
+   "ttl_s": 10.0,
+   "window_s": 3.0,
+   "cases": {
+    "S1_priority": {
+     "snapshot_first_ask": 4.267,
+     "snapshot_grants": 4,
+     "snapshot_releases": 1,
+     "reconciler_snapshot_waiting": 1,
+     "reconciler_refusals": {
+      "SNAPSHOT_WAITING": 1,
+      "SOURCE_READ_BUSY": 8
+     },
+     "overlaps": [],
+     "snapshot_wait_s": [
+      1.004
+     ],
+     "reconciler_back_s": 0.111,
+     "checks": {
+      "no_overlap": true,
+      "snapshot_waiting_fired": true,
+      "snapshot_granted_3s": true,
+      "snapshots_released": true,
+      "reconciler_resumes_2s": true
+     },
+     "events": 33
+    },
+    "S2_abandoned": {
+     "snapshot_first_ask": 33.513,
+     "snapshot_grants": 0,
+     "snapshot_releases": 0,
+     "reconciler_snapshot_waiting": 3,
+     "reconciler_refusals": {
+      "SNAPSHOT_WAITING": 3
+     },
+     "overlaps": [],
+     "reconciler_back_s": 3.026,
+     "checks": {
+      "no_overlap": true,
+      "snapshot_waiting_fired": true,
+      "reconciler_back": true
+     },
+     "events": 16
+    },
+    "S3_repeated": {
+     "snapshot_first_ask": 53.584,
+     "snapshot_grants": 6,
+     "snapshot_releases": 3,
+     "reconciler_snapshot_waiting": 1,
+     "reconciler_refusals": {
+      "SNAPSHOT_WAITING": 1,
+      "SOURCE_READ_BUSY": 12
+     },
+     "overlaps": [],
+     "snapshot_wait_s": [
+      1.004,
+      0.0,
+      0.0
+     ],
+     "reconciler_back_s": 0.168,
+     "checks": {
+      "no_overlap": true,
+      "snapshot_granted_3s": true,
+      "snapshots_released": true,
+      "reconciler_resumes_2s": true
+     },
+     "events": 41
+    }
+   },
+   "audit": {
+    "SOURCE_PERMIT_GRANTED:reconcile:": 6,
+    "SOURCE_PERMIT_DENIED:snapshot:SOURCE_READ_BUSY": 3,
+    "SOURCE_PERMIT_DENIED:reconcile:SNAPSHOT_WAITING": 3,
+    "SOURCE_PERMIT_GRANTED:snapshot:": 4,
+    "SOURCE_PERMIT_DENIED:reconcile:SOURCE_READ_BUSY": 10,
+    "SOURCE_PERMIT_RELEASED::": 4
+   },
+   "audit_snapshot_waiting": 3,
+   "checks": {
+    "S1_priority.no_overlap": true,
+    "S1_priority.snapshot_waiting_fired": true,
+    "S1_priority.snapshot_granted_3s": true,
+    "S1_priority.snapshots_released": true,
+    "S1_priority.reconciler_resumes_2s": true,
+    "S2_abandoned.no_overlap": true,
+    "S2_abandoned.snapshot_waiting_fired": true,
+    "S2_abandoned.reconciler_back": true,
+    "S3_repeated.no_overlap": true,
+    "S3_repeated.snapshot_granted_3s": true,
+    "S3_repeated.snapshots_released": true,
+    "S3_repeated.reconciler_resumes_2s": true,
+    "audit_has_snapshot_waiting": true
+   },
+   "passed": true
+  }
+ },
+ "passed": true
+}

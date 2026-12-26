@@ -1,0 +1,11 @@
+# java -cp <collector classes>;<out> verdandi.intake.SecretsCheck <dir>  (collector classes of commit a99abb9; scripts/java/SecretsCheck.java)
+plain=postgres://u:p@h/d
+file=postgres://u:secret@h:5432/d
+err=DSN reference "a.dsn": an absolute path is needed after @
+err=DSN reference "<dir>\none.dsn": cannot read (NoSuchFileException)
+err=DSN reference "<dir>\e.dsn": empty file
+Main bad URI: DSN cannot be parsed (IllegalArgumentException)  no secret in message
+Oracle bad escape: DSN cannot be parsed (IllegalArgumentException)  no secret in message
+SqlServer no database: DSN cannot be parsed (IllegalArgumentException: source DSN needs ?database=<name>)  no secret in message
+MySQL no user info: DSN cannot be parsed (NullPointerException)  no secret in message
+Main valid: parsed

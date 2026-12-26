@@ -1,0 +1,5 @@
+=== RUN   TestCancelServerLive
+    reconcile_cancel_live_test.go:224: ORA-01017: invalid credential or not authorized; logon denied
+         error occur at position: 0
+--- FAIL: TestCancelServerLive (1.12s)
+FAIL

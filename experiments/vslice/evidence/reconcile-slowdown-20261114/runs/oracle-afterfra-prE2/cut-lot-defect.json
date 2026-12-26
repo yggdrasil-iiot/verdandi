@@ -1,0 +1,1 @@
+{"tables": [{"name": "VERDANDIMES.LOT", "key": "LOT_ID", "columns": ["LOT_ID", "PRODUCT", "LINE", "STARTED_AT", "STATE"]}, {"name": "VERDANDIMES.DEFECT", "key": "DEFECT_ID", "columns": ["DEFECT_ID", "LOT_ID", "STATION", "CODE", "QTY"]}]}

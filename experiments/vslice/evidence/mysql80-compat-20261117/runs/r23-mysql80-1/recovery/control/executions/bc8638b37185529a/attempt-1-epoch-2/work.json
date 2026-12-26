@@ -1,0 +1,33 @@
+{
+  "Mode": "ref",
+  "Name": "station_yield",
+  "Root": "<runs>\\r23-mysql80-1\\recovery\\control\\executions\\bc8638b37185529aa7c1c9de5b43d3645dd9cfca29009646d73e6f049f80dd3f\\attempt-1-epoch-2",
+  "URL": "",
+  "SQL": "SELECT station, count(*) AS inspections, count(*) FILTER (WHERE result = 'PASS') AS passed FROM inspection GROUP BY station ORDER BY station",
+  "Output": "<runs>\\r23-mysql80-1\\recovery\\control\\executions\\bc8638b37185529aa7c1c9de5b43d3645dd9cfca29009646d73e6f049f80dd3f\\attempt-1-epoch-2\\output.part.csv",
+  "Fault": "",
+  "Attempt": 1,
+  "Managed": true,
+  "Barrier": false,
+  "Inputs": [
+    {
+      "Path": "<runs>\\r23-mysql80-1\\recovery\\store\\snapshots\\00000000000037b9-e0582312\\verdandimes.inspection.csv",
+      "SHA": "181164cdbfb33bae33bedc63bfe04ad69167419d6133f572eb9f130d141a83bd",
+      "Bytes": 25600594,
+      "Rows": 418834
+    }
+  ],
+  "Views": [
+    {
+      "Name": "inspection",
+      "Columns": [
+        "insp_id BIGINT",
+        "lot_id VARCHAR",
+        "station VARCHAR",
+        "measured_at VARCHAR",
+        "value DOUBLE",
+        "result VARCHAR"
+      ]
+    }
+  ]
+}

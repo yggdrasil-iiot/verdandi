@@ -1,0 +1,13 @@
+# src: go test ./... (2026-11-16, after the last code change)
+ok  	verdandifanout	5.208s
+ok  	verdandifanout/internal/control	1.327s
+?   	verdandifanout/internal/local	[no test files]
+# src: go test -v -run CollectorStopReason|RestartDelay .
+=== RUN   TestCollectorStopReason
+--- PASS: TestCollectorStopReason (0.00s)
+=== RUN   TestRestartDelay
+--- PASS: TestRestartDelay (0.00s)
+PASS
+ok  	verdandifanout	0.390s
+# src/cdc: go test ./...
+ok  	verdandicdc	1.136s

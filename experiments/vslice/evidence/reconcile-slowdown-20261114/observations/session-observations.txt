@@ -1,0 +1,80 @@
+Verbatim command outputs captured during the investigation on 2026-11-14 (times KST unless marked Z).
+Each block: the command (secrets elided) and its output as printed then. Nothing here was re-run later.
+
+== 19:2x  docker inspect (start times, restarts, OOM)
+/verdandi-cdc-mysql 2026-11-14T04:53:29.783582464Z restarts=0 oom=false
+/verdandi-cdc-sink 2026-11-12T10:18:45.660649452Z restarts=0 oom=false
+/verdandi-prot-oracle 2026-11-13T14:57:09.357529518Z restarts=0 oom=false
+
+== 19:2x  go version -m on the three binaries (D:/vs/obin/<bin>/verdandi-cdc.exe), sha256 first 16 hex
+prC : go1.26.4 CGO_ENABLED=0 GOAMD64=v1 vcs.revision=1da393cbe67c5a2756488c1f25012bdf9a29913b vcs.modified=false sha256 5136627aa7769cde
+prE : go1.26.4 CGO_ENABLED=0 GOAMD64=v1 vcs.revision=1da393cbe67c5a2756488c1f25012bdf9a29913b vcs.modified=false sha256 ad825cd67b9cdcb3
+prE2: go1.26.4 CGO_ENABLED=0 GOAMD64=v1 vcs.revision=1da393cbe67c5a2756488c1f25012bdf9a29913b vcs.modified=false sha256 2d8fc3b991a4e49d
+(The same vcs.revision on all three: the build stamp does not identify the code; the hashes differ.)
+prE2 file times: verdandi-cdc.exe 14:54:39, verdandi-cdc.exe~ (previous build) 14:46:29.
+
+== sink database sizes (verdandi-cdc-sink), 19:2x
+verdandivs_oracle public.raw_changes n_live 2236375 dead 0 872 MB; public.state_rows 1110486 dead 0 728 MB
+verdandivs_mysql  public.raw_changes n_live 1959218 dead 0 758 MB; public.state_rows 975336 dead 0 739 MB
+
+== 20:3x  docker stats --no-stream (MySQL idle, between runs)
+verdandi-cdc-mysql 100.47% 729.4MiB / 768MiB
+verdandi-cdc-sink 0.00% 292.7MiB / 512MiB
+
+== 20:3x  MySQL: select id,user,command,time,state,left(info,80) from information_schema.processlist where command<>'Sleep' order by time desc
+id	user	command	time	state	left(info,80)
+5	event_scheduler	Daemon	24163	Waiting on empty queue	NULL
+8	repl	Binlog Dump GTID	24156	Source has sent all binlog to replica; waiting for more updates	NULL
+46	root	Query	21991	checking permissions	SELECT count(*) FROM information_schema.columns a, information_schema.columns b,
+269	root	Query	0	executing	select id,user,command,time,state,left(info,80) from information_schema.processl
+
+== 20:36  date
+Sat Nov 14 20:36:31     2026
+docker info: CPUs=18 Mem=16771829760
+
+== container limits (docker inspect HostConfig)
+/verdandi-cdc-mysql NanoCpus=1000000000 CpuQuota=0 Mem=805306368
+/verdandi-cdc-sink NanoCpus=1000000000 CpuQuota=0 Mem=536870912
+/verdandi-prot-oracle NanoCpus=0 CpuQuota=0 Mem=3221225472
+
+== 20:3x  MySQL: KILL 46; then select count(*) from information_schema.processlist where id=46
+0
+docker stats: verdandi-cdc-mysql 0.45% 729.2MiB / 768MiB
+
+== 20:3x  Oracle and others (docker stats --no-stream)
+verdandi-prot-oracle 1.35%
+verdandi-cdc-mssql 3.84%
+verdandi-cdc-primary 0.00%
+
+== 21:1x  Oracle after oracle-afterkill-prE2 failed (sqlplus / as sysdba)
+v$recovery_file_dest: /opt/oracle/oradata/FRA  LIM_MB 8192  USED_MB 8073.55225  RECL_MB 0  NUMBER_OF_FILES 50
+v$archived_log rows with next_change# > 13250000 and first_change# < 13260000: no rows selected
+v$archived_log: TOTAL 138  DELETED 89
+v$log: group 102 seq 179 INACTIVE first 12997185 | 103 seq 180 INACTIVE 13086412 | 104 seq 181 ACTIVE 13170089 | 101 seq 182 CURRENT 13255016
+
+== 21:1x  RMAN target / : DELETE NOPROMPT ARCHIVELOG ALL COMPLETED BEFORE 'SYSDATE-1/24';
+... deleted archived log (repeated)
+Deleted 47 objects
+
+== 21:1x  Oracle about 20 s after the RMAN deletion
+v$recovery_file_dest: LIM_MB 8192  USED_MB 535.76709  RECL_MB 0  NUMBER_OF_FILES 4
+v$archived_log in the SCN range: seq 181 first 13170089 next 13255016 DELETED NO status A completed 12:19:51Z
+v$archived_log: TOTAL 139  DELETED 136
+v$log: 179 ARC YES INACTIVE | 180 ARC YES INACTIVE | 181 ARC YES ACTIVE | 182 ARC NO CURRENT
+v$archive_dest (status<>'INACTIVE'): dest 1 VALID, no error
+
+== 22:0x  FRA before oracle-inject-prE2 (after oracle-afterfra-prE2 and oracle-afterfra-prE)
+v$recovery_file_dest: LIM_MB 8192  USED_MB 1921.46338  RECL_MB 0  NUMBER_OF_FILES 12
+
+== 22:3x  MySQL after oracle-inject-prE2 (its query id 340 killed by the script)
+docker stats: verdandi-cdc-mysql 0.38%
+
+== other measurement windows (from result files on origin/main)
+SQL Server vr4 (experiments/vslice/results/v1-reconcile-mssql-r3-lease.json): utc events 16:28:51 - 16:42:26
+D:/vs/measure.lock owner lines: "rubin-f12015 r3-final <start>" (final runs), "rubin-f12015 mysql-ab 2026-11-14T10:33:36Z" (A/B series)
+
+== attempt windows inside the final run directories (event utc, reconcile.jsonl / collector.jsonl gaps > 120 s)
+mysql-reconcile-r3-final-1  reconcile 14:47:16-15:01:33 | 15:28:53-15:42:18 ; collector from 14:45:35
+oracle-reconcile-r3-final-1 reconcile 15:03:56-15:26:44 | 15:44:28-16:10:24 ; collector from 15:01:59
+first attempts (R3 lease grant to last reconcile_released): MySQL 453.1 s, Oracle 776.7 s
+second attempts (reported): MySQL 449.0 s, Oracle 889.5 s

@@ -1,0 +1,12 @@
+# Cleanup after stop (rehearsal 11). Commands run on 2026-11-17 (UTC) right after stop, with the output they printed:
+$ docker exec verdandi-cdc-primary psql -U postgres -d verdandimes -c "delete from public.lot where lot_id='R11NTC'"
+DELETE 1
+$ docker exec verdandi-cdc-primary psql -U postgres -d verdandimes -Atc "select pg_drop_replication_slot('verdandi_notices'); select slot_name from pg_replication_slots"
+
+standby1
+
+# Re-checked on 2026-11-17T18:27:40Z after the first external review:
+$ docker exec verdandi-cdc-primary psql -U postgres -d verdandimes -Atc "select count(*) from public.lot where lot_id='R11NTC'"
+0
+$ docker exec verdandi-cdc-primary psql -U postgres -d verdandimes -Atc "select slot_name from pg_replication_slots order by 1"
+standby1

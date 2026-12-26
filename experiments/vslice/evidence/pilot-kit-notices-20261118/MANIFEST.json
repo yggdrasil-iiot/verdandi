@@ -1,0 +1,238 @@
+{
+ "bundle": "experiments/vslice/evidence/pilot-kit-notices-20261118",
+ "note": "code paths are relative to the repository root",
+ "files": [
+  {
+   "path": "observations/builder-cases.txt",
+   "bytes": 1122,
+   "sha256": "9cdcc0a20593badf010d63ce2e12f36912db0a777f6108d55c9fef304cc87d76"
+  },
+  {
+   "path": "observations/check.txt",
+   "bytes": 686,
+   "sha256": "0c6e1316664f7e5efbbfe3621071a8cbc3eec9187e98e7d17ccea1cf60bcf2ca"
+  },
+  {
+   "path": "observations/components-case.txt",
+   "bytes": 381,
+   "sha256": "4f0a85b9fc120f18ad0d08e91dad855b464e7558c3d51304fabeb1881ec793a8"
+  },
+  {
+   "path": "observations/fetch.tsv",
+   "bytes": 30251,
+   "sha256": "cdc727f608310007aafdde4fb1a10aec5e360a66dd3bf304f92c7786cb8dbe71"
+  },
+  {
+   "path": "observations/kit-collector-lib.txt",
+   "bytes": 5257,
+   "sha256": "eb087e89d1b3adcbbf662c57ac4d0dc69c0745ed60dd27d72b3b206ccf902f86"
+  },
+  {
+   "path": "observations/kit-MANIFEST.json",
+   "bytes": 89606,
+   "sha256": "41960fb52d11ac6f727840251471bcc74f6f97ca3e7d4cca1a674dab3b322c49"
+  },
+  {
+   "path": "observations/kit-THIRD-PARTY.txt",
+   "bytes": 71464,
+   "sha256": "b46f6b628853ee0ef3c448a8683a4d87fbba10d7397bab4d91d489bad1e199af"
+  },
+  {
+   "path": "observations/offline-scan.txt",
+   "bytes": 3647,
+   "sha256": "76e9434311c8e38dc283df9ccd9e45db41a8308998bf99691c3c1cd48454ec1a"
+  },
+  {
+   "path": "observations/package.log",
+   "bytes": 240,
+   "sha256": "890d30625e3e2c96e59913c5ddf37ddde087971f9c5659576b04486025c1af7b"
+  },
+  {
+   "path": "observations/rebuild-3f920dd.txt",
+   "bytes": 1160,
+   "sha256": "507e901f575cd994cd1ad623897b399a3278fe99be0d91526c7e0a88458c79a3"
+  },
+  {
+   "path": "README.md",
+   "bytes": 2909,
+   "sha256": "ccbaa830ee43ec93c06f2805efdf423b84ca68ece4a39a4ed92a5ab76adc2f98"
+  },
+  {
+   "path": "runs/pg/cleanup.txt",
+   "bytes": 762,
+   "sha256": "ade23d87f27fc85d81b23a0d63347cbdfbce9899c04037c045bb2fccd2700a6b"
+  },
+  {
+   "path": "runs/pg/pilot.json",
+   "bytes": 546,
+   "sha256": "c8530f96fadbbb4015b4197b9de1f319c154904b0ba65afde577b008dc1a7a35"
+  },
+  {
+   "path": "runs/pg/procedure.log",
+   "bytes": 2688,
+   "sha256": "c69e09b85f9e00656e6d3b789a9072e7b3a8425228354b985182b9cb0ca271cb"
+  },
+  {
+   "path": "runs/pg/secrets.redacted.json",
+   "bytes": 595,
+   "sha256": "34d9dd971e20f958011180eb53f796a51b9ca3455e51e1dacb5d032422033913"
+  },
+  {
+   "path": "runs/pg/sink-marker.txt",
+   "bytes": 219,
+   "sha256": "c15a4ff0d50630f8c909b10f2a536a574b7caf7465c480d3341944e78dc1867a"
+  },
+  {
+   "path": "runs/pg/state/logs/collector.err.log",
+   "bytes": 30453,
+   "sha256": "b3881025ba53eff5b7f2096055b4fcfdb6d37b6ac9936fd05e03ab811cd23341"
+  },
+  {
+   "path": "runs/pg/state/logs/collector.out.log",
+   "bytes": 3752,
+   "sha256": "5fa50088b6298af43fa3c5fb5f56b5864571347227c5c7c152645f08cfb083b0"
+  },
+  {
+   "path": "runs/pg/state/logs/controller.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/pg/state/logs/controller.out.log",
+   "bytes": 842,
+   "sha256": "129dbad54dce53218c754e36107ec773b2f28b5c2c7981571eeda0a347979236"
+  },
+  {
+   "path": "runs/pg/state/logs/reconciler.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/pg/state/logs/reconciler.out.log",
+   "bytes": 88525,
+   "sha256": "d55aa48d9c03529edcf71063ca9341aa86ebed4c2a0e8903e793d6f1ce042b67"
+  },
+  {
+   "path": "scripts/builder_cases.py",
+   "bytes": 3234,
+   "sha256": "898eafab10d1c326b63414c40febdd719ecf9c8bf00ff0f92a5ebd472868c83d"
+  },
+  {
+   "path": "scripts/cases.ps1",
+   "bytes": 928,
+   "sha256": "769a0e852c430e2ecff402ace0d59375a5728a4005d6dc3295602a23e8d73016"
+  },
+  {
+   "path": "scripts/check.py",
+   "bytes": 3082,
+   "sha256": "96674f8ad8c4c6cb264d5f31633acaedf79b20ae14c83d3c0bf9ff819546170c"
+  },
+  {
+   "path": "scripts/collect.py",
+   "bytes": 2815,
+   "sha256": "7ade84846b845c1a5ee93328140a71d0568d2ae1d13d265599faa23f052bde2e"
+  },
+  {
+   "path": "scripts/components.py",
+   "bytes": 9493,
+   "sha256": "b0969b42d7cac9e0344cb328a8ab74e989c9083ebe2bff596fa4c37267b6d526"
+  },
+  {
+   "path": "scripts/components_case.py",
+   "bytes": 1249,
+   "sha256": "35c785601bfee20c5247fa192f28e0c8e68d0c329f866c4e39dfcf6f704bcddd"
+  },
+  {
+   "path": "scripts/fetch.py",
+   "bytes": 2363,
+   "sha256": "c8cb09d35d7f236de9b549d948767be0cdf3f54ec46afcfaa6cec08c49f51baa"
+  },
+  {
+   "path": "scripts/manifest.py",
+   "bytes": 1832,
+   "sha256": "7787b6c8c030021bbb5904e8f696bdbf98f79ec6ff0089e30608575553e1a60f"
+  },
+  {
+   "path": "scripts/scan.py",
+   "bytes": 1605,
+   "sha256": "e44b7b345fc576f44a28c92368566c48f98b60b094611f1311555205f40ce483"
+  },
+  {
+   "path": "scripts/step.ps1",
+   "bytes": 1825,
+   "sha256": "6ec2647355b244c050e910bd3d89e25145589e0072f25d4a13c63029facd243f"
+  }
+ ],
+ "code": [
+  {
+   "path": "docs/PILOT-KIT-THIRD-PARTY-20261117.md",
+   "bytes": 37587,
+   "sha256": "60e43cea5bbf5d45e1be0602122766b9ec40135affdbe466dc2ec264af471ebb"
+  },
+  {
+   "path": "docs/PILOT-KIT-GUIDE.md",
+   "bytes": 17276,
+   "sha256": "88495ffd818a5e9bd1110f0d1c9bffefffbf01938e52dc1f9805c79d4cc23637"
+  },
+  {
+   "path": "tools/package.ps1",
+   "bytes": 11042,
+   "sha256": "3ab39bc936ec6422db4a2ba8297ddf7a07cfab5d8e0acdd129c3a2951299cd0b"
+  },
+  {
+   "path": "tools/third_party.py",
+   "bytes": 7691,
+   "sha256": "ba57d42d5a7e4f6288322017b356cc8efbb7a9a0232577a9e9f9559f7ad42a02"
+  },
+  {
+   "path": "pilot/third-party/components.json",
+   "bytes": 75353,
+   "sha256": "e4a14c31faf29b9da580f860a577cc4f6c72948eeadec818428f0ede822d79cd"
+  },
+  {
+   "path": "pilot/third-party/texts/Apache-2.0.txt",
+   "bytes": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+   "path": "pilot/third-party/texts/BSD-2-Clause.txt",
+   "bytes": 1243,
+   "sha256": "7edb94c98bb9e8495ca64281186680b0ec9e8cec77512e3d7b1165df63a31f5c"
+  },
+  {
+   "path": "pilot/third-party/texts/BSD-3-Clause.txt",
+   "bytes": 1428,
+   "sha256": "57665d248520037f9f0312c214a2482f2fa27fe2edecb63cee3fa0b3d2eb127d"
+  },
+  {
+   "path": "pilot/third-party/texts/CDDL-1.0.txt",
+   "bytes": 36116,
+   "sha256": "10f3b2b1bbdbba01667bfb3bee47ec989e7c577c244ba74846d55f31d8e2093c"
+  },
+  {
+   "path": "pilot/third-party/texts/CDDL-1.1+GPL-2.0-with-classpath-exception.txt",
+   "bytes": 36551,
+   "sha256": "5c9d2d07ef2e47ae9c2af9f192c30549b148b9b57a06043ac2fd236250ef8521"
+  },
+  {
+   "path": "pilot/third-party/texts/DuckDB-MIT.txt",
+   "bytes": 1072,
+   "sha256": "7e17fd31249fa875cb3b1c5e05c6c3e99b75509f6a2804ca176c217834de1dcb"
+  },
+  {
+   "path": "pilot/third-party/texts/EPL-2.0+GPL-2.0-with-classpath-exception.txt",
+   "bytes": 35082,
+   "sha256": "3b6f2a5d22e00be63fbd8c241291cbd00daf803028451c50cf1bd039a9e54272"
+  },
+  {
+   "path": "pilot/third-party/texts/LGPL-2.1.txt",
+   "bytes": 26530,
+   "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+  },
+  {
+   "path": "pilot/third-party/texts/MIT.txt",
+   "bytes": 1023,
+   "sha256": "cb5aedb296c5246d1f22e9099f925a65146f9f0d6b4eebba97fd27a6cdbbab2d"
+  }
+ ]
+}

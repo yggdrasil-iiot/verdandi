@@ -1,0 +1,39 @@
+{"holder":"intake-vs_budget","reason":"initial sync","local_rate":0.0,"type":"snapshot_permit_wait","utc":1794876196828000000}
+{"rate":0.0,"reason":"LOCAL_BUDGET","governor_mode":"","after":"","type":"snapshot_permit_granted","utc":1794876196829000000}
+{"rows":201001,"rate":0.0,"rows_per_s":40142,"type":"snapshot_progress","utc":1794876203422000000}
+{"rows":446274,"rate":0.0,"rows_per_s":49054,"type":"snapshot_progress","utc":1794876208421000000}
+{"state":"INITIAL_SNAPSHOT","point":"0000000000000024","rows":487960,"tombstoned":0,"reason":"initial sync","type":"resync","utc":1794876221330000000}
+{"holder":"intake-vs_budget","type":"snapshot_permit_released","utc":1794876221330000000}
+{"slot":"vs_budget","start":"c4642896-e21f-11f1-bea1-0242c0a81005:1-36","type":"capture_started","utc":1794876221330000000}
+{"holder":"intake-vs_budget","reason":"initial sync","local_rate":10000.0,"type":"snapshot_permit_wait","utc":1794876225535000000}
+{"rate":10000.0,"reason":"LOCAL_BUDGET","governor_mode":"","after":"","type":"snapshot_permit_granted","utc":1794876225535000000}
+{"rows":49479,"rate":10000.0,"rows_per_s":9891,"type":"snapshot_progress","utc":1794876231963000000}
+{"rows":98499,"rate":10000.0,"rows_per_s":9803,"type":"snapshot_progress","utc":1794876236963000000}
+{"rows":148513,"rate":10000.0,"rows_per_s":9992,"type":"snapshot_progress","utc":1794876241969000000}
+{"rows":198547,"rate":10000.0,"rows_per_s":10001,"type":"snapshot_progress","utc":1794876246972000000}
+{"rows":248572,"rate":10000.0,"rows_per_s":9999,"type":"snapshot_progress","utc":1794876251975000000}
+{"rows":298634,"rate":10000.0,"rows_per_s":10000,"type":"snapshot_progress","utc":1794876256981000000}
+{"rows":348665,"rate":10000.0,"rows_per_s":10000,"type":"snapshot_progress","utc":1794876261984000000}
+{"rows":398726,"rate":10000.0,"rows_per_s":10000,"type":"snapshot_progress","utc":1794876266990000000}
+{"rows":448754,"rate":10000.0,"rows_per_s":10001,"type":"snapshot_progress","utc":1794876271993000000}
+{"state":"INITIAL_SNAPSHOT","point":"0000000000000024","rows":487960,"tombstoned":0,"reason":"initial sync","type":"resync","utc":1794876286245000000}
+{"holder":"intake-vs_budget","type":"snapshot_permit_released","utc":1794876286245000000}
+{"slot":"vs_budget","start":"c4642896-e21f-11f1-bea1-0242c0a81005:1-36","type":"capture_started","utc":1794876286245000000}
+{"holder":"intake-vs_budget","reason":"initial sync","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794876302055000000}
+{"reason":"SOURCE_READ_BUSY","governor_mode":"NORMAL","type":"snapshot_permit_denied","utc":1794876302149000000}
+{"rate":8000.0,"reason":"GRANTED","governor_mode":"NORMAL","after":"SOURCE_READ_BUSY","type":"snapshot_permit_granted","utc":1794876329284000000}
+{"rows":40316,"rate":8000.0,"rows_per_s":8057,"type":"snapshot_progress","utc":1794876335639000000}
+{"rows":80290,"rate":8000.0,"rows_per_s":7994,"type":"snapshot_progress","utc":1794876340640000000}
+{"rows":120319,"rate":8000.0,"rows_per_s":8001,"type":"snapshot_progress","utc":1794876345643000000}
+{"rows":160331,"rate":8000.0,"rows_per_s":8000,"type":"snapshot_progress","utc":1794876350645000000}
+{"rows":200372,"rate":8000.0,"rows_per_s":8001,"type":"snapshot_progress","utc":1794876355649000000}
+{"rows":240416,"rate":8000.0,"rows_per_s":8000,"type":"snapshot_progress","utc":1794876360655000000}
+{"rows":280449,"rate":8000.0,"rows_per_s":7999,"type":"snapshot_progress","utc":1794876365659000000}
+{"rows":320456,"rate":8000.0,"rows_per_s":8001,"type":"snapshot_progress","utc":1794876370660000000}
+{"rows":360488,"rate":8000.0,"rows_per_s":7999,"type":"snapshot_progress","utc":1794876375664000000}
+{"rows":400492,"rate":8000.0,"rows_per_s":8000,"type":"snapshot_progress","utc":1794876380665000000}
+{"rows":440528,"rate":8000.0,"rows_per_s":8001,"type":"snapshot_progress","utc":1794876385669000000}
+{"rows":480538,"rate":8000.0,"rows_per_s":8002,"type":"snapshot_progress","utc":1794876390670000000}
+{"state":"INITIAL_SNAPSHOT","point":"0000000000000024","rows":487960,"tombstoned":0,"reason":"initial sync","type":"resync","utc":1794876402092000000}
+{"holder":"intake-vs_budget","type":"snapshot_permit_released","utc":1794876402093000000}
+{"slot":"vs_budget","start":"c4642896-e21f-11f1-bea1-0242c0a81005:1-36","type":"capture_started","utc":1794876402132000000}

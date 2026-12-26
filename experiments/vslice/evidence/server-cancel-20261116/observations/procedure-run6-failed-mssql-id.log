@@ -1,0 +1,8 @@
+2026-11-16T02:13:46Z lock taken
+2026-11-16T02:13:46Z code: 5fe0db4 dirty=1
+2026-11-16T02:13:46Z reconcile_cancel_live_test.go sha256=4ed7bc8f34b8c973
+2026-11-16T02:13:46Z test binary sha256=5316f906d1c9d9d7
+2026-11-16T02:13:46Z start run6
+2026-11-16T02:13:49Z end run6 exit=1
+2026-11-16T02:13:49Z lock released exit=0
+2026-11-16T02:13:49Z dsn file removed

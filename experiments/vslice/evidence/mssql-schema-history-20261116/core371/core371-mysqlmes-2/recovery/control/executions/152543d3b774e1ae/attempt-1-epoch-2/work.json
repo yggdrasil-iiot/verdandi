@@ -1,0 +1,65 @@
+{
+  "Mode": "ref",
+  "Name": "lot_trace",
+  "Root": "<runs>\\core371-mysqlmes-2\\recovery\\control\\executions\\152543d3b774e1aea5135a8ab268ff44b3ae68cdb09e2afddce578f116919586\\attempt-1-epoch-2",
+  "URL": "",
+  "SQL": "SELECT 'lot' AS kind, lot_id AS id, '' AS station, state AS detail FROM lot WHERE lot_id = 'L0000042' UNION ALL SELECT 'inspection', insp_id::VARCHAR, station, result FROM inspection WHERE lot_id = 'L0000042' UNION ALL SELECT 'defect', defect_id::VARCHAR, station, code || ':' || qty FROM defect WHERE lot_id = 'L0000042' ORDER BY kind, id",
+  "Output": "<runs>\\core371-mysqlmes-2\\recovery\\control\\executions\\152543d3b774e1aea5135a8ab268ff44b3ae68cdb09e2afddce578f116919586\\attempt-1-epoch-2\\output.part.csv",
+  "Fault": "",
+  "Attempt": 1,
+  "Managed": true,
+  "Barrier": false,
+  "Inputs": [
+    {
+      "Path": "<runs>\\core371-mysqlmes-2\\recovery\\store\\snapshots\\000000000007fa8e-e0582312\\verdandimes.lot.csv",
+      "SHA": "568858c93bef63bb4477c827ed25d0ccf82a53d5abff388d1d6a2d5937e6882d",
+      "Bytes": 6883124,
+      "Rows": 128795
+    },
+    {
+      "Path": "<runs>\\core371-mysqlmes-2\\recovery\\store\\snapshots\\000000000007fa8e-e0582312\\verdandimes.inspection.csv",
+      "SHA": "c192976a26141ce84f5480c0b1dc694979df670039772e3780f909bc5a4502da",
+      "Bytes": 52424603,
+      "Rows": 855733
+    },
+    {
+      "Path": "<runs>\\core371-mysqlmes-2\\recovery\\store\\snapshots\\000000000007fa8e-e0582312\\verdandimes.defect.csv",
+      "SHA": "2c5814aaeb93c6d2eb38798faaad718646874573c71985f921c70e5b0754fb60",
+      "Bytes": 2797948,
+      "Rows": 103085
+    }
+  ],
+  "Views": [
+    {
+      "Name": "lot",
+      "Columns": [
+        "lot_id VARCHAR",
+        "product VARCHAR",
+        "line VARCHAR",
+        "started_at VARCHAR",
+        "state VARCHAR"
+      ]
+    },
+    {
+      "Name": "inspection",
+      "Columns": [
+        "insp_id BIGINT",
+        "lot_id VARCHAR",
+        "station VARCHAR",
+        "measured_at VARCHAR",
+        "value DOUBLE",
+        "result VARCHAR"
+      ]
+    },
+    {
+      "Name": "defect",
+      "Columns": [
+        "defect_id BIGINT",
+        "lot_id VARCHAR",
+        "station VARCHAR",
+        "code VARCHAR",
+        "qty INTEGER"
+      ]
+    }
+  ]
+}

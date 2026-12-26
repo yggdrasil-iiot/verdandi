@@ -1,0 +1,7 @@
+{"columns":16,"out":"<runs>\\oracle-undo-2\\U1\\intake.properties","type":"schema_intake_config","utc":1794830471980556100,"version":1}
+{"approval_version":1,"memory_mib":768,"pid":35500,"type":"collector_job_started","utc":1794830471988522000}
+{"ssl_mode":"verify_identity","truststore":"<repo>\\experiments\\vslice\\tls\\oracle-truststore.p12","type":"source_tls","utc":1794830472651000000}
+{"holder":"intake-vs_undo_u1","reason":"initial sync","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794830473089000000}
+{"rate":20000.0,"reason":"GRANTED","governor_mode":"NORMAL","after":"","type":"snapshot_permit_granted","utc":1794830473198000000}
+{"tables":"VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT","rows_estimate":1117733,"tables_without_statistics":"","rate":20000.0,"estimate_s":56,"undo_retention_s":900,"tuned_undo_retention_s":900,"retention_compared_s":900,"retention_guarantee":"NOGUARANTEE","warning":"","type":"snapshot_undo_check","utc":1794830473935000000}
+{"rows":98615,"rate":20000.0,"rows_per_s":19720,"type":"snapshot_progress","utc":1794830480474000000}

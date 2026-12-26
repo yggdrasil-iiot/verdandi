@@ -1,0 +1,13 @@
+{"without": "cut", "with_": "reconcile_diverged", "step": "R2a", "t": 165.5}
+{"kinds": ["VERDANDIMES.DEFECT:missing:3", "VERDANDIMES.INSPECTION:sink_state:3", "VERDANDIMES.LOT:sink_state:3"], "cut": "reconcile_diverged", "coverage": "INITIAL_SNAPSHOT", "step": "R2", "t": 515.3}
+{"exit": 75, "step": "collector_restart", "t": 518.3}
+Traceback (most recent call last):
+  File "<repo>\experiments\vslice\v1_reconcile_oracle.py", line 399, in <module>
+    step()
+    ~~~~^^
+  File "<repo>\experiments\vslice\v1_reconcile_oracle.py", line 359, in r3
+    released = wait_for('three tables released', lambda: (lambda g: g if len({e['table'] for e in g}) >= 3 else None)(
+        revents('reconcile_released', m)), timeout=7200)
+  File "<repo>\experiments\vslice\v1_reconcile_oracle.py", line 114, in wait_for
+    raise RuntimeError(f'{what}: collector exited {fatal[0]}')
+RuntimeError: three tables released: collector exited 1

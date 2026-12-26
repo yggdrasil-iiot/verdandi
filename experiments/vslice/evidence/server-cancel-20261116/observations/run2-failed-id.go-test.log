@@ -1,0 +1,5 @@
+=== RUN   TestCancelServerLive
+    reconcile_cancel_live_test.go:237: SELECT SYS_CONTEXT('USERENV','SID') || ',' || (SELECT serial# FROM v$session WHERE sid = SYS_CONTEXT('USERENV','SID')) FROM DUAL ORA-00942: table or view "SYS"."V_$SESSION" does not exist
+         error occur at position: 67
+--- FAIL: TestCancelServerLive (0.14s)
+FAIL

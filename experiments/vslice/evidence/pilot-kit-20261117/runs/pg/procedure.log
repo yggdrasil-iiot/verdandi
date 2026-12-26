@@ -1,0 +1,59 @@
+﻿## 2026-11-17T02:35:03Z verdandi.ps1 check
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    ports 58100, 58102 free
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal>/pg/state
+## exit 0 after 1.1 s
+## 2026-11-17T02:35:04Z verdandi.ps1 approve
+{"approver":"pilot","engine":"postgres","fences_lifted":0,"fingerprint":"49c008964cc09bb7309fe125599f7c4164f85bdc8b67daa752a73ec1ebe01997","head":"5/D4D1B50","source":"127.0.0.1:58110/verdandimes","tables":["public.defect","public.inspection","public.lot"],"type":"schema_approved","unapproved_published":1,"utc":1794882905482499500,"version":1,"wal_head":"5/D4D1B50"}
+ok    approval recorded in <rehearsal>\pg\state\catalog.sqlite
+## exit 0 after 0.7 s
+## 2026-11-17T02:35:05Z verdandi.ps1 start
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    ports 58100, 58102 free
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal>/pg/state
+ok    controller PID 26120
+ok    collector PID 24680 (capture_started)
+ok    reconciler PID 17344
+ok    started; logs in <rehearsal>\pg\state\logs
+## exit 0 after 167.8 s
+## 2026-11-17T02:37:53Z verdandi.ps1 status
+controller  PID 26120   running
+collector   PID 24680   running
+reconciler  PID 17344   running
+controller  mode=PAUSED capture="NORMAL" streaming=
+collector last event: {"wait_pos":"000000050d4d1be8","write_lsn":"5/D4D1BE8","reply_us":1794883069900000,"heartbeat_ms":1794883071185,"type":"reconcile_quiet","utc":1794883071296000000}
+reconciler last event: {"batch":1,"behind":96,"judge_ms":199,"paced_ms":0,"pass":1,"read_ms":23,"rows":5000,"table":"public.defect","type":"reconcile_chunk","utc":1794883073661635100,"via":"quiet","wait_ms":0}
+## exit 0 after 0.5 s
+## 2026-11-17T02:38:18Z verdandi.ps1 stop
+ok    reconciler PID 17344 stopped
+ok    collector PID 24680 stopped
+ok    controller PID 26120 stopped
+## exit 0 after 0.9 s
+## 2026-11-17T02:38:35Z verdandi.ps1 start
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    ports 58100, 58102 free
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal>/pg/state
+ok    controller PID 24780
+ok    collector PID 28152 (capture_started)
+ok    reconciler PID 29852
+ok    started; logs in <rehearsal>\pg\state\logs
+## exit 0 after 6.6 s
+## 2026-11-17T02:44:41Z verdandi.ps1 status
+controller  PID 24780   running
+collector   PID 28152   running
+reconciler  PID 29852   running
+controller  mode=PAUSED capture="NORMAL" streaming=
+collector last event: {"wait_pos":"000000050d4d3078","write_lsn":"5/D4D3078","reply_us":1794883228864000,"heartbeat_ms":1794883231636,"type":"reconcile_quiet","utc":1794883231686000000}
+reconciler last event: {"batch":1,"behind":288,"judge_ms":154,"paced_ms":0,"pass":2,"read_ms":28,"rows":5000,"table":"public.defect","type":"reconcile_chunk","utc":1794883481296822800,"via":"quiet","wait_ms":1}
+## exit 0 after 0.6 s
+## 2026-11-17T02:44:41Z verdandi.ps1 stop
+ok    reconciler PID 29852 stopped
+ok    collector PID 28152 stopped
+ok    controller PID 24780 stopped
+## exit 0 after 1.1 s

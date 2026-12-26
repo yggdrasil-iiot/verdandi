@@ -1,0 +1,22 @@
+### date 2026-11-14T19:19:42Z (re-capture after the experiment; the values first read during the investigation were not saved)
+### sink volume df
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdc       1007G   70G  887G   8% /var/lib/postgresql/data
+### mysql datadir df
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdc       1007G   70G  887G   8% /var/lib/mysql
+### mysql container start
+2026-11-14T04:53:29.783582464Z
+### mysql temp files (ls --full-time)
+-rw-r----- 1 mysql mysql 12582912 2026-11-14 16:01:27.412891707 +0000 /var/lib/mysql/ibdata1
+-rw-r----- 1 mysql mysql 12582912 2026-11-14 04:53:34.478188112 +0000 /var/lib/mysql/ibtmp1
+-rw-r----- 1 mysql mysql 16777216 2026-11-14 15:51:18.368697870 +0000 /var/lib/mysql/undo_001
+-rw-r----- 1 mysql mysql 33554432 2026-11-14 16:03:31.414346078 +0000 /var/lib/mysql/undo_002
+total 808
+drwxr-x--- 2 mysql mysql  4096 2026-11-14 04:53:30.898247345 +0000 .
+drwxrwxrwt 9 mysql mysql  4096 2026-11-14 04:53:31.338246683 +0000 ..
+-rw-r----- 1 mysql mysql 81920 2026-11-14 04:53:32.478225418 +0000 temp_1.ibt
+-rw-r----- 1 mysql mysql 81920 2026-11-14 18:36:44.084355443 +0000 temp_10.ibt
+437M	/var/lib/mysql
+### innodb_temp_data_file_path
+ibtmp1:12M:autoextend

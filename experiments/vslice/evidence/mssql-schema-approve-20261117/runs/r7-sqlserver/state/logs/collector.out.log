@@ -1,0 +1,5 @@
+{"columns":16,"out":"<rehearsal7>\\sqlserver\\state\\run\\intake.properties","type":"schema_intake_config","utc":1794894669277942200,"version":1}
+{"approval_version":1,"memory_mib":768,"pid":10632,"type":"collector_job_started","utc":1794894669283250300}
+{"ssl_mode":"disabled","truststore":"","type":"source_tls","utc":1794894669822000000}
+{"running":"1","type":"agent_status","utc":1794894670362000000}
+{"slot":"verdandi_pilot_mssql","start":"00000117:000002f0:0003","type":"capture_started","utc":1794894671333000000}

@@ -1,0 +1,27 @@
+{
+ "name": "mes-v1",
+ "note": "Research-based representative MES scenario (docs/SCENARIO-MES-20261112.md). One block runs the load once: base, shift-change burst (5x), base, smaller burst (2x). Values marked assumption have no public source.",
+ "load": {
+  "conns": 8,
+  "max_ops": 5,
+  "seed": 20261112,
+  "queue_cap": 4000,
+  "timeout_ms": 10000,
+  "phases": [
+   {"name": "base", "seconds": 150, "rate": 30, "read_frac": 0.5},
+   {"name": "shift5x", "seconds": 60, "rate": 150, "read_frac": 0.5},
+   {"name": "base2", "seconds": 90, "rate": 30, "read_frac": 0.5},
+   {"name": "burst2x", "seconds": 60, "rate": 60, "read_frac": 0.5}
+  ],
+  "report": {
+   "every_s": 15,
+   "sql": "SELECT station, result, count(*), avg(value) FROM inspection WHERE insp_id > (SELECT max(insp_id) - 30000 FROM inspection) GROUP BY 1, 2"
+  }
+ },
+ "sources": {
+  "base_rate": "assumption: 30 tx/s (15 MES write transactions and 15 operator lookups per second), about 5x the write cadence of the Sepasoft 10-line test (about 3 tx/s, 20 rows/s) to stand for a larger plant",
+  "burst": "assumption: shift change 5x for 60 s and a 2x burst; no public source measures a shift burst (AVEVA: shift changes are processed at the minute boundary and take several seconds; First Resonance suggests 2x and 5x load checks)",
+  "report": "Sepasoft: live analysis every 15 s per line and dashboards over recent production; here an aggregate over the latest 30,000 inspections every 15 s (window by key, an assumption)",
+  "latency_reference": "Sepasoft: 200 ms recording window for 5 s machine cycles; AVEVA soak test: Add Event average 0.25 s; First Resonance: P95 about 200-300 ms for hot reads (all vendor sources)"
+ }
+}

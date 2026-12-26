@@ -1,0 +1,523 @@
+{
+ "source": "lot=237670 inspection=1411730 defect=184947 audit=777718",
+ "budget": 20000,
+ "slots_before": [],
+ "capture_before_slot": {
+  "mode": "PAUSED",
+  "capture": "NORMAL",
+  "streaming": null
+ },
+ "initial_sync_s": 156.2,
+ "writer": {
+  "commits": 1501,
+  "failures": 0,
+  "next_id": 238116,
+  "type": "writer_done",
+  "utc": 1794840508456268500
+ },
+ "catch_up": {
+  "audit_txns": 1501,
+  "audit_txns_not_in_stream": 0,
+  "differ": 0,
+  "engine": "pgmes",
+  "extra": 0,
+  "gap_resynced": 0,
+  "gaps": 0,
+  "history_mismatch": 0,
+  "history_orphans": 0,
+  "missing": 0,
+  "raw_changes": 1838870,
+  "sink_live_rows": 1837879,
+  "sink_txns": 1501,
+  "source_rows": 1837879,
+  "state_equal": true,
+  "type": "verify",
+  "utc": 1794840554662534900
+ },
+ "catch_up_s": 46.5,
+ "reconciler": {
+  "exit": null,
+  "pass_s": 868.8,
+  "pass": {
+   "pass": 1,
+   "tables": 3,
+   "type": "reconcile_pass",
+   "utc": 1794841423763722000,
+   "version": 1
+  },
+  "granted": [
+   {
+    "after": "",
+    "governor_mode": "NORMAL",
+    "rate": 20000,
+    "reason": "GRANTED",
+    "type": "reconcile_permit_granted",
+    "utc": 1794840555149295600
+   }
+  ],
+  "denied": [],
+  "rows": 1834347,
+  "min_pass_s_at_budget": 91.7,
+  "diverged": []
+ },
+ "collector_permit": [
+  {
+   "holder": "intake-vs_inventory",
+   "reason": "initial sync",
+   "local_rate": 20000.0,
+   "type": "snapshot_permit_wait",
+   "utc": 1794840323185000000
+  },
+  {
+   "reason": "CONTROLLER_STARTING",
+   "governor_mode": "DEGRADED",
+   "type": "snapshot_permit_denied",
+   "utc": 1794840323293000000
+  },
+  {
+   "rate": 20000.0,
+   "reason": "GRANTED",
+   "governor_mode": "NORMAL",
+   "after": "CONTROLLER_STARTING",
+   "type": "snapshot_permit_granted",
+   "utc": 1794840329355000000
+  },
+  {
+   "holder": "intake-vs_inventory",
+   "type": "snapshot_permit_released",
+   "utc": 1794840477160000000
+  }
+ ],
+ "inventory_sessions_running": {
+  "verdandi_capture": 1,
+  "verdandi_monitor": 1,
+  "verdandi_reconcile": 1
+ },
+ "stop": {
+  "reconciler": {
+   "sessions_gone_s": 0.23,
+   "lease_free_s": 9.52,
+   "lease_free_s_after_kill": 9.76
+  },
+  "collector": {
+   "sessions_gone_s": 0.22,
+   "slot_inactive_s": 0.22
+  },
+  "controller": {
+   "sessions_gone_s": 0.22
+  },
+  "quiet_15s": {},
+  "sessions_after": {},
+  "slot_after_stop": [
+   [
+    "f",
+    "reserved",
+    "1527576"
+   ]
+  ]
+ },
+ "inventory": {
+  "accounts": {
+   "verdandi_monitor": {
+    "applications": [
+     "[unknown]",
+     "verdandi-capture-metrics"
+    ],
+    "databases": [
+     "verdandimes"
+    ],
+    "connections": 1,
+    "statements": 2224,
+    "shapes": {
+     "read": {
+      "SELECT (CASE WHEN pg_is_in_recovery() THEN pg_last_wal_replay_lsn() ELSE pg_current_wal_lsn() END)::text,": 1112,
+      "SELECT s.slot_name::text, s.slot_type, coalesce(s.plugin::text, ?), coalesce(s.database::text, ?),": 1112
+     }
+    },
+    "relations": [],
+    "read_only_transactions": 0,
+    "errors": 0,
+    "shape_count": {
+     "read": 2
+    }
+   },
+   "verdandi_capture": {
+    "applications": [
+     "Debezium General",
+     "Debezium Slot Info",
+     "Debezium Streaming",
+     "Debezium Validate Connection",
+     "PostgreSQL JDBC Driver",
+     "[unknown]"
+    ],
+    "databases": [
+     "verdandimes"
+    ],
+    "connections": 67,
+    "statements": 2917,
+    "shapes": {
+     "session": {
+      "SET application_name = ?": 61,
+      "BEGIN": 110,
+      "SHOW wal_level": 1,
+      "COMMIT": 109,
+      "SET TRANSACTION ISOLATION LEVEL REPEATABLE READ": 1,
+      "ROLLBACK": 1
+     },
+     "read": {
+      "SELECT wal_status, conflicting FROM pg_replication_slots WHERE slot_name=$?": 1,
+      "SELECT version()": 1,
+      "SELECT version(), current_user, current_database()": 2,
+      "SELECT oid, rolname, rolsuper, rolinherit, rolcreaterole, rolcreatedb, rolcanlogin, rolreplication FROM pg_roles WHERE pg_has_role(?, oid, ?)": 2,
+      "SELECT r.rolcanlogin AS rolcanlogin, r.rolreplication AS rolreplication, CAST(array_position(ARRAY(SELECT b.rolname FROM pg_catalog.pg_auth_members m JOIN pg_catalog.pg_roles b ON (m.roleid = b.oid) WHERE m.member = r.oid), ?) AS BOOL) IS T": 1,
+      "SELECT DISTINCT ON (typname) typname, typinput=?::regproc, typtype, sp.r, pg_type.oid FROM pg_catalog.pg_type LEFT JOIN (select ns.oid as nspoid, ns.nspname, r.r from pg_namespace as ns join ( select s.r, (current_schemas(false))[s.r] as ns": 1,
+      "SELECT t.oid AS oid, t.typname AS name, n.nspname AS schema_name, t.typelem AS element, t.typbasetype AS parentoid, t.typtypmod as modifiers, t.typcategory as category, e.values as enum_values FROM pg_catalog.pg_type t JOIN pg_catalog.pg_na": 1,
+      "select * from pg_replication_slots where slot_name = $? and database = $? and plugin = $?": 2,
+      "select pg_is_in_recovery()": 2,
+      "SELECT puballtables FROM pg_publication WHERE pubname = ?": 2,
+      "": 5,
+      "select current_catalog": 1,
+      "SELECT current_database() AS \"TABLE_CAT\", n.nspname AS \"TABLE_SCHEM\", c.relname AS \"TABLE_NAME\", CASE n.nspname ~ ? OR n.nspname = ? WHEN true THEN CASE WHEN n.nspname = ? OR n.nspname = ? THEN CASE c.relkind WHEN ? THEN ? WHEN ? THEN ? WHE": 4,
+      "select (case pg_is_in_recovery() when ? then pg_last_wal_receive_lsn() else pg_current_wal_lsn() end) AS pg_current_wal_lsn": 1,
+      "select (case pg_is_in_recovery() when ? then ?::xid8 else pg_current_xact_id() end) AS pg_current_txid": 2,
+      "SELECT * FROM (SELECT current_database() AS current_database, n.nspname,c.relname,a.attname,a.atttypid,a.attnotnull OR (t.typtype = ? AND t.typnotnull) AS attnotnull,a.atttypmod,a.attlen,t.typtypmod,row_number() OVER (PARTITION BY a.attreli": 7,
+      "SELECT result.TABLE_CAT AS \"TABLE_CAT\", result.TABLE_SCHEM AS \"TABLE_SCHEM\", result.TABLE_NAME AS \"TABLE_NAME\", result.COLUMN_NAME AS \"COLUMN_NAME\", result.KEY_SEQ AS \"KEY_SEQ\", result.PK_NAME AS \"PK_NAME\"FROM (SELECT current_database() AS ": 16,
+      "SELECT n.nspname = ANY(current_schemas(true)), n.nspname, t.typname FROM pg_catalog.pg_type t JOIN pg_catalog.pg_namespace n ON t.typnamespace = n.oid WHERE t.oid = $?": 21,
+      "SELECT typinput=?::regproc as is_array, typtype, typname, pg_type.oid FROM pg_catalog.pg_type LEFT JOIN (select ns.oid as nspoid, ns.nspname, r.r from pg_namespace as ns join ( select s.r, (current_schemas(false))[s.r] as nspname from gener": 16,
+      "SELECT CURRENT_TIMESTAMP": 3,
+      "SELECT \"lot_id\", \"product\", \"line\", \"started_at\", \"state\" FROM \"public\".\"lot\"": 238,
+      "SELECT \"insp_id\", \"lot_id\", \"station\", \"measured_at\", \"value\", \"result\" FROM \"public\".\"inspection\"": 1412,
+      "SELECT \"defect_id\", \"lot_id\", \"station\", \"code\", \"qty\" FROM \"public\".\"defect\"": 185,
+      "SELECT relreplident FROM pg_catalog.pg_class c LEFT JOIN pg_catalog.pg_namespace n ON c.relnamespace=n.oid WHERE n.nspname=$? and c.relname=$?": 4,
+      "SELECT ?": 101,
+      "SELECT (r.write_lsn - ?::pg_lsn)::bigint, (extract(epoch FROM r.reply_time) * ?)::bigint": 598
+     },
+     "replication": {
+      "IDENTIFY_SYSTEM": 3,
+      "CREATE_REPLICATION_SLOT \"vs_inventory\" LOGICAL pgoutput": 1,
+      "START_REPLICATION SLOT \"vs_inventory\" LOGICAL ? (\"proto_version\" ?, \"publication_names\" ?, \"messages\" ?)": 1
+     }
+    },
+    "relations": [
+     "generate_series",
+     "public.defect",
+     "public.inspection",
+     "public.lot",
+     "r.reply_time"
+    ],
+    "read_only_transactions": 0,
+    "errors": 0,
+    "shape_count": {
+     "session": 6,
+     "read": 26,
+     "replication": 3
+    }
+   },
+   "verdandi_reconcile": {
+    "applications": [
+     "[unknown]",
+     "verdandi-reconcile"
+    ],
+    "databases": [
+     "verdandimes"
+    ],
+    "connections": 1,
+    "statements": 2229,
+    "shapes": {
+     "read": {
+      "SELECT a.attname, format_type(a.atttypid, NULL),": 3,
+      "SELECT pg_current_wal_insert_lsn()::text": 371,
+      "SELECT pg_current_snapshot()::text, pg_current_wal_insert_lsn()::text": 371,
+      "SELECT defect_id::text, to_jsonb(x)::text FROM (SELECT code, defect_id, lot_id, qty, station FROM public.defect ORDER BY defect_id LIMIT ?) x": 2,
+      "SELECT defect_id::text, to_jsonb(x)::text FROM (SELECT code, defect_id, lot_id, qty, station FROM public.defect WHERE defect_id > $?::text::bigint ORDER BY defect_id LIMIT ?) x": 38,
+      "SELECT insp_id::text, to_jsonb(x)::text FROM (SELECT insp_id, lot_id, measured_at, result, station, value FROM public.inspection ORDER BY insp_id LIMIT ?) x": 1,
+      "SELECT insp_id::text, to_jsonb(x)::text FROM (SELECT insp_id, lot_id, measured_at, result, station, value FROM public.inspection WHERE insp_id > $?::text::bigint ORDER BY insp_id LIMIT ?) x": 282,
+      "SELECT lot_id::text, to_jsonb(x)::text FROM (SELECT line, lot_id, product, started_at, state FROM public.lot ORDER BY lot_id LIMIT ?) x": 1,
+      "SELECT lot_id::text, to_jsonb(x)::text FROM (SELECT line, lot_id, product, started_at, state FROM public.lot WHERE lot_id > $?::text::text ORDER BY lot_id LIMIT ?) x": 47
+     },
+     "session": {
+      "begin isolation level repeatable read read only": 371,
+      "SET LOCAL statement_timeout = ?": 371,
+      "commit": 371
+     }
+    },
+    "relations": [
+     "public.defect",
+     "public.inspection",
+     "public.lot"
+    ],
+    "read_only_transactions": 371,
+    "errors": 0,
+    "shape_count": {
+     "read": 9,
+     "session": 3
+    }
+   }
+  },
+  "other_accounts": {},
+  "catalog": {
+   "roles": [
+    [
+     "verdandi_capture",
+     "t",
+     "t",
+     "f",
+     "f",
+     "f",
+     "f",
+     "4",
+     ""
+    ],
+    [
+     "verdandi_monitor",
+     "t",
+     "f",
+     "f",
+     "f",
+     "f",
+     "f",
+     "2",
+     "statement_timeout=2s"
+    ],
+    [
+     "verdandi_reconcile",
+     "t",
+     "f",
+     "f",
+     "f",
+     "f",
+     "f",
+     "1",
+     ""
+    ]
+   ],
+   "memberships": [
+    [
+     "verdandi_capture",
+     "pg_read_all_stats"
+    ]
+   ],
+   "table_privileges": [
+    [
+     "verdandi_capture",
+     "public.defect",
+     "SELECT"
+    ],
+    [
+     "verdandi_capture",
+     "public.inspection",
+     "SELECT"
+    ],
+    [
+     "verdandi_capture",
+     "public.lot",
+     "SELECT"
+    ],
+    [
+     "verdandi_capture",
+     "public.mes_audit",
+     "SELECT"
+    ],
+    [
+     "verdandi_reconcile",
+     "public.defect",
+     "SELECT"
+    ],
+    [
+     "verdandi_reconcile",
+     "public.inspection",
+     "SELECT"
+    ],
+    [
+     "verdandi_reconcile",
+     "public.lot",
+     "SELECT"
+    ]
+   ],
+   "database_privileges": [
+    [
+     "verdandimes",
+     "=c/postgres,postgres=CTc/postgres"
+    ]
+   ],
+   "owned_objects": [],
+   "slots": [
+    [
+     "standby1",
+     "physical",
+     "",
+     "",
+     "t",
+     "reserved",
+     "0"
+    ],
+    [
+     "vs_inventory",
+     "logical",
+     "pgoutput",
+     "verdandimes",
+     "f",
+     "reserved",
+     "1527576"
+    ]
+   ],
+   "publications": [
+    [
+     "verdandi_mes_pub",
+     "public.defect"
+    ],
+    [
+     "verdandi_mes_pub",
+     "public.inspection"
+    ],
+    [
+     "verdandi_mes_pub",
+     "public.lot"
+    ],
+    [
+     "verdandi_mes_pub",
+     "public.mes_audit"
+    ]
+   ],
+   "public_tables": [
+    "public.mes_audit",
+    "public.lot",
+    "public.inspection",
+    "public.defect"
+   ],
+   "settings": [
+    [
+     "max_replication_slots",
+     "10",
+     ""
+    ],
+    [
+     "max_slot_wal_keep_size",
+     "256",
+     "MB"
+    ],
+    [
+     "max_wal_senders",
+     "10",
+     ""
+    ],
+    [
+     "wal_level",
+     "logical",
+     ""
+    ],
+    [
+     "wal_sender_timeout",
+     "60000",
+     "ms"
+    ]
+   ],
+   "hba": {
+    "verdandi-cdc-primary": [
+     "local all verdandi_capture reject",
+     "local all verdandi_monitor reject",
+     "local all verdandi_reconcile reject",
+     "local replication verdandi_capture reject",
+     "host replication verdandi_capture all reject",
+     "host replication verdandi_monitor all reject",
+     "host replication verdandi_reconcile all reject",
+     "host verdandimes verdandi_capture all scram-sha-256",
+     "host verdandimes verdandi_monitor all scram-sha-256",
+     "host verdandimes verdandi_reconcile all scram-sha-256",
+     "host all verdandi_capture all reject",
+     "host all verdandi_monitor all reject",
+     "host all verdandi_reconcile all reject"
+    ],
+    "verdandi-cdc-standby": [
+     "local all verdandi_capture reject",
+     "local all verdandi_monitor reject",
+     "local all verdandi_reconcile reject",
+     "local replication verdandi_capture reject",
+     "host replication verdandi_capture all reject",
+     "host replication verdandi_monitor all reject",
+     "host replication verdandi_reconcile all reject",
+     "host verdandimes verdandi_capture all scram-sha-256",
+     "host verdandimes verdandi_monitor all scram-sha-256",
+     "host verdandimes verdandi_reconcile all scram-sha-256",
+     "host all verdandi_capture all reject",
+     "host all verdandi_monitor all reject",
+     "host all verdandi_reconcile all reject"
+    ]
+   }
+  }
+ },
+ "withdrawal": {
+  "checklist_as_written": {
+   "exit": 3,
+   "error": "ERROR:  role \"verdandi_capture\" cannot be dropped because some objects depend on it\nDETAIL:  privileges for table lot\nprivileges for table inspection\nprivileges for table defect\nprivileges for table mes_audit"
+  },
+  "steps": [
+   {
+    "sql": "SELECT pg_drop_replication_slot(slot_name) FROM pg_replication_slots WHERE slot_name = 'vs_inventory'",
+    "exit": 0,
+    "error": ""
+   },
+   {
+    "sql": "DROP PUBLICATION IF EXISTS verdandi_mes_pub",
+    "exit": 0,
+    "error": ""
+   },
+   {
+    "sql": "DROP OWNED BY verdandi_capture, verdandi_monitor, verdandi_reconcile",
+    "exit": 0,
+    "error": ""
+   },
+   {
+    "sql": "DROP ROLE verdandi_capture, verdandi_monitor, verdandi_reconcile",
+    "exit": 0,
+    "error": ""
+   },
+   {
+    "sql": "pg_hba.conf: verdandi_ lines removed, reloaded (primary and standby)",
+    "exit": 0,
+    "seconds": 0.86
+   }
+  ],
+  "residue": {
+   "verdandi-cdc-primary": {
+    "roles": [],
+    "slots": [],
+    "publications": [],
+    "sessions": {},
+    "hba": []
+   },
+   "verdandi-cdc-standby": {
+    "roles": [],
+    "slots": [],
+    "publications": [],
+    "sessions": {},
+    "hba": []
+   }
+  }
+ },
+ "restored": {
+  "exit": 0,
+  "out": "accounts: verdandi_capture, verdandi_monitor, verdandi_reconcile; pg_hba on verdandi-cdc-primary, verdandi-cdc-standby\nlot=238116 inspection=1414447 defect=185316 audit=779219\n",
+  "err": ""
+ },
+ "checks": {
+  "inventory_three_accounts_only": true,
+  "inventory_no_write_statement": true,
+  "inventory_reads_approved_tables_only": true,
+  "inventory_monitor_reads_no_table": true,
+  "inventory_no_owned_objects": true,
+  "inventory_one_slot_by_verdandi": true,
+  "reconciler_granted_controller_budget": true,
+  "reconciler_pass_within_budget": true,
+  "snapshot_granted_before_slot": true,
+  "stop_reconciler_sessions_10s": true,
+  "stop_reconciler_lease_free_15s": true,
+  "stop_collector_slot_inactive_30s": true,
+  "stop_controller_sessions_10s": true,
+  "stop_no_source_work_after": true,
+  "withdrawal_steps_succeeded": true,
+  "withdrawal_nothing_left": true,
+  "restored": true
+ },
+ "pass": true
+}

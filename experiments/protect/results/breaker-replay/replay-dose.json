@@ -1,0 +1,181 @@
+{
+ "T_q0.95": {
+  "config": {
+   "t_ms": 22.97,
+   "boundary": 0.9,
+   "hard": 0.95,
+   "reduced": 0.3,
+   "window_ns": 20000000000,
+   "hold_ns": 30000000000,
+   "min_fill": 0.9
+  },
+  "groups": {
+   "dose-D0": {
+    "blocks": 2,
+    "replay": {
+     "steps": 686,
+     "intervention": 0,
+     "reduced": 0,
+     "zero": 0,
+     "changes": 0
+    },
+    "window_share": {
+     "q0.5": 0,
+     "q0.9": 0.1,
+     "q0.99": 0.75
+    }
+   },
+   "dose-D1": {
+    "blocks": 2,
+    "replay": {
+     "steps": 686,
+     "intervention": 0,
+     "reduced": 0,
+     "zero": 0,
+     "changes": 0
+    },
+    "window_share": {
+     "q0.5": 0,
+     "q0.9": 0.1,
+     "q0.99": 0.45
+    }
+   },
+   "dose-D10": {
+    "blocks": 2,
+    "replay": {
+     "steps": 686,
+     "intervention": 0,
+     "reduced": 0,
+     "zero": 0,
+     "changes": 0
+    },
+    "window_share": {
+     "q0.5": 0,
+     "q0.9": 0.15,
+     "q0.99": 0.4
+    }
+   },
+   "dose-D3": {
+    "blocks": 2,
+    "replay": {
+     "steps": 686,
+     "intervention": 0,
+     "reduced": 0,
+     "zero": 0,
+     "changes": 0
+    },
+    "window_share": {
+     "q0.5": 0,
+     "q0.9": 0.05,
+     "q0.99": 0.25
+    }
+   },
+   "dose-DU": {
+    "blocks": 2,
+    "replay": {
+     "steps": 686,
+     "intervention": 0,
+     "reduced": 0,
+     "zero": 0,
+     "changes": 0
+    },
+    "window_share": {
+     "q0.5": 0,
+     "q0.9": 0.2,
+     "q0.99": 0.65
+    }
+   }
+  }
+ },
+ "T_q0.99": {
+  "config": {
+   "t_ms": 37.86,
+   "boundary": 0.1,
+   "hard": 0.55,
+   "reduced": 0.3,
+   "window_ns": 20000000000,
+   "hold_ns": 30000000000,
+   "min_fill": 0.9
+  },
+  "groups": {
+   "dose-D0": {
+    "blocks": 2,
+    "replay": {
+     "steps": 686,
+     "intervention": 0,
+     "reduced": 0,
+     "zero": 0,
+     "changes": 0
+    },
+    "window_share": {
+     "q0.5": 0,
+     "q0.9": 0.05,
+     "q0.99": 0.1
+    }
+   },
+   "dose-D1": {
+    "blocks": 2,
+    "replay": {
+     "steps": 686,
+     "intervention": 0.09620991253644315,
+     "reduced": 0.09620991253644315,
+     "zero": 0,
+     "changes": 3
+    },
+    "window_share": {
+     "q0.5": 0,
+     "q0.9": 0.05,
+     "q0.99": 0.25
+    }
+   },
+   "dose-D10": {
+    "blocks": 2,
+    "replay": {
+     "steps": 686,
+     "intervention": 0.05830903790087463,
+     "reduced": 0.05830903790087463,
+     "zero": 0,
+     "changes": 1
+    },
+    "window_share": {
+     "q0.5": 0,
+     "q0.9": 0.05,
+     "q0.99": 0.15
+    }
+   },
+   "dose-D3": {
+    "blocks": 2,
+    "replay": {
+     "steps": 686,
+     "intervention": 0.06997084548104957,
+     "reduced": 0.06997084548104957,
+     "zero": 0,
+     "changes": 2
+    },
+    "window_share": {
+     "q0.5": 0,
+     "q0.9": 0,
+     "q0.99": 0.15
+    }
+   },
+   "dose-DU": {
+    "blocks": 2,
+    "replay": {
+     "steps": 686,
+     "intervention": 0.14868804664723032,
+     "reduced": 0.14868804664723032,
+     "zero": 0,
+     "changes": 4
+    },
+    "window_share": {
+     "q0.5": 0,
+     "q0.9": 0.05,
+     "q0.99": 0.25
+    }
+   }
+  }
+ },
+ "calibration_group": "dose-D0",
+ "mode": "offline replay, descriptive, no verdict",
+ "target": 0.03
+}

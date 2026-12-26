@@ -1,0 +1,693 @@
+{
+ "bundle": "experiments/vslice/evidence/mysql80-compat-20261117",
+ "note": "code paths are relative to the repository root",
+ "files": [
+  {
+   "path": "observations/versions-and-warnings.txt",
+   "bytes": 1708,
+   "sha256": "61150bf909c8fabb536730b9a9d69f6efc84bfc007c74b709ebcd861c05893cc"
+  },
+  {
+   "path": "README.md",
+   "bytes": 1156,
+   "sha256": "7ec975f0bfba32de25bdd80849d21abffb4ebb32581013e8fde1521e35e8886f"
+  },
+  {
+   "path": "runs/r23-mysql80-1/budget/collector.err",
+   "bytes": 86769,
+   "sha256": "4e22a2cd0aef47b26ba7449e07b73c3d7af32854cd3e74ccd1402f582094574f"
+  },
+  {
+   "path": "runs/r23-mysql80-1/budget/collector.jsonl",
+   "bytes": 4328,
+   "sha256": "ff9bc83f1741a8bdf3e09c5c600bcae7ee4db4144c598fae95f5f385fc020a43"
+  },
+  {
+   "path": "runs/r23-mysql80-1/budget/control/admission.jsonl",
+   "bytes": 2704,
+   "sha256": "11b3ed0e4a4621052d6b0b8b74807f4b323f86d3d57aa666c86ddea439be81ee"
+  },
+  {
+   "path": "runs/r23-mysql80-1/budget/control/controller-events.jsonl",
+   "bytes": 671,
+   "sha256": "d281fe6654567c8793ade7213bc1d9b16253281adf79c1c622c443c6682fc0b7"
+  },
+  {
+   "path": "runs/r23-mysql80-1/budget/control/controller-owner.json",
+   "bytes": 166,
+   "sha256": "de4428728be7acbdf67dfe1051cfeeabadf8bad78aed6b67c374750fda79ca5d"
+  },
+  {
+   "path": "runs/r23-mysql80-1/budget/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r23-mysql80-1/budget/intake-10000.properties",
+   "bytes": 647,
+   "sha256": "ca3348fe40fc91f95ccc9d5e6306dce0078a445841e00c9589e4cc64f3cd78ce"
+  },
+  {
+   "path": "runs/r23-mysql80-1/budget/intake-20000.properties",
+   "bytes": 647,
+   "sha256": "dd7826a728ff7a65f2a04703606a2574149dc4348d2d08021971396434f584c6"
+  },
+  {
+   "path": "runs/r23-mysql80-1/budget/intake-None.properties",
+   "bytes": 624,
+   "sha256": "54df9ec8312d321240f4c98c32234781a81897c26479373724faca05f6981944"
+  },
+  {
+   "path": "runs/r23-mysql80-1/budget/result.json",
+   "bytes": 1699,
+   "sha256": "4e5dc73db7b87c3c8dfbee46ce489c478d616eb20f5ea8b0f6e4c44374484011"
+  },
+  {
+   "path": "runs/r23-mysql80-1/budget/samples-C.json",
+   "bytes": 1827,
+   "sha256": "8f1b74019ce8f3fde66ab2c21f95d22065129cf3cbd9cbf80e29f42ec65e9cbe"
+  },
+  {
+   "path": "runs/r23-mysql80-1/budget/samples-L.json",
+   "bytes": 1522,
+   "sha256": "628925fde20a1dd0d12c93ac848c34a57775b9e6afaea611656746cbc43ea122"
+  },
+  {
+   "path": "runs/r23-mysql80-1/budget/samples-U.json",
+   "bytes": 658,
+   "sha256": "c67bc6f06db94238433a0afc1f65ba270bc2a150be55752020343aa1fd25a18c"
+  },
+  {
+   "path": "runs/r23-mysql80-1/budget/steps.json",
+   "bytes": 1875,
+   "sha256": "b12b7f57863786a83a2dae642f891be9839fbc7b61f0eef742fc3462de67ff03"
+  },
+  {
+   "path": "runs/r23-mysql80-1/budget.log",
+   "bytes": 1691,
+   "sha256": "3f815383bd9e8229d86cb7c29f985f9e26201c081fe593ed94eb28e2677b0c57"
+  },
+  {
+   "path": "runs/r23-mysql80-1/core-check.json",
+   "bytes": 6171,
+   "sha256": "17180c0929da41544b71899c97e8cb4f0a64ccb308005c552e9569092efcf85a"
+  },
+  {
+   "path": "runs/r23-mysql80-1/core-check.log",
+   "bytes": 2349,
+   "sha256": "81048fd2f66f1a216bfde7e5b2b480eb2ba798fc684db215b8bab77438615ddc"
+  },
+  {
+   "path": "runs/r23-mysql80-1/core-check.md",
+   "bytes": 2094,
+   "sha256": "8d410bbf77f5c715565d8754d208022b108178bcb354082763958d8316773deb"
+  },
+  {
+   "path": "runs/r23-mysql80-1/cut/catchup.jsonl",
+   "bytes": 1791,
+   "sha256": "7053b0e76240c4da5d95b0f32fabeef3e251ac873ede02da9a391d9ee2f34a58"
+  },
+  {
+   "path": "runs/r23-mysql80-1/cut/collector.err",
+   "bytes": 87661,
+   "sha256": "b4cd48a8949cf7e57ebb536426496680dbc24290c8fc5136ef08f8b78a13a6c9"
+  },
+  {
+   "path": "runs/r23-mysql80-1/cut/collector.jsonl",
+   "bytes": 3576,
+   "sha256": "7d7b23764843035595b1cbdd8cd4f5f71e59c772c5190ded24a06d32eba0bb21"
+  },
+  {
+   "path": "runs/r23-mysql80-1/cut/result.json",
+   "bytes": 280,
+   "sha256": "1f72ab9f7e73555c329e1e5eea9ed79184600f4f8c8b5546de84e35d3536c095"
+  },
+  {
+   "path": "runs/r23-mysql80-1/cut/steps.json",
+   "bytes": 15881,
+   "sha256": "b2b152b93115604f0eead9f87464c7f19ba88a2f4f165e03861c8797c34896bb"
+  },
+  {
+   "path": "runs/r23-mysql80-1/cut/store/snapshots/0000000000000318-e0582312/manifest.json",
+   "bytes": 1848,
+   "sha256": "372378f9e4dbe5e0383ffa3cac61079900e2a6454ea952ac9a8243f3c72eac6c"
+  },
+  {
+   "path": "runs/r23-mysql80-1/cut/store/snapshots/00000000000006fd-e0582312/manifest.json",
+   "bytes": 1850,
+   "sha256": "2a9c4c1370a6f1e637b2b2bbc041a35f2df32ff4e1b7648678ce97f03f26e625"
+  },
+  {
+   "path": "runs/r23-mysql80-1/cut/store/snapshots/0000000000000a96-e0582312/manifest.json",
+   "bytes": 1850,
+   "sha256": "6d8f3a894d1202a448edd7438042fc369040328b927449124c34f596f77a3c87"
+  },
+  {
+   "path": "runs/r23-mysql80-1/cut/store/snapshots/0000000000000ed8-e0582312/manifest.json",
+   "bytes": 1850,
+   "sha256": "dc276963c49d3a6ded6af7760f1f041af996343d392062a331095bd3337a12cd"
+  },
+  {
+   "path": "runs/r23-mysql80-1/cut/store/snapshots/000000000000132f-e0582312/manifest.json",
+   "bytes": 1850,
+   "sha256": "823ec30fba34cf97b2a7d557baa28d4088c0e568b9bcd78e0265717221f8dead"
+  },
+  {
+   "path": "runs/r23-mysql80-1/cut/store/snapshots/00000000000017c1-e0582312/manifest.json",
+   "bytes": 1850,
+   "sha256": "2b1ec8d890cb094e47bd561fb4b2d9b4b93ee88af266cb26ca1d8fb60cfd4cb7"
+  },
+  {
+   "path": "runs/r23-mysql80-1/cut/store/snapshots/0000000000001b03-e0582312/manifest.json",
+   "bytes": 1850,
+   "sha256": "b7c50ecb70eaddce4eff493f830a3f4e4921df028edb13e1f4bd0e18f7b4a008"
+  },
+  {
+   "path": "runs/r23-mysql80-1/cut/store/snapshots/0000000000001b7b-e0582312/manifest.json",
+   "bytes": 1846,
+   "sha256": "f2b9c6f11630f4fbe7058c13191a56ac08390b53b5549b611559b3c6fa4bd575"
+  },
+  {
+   "path": "runs/r23-mysql80-1/cut.log",
+   "bytes": 13955,
+   "sha256": "69840ac2b43deced078533ab1bc5ab06be4d0dd43a45f4b80b48394f20a5207d"
+  },
+  {
+   "path": "runs/r23-mysql80-1/inventory/catchup.jsonl",
+   "bytes": 358,
+   "sha256": "70dcf3018a0df1ae43597cec24fa93cfb4c6cf29cc9ad042ba182c6cb067ec16"
+  },
+  {
+   "path": "runs/r23-mysql80-1/inventory/collector.err",
+   "bytes": 30053,
+   "sha256": "b0d0fb15c9e0f9043db5c7d68bd49026028a6d1a72652bbcede7898b13e7eaba"
+  },
+  {
+   "path": "runs/r23-mysql80-1/inventory/collector.jsonl",
+   "bytes": 1290,
+   "sha256": "421b27a69f92ddf7737fe27539dca53aa00e336ceeb66be121b380c2bd68ce80"
+  },
+  {
+   "path": "runs/r23-mysql80-1/inventory/control/admission.jsonl",
+   "bytes": 3035,
+   "sha256": "4a1157b5add08c76a893beadb3f08d552a8bbdd7a28d60e459eb8f95b2652250"
+  },
+  {
+   "path": "runs/r23-mysql80-1/inventory/control/controller-events.jsonl",
+   "bytes": 785,
+   "sha256": "86566b4c089ea63a3357ec7e5a8f6b75f597897077e3fd63178f065b6cac7e76"
+  },
+  {
+   "path": "runs/r23-mysql80-1/inventory/control/controller-owner.json",
+   "bytes": 169,
+   "sha256": "cc3d05c9dc2e147fb110d1101ee2d22b1ba0821cd7e99e41ceb581bb0c4db6f9"
+  },
+  {
+   "path": "runs/r23-mysql80-1/inventory/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r23-mysql80-1/inventory/intake-approved.properties",
+   "bytes": 1096,
+   "sha256": "d3c826fa4d016fbfb73e1b22f2578f195c8a3ea6dbf5427482e926c59a8e6e2b"
+  },
+  {
+   "path": "runs/r23-mysql80-1/inventory/inventory.md",
+   "bytes": 5179,
+   "sha256": "fa8db50a81c3db7ba087f5a8d36e387816c141551f333bb296145825045367ea"
+  },
+  {
+   "path": "runs/r23-mysql80-1/inventory/reconcile.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r23-mysql80-1/inventory/reconcile.jsonl",
+   "bytes": 21256,
+   "sha256": "7ccfd8dd7e670696e0814d495b80a8299a4a63c80b71e302509ea047e7c98f59"
+  },
+  {
+   "path": "runs/r23-mysql80-1/inventory/result.json",
+   "bytes": 16043,
+   "sha256": "fab57d9d4bb7c0d7d79d9ca7b9250cfaea4e55f998a980980e951515761f0012"
+  },
+  {
+   "path": "runs/r23-mysql80-1/inventory/steps.json",
+   "bytes": 1031,
+   "sha256": "de78a3a35fc119ae0ad6058984d1f3ec5f407ec46a143ed93b790d53509f80ac"
+  },
+  {
+   "path": "runs/r23-mysql80-1/inventory.log",
+   "bytes": 954,
+   "sha256": "733d0ac3524214091b115823b51e8a2fa6c4cbe037ba3d4ca7e4d690131d305e"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/catchup.jsonl",
+   "bytes": 358,
+   "sha256": "2986e955c5982f5cd4a9a55d3547d02c98119c2673f6e5183c069e2437d93c9e"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/collector.err",
+   "bytes": 102234,
+   "sha256": "613ac72e3ec8cb2473248e9c0008509ace7f28646cfbd0efdc1a0d611918372a"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/collector.jsonl",
+   "bytes": 11042,
+   "sha256": "4572072f22d3e8b0da6aae6c0926f21cbb5fa2a0a8a55dc80fc1c2f7a9f892e5"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/admission.jsonl",
+   "bytes": 17518,
+   "sha256": "ef3ac726a5d708fb2af3c774495447513404d07a53884917aab1c2694f5bc7dc"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/controller-events.jsonl",
+   "bytes": 25998,
+   "sha256": "0389193ea245200350cdac7ad17ec53402d53870bdd1b37f0aac1494d6bc9795"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/controller-owner.json",
+   "bytes": 168,
+   "sha256": "22b79ab9542682511dce97df1ae230d31c229eb7974f4928bb925bcbbce661e3"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/controller.err",
+   "bytes": 684,
+   "sha256": "791cad092632217f9e10ab3c3a5a4d8c5027f6dbc35bbbcff66361f2f60bc566"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/defect_by_product-m6/work-0.json",
+   "bytes": 987,
+   "sha256": "36bfcb4f140a701a92a551e87d85cc024c2d76e3e9174dfbc66a5eba2c942462"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/defect_by_product-m6/work-1.json",
+   "bytes": 987,
+   "sha256": "36bfcb4f140a701a92a551e87d85cc024c2d76e3e9174dfbc66a5eba2c942462"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/defect_by_product-m6/work-2.json",
+   "bytes": 987,
+   "sha256": "36bfcb4f140a701a92a551e87d85cc024c2d76e3e9174dfbc66a5eba2c942462"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/defect_pareto-m3/work-0.json",
+   "bytes": 627,
+   "sha256": "c7bcd08000dde54193103526568f7c5206b676c62db1d1cd755a983e4d7d779e"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/defect_pareto-m3/work-1.json",
+   "bytes": 627,
+   "sha256": "c7bcd08000dde54193103526568f7c5206b676c62db1d1cd755a983e4d7d779e"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/defect_pareto-m3/work-2.json",
+   "bytes": 627,
+   "sha256": "c7bcd08000dde54193103526568f7c5206b676c62db1d1cd755a983e4d7d779e"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/defect_pareto-m6/work-0.json",
+   "bytes": 627,
+   "sha256": "dba08204f9544f1f9e1fbcf37626b041e284fe192fde3476895d4847a192fe16"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/defect_pareto-m6/work-1.json",
+   "bytes": 627,
+   "sha256": "dba08204f9544f1f9e1fbcf37626b041e284fe192fde3476895d4847a192fe16"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/defect_pareto-m6/work-2.json",
+   "bytes": 627,
+   "sha256": "dba08204f9544f1f9e1fbcf37626b041e284fe192fde3476895d4847a192fe16"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/defect_pareto-offline/work-0.json",
+   "bytes": 757,
+   "sha256": "103e79983ac512630afa0876d2e42e094e6a3a5618331da9152d0014562098fc"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/defect_pareto-offline-newer/work-0.json",
+   "bytes": 763,
+   "sha256": "0e929be747a69f17947e364b85975bb66dbd62cc7a2f094c7948992606755d84"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/defect_pareto-offline-older/work-0.json",
+   "bytes": 762,
+   "sha256": "99f62be08c6b3958b07749d940234d61e99beeb7812994a7982d59bc218d343f"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/076efb3c29a32ed8/attempt-1-epoch-1/work.json",
+   "bytes": 2223,
+   "sha256": "3e58983f23e5c353b604bc371301af5d34e38495e9c06c9e551e0c9e05327461"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/completion.json",
+   "bytes": 276,
+   "sha256": "ea5d4c798362d41ff6ae3d3c5d84deb1ff3ffd782145504b9dd20d374459d26a"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/profile.json",
+   "bytes": 28174,
+   "sha256": "4840e67b0736541a4c1d562601bc2bafe5b426eed9450fdc92f8977eb95ab76c"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/work.json",
+   "bytes": 2223,
+   "sha256": "063b65ad63c6a1734c7172f8afa5aa12126d5b956bc8c31b5064b8f31e4bd48d"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/087ce1def7bdb63f/attempt-1-epoch-2/completion.json",
+   "bytes": 276,
+   "sha256": "225ec0556dd5c830ffea6c691888e91a68e8d2ec7c2a2c820466fa6d5e520847"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/087ce1def7bdb63f/attempt-1-epoch-2/profile.json",
+   "bytes": 10422,
+   "sha256": "33a4eb98933d722e14dfb56f17e8d7940c00618cf6400c389469d2698601b84d"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/087ce1def7bdb63f/attempt-1-epoch-2/work.json",
+   "bytes": 1624,
+   "sha256": "ecdb9836806cc5ddd4e2b7605cb10fded810928ea4f4a46cde512ae57a5d2248"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/12e3cbe216d9be63/attempt-1-epoch-2/completion.json",
+   "bytes": 276,
+   "sha256": "ffb5a0274a6a721df109ec977833da2d4d3d51bcacd1b36cb98343e220d477b2"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/12e3cbe216d9be63/attempt-1-epoch-2/profile.json",
+   "bytes": 6878,
+   "sha256": "dc0b7fcb51c9a2ebe7d6dd5a257c675ebf54c9df07038780d7a3eff9d59f36ab"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/12e3cbe216d9be63/attempt-1-epoch-2/work.json",
+   "bytes": 1071,
+   "sha256": "18b2c7a08eb17848eed69fb9fd802fdc95b29000fd1667308df0e2374b059aa2"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/152543d3b774e1ae/attempt-1-epoch-2/completion.json",
+   "bytes": 276,
+   "sha256": "2806b60cc6ad882995fe13cd03b47efc2865ff6856b46aa9a119649154172144"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/152543d3b774e1ae/attempt-1-epoch-2/profile.json",
+   "bytes": 28089,
+   "sha256": "5512a2b644aab3c89bfeb7c24a279ede8845bacc835d943dc4952bde61271916"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/152543d3b774e1ae/attempt-1-epoch-2/work.json",
+   "bytes": 2214,
+   "sha256": "d1f7730d3a424a23844008c42145ed11e49b6574fcd7fcdcd21ea293500cff85"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/15b19c20fd888de3/attempt-1-epoch-2/completion.json",
+   "bytes": 276,
+   "sha256": "df45361ca35cdbc0ec6d1f8058440bbec41aab3c40b3d1040850ed456eba8a12"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/15b19c20fd888de3/attempt-1-epoch-2/profile.json",
+   "bytes": 6915,
+   "sha256": "60c68a9f56c7c12b3059a8877a342c3c5d221fd98a249247cef5a80bcf328ad2"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/15b19c20fd888de3/attempt-1-epoch-2/work.json",
+   "bytes": 1071,
+   "sha256": "433f7dae9183b333fc71770813514b995ffe102b72dec14afeb98bf4ee262f01"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/28a74a61eae78399/attempt-1-epoch-2/completion.json",
+   "bytes": 276,
+   "sha256": "8eed06c34123cbb8c4d71efb68358624400b463ad3d41939657af81ca1a1bb5c"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/28a74a61eae78399/attempt-1-epoch-2/profile.json",
+   "bytes": 6551,
+   "sha256": "21e44567b2713f73fb22d397e76580e5377565f21f9e02de789cf6464078ae77"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/28a74a61eae78399/attempt-1-epoch-2/work.json",
+   "bytes": 1030,
+   "sha256": "ab3727bca7f515fce1679dca6d52fcf807ec13b4795638be8dd79eec34e1a690"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/3cd13ecf83331531/attempt-1-epoch-2/completion.json",
+   "bytes": 276,
+   "sha256": "c6392935954b05d5db70c01b2164aadacf5850a268ee6085bcf88f4da5825987"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/3cd13ecf83331531/attempt-1-epoch-2/profile.json",
+   "bytes": 28122,
+   "sha256": "feb864210bd6e4b9cd03f11230f2aa89615eb13734ea25c9ce4b3725d750f6b2"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/3cd13ecf83331531/attempt-1-epoch-2/work.json",
+   "bytes": 2214,
+   "sha256": "c76983aaa7146bb1cfb828e109199611d6ee27cd89a4918047105c55906963f1"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/431630ff32b8d941/attempt-1-epoch-2/completion.json",
+   "bytes": 276,
+   "sha256": "46871eb8f2fdda38b8d524d61382d587e7222418ada2b78b7b81f53393675220"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/431630ff32b8d941/attempt-1-epoch-2/profile.json",
+   "bytes": 10150,
+   "sha256": "dab152647231b01a318d978ff7411c797dec684337814bfbc07f5d5b804b6c89"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/431630ff32b8d941/attempt-1-epoch-2/work.json",
+   "bytes": 1531,
+   "sha256": "fe402be90f069d4b0ccfdf7db519a9db30ea4d2c1403df0833290559c9747272"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/79c7f0d780a9155d/attempt-1-epoch-2/completion.json",
+   "bytes": 276,
+   "sha256": "b4df55852844778255bea1afb59497f2737925ca1779f82d0d3f55d407e83150"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/79c7f0d780a9155d/attempt-1-epoch-2/profile.json",
+   "bytes": 6886,
+   "sha256": "dafe8551a13f92f9814aa2fa3b2e2d9a11cfc7a844a6c830a4c734764297d2ab"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/79c7f0d780a9155d/attempt-1-epoch-2/work.json",
+   "bytes": 1200,
+   "sha256": "9d3531551d8a4e15b83a4df1a15ed6a6cd6cedee35c4de5f3da08cbcc885d695"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/a216bfc25f95dbe4/attempt-1-epoch-1/work.json",
+   "bytes": 1629,
+   "sha256": "82abde3c785db75fdeeb4afa1fc3f80c97ade1f90d58ef2896c46a3bd4d38a42"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/completion.json",
+   "bytes": 276,
+   "sha256": "f0d0e3c964143114d3a4cb3459dfb0259e3b5564267c0edf843d4a20c7bbd913"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/profile.json",
+   "bytes": 10469,
+   "sha256": "5b36cc7325ae07eca40a0716c07ff7b7a885793c6d34ef437cf8f49142a2c975"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/work.json",
+   "bytes": 1629,
+   "sha256": "c43559795e014d60dfb687d009c059be860ce7854e1ac5e9ebd35a303e333f8d"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/b0ad1927ad512455/attempt-1-epoch-2/completion.json",
+   "bytes": 276,
+   "sha256": "74f5b4dddfdd8860e8f852835ca4faae5c8df6443e0bd1a6cf2a309013ac6682"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/b0ad1927ad512455/attempt-1-epoch-2/profile.json",
+   "bytes": 10459,
+   "sha256": "b7ff1079d8d6a4da1f8ab5cc50003ed64d5dc0878a6c2fd5a96b6b152e6be317"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/b0ad1927ad512455/attempt-1-epoch-2/work.json",
+   "bytes": 1624,
+   "sha256": "f036d62dfc60cc1c20f130b3e620c4696d18174ec82929bd785fcd6ae2f0a5d7"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/bc8638b37185529a/attempt-1-epoch-2/completion.json",
+   "bytes": 276,
+   "sha256": "e71a6eb5c7d06196053bd84b902809a5f5d2050be89125a0127117f3f40fb33b"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/bc8638b37185529a/attempt-1-epoch-2/profile.json",
+   "bytes": 6605,
+   "sha256": "22b436fb963e44c74c132c294450538502da727915a98f4a0a283c29b9dd7547"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/bc8638b37185529a/attempt-1-epoch-2/work.json",
+   "bytes": 1127,
+   "sha256": "ac849249c94a932aaf1b52910fbaa08f3f644634d47295c5941c4bdaf59fc2be"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/df035bf2dd6c108c/attempt-1-epoch-2/completion.json",
+   "bytes": 276,
+   "sha256": "036b1bc4269c6372e69129b053f1678d4096e49d1e1fdc36227b9af967ab3f93"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/df035bf2dd6c108c/attempt-1-epoch-2/profile.json",
+   "bytes": 10468,
+   "sha256": "3763430fd7a0e82a48ab887d70298f2f4db517ffe90c85885e2f45c3540d6837"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/executions/df035bf2dd6c108c/attempt-1-epoch-2/work.json",
+   "bytes": 1624,
+   "sha256": "8cbef0a5a688c1731e5fdb0b584050d4292f2ea9442d43fb997a65c04934a6d0"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/lot_state_mix-m6/work-0.json",
+   "bytes": 586,
+   "sha256": "a05b5e3711addfc42e016600e80ae55701316ef07dbc8d669da4a221f76b4a35"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/lot_state_mix-m6/work-1.json",
+   "bytes": 586,
+   "sha256": "a05b5e3711addfc42e016600e80ae55701316ef07dbc8d669da4a221f76b4a35"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/lot_state_mix-m6/work-2.json",
+   "bytes": 586,
+   "sha256": "a05b5e3711addfc42e016600e80ae55701316ef07dbc8d669da4a221f76b4a35"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/lot_trace-m3/work-0.json",
+   "bytes": 1550,
+   "sha256": "829a180d54164b303380c785e053f402ae8b769bece06f19ad14819432564e8a"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/lot_trace-m3/work-1.json",
+   "bytes": 1550,
+   "sha256": "829a180d54164b303380c785e053f402ae8b769bece06f19ad14819432564e8a"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/lot_trace-m3/work-2.json",
+   "bytes": 1550,
+   "sha256": "829a180d54164b303380c785e053f402ae8b769bece06f19ad14819432564e8a"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/lot_trace-m6/work-0.json",
+   "bytes": 1550,
+   "sha256": "912135c347489fdec82a25b4a2a58c9b551fe28226b3b7b390de28a4b3ffd5d8"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/lot_trace-m6/work-1.json",
+   "bytes": 1550,
+   "sha256": "912135c347489fdec82a25b4a2a58c9b551fe28226b3b7b390de28a4b3ffd5d8"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/lot_trace-m6/work-2.json",
+   "bytes": 1550,
+   "sha256": "912135c347489fdec82a25b4a2a58c9b551fe28226b3b7b390de28a4b3ffd5d8"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/lot_trace-worker-kill/work-0.json",
+   "bytes": 1581,
+   "sha256": "dc01b376ac0b00b2615beccdfad5c8f915fa1e4e5153b9ca2b022f622ed87c90"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/station_yield-m6/work-0.json",
+   "bytes": 675,
+   "sha256": "3e441951169ed46561fa73c68826313ab40504d5c014d1cbac94000dab3194c9"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/station_yield-m6/work-1.json",
+   "bytes": 675,
+   "sha256": "3e441951169ed46561fa73c68826313ab40504d5c014d1cbac94000dab3194c9"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/station_yield-m6/work-2.json",
+   "bytes": 675,
+   "sha256": "3e441951169ed46561fa73c68826313ab40504d5c014d1cbac94000dab3194c9"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/yield-controller-kill/work-0.json",
+   "bytes": 1091,
+   "sha256": "22d8f80bed06b449448268e43bb9d30405cba6e02e5588ef69cbd783d2e8e4e2"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/yield-controller-kill/work-1.json",
+   "bytes": 1091,
+   "sha256": "22d8f80bed06b449448268e43bb9d30405cba6e02e5588ef69cbd783d2e8e4e2"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/yield-m1/work-0.json",
+   "bytes": 1060,
+   "sha256": "b089c010f6e875eaeb57e1a88cf381866e61857e94dad66baad82ee37987dfd5"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/yield-m3/work-0.json",
+   "bytes": 1060,
+   "sha256": "9492e78ece74ceac9346e3f35d860977739bc3817477c9ed14104fe79f6567e1"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/control/yield-m6/work-0.json",
+   "bytes": 1060,
+   "sha256": "04c741702b370513e9ae046de8c70279f387f8bdc2676fd612b8831e3a4e2c0f"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/details.json",
+   "bytes": 7348,
+   "sha256": "32ef1f3d45a865cef51e75a381c90721ebbfa7635e6ced4698dc7cd17d2ad8cc"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/result.json",
+   "bytes": 944,
+   "sha256": "5ef2307202c30d75ca749f856321090f365c547c05062f26c9a530ae929ca8db"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/steps.json",
+   "bytes": 11539,
+   "sha256": "d6da06b4eed59e8eaefe419c15307e2cd2b0fec54d515f0b2b3cca6b5a7e0b00"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/store/snapshots/0000000000002205-e0582312/manifest.json",
+   "bytes": 1865,
+   "sha256": "df7557eda623b61428b6650a9f77e3dee59ef3666e69058a1377eac7334ef6ce"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery/store/snapshots/00000000000037b9-e0582312/manifest.json",
+   "bytes": 1866,
+   "sha256": "0090ac55e9c6c6e57896c39c03d2b8a38126ba28f9a47293107f6d58ab83320b"
+  },
+  {
+   "path": "runs/r23-mysql80-1/recovery.log",
+   "bytes": 9999,
+   "sha256": "7e837d455552131a5c32179fced4c50ac78d00203a81a74f5fced248b39a14a0"
+  },
+  {
+   "path": "runs/r23-mysql80-1/unit/result.json",
+   "bytes": 555,
+   "sha256": "854cae29d7270404803185343c79111aadfd3a480a622c2cb507ecc24768bf60"
+  },
+  {
+   "path": "scripts/manifest.py",
+   "bytes": 1591,
+   "sha256": "5bbb04e55f36b67162d89f2894d96238745f143acaa489fd131a36cbc2594557"
+  }
+ ],
+ "code": [
+  {
+   "path": "experiments/cdc/engine_mysql.py",
+   "bytes": 6018,
+   "sha256": "140ad56e7a0b6cac96a33d5fe7fc85142e3d8cea6aa5212beef14e8f0ac49c6f"
+  },
+  {
+   "path": "src/intake-pg/pom.xml",
+   "bytes": 4015,
+   "sha256": "3c5b7bb5f20bd70613e3801be95a3cefbf134ba549b0e4d5f70cb9cc0097cc79"
+  }
+ ]
+}

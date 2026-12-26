@@ -1,0 +1,20 @@
+﻿## 2026-11-17T03:12:09Z verdandi.ps1 approve
+{"approver":"pilot","engine":"postgres","fences_lifted":0,"fingerprint":"49c008964cc09bb7309fe125599f7c4164f85bdc8b67daa752a73ec1ebe01997","head":"5/D4D3078","source":"127.0.0.1:58110/verdandimes","tables":["public.defect","public.inspection","public.lot"],"type":"schema_approved","unapproved_published":1,"utc":1794885129945157900,"version":1,"wal_head":"5/D4D3078"}
+ok    approval recorded in <rehearsal3>\pgfail\state\catalog.sqlite
+## exit 0 after 0.8 s
+## 2026-11-17T03:12:10Z verdandi.ps1 start
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    ports 58100, 58102 free
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal3>/pgfail/state
+ok    controller PID 5040
+FAIL  collector did not report capture_started in 60 s; see <rehearsal3>\pgfail\state\logs\collector.out.log and <rehearsal3>\pgfail\state\logs\collector.err.log
+start failed: stopping the components this start launched
+ok    controller PID 5040 stopped
+## exit 1 after 3.4 s
+## 2026-11-17T03:15:30Z verdandi.ps1 check
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+FAIL  port 58102 is in use by PID 6008
+## exit 1 after 1 s

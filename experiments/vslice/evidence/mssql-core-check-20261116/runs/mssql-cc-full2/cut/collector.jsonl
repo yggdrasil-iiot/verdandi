@@ -1,0 +1,107 @@
+{"ssl_mode":"disabled","truststore":"","type":"source_tls","utc":1794806111805000000}
+{"running":"1","type":"agent_status","utc":1794806112274000000}
+{"holder":"intake-vs_s2","reason":"initial sync","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794806112480000000}
+{"rate":20000.0,"reason":"LOCAL_BUDGET","governor_mode":"","after":"","type":"snapshot_permit_granted","utc":1794806112480000000}
+{"rows":99001,"rate":20000.0,"rows_per_s":19784,"type":"snapshot_progress","utc":1794806118394000000}
+{"rows":199001,"rate":20000.0,"rows_per_s":18955,"type":"snapshot_progress","utc":1794806123670000000}
+{"rows":299994,"rate":20000.0,"rows_per_s":20193,"type":"snapshot_progress","utc":1794806128671000000}
+{"rows":399757,"rate":20000.0,"rows_per_s":19930,"type":"snapshot_progress","utc":1794806133677000000}
+{"rows":499870,"rate":20000.0,"rows_per_s":20000,"type":"snapshot_progress","utc":1794806138683000000}
+{"rows":599934,"rate":20000.0,"rows_per_s":19999,"type":"snapshot_progress","utc":1794806143686000000}
+{"rows":700001,"rate":20000.0,"rows_per_s":19962,"type":"snapshot_progress","utc":1794806148699000000}
+{"rows":800001,"rate":20000.0,"rows_per_s":20000,"type":"snapshot_progress","utc":1794806153699000000}
+{"rows":900001,"rate":20000.0,"rows_per_s":19979,"type":"snapshot_progress","utc":1794806158704000000}
+{"rows":1000407,"rate":20000.0,"rows_per_s":20058,"type":"snapshot_progress","utc":1794806163710000000}
+{"rows":1100001,"rate":20000.0,"rows_per_s":19900,"type":"snapshot_progress","utc":1794806168715000000}
+{"lsn":"00000100:0001a278:0003","offset":"{event_serial_no=1, command_id=null, commit_lsn=00000100:0001a278:0003, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=true}","type":"snapshot_point","utc":1794806171301000000}
+{"state":"INITIAL_SNAPSHOT","point":"000001000001a2780003","rows":1150302,"tombstoned":0,"reason":"initial sync","type":"resync","utc":1794806200313000000}
+{"holder":"intake-vs_s2","type":"snapshot_permit_released","utc":1794806200313000000}
+{"slot":"vs_s2","start":"00000100:0001a278:0003","type":"capture_started","utc":1794806200313000000}
+{"proven":"00000100:0001a278:0003","type":"heartbeat_lsn","utc":1794806200367000000}
+{"proven":"00000100:0001bfe0:0005","type":"heartbeat_lsn","utc":1794806210915000000}
+{"proven":"00000100:0001d7a8:0007","type":"heartbeat_lsn","utc":1794806220923000000}
+{"proven":"00000100:0001f200:0006","type":"heartbeat_lsn","utc":1794806230992000000}
+{"proven":"00000101:00000cf8:0008","type":"heartbeat_lsn","utc":1794806241380000000}
+{"proven":"00000101:00002820:0005","type":"heartbeat_lsn","utc":1794806251378000000}
+{"proven":"00000101:00004068:0008","type":"heartbeat_lsn","utc":1794806261944000000}
+{"proven":"00000101:00005b50:0002","type":"heartbeat_lsn","utc":1794806272327000000}
+{"proven":"00000101:000074e0:0004","type":"heartbeat_lsn","utc":1794806282891000000}
+{"proven":"00000101:00008e48:0008","type":"heartbeat_lsn","utc":1794806292958000000}
+{"proven":"00000101:0000a750:0007","type":"heartbeat_lsn","utc":1794806303040000000}
+{"proven":"00000101:0000bf00:0005","type":"heartbeat_lsn","utc":1794806313110000000}
+{"proven":"00000101:0000d828:0008","type":"heartbeat_lsn","utc":1794806323113000000}
+{"proven":"00000101:0000f318:0002","type":"heartbeat_lsn","utc":1794806333723000000}
+{"proven":"00000101:00010ec0:0005","type":"heartbeat_lsn","utc":1794806344693000000}
+{"proven":"00000101:00012128:0006","type":"heartbeat_lsn","utc":1794806361677000000}
+{"proven":"00000101:00012128:0006","type":"heartbeat_lsn","utc":1794806372372000000}
+{"proven":"00000101:00012128:0006","type":"heartbeat_lsn","utc":1794806382885000000}
+{"proven":"00000101:00012128:0006","type":"heartbeat_lsn","utc":1794806393724000000}
+{"proven":"00000101:00012128:0006","type":"heartbeat_lsn","utc":1794806404383000000}
+{"proven":"00000101:00012128:0006","type":"heartbeat_lsn","utc":1794806415291000000}
+{"proven":"00000101:00012128:0006","type":"heartbeat_lsn","utc":1794806426118000000}
+{"proven":"00000101:00012128:0006","type":"heartbeat_lsn","utc":1794806436615000000}
+{"ssl_mode":"disabled","truststore":"","type":"source_tls","utc":1794806448479000000}
+{"running":"1","type":"agent_status","utc":1794806448988000000}
+{"from":"00000101000121280006","reason":"change rows unavailable: dbo.lot min LSN 00000101:00012ba0:0004 > 00000101:00012128:0006","type":"gap_detected","utc":1794806449219000000}
+{"holder":"intake-vs_s2","reason":"change rows unavailable: dbo.lot min LSN 00000101:00012ba0:0004 > 00000101:00012128:0006","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794806449222000000}
+{"rate":20000.0,"reason":"LOCAL_BUDGET","governor_mode":"","after":"","type":"snapshot_permit_granted","utc":1794806449222000000}
+{"rows":99445,"rate":20000.0,"rows_per_s":19878,"type":"snapshot_progress","utc":1794806455156000000}
+{"rows":199486,"rate":20000.0,"rows_per_s":20001,"type":"snapshot_progress","utc":1794806460158000000}
+{"rows":299488,"rate":20000.0,"rows_per_s":19999,"type":"snapshot_progress","utc":1794806465158000000}
+{"rows":399001,"rate":20000.0,"rows_per_s":19881,"type":"snapshot_progress","utc":1794806470163000000}
+{"rows":499365,"rate":20000.0,"rows_per_s":20065,"type":"snapshot_progress","utc":1794806475165000000}
+{"rows":599001,"rate":20000.0,"rows_per_s":19895,"type":"snapshot_progress","utc":1794806480173000000}
+{"rows":699612,"rate":20000.0,"rows_per_s":20110,"type":"snapshot_progress","utc":1794806485177000000}
+{"rows":799714,"rate":20000.0,"rows_per_s":19997,"type":"snapshot_progress","utc":1794806490182000000}
+{"rows":899755,"rate":20000.0,"rows_per_s":20003,"type":"snapshot_progress","utc":1794806495184000000}
+{"rows":999794,"rate":20000.0,"rows_per_s":19999,"type":"snapshot_progress","utc":1794806500186000000}
+{"rows":1099801,"rate":20000.0,"rows_per_s":19999,"type":"snapshot_progress","utc":1794806505186000000}
+{"lsn":"00000101:00012ba0:0004","offset":"{event_serial_no=1, command_id=null, commit_lsn=00000101:00012ba0:0004, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=true}","type":"snapshot_point","utc":1794806508717000000}
+{"point":"during_resync","n":1,"type":"fault_exit","utc":1794806550077000000}
+{"ssl_mode":"disabled","truststore":"","type":"source_tls","utc":1794806551657000000}
+{"running":"1","type":"agent_status","utc":1794806552163000000}
+{"slot":"vs_s2","type":"unfinished_resync_restarted","utc":1794806552362000000}
+{"holder":"intake-vs_s2","reason":"resync restarted after crash","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794806552364000000}
+{"rate":20000.0,"reason":"LOCAL_BUDGET","governor_mode":"","after":"","type":"snapshot_permit_granted","utc":1794806552365000000}
+{"rows":98595,"rate":20000.0,"rows_per_s":19717,"type":"snapshot_progress","utc":1794806558193000000}
+{"rows":198001,"rate":20000.0,"rows_per_s":19801,"type":"snapshot_progress","utc":1794806563214000000}
+{"rows":295001,"rate":20000.0,"rows_per_s":19395,"type":"snapshot_progress","utc":1794806568214000000}
+{"rows":390488,"rate":20000.0,"rows_per_s":19081,"type":"snapshot_progress","utc":1794806573219000000}
+{"rows":490001,"rate":20000.0,"rows_per_s":19818,"type":"snapshot_progress","utc":1794806578240000000}
+{"rows":591001,"rate":20000.0,"rows_per_s":20129,"type":"snapshot_progress","utc":1794806583258000000}
+{"rows":691343,"rate":20000.0,"rows_per_s":20047,"type":"snapshot_progress","utc":1794806588263000000}
+{"rows":791001,"rate":20000.0,"rows_per_s":19913,"type":"snapshot_progress","utc":1794806593268000000}
+{"rows":891360,"rate":20000.0,"rows_per_s":20070,"type":"snapshot_progress","utc":1794806598269000000}
+{"rows":989001,"rate":20000.0,"rows_per_s":19504,"type":"snapshot_progress","utc":1794806603274000000}
+{"rows":1089001,"rate":20000.0,"rows_per_s":19967,"type":"snapshot_progress","utc":1794806608283000000}
+{"lsn":"00000101:00012ba0:0004","offset":"{event_serial_no=1, command_id=null, commit_lsn=00000101:00012ba0:0004, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=true}","type":"snapshot_point","utc":1794806612446000000}
+{"state":"GAP_RESYNCED","point":"0000010100012ba00004","rows":1168663,"tombstoned":0,"reason":"resync restarted after crash","type":"resync","utc":1794806679606000000}
+{"holder":"intake-vs_s2","type":"snapshot_permit_released","utc":1794806679606000000}
+{"slot":"vs_s2","start":"00000101:00012ba0:0004","type":"capture_started","utc":1794806679606000000}
+{"proven":"00000101:00012ba0:0004","type":"heartbeat_lsn","utc":1794806679680000000}
+{"proven":"00000101:00012ba0:0004","type":"heartbeat_lsn","utc":1794806690315000000}
+{"proven":"00000101:00012ba0:0004","type":"heartbeat_lsn","utc":1794806701010000000}
+{"proven":"00000101:00012ba0:0004","type":"heartbeat_lsn","utc":1794806711487000000}
+{"proven":"00000101:00012ba0:0004","type":"heartbeat_lsn","utc":1794806722490000000}
+{"proven":"00000101:00012ba0:0004","type":"heartbeat_lsn","utc":1794806733220000000}
+{"proven":"00000101:00012ba0:0004","type":"heartbeat_lsn","utc":1794806743916000000}
+{"proven":"00000102:00003aa0:0003","type":"heartbeat_lsn","utc":1794806754486000000}
+{"proven":"00000102:00004258:0006","type":"heartbeat_lsn","utc":1794806769185000000}
+{"proven":"00000102:00004258:0006","type":"heartbeat_lsn","utc":1794806780202000000}
+{"proven":"00000102:00004258:0006","type":"heartbeat_lsn","utc":1794806790962000000}
+{"proven":"00000102:00004258:0006","type":"heartbeat_lsn","utc":1794806801730000000}
+{"proven":"00000102:00004258:0006","type":"heartbeat_lsn","utc":1794806812325000000}
+{"proven":"00000102:00004258:0006","type":"heartbeat_lsn","utc":1794806823207000000}
+{"proven":"00000102:00004258:0006","type":"heartbeat_lsn","utc":1794806834066000000}
+{"proven":"00000102:00004258:0006","type":"heartbeat_lsn","utc":1794806844886000000}
+{"proven":"00000102:00004258:0006","type":"heartbeat_lsn","utc":1794806855767000000}
+{"proven":"00000102:00004258:0006","type":"heartbeat_lsn","utc":1794806866328000000}
+{"proven":"00000102:00004258:0006","type":"heartbeat_lsn","utc":1794806877048000000}
+{"proven":"00000102:00004258:0006","type":"heartbeat_lsn","utc":1794806887688000000}
+{"proven":"00000102:00004258:0006","type":"heartbeat_lsn","utc":1794806898277000000}
+{"proven":"00000102:00004258:0006","type":"heartbeat_lsn","utc":1794806908940000000}
+{"proven":"00000102:00004258:0006","type":"heartbeat_lsn","utc":1794806919476000000}
+{"proven":"00000102:00004258:0006","type":"heartbeat_lsn","utc":1794806930318000000}
+{"proven":"00000102:00004258:0006","type":"heartbeat_lsn","utc":1794806940928000000}
+{"proven":"00000102:00004258:0006","type":"heartbeat_lsn","utc":1794806951454000000}
+{"proven":"00000102:00004258:0006","type":"heartbeat_lsn","utc":1794806962056000000}

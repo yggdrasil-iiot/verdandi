@@ -1,0 +1,5 @@
+=== RUN   TestCancelServerLive
+    reconcile_cancel_live_test.go:50: CANCEL_LIVE {"engine":"oracle","statement":"cpu","client":"cut","executing_after_ms":6,"session_gone_after_ms":-1,"ended_by_observer":false,"client_error":"ORA-01013: User requested cancel of current operation."}
+    reconcile_cancel_live_test.go:156: oracle cpu kill: the child reported no session
+--- FAIL: TestCancelServerLive (0.63s)
+FAIL

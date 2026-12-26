@@ -1,0 +1,49 @@
+{
+  "Mode": "ref",
+  "Name": "yield",
+  "Root": "<runs>\\core371-oraclemes\\recovery\\control\\executions\\a216bfc25f95dbe466238cdd93c317e697ac6bcc1d7a609d0254bc0f1907c46b\\attempt-1-epoch-1",
+  "URL": "",
+  "SQL": "SELECT l.line, l.product, count(*) AS inspections, count(*) FILTER (WHERE i.result = 'PASS') AS passed FROM inspection i JOIN lot l USING (lot_id) GROUP BY l.line, l.product ORDER BY l.line, l.product",
+  "Output": "<runs>\\core371-oraclemes\\recovery\\control\\executions\\a216bfc25f95dbe466238cdd93c317e697ac6bcc1d7a609d0254bc0f1907c46b\\attempt-1-epoch-1\\output.part.csv",
+  "Fault": "yield",
+  "Attempt": 1,
+  "Managed": true,
+  "Barrier": false,
+  "Inputs": [
+    {
+      "Path": "<runs>\\core371-oraclemes\\recovery\\store\\snapshots\\00000000017e2b37-ff40e63a\\VERDANDIMES.INSPECTION.csv",
+      "SHA": "dc7570d4744cbf8faf781445aaeed30ba97b12656aeec3d01d38cb1751353d42",
+      "Bytes": 55382831,
+      "Rows": 896194
+    },
+    {
+      "Path": "<runs>\\core371-oraclemes\\recovery\\store\\snapshots\\00000000017e2b37-ff40e63a\\VERDANDIMES.LOT.csv",
+      "SHA": "3f84c9329c0c688775c0439efd130ca250f5eab355e83b19a56b470431904034",
+      "Bytes": 7194261,
+      "Rows": 134640
+    }
+  ],
+  "Views": [
+    {
+      "Name": "inspection",
+      "Columns": [
+        "insp_id BIGINT",
+        "lot_id VARCHAR",
+        "station VARCHAR",
+        "measured_at VARCHAR",
+        "value DOUBLE",
+        "result VARCHAR"
+      ]
+    },
+    {
+      "Name": "lot",
+      "Columns": [
+        "lot_id VARCHAR",
+        "product VARCHAR",
+        "line VARCHAR",
+        "started_at VARCHAR",
+        "state VARCHAR"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+    "cumulative_cardinality": 4472885,
+    "attach_load_storage_latency": 0.0,
+    "attach_replay_wal_latency": 0.0,
+    "blocked_thread_time": 0.0,
+    "checkpoint_latency": 0.0,
+    "cumulative_rows_scanned": 3406165,
+    "commit_local_storage_latency": 0.0,
+    "cpu_time": 0.5246329000000012,
+    "extra_info": {},
+    "latency": 0.6498686,
+    "query_name": " COPY (SELECT l.line, l.product, count(*) AS inspections, count(*) FILTER (WHERE i.result = 'PASS') AS passed FROM inspection i JOIN lot l USING (lot_id) GROUP BY l.line, l.product ORDER BY l.line, l.product) TO '<runs>/core371-pgmes/recovery/control/executions/087ce1def7bdb63feafa569106114e881e687d0c868edf25af2bd9c5e3e9d6bd/attempt-1-epoch-2/output.part.csv' (FORMAT CSV, HEADER false);",
+    "result_set_size": 8,
+    "rows_returned": 1,
+    "system_peak_buffer_memory": 59682816,
+    "system_peak_temp_dir_size": 27426816,
+    "total_bytes_read": 99648473,
+    "total_bytes_written": 0,
+    "total_memory_allocated": 178651136,
+    "waiting_to_attach_latency": 0.0,
+    "wal_replay_entry_count": 0,
+    "write_to_wal_latency": 0.0,
+    "children": [
+        {
+            "cumulative_cardinality": 4472885,
+            "cumulative_rows_scanned": 3406165,
+            "cpu_time": 0.5246307000000012,
+            "extra_info": {},
+            "operator_cardinality": 1,
+            "operator_name": "COPY_TO_FILE",
+            "operator_rows_scanned": 0,
+            "operator_timing": 0.000011,
+            "operator_type": "COPY_TO_FILE",
+            "result_set_size": 8,
+            "system_peak_buffer_memory": 0,
+            "system_peak_temp_dir_size": 0,
+            "children": [
+                {
+                    "cumulative_cardinality": 4472884,
+                    "cumulative_rows_scanned": 3406165,
+                    "cpu_time": 0.5246197000000012,
+                    "extra_info": {
+                        "Order By": [
+                            "l.line ASC",
+                            "l.product ASC"
+                        ]
+                    },
+                    "operator_cardinality": 12,
+                    "operator_name": "ORDER_BY",
+                    "operator_rows_scanned": 0,
+                    "operator_timing": 0.0000763,
+                    "operator_type": "ORDER_BY",
+                    "result_set_size": 576,
+                    "system_peak_buffer_memory": 0,
+                    "system_peak_temp_dir_size": 0,
+                    "children": [
+                        {
+                            "cumulative_cardinality": 4472872,
+                            "cumulative_rows_scanned": 3406165,
+                            "cpu_time": 0.5245434000000012,
+                            "extra_info": {
+                                "Groups": [
+                                    "#0",
+                                    "#1"
+                                ],
+                                "Aggregates": [
+                                    "count_star()",
+                                    "count_star() FILTER (WHERE #0) Filter: #0"
+                                ],
+                                "Estimated Cardinality": "2898860"
+                            },
+                            "operator_cardinality": 12,
+                            "operator_name": "HASH_GROUP_BY",
+                            "operator_rows_scanned": 0,
+                            "operator_timing": 0.044087899999999965,
+                            "operator_type": "HASH_GROUP_BY",
+                            "result_set_size": 576,
+                            "system_peak_buffer_memory": 0,
+                            "system_peak_temp_dir_size": 0,
+                            "children": [
+                                {
+                                    "cumulative_cardinality": 4472860,
+                                    "cumulative_rows_scanned": 3406165,
+                                    "cpu_time": 0.4804555000000012,
+                                    "extra_info": {
+                                        "Projections": [
+                                            "line",
+                                            "product",
+                                            "(result = 'PASS')"
+                                        ],
+                                        "Estimated Cardinality": "2898861"
+                                    },
+                                    "operator_cardinality": 1411730,
+                                    "operator_name": "PROJECTION",
+                                    "operator_rows_scanned": 0,
+                                    "operator_timing": 0.003964400000000001,
+                                    "operator_type": "PROJECTION",
+                                    "result_set_size": 46587090,
+                                    "system_peak_buffer_memory": 0,
+                                    "system_peak_temp_dir_size": 0,
+                                    "children": [
+                                        {
+                                            "cumulative_cardinality": 3061130,
+                                            "cumulative_rows_scanned": 3406165,
+                                            "cpu_time": 0.4764911000000012,
+                                            "extra_info": {
+                                                "Join Type": "INNER",
+                                                "Conditions": "lot_id = lot_id",
+                                                "Estimated Cardinality": "2898861"
+                                            },
+                                            "operator_cardinality": 1411730,
+                                            "operator_name": "HASH_JOIN",
+                                            "operator_rows_scanned": 0,
+                                            "operator_timing": 0.16804730000000104,
+                                            "operator_type": "HASH_JOIN",
+                                            "result_set_size": 67763040,
+                                            "system_peak_buffer_memory": 0,
+                                            "system_peak_temp_dir_size": 0,
+                                            "children": [
+                                                {
+                                                    "cumulative_cardinality": 1411730,
+                                                    "cumulative_rows_scanned": 2898861,
+                                                    "cpu_time": 0.2715599000000002,
+                                                    "extra_info": {
+                                                        "Function": "READ_CSV",
+                                                        "Projections": [
+                                                            "lot_id",
+                                                            "result"
+                                                        ],
+                                                        "Estimated Cardinality": "2898861",
+                                                        "Total Files Read": "1",
+                                                        "Filename(s)": "<runs>/core371-pgmes/recovery/store/snapshots/000000050aed4b98-7dd93100/public.inspection.csv"
+                                                    },
+                                                    "operator_cardinality": 1411730,
+                                                    "operator_name": "READ_CSV",
+                                                    "operator_rows_scanned": 2898861,
+                                                    "operator_timing": 0.2715599000000002,
+                                                    "operator_type": "TABLE_SCAN",
+                                                    "result_set_size": 45175360,
+                                                    "system_peak_buffer_memory": 0,
+                                                    "system_peak_temp_dir_size": 0,
+                                                    "children": []
+                                                },
+                                                {
+                                                    "cumulative_cardinality": 237670,
+                                                    "cumulative_rows_scanned": 507304,
+                                                    "cpu_time": 0.036883900000000004,
+                                                    "extra_info": {
+                                                        "Function": "READ_CSV",
+                                                        "Projections": [
+                                                            "lot_id",
+                                                            "product",
+                                                            "line"
+                                                        ],
+                                                        "Estimated Cardinality": "507304",
+                                                        "Total Files Read": "1",
+                                                        "Filename(s)": "<runs>/core371-pgmes/recovery/store/snapshots/000000050aed4b98-7dd93100/public.lot.csv"
+                                                    },
+                                                    "operator_cardinality": 237670,
+                                                    "operator_name": "READ_CSV",
+                                                    "operator_rows_scanned": 507304,
+                                                    "operator_timing": 0.036883900000000004,
+                                                    "operator_type": "TABLE_SCAN",
+                                                    "result_set_size": 11408160,
+                                                    "system_peak_buffer_memory": 0,
+                                                    "system_peak_temp_dir_size": 0,
+                                                    "children": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

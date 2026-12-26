@@ -1,0 +1,27 @@
+{"columns":16,"out":"<rehearsal5>\\pg\\state\\run\\intake.properties","type":"schema_intake_config","utc":1794890093235687600,"version":1}
+{"approval_version":1,"memory_mib":768,"pid":7108,"type":"collector_job_started","utc":1794890093241478000}
+{"holder":"intake-verdandi_pilot","reason":"initial sync","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794890094196000000}
+{"reason":"CONTROLLER_STARTING","governor_mode":"PAUSED","type":"snapshot_permit_denied","utc":1794890094315000000}
+{"rate":20000.0,"reason":"GRANTED","governor_mode":"PAUSED","after":"CONTROLLER_STARTING","type":"snapshot_permit_granted","utc":1794890103347000000}
+{"rows":98921,"rate":20000.0,"rows_per_s":19761,"type":"snapshot_progress","utc":1794890109090000000}
+{"rows":198961,"rate":20000.0,"rows_per_s":19998,"type":"snapshot_progress","utc":1794890114092000000}
+{"rows":298001,"rate":20000.0,"rows_per_s":19650,"type":"snapshot_progress","utc":1794890119132000000}
+{"rows":398663,"rate":20000.0,"rows_per_s":20114,"type":"snapshot_progress","utc":1794890124137000000}
+{"rows":498761,"rate":20000.0,"rows_per_s":20001,"type":"snapshot_progress","utc":1794890129141000000}
+{"rows":598825,"rate":20000.0,"rows_per_s":19989,"type":"snapshot_progress","utc":1794890134147000000}
+{"rows":698907,"rate":20000.0,"rows_per_s":20000,"type":"snapshot_progress","utc":1794890139151000000}
+{"rows":798942,"rate":20000.0,"rows_per_s":19999,"type":"snapshot_progress","utc":1794890144153000000}
+{"rows":898515,"rate":20000.0,"rows_per_s":19906,"type":"snapshot_progress","utc":1794890149156000000}
+{"rows":998001,"rate":20000.0,"rows_per_s":19798,"type":"snapshot_progress","utc":1794890154180000000}
+{"rows":1098001,"rate":20000.0,"rows_per_s":19948,"type":"snapshot_progress","utc":1794890159193000000}
+{"rows":1196001,"rate":20000.0,"rows_per_s":19517,"type":"snapshot_progress","utc":1794890164215000000}
+{"rows":1296803,"rate":20000.0,"rows_per_s":20146,"type":"snapshot_progress","utc":1794890169218000000}
+{"rows":1396922,"rate":20000.0,"rows_per_s":20000,"type":"snapshot_progress","utc":1794890174224000000}
+{"rows":1496976,"rate":20000.0,"rows_per_s":19996,"type":"snapshot_progress","utc":1794890179228000000}
+{"rows":1596990,"rate":20000.0,"rows_per_s":20003,"type":"snapshot_progress","utc":1794890184228000000}
+{"rows":1697001,"rate":20000.0,"rows_per_s":19952,"type":"snapshot_progress","utc":1794890189240000000}
+{"rows":1797001,"rate":20000.0,"rows_per_s":19994,"type":"snapshot_progress","utc":1794890194242000000}
+{"state":"INITIAL_SNAPSHOT","point":"000000050d4d33b0","rows":1837879,"tombstoned":0,"reason":"initial sync","type":"resync","utc":1794890250728000000}
+{"holder":"intake-verdandi_pilot","type":"snapshot_permit_released","utc":1794890250762000000}
+{"slot":"verdandi_pilot","start":"5/D4D33B0","type":"capture_started","utc":1794890250770000000}
+{"wait_pos":"000000050d4d3410","write_lsn":"5/D4D3410","reply_us":1794890246259000,"heartbeat_ms":1794890251607,"type":"reconcile_quiet","utc":1794890251690000000}

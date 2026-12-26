@@ -1,0 +1,137 @@
+{"ssl_mode":"disabled","truststore":"","type":"source_tls","utc":1794789591494000000}
+{"running":"1","type":"agent_status","utc":1794789592076000000}
+{"holder":"intake-mssqlmes_gapwin","reason":"initial sync","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794789592393000000}
+{"rate":20000.0,"reason":"LOCAL_BUDGET","governor_mode":"","after":"","type":"snapshot_permit_granted","utc":1794789592393000000}
+{"rows":97001,"rate":20000.0,"rows_per_s":19390,"type":"snapshot_progress","utc":1794789598413000000}
+{"rows":196001,"rate":20000.0,"rows_per_s":19747,"type":"snapshot_progress","utc":1794789603426000000}
+{"rows":296538,"rate":20000.0,"rows_per_s":20097,"type":"snapshot_progress","utc":1794789608429000000}
+{"rows":396563,"rate":20000.0,"rows_per_s":20002,"type":"snapshot_progress","utc":1794789613430000000}
+{"rows":496606,"rate":20000.0,"rows_per_s":20000,"type":"snapshot_progress","utc":1794789618432000000}
+{"rows":596615,"rate":20000.0,"rows_per_s":20002,"type":"snapshot_progress","utc":1794789623432000000}
+{"rows":696001,"rate":20000.0,"rows_per_s":19750,"type":"snapshot_progress","utc":1794789628464000000}
+{"rows":796001,"rate":20000.0,"rows_per_s":19862,"type":"snapshot_progress","utc":1794789633499000000}
+{"rows":896755,"rate":20000.0,"rows_per_s":20134,"type":"snapshot_progress","utc":1794789638503000000}
+{"rows":996741,"rate":20000.0,"rows_per_s":19997,"type":"snapshot_progress","utc":1794789643503000000}
+{"lsn":"000000f3:00001470:0005","offset":"{event_serial_no=1, command_id=null, commit_lsn=000000f3:00001470:0005, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=true}","type":"snapshot_point","utc":1794789644817000000}
+{"state":"INITIAL_SNAPSHOT","point":"000000f3000014700005","rows":1021213,"tombstoned":0,"reason":"initial sync","type":"resync","utc":1794789667394000000}
+{"holder":"intake-mssqlmes_gapwin","type":"snapshot_permit_released","utc":1794789667394000000}
+{"slot":"mssqlmes_gapwin","start":"000000f3:00001470:0005","type":"capture_started","utc":1794789667395000000}
+{"proven":"000000f3:00001470:0005","type":"heartbeat_lsn","utc":1794789667471000000}
+{"proven":"000000f3:00001470:0005","type":"heartbeat_lsn","utc":1794789678173000000}
+{"proven":"000000f3:00001470:0005","type":"heartbeat_lsn","utc":1794789688681000000}
+{"proven":"000000f3:00001470:0005","type":"heartbeat_lsn","utc":1794789699470000000}
+{"proven":"000000f3:00001470:0005","type":"heartbeat_lsn","utc":1794789710157000000}
+{"proven":"000000f3:00001470:0005","type":"heartbeat_lsn","utc":1794789720842000000}
+{"proven":"000000f3:00001470:0005","type":"heartbeat_lsn","utc":1794789731423000000}
+{"proven":"000000f3:00001470:0005","type":"heartbeat_lsn","utc":1794789742371000000}
+{"proven":"000000f3:00001470:0005","type":"heartbeat_lsn","utc":1794789753043000000}
+{"proven":"000000f3:00001470:0005","type":"heartbeat_lsn","utc":1794789763796000000}
+{"proven":"000000f3:00003788:0005","type":"heartbeat_lsn","utc":1794789774143000000}
+{"ssl_mode":"disabled","truststore":"","type":"source_tls","utc":1794789793690000000}
+{"running":"1","type":"agent_status","utc":1794789794118000000}
+{"from":"000000f3000066f80004","reason":"change rows unavailable: dbo.lot min LSN 000000f3:00003d58:0006 > 000000f3:00003788:0005","type":"gap_detected","utc":1794789794375000000}
+{"holder":"intake-mssqlmes_gapwin","reason":"change rows unavailable: dbo.lot min LSN 000000f3:00003d58:0006 > 000000f3:00003788:0005","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794789794376000000}
+{"rate":20000.0,"reason":"LOCAL_BUDGET","governor_mode":"","after":"","type":"snapshot_permit_granted","utc":1794789794377000000}
+{"rows":94841,"rate":20000.0,"rows_per_s":18965,"type":"snapshot_progress","utc":1794789800177000000}
+{"rows":192001,"rate":20000.0,"rows_per_s":19286,"type":"snapshot_progress","utc":1794789805215000000}
+{"rows":289001,"rate":20000.0,"rows_per_s":19382,"type":"snapshot_progress","utc":1794789810219000000}
+{"rows":381001,"rate":20000.0,"rows_per_s":18371,"type":"snapshot_progress","utc":1794789815227000000}
+{"rows":478932,"rate":20000.0,"rows_per_s":19572,"type":"snapshot_progress","utc":1794789820231000000}
+{"rows":577001,"rate":20000.0,"rows_per_s":19583,"type":"snapshot_progress","utc":1794789825238000000}
+{"rows":677125,"rate":20000.0,"rows_per_s":20025,"type":"snapshot_progress","utc":1794789830238000000}
+{"rows":777001,"rate":20000.0,"rows_per_s":19958,"type":"snapshot_progress","utc":1794789835243000000}
+{"rows":877769,"rate":20000.0,"rows_per_s":20153,"type":"snapshot_progress","utc":1794789840243000000}
+{"rows":976417,"rate":20000.0,"rows_per_s":19730,"type":"snapshot_progress","utc":1794789845243000000}
+{"lsn":"000000f4:00001ce0:0005","offset":"{event_serial_no=1, command_id=null, commit_lsn=000000f4:00001ce0:0005, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=true}","type":"snapshot_point","utc":1794789847807000000}
+{"state":"GAP_RESYNCED","point":"000000f400001ce00005","rows":1024765,"tombstoned":0,"reason":"change rows unavailable: dbo.lot min LSN 000000f3:00003d58:0006 > 000000f3:00003788:0005","type":"resync","utc":1794789920876000000}
+{"holder":"intake-mssqlmes_gapwin","type":"snapshot_permit_released","utc":1794789920876000000}
+{"slot":"mssqlmes_gapwin","start":"000000f4:00001ce0:0005","type":"capture_started","utc":1794789920876000000}
+{"proven":"000000f4:00001ce0:0005","type":"heartbeat_lsn","utc":1794789920969000000}
+{"proven":"000000f4:00001ce0:0005","type":"heartbeat_lsn","utc":1794789931951000000}
+{"proven":"000000f4:00001ce0:0005","type":"heartbeat_lsn","utc":1794789942791000000}
+{"proven":"000000f4:00001ce0:0005","type":"heartbeat_lsn","utc":1794789953283000000}
+{"proven":"000000f4:00001ce0:0005","type":"heartbeat_lsn","utc":1794789963896000000}
+{"proven":"000000f4:00001ce0:0005","type":"heartbeat_lsn","utc":1794789974776000000}
+{"proven":"000000f4:00004ef8:0004","type":"heartbeat_lsn","utc":1794789990244000000}
+{"ssl_mode":"disabled","truststore":"","type":"source_tls","utc":1794790003007000000}
+{"running":"1","type":"agent_status","utc":1794790003453000000}
+{"from":"000000f4000075780008","reason":"change rows unavailable: dbo.lot min LSN 000000f4:000054e0:0168 > 000000f4:00004ef8:0004","type":"gap_detected","utc":1794790003710000000}
+{"holder":"intake-mssqlmes_gapwin","reason":"change rows unavailable: dbo.lot min LSN 000000f4:000054e0:0168 > 000000f4:00004ef8:0004","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794790003711000000}
+{"rate":20000.0,"reason":"LOCAL_BUDGET","governor_mode":"","after":"","type":"snapshot_permit_granted","utc":1794790003712000000}
+{"rows":96821,"rate":20000.0,"rows_per_s":19349,"type":"snapshot_progress","utc":1794790009422000000}
+{"rows":196001,"rate":20000.0,"rows_per_s":19727,"type":"snapshot_progress","utc":1794790014449000000}
+{"rows":294001,"rate":20000.0,"rows_per_s":19487,"type":"snapshot_progress","utc":1794790019478000000}
+{"rows":386001,"rate":20000.0,"rows_per_s":18332,"type":"snapshot_progress","utc":1794790024496000000}
+{"rows":483953,"rate":20000.0,"rows_per_s":19587,"type":"snapshot_progress","utc":1794790029498000000}
+{"rows":583001,"rate":20000.0,"rows_per_s":19687,"type":"snapshot_progress","utc":1794790034529000000}
+{"rows":683001,"rate":20000.0,"rows_per_s":19992,"type":"snapshot_progress","utc":1794790039531000000}
+{"rows":783020,"rate":20000.0,"rows_per_s":20003,"type":"snapshot_progress","utc":1794790044531000000}
+{"rows":883847,"rate":20000.0,"rows_per_s":20164,"type":"snapshot_progress","utc":1794790049531000000}
+{"rows":978001,"rate":20000.0,"rows_per_s":18815,"type":"snapshot_progress","utc":1794790054535000000}
+{"lsn":"000000f5:000006a0:0006","offset":"{event_serial_no=1, command_id=null, commit_lsn=000000f5:000006a0:0006, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=true}","type":"snapshot_point","utc":1794790057149000000}
+{"state":"GAP_RESYNCED","point":"000000f5000006a00006","rows":1028315,"tombstoned":0,"reason":"change rows unavailable: dbo.lot min LSN 000000f4:000054e0:0168 > 000000f4:00004ef8:0004","type":"resync","utc":1794790128134000000}
+{"holder":"intake-mssqlmes_gapwin","type":"snapshot_permit_released","utc":1794790128134000000}
+{"slot":"mssqlmes_gapwin","start":"000000f5:000006a0:0006","type":"capture_started","utc":1794790128135000000}
+{"proven":"000000f5:000006a0:0006","type":"heartbeat_lsn","utc":1794790128331000000}
+{"proven":"000000f5:000006a0:0006","type":"heartbeat_lsn","utc":1794790139286000000}
+{"proven":"000000f5:000006a0:0006","type":"heartbeat_lsn","utc":1794790149964000000}
+{"proven":"000000f5:000006a0:0006","type":"heartbeat_lsn","utc":1794790160846000000}
+{"proven":"000000f5:000006a0:0006","type":"heartbeat_lsn","utc":1794790171649000000}
+{"proven":"000000f5:000006a0:0006","type":"heartbeat_lsn","utc":1794790182388000000}
+{"proven":"000000f5:000006a0:0006","type":"heartbeat_lsn","utc":1794790193145000000}
+{"proven":"000000f5:00002aa0:0004","type":"heartbeat_lsn","utc":1794790203254000000}
+{"ssl_mode":"disabled","truststore":"","type":"source_tls","utc":1794790225392000000}
+{"running":"1","type":"agent_status","utc":1794790225967000000}
+{"from":"000000f5000043d80007","reason":"change rows unavailable: dbo.lot min LSN 000000f5:00003130:0004 > 000000f5:00002aa0:0004","type":"gap_detected","utc":1794790226274000000}
+{"holder":"intake-mssqlmes_gapwin","reason":"change rows unavailable: dbo.lot min LSN 000000f5:00003130:0004 > 000000f5:00002aa0:0004","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794790226276000000}
+{"rate":20000.0,"reason":"LOCAL_BUDGET","governor_mode":"","after":"","type":"snapshot_permit_granted","utc":1794790226276000000}
+{"rows":91649,"rate":20000.0,"rows_per_s":18326,"type":"snapshot_progress","utc":1794790232216000000}
+{"rows":190001,"rate":20000.0,"rows_per_s":19545,"type":"snapshot_progress","utc":1794790237248000000}
+{"rows":287688,"rate":20000.0,"rows_per_s":19534,"type":"snapshot_progress","utc":1794790242249000000}
+{"rows":372001,"rate":20000.0,"rows_per_s":16793,"type":"snapshot_progress","utc":1794790247270000000}
+{"rows":469962,"rate":20000.0,"rows_per_s":19568,"type":"snapshot_progress","utc":1794790252276000000}
+{"rows":570001,"rate":20000.0,"rows_per_s":19822,"type":"snapshot_progress","utc":1794790257323000000}
+{"rows":670980,"rate":20000.0,"rows_per_s":20177,"type":"snapshot_progress","utc":1794790262328000000}
+{"rows":771001,"rate":20000.0,"rows_per_s":19943,"type":"snapshot_progress","utc":1794790267343000000}
+{"rows":871001,"rate":20000.0,"rows_per_s":19995,"type":"snapshot_progress","utc":1794790272344000000}
+{"rows":971222,"rate":20000.0,"rows_per_s":20044,"type":"snapshot_progress","utc":1794790277344000000}
+{"lsn":"000000f5:000074b0:0007","offset":"{event_serial_no=1, command_id=null, commit_lsn=000000f5:000074b0:0007, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=true}","type":"snapshot_point","utc":1794790280502000000}
+{"state":"GAP_RESYNCED","point":"000000f5000074b00007","rows":1031867,"tombstoned":0,"reason":"change rows unavailable: dbo.lot min LSN 000000f5:00003130:0004 > 000000f5:00002aa0:0004","type":"resync","utc":1794790350661000000}
+{"holder":"intake-mssqlmes_gapwin","type":"snapshot_permit_released","utc":1794790350662000000}
+{"slot":"mssqlmes_gapwin","start":"000000f5:000074b0:0007","type":"capture_started","utc":1794790350662000000}
+{"proven":"000000f5:000074b0:0007","type":"heartbeat_lsn","utc":1794790350813000000}
+{"proven":"000000f5:000074b0:0007","type":"heartbeat_lsn","utc":1794790362069000000}
+{"proven":"000000f5:000074b0:0007","type":"heartbeat_lsn","utc":1794790372758000000}
+{"proven":"000000f5:000074b0:0007","type":"heartbeat_lsn","utc":1794790383540000000}
+{"proven":"000000f5:000074b0:0007","type":"heartbeat_lsn","utc":1794790394402000000}
+{"proven":"000000f5:000074b0:0007","type":"heartbeat_lsn","utc":1794790404963000000}
+{"proven":"000000f5:000074b0:0007","type":"heartbeat_lsn","utc":1794790415902000000}
+{"proven":"000000f5:000074b0:0007","type":"heartbeat_lsn","utc":1794790426658000000}
+{"proven":"000000f6:000010f8:0007","type":"heartbeat_lsn","utc":1794790436731000000}
+{"ssl_mode":"disabled","truststore":"","type":"source_tls","utc":1794790458612000000}
+{"running":"1","type":"agent_status","utc":1794790459029000000}
+{"from":"000000f600002d980008","reason":"change rows unavailable: dbo.lot min LSN 000000f6:00001630:0007 > 000000f6:000010f8:0007","type":"gap_detected","utc":1794790459259000000}
+{"holder":"intake-mssqlmes_gapwin","reason":"change rows unavailable: dbo.lot min LSN 000000f6:00001630:0007 > 000000f6:000010f8:0007","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794790459260000000}
+{"rate":20000.0,"reason":"LOCAL_BUDGET","governor_mode":"","after":"","type":"snapshot_permit_granted","utc":1794790459260000000}
+{"rows":98001,"rate":20000.0,"rows_per_s":19518,"type":"snapshot_progress","utc":1794790464941000000}
+{"rows":196825,"rate":20000.0,"rows_per_s":19762,"type":"snapshot_progress","utc":1794790469941000000}
+{"rows":294001,"rate":20000.0,"rows_per_s":19373,"type":"snapshot_progress","utc":1794790474957000000}
+{"rows":389001,"rate":20000.0,"rows_per_s":18896,"type":"snapshot_progress","utc":1794790479985000000}
+{"rows":484770,"rate":20000.0,"rows_per_s":19146,"type":"snapshot_progress","utc":1794790484987000000}
+{"rows":584001,"rate":20000.0,"rows_per_s":19760,"type":"snapshot_progress","utc":1794790490008000000}
+{"rows":684001,"rate":20000.0,"rows_per_s":19994,"type":"snapshot_progress","utc":1794790495010000000}
+{"rows":784338,"rate":20000.0,"rows_per_s":20067,"type":"snapshot_progress","utc":1794790500010000000}
+{"rows":884970,"rate":20000.0,"rows_per_s":20103,"type":"snapshot_progress","utc":1794790505016000000}
+{"rows":985001,"rate":20000.0,"rows_per_s":19936,"type":"snapshot_progress","utc":1794790510033000000}
+{"lsn":"000000f6:000065b8:0005","offset":"{event_serial_no=1, command_id=null, commit_lsn=000000f6:000065b8:0005, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=true}","type":"snapshot_point","utc":1794790512637000000}
+{"state":"GAP_RESYNCED","point":"000000f6000065b80005","rows":1035419,"tombstoned":0,"reason":"change rows unavailable: dbo.lot min LSN 000000f6:00001630:0007 > 000000f6:000010f8:0007","type":"resync","utc":1794790584022000000}
+{"holder":"intake-mssqlmes_gapwin","type":"snapshot_permit_released","utc":1794790584022000000}
+{"slot":"mssqlmes_gapwin","start":"000000f6:000065b8:0005","type":"capture_started","utc":1794790584022000000}
+{"proven":"000000f6:000065b8:0005","type":"heartbeat_lsn","utc":1794790584127000000}
+{"proven":"000000f6:000065b8:0005","type":"heartbeat_lsn","utc":1794790595300000000}
+{"proven":"000000f6:000065b8:0005","type":"heartbeat_lsn","utc":1794790605861000000}
+{"proven":"000000f6:000065b8:0005","type":"heartbeat_lsn","utc":1794790616639000000}
+{"proven":"000000f6:000065b8:0005","type":"heartbeat_lsn","utc":1794790627445000000}
+{"proven":"000000f6:000065b8:0005","type":"heartbeat_lsn","utc":1794790638205000000}
+{"proven":"000000f6:000065b8:0005","type":"heartbeat_lsn","utc":1794790648769000000}
+{"proven":"000000f6:000065b8:0005","type":"heartbeat_lsn","utc":1794790659335000000}

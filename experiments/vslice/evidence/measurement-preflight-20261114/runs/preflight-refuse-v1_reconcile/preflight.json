@@ -1,0 +1,84 @@
+{
+ "type": "preflight",
+ "utc": 1794669577774225000,
+ "limits": {
+  "statement_s": 5,
+  "cpu_pct": 50.0,
+  "samples": 3,
+  "fra_pct": 50.0,
+  "archive_keep_min": 60
+ },
+ "problems": [
+  "verdandi-cdc-sink: statement 13464 (postgres) running 11 s: SELECT pg_sleep(120)"
+ ],
+ "containers": [
+  "verdandi-cdc-mssql",
+  "verdandi-cdc-mysql",
+  "verdandi-cdc-mysql-replica",
+  "verdandi-cdc-primary",
+  "verdandi-cdc-sink",
+  "verdandi-cdc-standby",
+  "verdandi-prot-oracle",
+  "verdandi-prot-oracle-tcps"
+ ],
+ "long_statements": {
+  "verdandi-cdc-primary": [],
+  "verdandi-cdc-standby": [],
+  "verdandi-cdc-sink": [
+   {
+    "id": "13464",
+    "user": "postgres",
+    "db": "postgres",
+    "seconds": "11",
+    "text": "SELECT pg_sleep(120)"
+   }
+  ],
+  "verdandi-cdc-mysql": [],
+  "verdandi-cdc-mysql-replica": [],
+  "verdandi-cdc-mssql": [],
+  "verdandi-prot-oracle": []
+ },
+ "container_cpu_pct": {
+  "verdandi-prot-oracle-tcps": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "verdandi-cdc-sink": [
+   0.0,
+   0.0,
+   0.39
+  ],
+  "verdandi-cdc-mssql": [
+   2.85,
+   2.66,
+   2.87
+  ],
+  "verdandi-cdc-mysql": [
+   0.39,
+   0.4,
+   0.43
+  ],
+  "verdandi-cdc-primary": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "verdandi-cdc-mysql-replica": [
+   0.4,
+   0.36,
+   0.45
+  ],
+  "verdandi-prot-oracle": [
+   1.49,
+   1.5,
+   1.36
+  ],
+  "verdandi-cdc-standby": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "passed": false
+}

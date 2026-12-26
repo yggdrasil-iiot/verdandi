@@ -1,0 +1,479 @@
+{
+ "budget": 20000,
+ "baseline": {
+  "approve": {
+   "exit": 0,
+   "event": {
+    "approver": "v1-apply",
+    "engine": "mysql",
+    "fences_lifted": 0,
+    "fingerprint": "41173793b224ed2cf5757b4d7064f11c251caf0bb0a7d79dfc6c64f9c792c085",
+    "head": "49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-475392",
+    "source": "127.0.0.1:58120/verdandimes",
+    "tables": [
+     "verdandimes.defect",
+     "verdandimes.inspection",
+     "verdandimes.lot"
+    ],
+    "type": "schema_approved",
+    "unapproved_readable": 1,
+    "utc": 1794782695026019200,
+    "version": 1
+   },
+   "error": ""
+  },
+  "initial_sync_s": 78.1,
+  "sink_version": "1",
+  "cut": {
+   "coverage": "INITIAL_SNAPSHOT",
+   "id": "0000000000074100-e0582312",
+   "manifest": "<runs>\\v1_resync_approval_mysql\\store\\snapshots\\0000000000074100-e0582312\\manifest.json",
+   "manifest_sha": "b6f70e38531f590067f7a5ffbc3123c215ccc9af721343932a67d25f9f5bfccb",
+   "objects": {
+    "verdandimes.defect": {
+     "bytes": 2486282,
+     "rows": 92068,
+     "sha": "6700c776eb7fdc8689bdc33636265de9569c92780b03131766f9747005dfa1d8"
+    },
+    "verdandimes.inspection": {
+     "bytes": 47354278,
+     "rows": 773149,
+     "sha": "293b4bee0a7f4ef92df757452527866300b44981e6634c2730f45f058f70c8da"
+    },
+    "verdandimes.lot": {
+     "bytes": 6125907,
+     "rows": 114574,
+     "sha": "dcafa694e6990eab702feb135cd2a62a388f3423bd76ffd875f79cd2f1ecca4f"
+    }
+   },
+   "position": "0000000000074100",
+   "sink_txns": 0,
+   "source_lsn": "49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-475392",
+   "type": "cut",
+   "utc": 1794782791476874400,
+   "exit": 0,
+   "seconds": 7.7
+  }
+ },
+ "resync": {
+  "request": "{\"seq\":1,\"slot\":\"vs_v1apply_my\",\"tables\":\"verdandimes.lot\",\"type\":\"resync_request\",\"utc\":1794782801645409500}",
+  "seconds": 54.5,
+  "restart": [
+   {
+    "seq": 1,
+    "tables": "verdandimes.lot",
+    "type": "resync_restart",
+    "utc": 1794782805823000000
+   }
+  ],
+  "job_exit": [
+   {
+    "exit": 75,
+    "memory_mib": 768,
+    "peak_job_mib": 438.82421875,
+    "type": "collector_job_exit",
+    "utc": 1794782806146527400
+   }
+  ],
+  "backoff": [
+   {
+    "delay_s": 30,
+    "in_a_row": 1,
+    "type": "collector_restart_backoff",
+    "utc": 1794782806146527400
+   }
+  ],
+  "requested": [
+   {
+    "seq": 1,
+    "tables": "verdandimes.lot",
+    "type": "resync_requested",
+    "utc": 1794782837604000000
+   }
+  ],
+  "signaled": [
+   {
+    "tables": "verdandimes.lot",
+    "type": "resync_snapshot_signaled",
+    "utc": 1794782843309000000
+   }
+  ],
+  "applied": [
+   {
+    "version": 1,
+    "snapshot": true,
+    "tables": "verdandimes.lot",
+    "rows": 114574,
+    "point": "00000000000741c6",
+    "consistent": "00000000000741de",
+    "type": "approval_applied",
+    "utc": 1794782855191000000
+   }
+  ],
+  "pending": "0",
+  "verify": {
+   "audit_txns": 0,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "mysqlmes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 1094845,
+   "sink_live_rows": 979791,
+   "sink_txns": 480,
+   "source_rows": 979791,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794782941145061900
+  },
+  "catch_up_s": 24.5
+ },
+ "idle_resync": {
+  "request": "{\"seq\":2,\"slot\":\"vs_v1apply_my\",\"tables\":\"verdandimes.defect\",\"type\":\"resync_request\",\"utc\":1794782961390947800}",
+  "seconds": 82.5,
+  "restart": [
+   {
+    "seq": 2,
+    "tables": "verdandimes.defect",
+    "type": "resync_restart",
+    "utc": 1794782968203000000
+   }
+  ],
+  "signaled": [
+   {
+    "tables": "verdandimes.defect",
+    "type": "resync_snapshot_signaled",
+    "utc": 1794783035656000000
+   }
+  ],
+  "applied": [
+   {
+    "version": 1,
+    "snapshot": true,
+    "tables": "verdandimes.defect",
+    "rows": 92068,
+    "point": "00000000000742e0",
+    "consistent": "00000000000742e0",
+    "type": "approval_applied",
+    "utc": 1794783043494000000
+   }
+  ],
+  "pending": "0",
+  "signal_to_applied_s": 7.8,
+  "verify": {
+   "audit_txns": 0,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "mysqlmes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 1186913,
+   "sink_live_rows": 979791,
+   "sink_txns": 480,
+   "source_rows": 979791,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794783069429294000
+  },
+  "catch_up_s": 25.5
+ },
+ "added": {
+  "source_lot_rows": 114574,
+  "unfilled": "0",
+  "lot_keys": [
+   0,
+   114574
+  ],
+  "supervise_running": true,
+  "job_exits": []
+ },
+ "approved": {
+  "approve": {
+   "exit": 0,
+   "event": {
+    "approver": "v1-apply",
+    "engine": "mysql",
+    "fences_lifted": 0,
+    "fingerprint": "9e267580d4243e3e011121fb789d6ae29fbc232bed9bb1112e39aca941aa68a7",
+    "head": "49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-476021",
+    "source": "127.0.0.1:58120/verdandimes",
+    "tables": [
+     "verdandimes.defect",
+     "verdandimes.inspection",
+     "verdandimes.lot"
+    ],
+    "type": "schema_approved",
+    "unapproved_readable": 1,
+    "utc": 1794783105243053900,
+    "version": 2
+   },
+   "error": ""
+  },
+  "cut_before": {
+   "approval_version": 2,
+   "reason": "approval_not_applied",
+   "sink_version": 1,
+   "slot": "vs_v1apply_my",
+   "type": "cut_refused",
+   "utc": 1794783105289347700,
+   "exit": 3,
+   "seconds": 0.05
+  },
+  "fault_exit": 77,
+  "requested_1": [
+   {
+    "version": 2,
+    "from_version": 1,
+    "tables": "verdandimes.lot",
+    "empty": "",
+    "type": "approval_resync_requested",
+    "utc": 1794783106957000000
+   }
+  ],
+  "fault": [
+   {
+    "point": "during_approval_resync",
+    "n": 1,
+    "type": "fault_exit",
+    "utc": 1794783123958000000
+   }
+  ],
+  "sink_version_after_fault": "1",
+  "requested_2": [
+   {
+    "version": 2,
+    "from_version": 1,
+    "tables": "verdandimes.lot",
+    "empty": "",
+    "type": "approval_resync_requested",
+    "utc": 1794783126533000000
+   }
+  ],
+  "signaled": [
+   {
+    "tables": "verdandimes.lot",
+    "type": "resync_snapshot_signaled",
+    "utc": 1794783132529000000
+   }
+  ],
+  "applied": [
+   {
+    "version": 2,
+    "snapshot": true,
+    "tables": "verdandimes.lot",
+    "rows": 114574,
+    "point": "00000000000743df",
+    "consistent": "00000000000743f7",
+    "type": "approval_applied",
+    "utc": 1794783144128000000
+   }
+  ],
+  "sink_version": "2",
+  "lot_keys": [
+   114574,
+   114574
+  ],
+  "verify": {
+   "audit_txns": 0,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "mysqlmes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 1416541,
+   "sink_live_rows": 979791,
+   "sink_txns": 972,
+   "source_rows": 979791,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794783219605618200
+  },
+  "catch_up_s": 25.5,
+  "cut": {
+   "coverage": "APPROVAL_RESYNCED",
+   "id": "00000000000744cd-e0582312",
+   "manifest": "<runs>\\v1_resync_approval_mysql\\store\\snapshots\\00000000000744cd-e0582312\\manifest.json",
+   "manifest_sha": "41fcd712a78e43ebf73228a31e98e7ac5801fbc8a70610101aedbcc8acb9defc",
+   "objects": {
+    "verdandimes.defect": {
+     "bytes": 2486282,
+     "rows": 92068,
+     "sha": "6700c776eb7fdc8689bdc33636265de9569c92780b03131766f9747005dfa1d8"
+    },
+    "verdandimes.inspection": {
+     "bytes": 47354777,
+     "rows": 773149,
+     "sha": "d3c924d1ff2ac89d0027cac020fc3962cfb7016ab4e2b574b48f1c2148a8266c"
+    },
+    "verdandimes.lot": {
+     "bytes": 6125907,
+     "rows": 114574,
+     "sha": "7665d45ba8c269450608e90a0ba02285a04caea7a9f059568dce13a2dc159033"
+    }
+   },
+   "position": "00000000000744cd",
+   "sink_txns": 972,
+   "source_lsn": "49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-476365",
+   "type": "cut",
+   "utc": 1794783228842179700,
+   "exit": 0,
+   "seconds": 9.06
+  }
+ },
+ "removed": {
+  "approve": {
+   "exit": 0,
+   "event": {
+    "approver": "v1-apply",
+    "engine": "mysql",
+    "fences_lifted": 0,
+    "fingerprint": "41173793b224ed2cf5757b4d7064f11c251caf0bb0a7d79dfc6c64f9c792c085",
+    "head": "49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-476370",
+    "source": "127.0.0.1:58120/verdandimes",
+    "tables": [
+     "verdandimes.defect",
+     "verdandimes.inspection",
+     "verdandimes.lot"
+    ],
+    "type": "schema_approved",
+    "unapproved_readable": 1,
+    "utc": 1794783229665980700,
+    "version": 3
+   },
+   "error": ""
+  },
+  "changed": [
+   {
+    "from": 2,
+    "to": 3,
+    "type": "approval_changed",
+    "utc": 1794783229789085600
+   }
+  ],
+  "requested": [
+   {
+    "version": 3,
+    "from_version": 2,
+    "tables": "verdandimes.lot",
+    "empty": "",
+    "type": "approval_resync_requested",
+    "utc": 1794783231710000000
+   }
+  ],
+  "applied": [
+   {
+    "version": 3,
+    "snapshot": true,
+    "tables": "verdandimes.lot",
+    "rows": 114574,
+    "point": "00000000000744f4",
+    "consistent": "000000000007450c",
+    "type": "approval_applied",
+    "utc": 1794783248869000000
+   }
+  ],
+  "sink_version": "3",
+  "lot_keys": [
+   0,
+   114574
+  ],
+  "verify": {
+   "audit_txns": 0,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "mysqlmes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 1531355,
+   "sink_live_rows": 979791,
+   "sink_txns": 1212,
+   "source_rows": 979791,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794783318405641100
+  },
+  "catch_up_s": 27.1,
+  "cut": {
+   "coverage": "APPROVAL_RESYNCED",
+   "id": "00000000000745be-e0582312",
+   "manifest": "<runs>\\v1_resync_approval_mysql\\store\\snapshots\\00000000000745be-e0582312\\manifest.json",
+   "manifest_sha": "568dbed220f3884506a4ee2557e73aa92fc4c4e7beddb6548c685ad3f3629cfa",
+   "objects": {
+    "verdandimes.defect": {
+     "bytes": 2486282,
+     "rows": 92068,
+     "sha": "6700c776eb7fdc8689bdc33636265de9569c92780b03131766f9747005dfa1d8"
+    },
+    "verdandimes.inspection": {
+     "bytes": 47354776,
+     "rows": 773149,
+     "sha": "00745d797aa44a8b2764e1887f4b43d36e60951dd0ab3ae1b076b4a55ffdffc7"
+    },
+    "verdandimes.lot": {
+     "bytes": 6125907,
+     "rows": 114574,
+     "sha": "54ee1a05e57e2ba459a802681c96e5df761f477f00d1a7d9d15820b90497201e"
+    }
+   },
+   "position": "00000000000745be",
+   "sink_txns": 1212,
+   "source_lsn": "49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-476606",
+   "type": "cut",
+   "utc": 1794783327152836600,
+   "exit": 0,
+   "seconds": 8.67
+  }
+ },
+ "gaps": 0,
+ "traffic": {
+  "rounds": 5,
+  "errors": []
+ },
+ "job_exits": [
+  75,
+  75,
+  77
+ ],
+ "checks": {
+  "baseline_v1_and_cut": true,
+  "resync_exit_75_restarted_by_supervise": true,
+  "resync_backoff_recorded": true,
+  "resync_request_done": true,
+  "resync_sink_equals_source": true,
+  "idle_resync_applied": true,
+  "idle_resync_sink_equals_source": true,
+  "added_filtered": true,
+  "added_collector_kept_streaming": true,
+  "approved_v2_recorded": true,
+  "approved_cut_refused_before_apply": true,
+  "approved_fault_exit_77_kept_v1": true,
+  "approved_snapshot_requested_again": true,
+  "approved_every_lot_row_has_v1new": true,
+  "approved_sink_equals_source": true,
+  "approved_cut_served": true,
+  "removed_v3_applied_by_supervise": true,
+  "removed_no_lot_row_has_v1new": true,
+  "removed_sink_equals_source": true,
+  "removed_cut_served": true,
+  "no_gap": true,
+  "only_75_or_77": true,
+  "traffic_ran": true
+ },
+ "passed": true
+}

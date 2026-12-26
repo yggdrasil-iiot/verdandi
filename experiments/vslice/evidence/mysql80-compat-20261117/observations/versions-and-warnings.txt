@@ -1,0 +1,22 @@
+# observations, run r23-mysql80-1 (2026-11-17)
+## image
+mysql@sha256:7dcddc01f13bab2f15cde676d44d01f61fc9f99fe7785e86196dfc07d358ae2b
+/usr/sbin/mysqld  Ver 8.0.46 for Linux on x86_64 (MySQL Community Server - GPL)
+## server version seen by Debezium (MySqlConnection) and its binlog client (BinaryLogClient, collector.err) (count, line)
+     33 io.debezium.connector.mysql.jdbc.MySqlConnection - MySQL version 8.0.46 detected, falling back to 'SHOW MASTER STATUS'
+     11 INFO: Database version: 8.0.46 (major=8, minor=0, mariadb=false)
+## driver jars in src/intake-pg/target/lib
+debezium-connector-mysql-3.7.1.Final.jar
+mysql-binlog-connector-java-0.41.5.jar
+mysql-connector-j-26.10.0.jar
+## WARN lines from io.debezium (count): this run
+      8 io.debezium.connector.binlog.jdbc.BinlogConnectorConnection - 	 skipping database 'performance_schema' due to error reading tables: Access denied for user 'verdandi_capture'@'%' to database 'performance_schema'
+## the same for the 8.4.11 run core371-mysqlmes-2 (evidence/mssql-schema-history-20261116/core371)
+      8 io.debezium.connector.binlog.jdbc.BinlogConnectorConnection - 	 skipping database 'performance_schema' due to error reading tables: Access denied for user 'verdandi_capture'@'%' to database 'performance_schema'
+## driver as loaded at run time: the driver's own comment in statements the source received (count, file)
+runs/r23-mysql80-1/recovery/details.json:1
+runs/r23-mysql80-1/recovery/steps.json:1
+runs/r23-mysql80-1/recovery.log:1
+## jar in src/intake-pg/target/lib: MANIFEST.MF Implementation-Version and sha256
+Implementation-Version: 26.10.0
+cef70caf532833c9ab8f41f74773ce22c08bf503fad215c9c2ee1e9db87e759e mysql-connector-j-26.10.0.jar

@@ -1,0 +1,32 @@
+{"cut": 0, "step": "baseline", "t": 97.6}
+{"pending": "0", "seconds": 54.5, "step": "resync", "t": 162.4}
+{"seconds": 82.5, "signal_to_applied_s": 7.8, "step": "idle_resync", "t": 375.7}
+{"lot_keys": [0, 114574], "step": "added", "t": 411.2}
+{"lot_keys": [114574, 114574], "cut": 0, "step": "approved", "t": 535.0}
+{"lot_keys": [0, 114574], "cut": 0, "step": "removed", "t": 633.3}
+{
+ "baseline_v1_and_cut": true,
+ "resync_exit_75_restarted_by_supervise": true,
+ "resync_backoff_recorded": true,
+ "resync_request_done": true,
+ "resync_sink_equals_source": true,
+ "idle_resync_applied": true,
+ "idle_resync_sink_equals_source": true,
+ "added_filtered": true,
+ "added_collector_kept_streaming": true,
+ "approved_v2_recorded": true,
+ "approved_cut_refused_before_apply": true,
+ "approved_fault_exit_77_kept_v1": true,
+ "approved_snapshot_requested_again": true,
+ "approved_every_lot_row_has_v1new": true,
+ "approved_sink_equals_source": true,
+ "approved_cut_served": true,
+ "removed_v3_applied_by_supervise": true,
+ "removed_no_lot_row_has_v1new": true,
+ "removed_sink_equals_source": true,
+ "removed_cut_served": true,
+ "no_gap": true,
+ "only_75_or_77": true,
+ "traffic_ran": true
+} 
+passed True

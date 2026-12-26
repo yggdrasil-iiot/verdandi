@@ -1,0 +1,66 @@
+{
+ "source": "lot=130436 inspection=873219 defect=106987 audit=266909 cdc_tables=4 max_lsn=0x000000FE000030180003",
+ "U": {
+  "initial_sync_s": 58.1,
+  "read_s": 55.2,
+  "mean_rows_per_s": 20137,
+  "source_bytes_per_row": 51.2,
+  "source_peak_10s_rows_per_s": 50738,
+  "handler_peak_5s_rows_per_s": 51158,
+  "budget": null,
+  "peak_over_budget": null
+ },
+ "N": {
+  "exit": 2,
+  "stderr": "BUDGET_NOT_SET: set source_read_rate in the configuration or VERDANDI_CONTROL_URL (VERDANDI_ALLOW_UNBUDGETED=1 for measurement only) (<runs>\\mssql-cc-budget2\\budget\\intake-None.properties)",
+  "slot_created": false,
+  "capture_sessions_open_before": 0
+ },
+ "L": {
+  "initial_sync_s": 138.3,
+  "read_s": 136.5,
+  "mean_rows_per_s": 8139,
+  "source_bytes_per_row": 51.2,
+  "source_peak_10s_rows_per_s": 10508,
+  "handler_peak_5s_rows_per_s": 10027,
+  "budget": 10000,
+  "peak_over_budget": 1.051
+ },
+ "C": {
+  "blocker_first": {
+   "allowed": true,
+   "breaker": {
+    "mode": "OFF"
+   },
+   "governor_mode": "NORMAL",
+   "governor_reason": "HEALTHY",
+   "lease_ms": 10000,
+   "rate_rows_per_s": 8000,
+   "reason": "GRANTED"
+  },
+  "initial_sync_s": 168.3,
+  "read_s": 163.5,
+  "mean_rows_per_s": 6793,
+  "source_bytes_per_row": 51.2,
+  "source_peak_10s_rows_per_s": 8429,
+  "handler_peak_5s_rows_per_s": 8018,
+  "budget": 8000,
+  "peak_over_budget": 1.054,
+  "permit_events": [
+   "snapshot_permit_wait",
+   "snapshot_permit_denied",
+   "snapshot_permit_granted",
+   "snapshot_permit_released"
+  ],
+  "denied_reason": "SOURCE_READ_BUSY",
+  "granted_rate": 8000.0,
+  "waited_s": 4.2,
+  "source_bytes_sent_while_waiting": 2855
+ },
+ "checks": {
+  "N_refused_without_slot": true,
+  "L_within_budget": true,
+  "C_waited_for_lease": false,
+  "C_controller_rate": true
+ }
+}

@@ -1,0 +1,11 @@
+# reconciler of kit 9d30a11 on the idle Oracle source (rehearsal 9)
+reconciler events: {"reconcile_chunk": 466, "reconcile_pass": 2, "reconcile_permit_granted": 1, "reconcile_waiting": 40}
+collector events: {"capture_started": 1, "collector_job_started": 1, "heartbeat_scn": 50, "reconcile_quiet": 32, "resync": 1, "schema_intake_config": 1, "snapshot_permit_denied": 1, "snapshot_permit_granted": 1, "snapshot_permit_released": 1, "snapshot_permit_wait": 1, "snapshot_point": 1, "snapshot_progress": 11, "snapshot_undo_check": 1, "source_tls": 1}
+reconcile_pass 1 at 1865.8 s after capture_started
+reconcile_pass 2 at 3750.6 s after capture_started
+pass 1: chunks 233, rows 1157393, batch sizes {16: 208, 7: 7, 6: 6, 12: 12}
+pass 2: chunks 233, rows 1157393, batch sizes {16: 208, 7: 7, 6: 6, 12: 12}
+waits with wait_ms > 0: 32; median 67410 ms, p95 264680 ms, max 294195 ms, sum 3459915 ms; via {'quiet': 32}
+reconcile_chunk wait_ms in log order (batch first chunks with a wait): 33069 56871 238435 20975 259251 17756 254215 26029 21433 112045 110399 168594 114871 13721 264680 6055 12349 39560 237655 140564 18204 77949 22052 271518 10292 49426 232975 294195 172209 82821 24625 55122
+gaps between reconcile_quiet events: n 31, min 11.7 s, median 89.0 s, max 304.6 s
+sorted gaps: 11.7 18.0 21.2 21.3 29.5 29.8 30.8 32.7 33.1 33.8 36.9 43.5 60.5 60.7 61.3 89.0 90.2 120.9 122.8 125.0 152.7 178.8 182.4 242.4 243.2 243.5 265.0 270.7 270.8 282.5 304.6

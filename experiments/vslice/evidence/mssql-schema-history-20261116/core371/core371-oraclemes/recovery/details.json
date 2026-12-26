@@ -1,0 +1,231 @@
+{
+ "worker_kill": {
+  "id": "lot_trace-worker-kill",
+  "state": "SUCCEEDED",
+  "attempts": 2,
+  "equal_to_python": true
+ },
+ "controller_kill": {
+  "id": "yield-controller-kill",
+  "state": "SUCCEEDED",
+  "attempts": 2,
+  "equal_to_python": true,
+  "resubmit": "IDEMPOTENT"
+ },
+ "kills": {
+  "collector_kills": 3,
+  "verify": {
+   "audit_txns": 7501,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "oraclemes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 1157584,
+   "sink_live_rows": 1153747,
+   "sink_txns": 7501,
+   "source_rows": 1153747,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794844219983979800
+  },
+  "catch_up_seconds": 36.2,
+  "snapshots_taken_by_collector": 1,
+  "snapshot_states": [
+   "INITIAL_SNAPSHOT"
+  ],
+  "duplicates_skipped": 175,
+  "source_reads_after_initial_sync": {},
+  "source_log": {
+   "-|C##VERDANDI_CAPTURE|-": {
+    "statements": 1726,
+    "connections": 12,
+    "table_reads": 0,
+    "examples": [
+     "SELECT: SELECT SYSTIMESTAMP FROM DUAL",
+     "SELECT: SELECT SEQUENCE# FROM V$LOG WHERE STATUS = 'CURRENT' ORDER BY SEQUENCE#",
+     "SELECT: SELECT CURRENT_SCN FROM V$DATABASE"
+    ]
+   },
+   "-|VERDANDI_MONITOR|-": {
+    "statements": 176,
+    "connections": 1,
+    "table_reads": 0,
+    "examples": [
+     "SELECT: SELECT current_scn, (SELECT MIN(f) FROM ( \tSELECT first_change# f FROM v$archived_log WHERE name IS NOT NULL AND deleted = 'NO' AND status = 'A' \tUNION ",
+     "ALTER SESSION: ALTER SESSION SET NLS_LANGUAGE='AMERICAN' NLS_TERRITORY='AMERICA'  TIME_ZONE='+09:00'",
+     "SELECT: SELECT SYSTIMESTAMP FROM DUAL"
+    ]
+   }
+  }
+ },
+ "windows": {
+  "1": {
+   "seconds": 40.0,
+   "consumers": 1,
+   "all_succeeded_and_equal": true,
+   "source_log": {
+    "-|VERDANDI_MONITOR|-": {
+     "statements": 39,
+     "connections": 0,
+     "table_reads": 0,
+     "examples": [
+      "SELECT: SELECT current_scn, (SELECT MIN(f) FROM ( \tSELECT first_change# f FROM v$archived_log WHERE name IS NOT NULL AND deleted = 'NO' AND status = 'A' \tUNION "
+     ]
+    },
+    "-|C##VERDANDI_CAPTURE|-": {
+     "statements": 498,
+     "connections": 0,
+     "table_reads": 0,
+     "examples": [
+      "SELECT: SELECT SYSTIMESTAMP FROM DUAL",
+      "SELECT: SELECT SEQUENCE# FROM V$LOG WHERE STATUS = 'CURRENT' ORDER BY SEQUENCE#",
+      "SELECT: SELECT CURRENT_SCN FROM V$DATABASE"
+     ]
+    }
+   },
+   "source_sessions": [
+    [
+     "",
+     "C##VERDANDI_CAPTURE",
+     "OracleMain",
+     "2"
+    ],
+    [
+     "",
+     "VERDANDI_MONITOR",
+     "verdandi-fanout.exe",
+     "1"
+    ]
+   ],
+   "logical_replication_senders": 1
+  },
+  "3": {
+   "seconds": 40.0,
+   "consumers": 3,
+   "all_succeeded_and_equal": true,
+   "source_log": {
+    "-|C##VERDANDI_CAPTURE|-": {
+     "statements": 504,
+     "connections": 0,
+     "table_reads": 0,
+     "examples": [
+      "SELECT: SELECT SYSTIMESTAMP FROM DUAL",
+      "SELECT: SELECT SEQUENCE# FROM V$LOG WHERE STATUS = 'CURRENT' ORDER BY SEQUENCE#",
+      "SELECT: SELECT CURRENT_SCN FROM V$DATABASE"
+     ]
+    },
+    "-|VERDANDI_MONITOR|-": {
+     "statements": 39,
+     "connections": 0,
+     "table_reads": 0,
+     "examples": [
+      "SELECT: SELECT current_scn, (SELECT MIN(f) FROM ( \tSELECT first_change# f FROM v$archived_log WHERE name IS NOT NULL AND deleted = 'NO' AND status = 'A' \tUNION "
+     ]
+    }
+   },
+   "source_sessions": [
+    [
+     "",
+     "C##VERDANDI_CAPTURE",
+     "OracleMain",
+     "2"
+    ],
+    [
+     "",
+     "VERDANDI_MONITOR",
+     "verdandi-fanout.exe",
+     "1"
+    ]
+   ],
+   "logical_replication_senders": 1
+  },
+  "6": {
+   "seconds": 40.0,
+   "consumers": 6,
+   "all_succeeded_and_equal": true,
+   "source_log": {
+    "-|C##VERDANDI_CAPTURE|-": {
+     "statements": 490,
+     "connections": 0,
+     "table_reads": 0,
+     "examples": [
+      "SELECT: SELECT SYSTIMESTAMP FROM DUAL",
+      "SELECT: SELECT SEQUENCE# FROM V$LOG WHERE STATUS = 'CURRENT' ORDER BY SEQUENCE#",
+      "SELECT: SELECT CURRENT_SCN FROM V$DATABASE"
+     ]
+    },
+    "-|VERDANDI_MONITOR|-": {
+     "statements": 40,
+     "connections": 0,
+     "table_reads": 0,
+     "examples": [
+      "SELECT: SELECT current_scn, (SELECT MIN(f) FROM ( \tSELECT first_change# f FROM v$archived_log WHERE name IS NOT NULL AND deleted = 'NO' AND status = 'A' \tUNION "
+     ]
+    }
+   },
+   "source_sessions": [
+    [
+     "",
+     "C##VERDANDI_CAPTURE",
+     "OracleMain",
+     "2"
+    ],
+    [
+     "",
+     "VERDANDI_MONITOR",
+     "verdandi-fanout.exe",
+     "1"
+    ]
+   ],
+   "logical_replication_senders": 1
+  }
+ },
+ "reconciliation": {
+  "final": {
+   "equal": true,
+   "files_bad": 0,
+   "history_differ": 0,
+   "history_extra": 0,
+   "history_missing": 0,
+   "id": "00000000017ec7a0-ff40e63a",
+   "position": "00000000017ec7a0",
+   "rows": 1153747,
+   "source_differ": 0,
+   "source_extra": 0,
+   "source_missing": 0,
+   "type": "verify_cut",
+   "utc": 1794844407154758200
+  },
+  "recheck_equal": true,
+  "snapshots": 3
+ },
+ "offline": {
+  "source_ok": false,
+  "mode": "NORMAL",
+  "retained_position": "25158387",
+  "consumer": {
+   "id": "defect_pareto-offline",
+   "decision": "WITHIN_BUDGET",
+   "state": "SUCCEEDED",
+   "equal_to_python": true
+  },
+  "newer_than_retained": {
+   "required": "25158388",
+   "outcome": "REJECTED",
+   "reason": "NOT_YET_RETAINED",
+   "detail": "required 25158388, inputs at 25093161, retained up to 25158387"
+  },
+  "older_snapshot": {
+   "required": "25093161",
+   "snapshot": "25044511",
+   "outcome": "REJECTED",
+   "reason": "SNAPSHOT_OLDER_THAN_REQUIRED",
+   "detail": "required 25093161, inputs at 25044511, retained up to 25158387"
+  }
+ }
+}

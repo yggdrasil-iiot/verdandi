@@ -1,0 +1,8 @@
+## withdrawal of the I-36 objects (as postgres, database verdandimes): DROP OWNED BY verdandi_ops_owner; DROP ROLE verdandi_ops_owner;
+DROP OWNED
+DROP ROLE
+## left afterwards (roles, schema, function, pg_read_all_stats members):
+0|0|0|pg_monitor
+## account SQL run again (python experiments/vslice/mes_env.py accounts):
+accounts: verdandi_capture, verdandi_monitor, verdandi_reconcile; pg_hba on verdandi-cdc-primary, verdandi-cdc-standby
+t|f

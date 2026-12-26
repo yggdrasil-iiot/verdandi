@@ -1,0 +1,2 @@
+PREFLIGHT_FAILED (nothing was started):
+  verdandi-cdc-sink: statement 9060 (postgres) running 11 s: SELECT pg_sleep(120)

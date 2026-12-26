@@ -1,0 +1,20 @@
+{
+ "seconds": 40.4,
+ "samples": 81,
+ "distinct_connections": [
+  {
+   "session_id": "60",
+   "login_time": "2026-11-16T03:38:51.647",
+   "connect_time": "2026-11-16T03:38:51.627",
+   "first_seen_s": 0.26,
+   "times_seen": 81
+  }
+ ],
+ "xe": {
+  "login": 0,
+  "login_cached": 0,
+  "logout": 0
+ },
+ "xe_login_sessions": [],
+ "statements": 4
+}

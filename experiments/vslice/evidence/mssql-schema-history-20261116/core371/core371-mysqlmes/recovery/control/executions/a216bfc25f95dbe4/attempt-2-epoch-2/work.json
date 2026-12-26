@@ -1,0 +1,49 @@
+{
+  "Mode": "ref",
+  "Name": "yield",
+  "Root": "<runs>\\core371-mysqlmes\\recovery\\control\\executions\\a216bfc25f95dbe466238cdd93c317e697ac6bcc1d7a609d0254bc0f1907c46b\\attempt-2-epoch-2",
+  "URL": "",
+  "SQL": "SELECT l.line, l.product, count(*) AS inspections, count(*) FILTER (WHERE i.result = 'PASS') AS passed FROM inspection i JOIN lot l USING (lot_id) GROUP BY l.line, l.product ORDER BY l.line, l.product",
+  "Output": "<runs>\\core371-mysqlmes\\recovery\\control\\executions\\a216bfc25f95dbe466238cdd93c317e697ac6bcc1d7a609d0254bc0f1907c46b\\attempt-2-epoch-2\\output.part.csv",
+  "Fault": "yield",
+  "Attempt": 2,
+  "Managed": true,
+  "Barrier": false,
+  "Inputs": [
+    {
+      "Path": "<runs>\\core371-mysqlmes\\recovery\\store\\snapshots\\0000000000076893-e0582312\\verdandimes.inspection.csv",
+      "SHA": "15ec93405fcec916b1dfcc40c4edd59d9f2c36b522cd423f541f64e58ce57f39",
+      "Bytes": 48332290,
+      "Rows": 789072
+    },
+    {
+      "Path": "<runs>\\core371-mysqlmes\\recovery\\store\\snapshots\\0000000000076893-e0582312\\verdandimes.lot.csv",
+      "SHA": "60d616f3cf6dbcf70fc14ff5df0b6731f9a54c11db1de76ed598bf657e116b6d",
+      "Bytes": 6271685,
+      "Rows": 117312
+    }
+  ],
+  "Views": [
+    {
+      "Name": "inspection",
+      "Columns": [
+        "insp_id BIGINT",
+        "lot_id VARCHAR",
+        "station VARCHAR",
+        "measured_at VARCHAR",
+        "value DOUBLE",
+        "result VARCHAR"
+      ]
+    },
+    {
+      "Name": "lot",
+      "Columns": [
+        "lot_id VARCHAR",
+        "product VARCHAR",
+        "line VARCHAR",
+        "started_at VARCHAR",
+        "state VARCHAR"
+      ]
+    }
+  ]
+}

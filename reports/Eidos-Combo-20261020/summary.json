@@ -1,0 +1,161 @@
+{
+  "passed": true,
+  "cases": {
+    "after_file_commit": {
+      "raw_rows": 800,
+      "backfill_rows": 160,
+      "file_bytes": 6462258,
+      "compaction_publications": 2,
+      "dag_publications": 5,
+      "rows_per_dag_output": 60000,
+      "reserved": {
+        "cpu_milli": 0,
+        "memory_mib": 0,
+        "slots": 0,
+        "spill_mib": 0
+      },
+      "sealed_prefix_requeries": 0,
+      "old_tree_fenced": true,
+      "crash_point": "after_file_commit"
+    },
+    "after_capture_spool": {
+      "raw_rows": 800,
+      "backfill_rows": 160,
+      "file_bytes": 6462258,
+      "compaction_publications": 2,
+      "dag_publications": 5,
+      "rows_per_dag_output": 60000,
+      "reserved": {
+        "cpu_milli": 0,
+        "memory_mib": 0,
+        "slots": 0,
+        "spill_mib": 0
+      },
+      "sealed_prefix_requeries": 0,
+      "old_tree_fenced": true,
+      "crash_point": "after_capture_spool"
+    },
+    "after_capture_commit": {
+      "raw_rows": 800,
+      "backfill_rows": 160,
+      "file_bytes": 6462258,
+      "compaction_publications": 2,
+      "dag_publications": 5,
+      "rows_per_dag_output": 60000,
+      "reserved": {
+        "cpu_milli": 0,
+        "memory_mib": 0,
+        "slots": 0,
+        "spill_mib": 0
+      },
+      "sealed_prefix_requeries": 0,
+      "old_tree_fenced": true,
+      "crash_point": "after_capture_commit"
+    },
+    "after_backfill_commit": {
+      "raw_rows": 800,
+      "backfill_rows": 160,
+      "file_bytes": 6462258,
+      "compaction_publications": 2,
+      "dag_publications": 5,
+      "rows_per_dag_output": 60000,
+      "reserved": {
+        "cpu_milli": 0,
+        "memory_mib": 0,
+        "slots": 0,
+        "spill_mib": 0
+      },
+      "sealed_prefix_requeries": 0,
+      "old_tree_fenced": true,
+      "crash_point": "after_backfill_commit"
+    },
+    "after_generation_intent": {
+      "raw_rows": 800,
+      "backfill_rows": 160,
+      "file_bytes": 6462258,
+      "compaction_publications": 2,
+      "dag_publications": 5,
+      "rows_per_dag_output": 60000,
+      "reserved": {
+        "cpu_milli": 0,
+        "memory_mib": 0,
+        "slots": 0,
+        "spill_mib": 0
+      },
+      "sealed_prefix_requeries": 0,
+      "old_tree_fenced": true,
+      "crash_point": "after_generation_intent"
+    },
+    "after_generation_rename": {
+      "raw_rows": 800,
+      "backfill_rows": 160,
+      "file_bytes": 6462258,
+      "compaction_publications": 2,
+      "dag_publications": 5,
+      "rows_per_dag_output": 60000,
+      "reserved": {
+        "cpu_milli": 0,
+        "memory_mib": 0,
+        "slots": 0,
+        "spill_mib": 0
+      },
+      "sealed_prefix_requeries": 0,
+      "old_tree_fenced": true,
+      "crash_point": "after_generation_rename"
+    },
+    "after_generation_commit": {
+      "raw_rows": 800,
+      "backfill_rows": 160,
+      "file_bytes": 6462258,
+      "compaction_publications": 2,
+      "dag_publications": 5,
+      "rows_per_dag_output": 60000,
+      "reserved": {
+        "cpu_milli": 0,
+        "memory_mib": 0,
+        "slots": 0,
+        "spill_mib": 0
+      },
+      "sealed_prefix_requeries": 0,
+      "old_tree_fenced": true,
+      "crash_point": "after_generation_commit"
+    },
+    "dag_publish": {
+      "raw_rows": 800,
+      "backfill_rows": 160,
+      "file_bytes": 6462258,
+      "compaction_publications": 2,
+      "dag_publications": 5,
+      "rows_per_dag_output": 60000,
+      "reserved": {
+        "cpu_milli": 0,
+        "memory_mib": 0,
+        "slots": 0,
+        "spill_mib": 0
+      },
+      "sealed_prefix_requeries": 0,
+      "old_tree_fenced": true,
+      "crash_point": "dag_publish"
+    },
+    "after_background_complete": {
+      "raw_rows": 800,
+      "backfill_rows": 160,
+      "file_bytes": 6462258,
+      "compaction_publications": 2,
+      "dag_publications": 5,
+      "rows_per_dag_output": 60000,
+      "reserved": {
+        "cpu_milli": 0,
+        "memory_mib": 0,
+        "slots": 0,
+        "spill_mib": 0
+      },
+      "sealed_prefix_requeries": 0,
+      "old_tree_fenced": true,
+      "crash_point": "after_background_complete",
+      "db_offline_restart": true,
+      "file_source_offline_restart": true
+    }
+  },
+  "metrics": "synthetic recovery gates, not SLO qualification"
+}

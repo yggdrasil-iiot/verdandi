@@ -1,0 +1,4 @@
+{"columns":16,"out":"<rehearsal>\\mysql\\state\\run\\intake.properties","type":"schema_intake_config","utc":1794883630600211600,"version":1}
+{"approval_version":1,"memory_mib":768,"pid":29836,"type":"collector_job_started","utc":1794883630605419800}
+{"slot":"verdandi_pilot_mysql","start":"49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-524416","type":"capture_started","utc":1794883632306000000}
+{"id":"49b3f06b-deb4-11f1-b8b3-0242c0a81005:524416","type":"resume_end_skipped","utc":1794883632819000000}

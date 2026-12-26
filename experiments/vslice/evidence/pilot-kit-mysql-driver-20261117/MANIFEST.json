@@ -1,0 +1,163 @@
+{
+ "bundle": "experiments/vslice/evidence/pilot-kit-mysql-driver-20261117",
+ "note": "code paths are relative to the repository root",
+ "files": [
+  {
+   "path": "observations/classpath.txt",
+   "bytes": 345,
+   "sha256": "b7b28555fb3cb95ec818299d96883896a5742e2f4e98cc9f12a8a3eabb936fa7"
+  },
+  {
+   "path": "observations/driver-files.txt",
+   "bytes": 646,
+   "sha256": "74faadb3fcf618f6823e3e5c55c50082a43fe8076cf6fa2e28a0f4ed71207cca"
+  },
+  {
+   "path": "observations/kit-drivers-README.txt",
+   "bytes": 218,
+   "sha256": "e69742832ba7118e6f9db8945ac89179c533d2a087192d197dae651da80b44e0"
+  },
+  {
+   "path": "observations/kit-MANIFEST.json",
+   "bytes": 51792,
+   "sha256": "074161e27ac187fabe7eafc06a430f20ec4f3ee1102ac773cea4506b8daa9c6e"
+  },
+  {
+   "path": "observations/kit-site-drivers.json",
+   "bytes": 262,
+   "sha256": "edf81075a2a391d957f9a5b39ec6fa8b39200a8ae3ac267c3693250b36816271"
+  },
+  {
+   "path": "observations/kit-THIRD-PARTY.txt",
+   "bytes": 6349,
+   "sha256": "5dace1b6e3d16d0fed9d6ef22bb6fa47b92b96218147cfd404ad7e91e27fc40f"
+  },
+  {
+   "path": "observations/package.log",
+   "bytes": 161,
+   "sha256": "73f0d7aa422fb7359e8689a986d5f64f6363121d6f29b61df0eaaa961a8bfd29"
+  },
+  {
+   "path": "observations/pg-no-driver.txt",
+   "bytes": 708,
+   "sha256": "8a665ef7a131d357d8d28a0a9ae99534f73283d6c996658831fcbde414447128"
+  },
+  {
+   "path": "README.md",
+   "bytes": 1798,
+   "sha256": "9ad498de410504a6f4d985bb7caa0edd045e7221198c59123e88ebca2038747f"
+  },
+  {
+   "path": "runs/mysql/pilot.json",
+   "bytes": 537,
+   "sha256": "e6c5480f25159bf66051172d280b164a8f6c722cdf5f1668fb5cb3f28cf2f8da"
+  },
+  {
+   "path": "runs/mysql/procedure.log",
+   "bytes": 3673,
+   "sha256": "49580f91d428b28214ebe73b1eca4892aef21c59895351ebbda74901287e34ea"
+  },
+  {
+   "path": "runs/mysql/secrets.redacted.json",
+   "bytes": 423,
+   "sha256": "a1c5eebb5fbc37e0e2126b440f78d40756a15f49ea8ccfa2bea3606d508200c6"
+  },
+  {
+   "path": "runs/mysql/sink-marker.txt",
+   "bytes": 246,
+   "sha256": "f22e9c5887d303a97f42092cdc9b56d0868501f9d8bbf027f0ec53b47386e1f3"
+  },
+  {
+   "path": "runs/mysql/state/logs/collector.err.log",
+   "bytes": 30465,
+   "sha256": "6501074501a8f75c043ab7abf266c6055d5dad9c470abe39bb1d236567817a73"
+  },
+  {
+   "path": "runs/mysql/state/logs/collector.out.log",
+   "bytes": 2185,
+   "sha256": "7d39e94d1947c14fc29a2bc8bf7deb0e5d73ce602fd8619ce4a55a0e43a1bbed"
+  },
+  {
+   "path": "runs/mysql/state/logs/controller.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mysql/state/logs/controller.out.log",
+   "bytes": 736,
+   "sha256": "8d05c746190b5cf8bfb369fa3b3305259152186831d0e5c4335b78762f3a0c9e"
+  },
+  {
+   "path": "runs/mysql/state/logs/reconciler.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mysql/state/logs/reconciler.out.log",
+   "bytes": 8480,
+   "sha256": "6ee22725407735e721cca5dd971171f109ef4ba21af140de4a807bf863cececa"
+  },
+  {
+   "path": "runs/pg/pilot.json",
+   "bytes": 557,
+   "sha256": "8b3627bf23b6e88a5890ae06045fc3104bb81d80c3b137c8c99f7ba10a52258c"
+  },
+  {
+   "path": "runs/pg/procedure.log",
+   "bytes": 828,
+   "sha256": "5d1f47b055466d7f9643ee0c5fab3131fdf689854ec1e270ad3c8b33ef2a7fd9"
+  },
+  {
+   "path": "runs/pg/secrets.redacted.json",
+   "bytes": 590,
+   "sha256": "0812338b7287ecec647b5b09a37262bbf0b3055b59430f633122dd3db25de62a"
+  },
+  {
+   "path": "scripts/cases.ps1",
+   "bytes": 2302,
+   "sha256": "a74a2803e75e06a85dedfd5573291df4dcd55692d579387a375e114cf9c4bedb"
+  },
+  {
+   "path": "scripts/collect.py",
+   "bytes": 3389,
+   "sha256": "8c1a9e2291d9059e54209fad4755d1ab956263795dde1bb4b020f426add63bc4"
+  },
+  {
+   "path": "scripts/manifest.py",
+   "bytes": 1709,
+   "sha256": "18710c966d18eedc25f054833855d90c7bc4b5583261d3609d0d4bbe494bc507"
+  },
+  {
+   "path": "scripts/step.ps1",
+   "bytes": 1825,
+   "sha256": "6ec2647355b244c050e910bd3d89e25145589e0072f25d4a13c63029facd243f"
+  }
+ ],
+ "code": [
+  {
+   "path": "docs/PILOT-KIT-THIRD-PARTY-20261117.md",
+   "bytes": 20929,
+   "sha256": "5630fc155dcdd3851e075a629bd3bba77c9b7cff11d11e12af97d70336b02cab"
+  },
+  {
+   "path": "docs/PILOT-KIT-GUIDE.md",
+   "bytes": 15544,
+   "sha256": "aadfe9a4e12bcd8995ad00218ae007a1a14057d569875899e954031073128b99"
+  },
+  {
+   "path": "tools/package.ps1",
+   "bytes": 9141,
+   "sha256": "8128b612cd7894a70c677822c7766bb7eefb7fc5037082e2221a3009d7f6eef5"
+  },
+  {
+   "path": "pilot/verdandi.ps1",
+   "bytes": 26614,
+   "sha256": "b31925b228b40ff990aa05d975118ab3fd57295c486d17f9b88ef6111f278b62"
+  },
+  {
+   "path": "src/intake-pg/pom.xml",
+   "bytes": 4015,
+   "sha256": "3c5b7bb5f20bd70613e3801be95a3cefbf134ba549b0e4d5f70cb9cc0097cc79"
+  }
+ ]
+}

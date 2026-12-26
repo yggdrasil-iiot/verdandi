@@ -1,0 +1,109 @@
+Debezium SqlServerConnectorConfig.getHistoryRecordComparator, 3.7.0.Final vs 3.7.1.Final (Apache License 2.0).
+Source: https://github.com/debezium/debezium/blob/<tag>/debezium-connector-sqlserver/src/main/java/io/debezium/connector/sqlserver/SqlServerConnectorConfig.java
+Fetched 2026-11-16 with gh api repos/debezium/debezium/contents/...?ref=v3.7.0.Final and ref=v3.7.1.Final.
+
+== diff (3.7.0 < > 3.7.1)
+726,727c726,732
+<                 return Lsn.valueOf(recorded.getString(SourceInfo.CHANGE_LSN_KEY))
+<                         .compareTo(Lsn.valueOf(desired.getString(SourceInfo.CHANGE_LSN_KEY))) < 1;
+---
+>                 final Lsn recordedChangeLsn = Lsn.valueOf(recorded.getString(SourceInfo.CHANGE_LSN_KEY));
+>                 final Lsn desiredChangeLsn = Lsn.valueOf(desired.getString(SourceInfo.CHANGE_LSN_KEY));
+>                 if (!recordedChangeLsn.isAvailable() || !desiredChangeLsn.isAvailable()) {
+>                     return Lsn.valueOf(recorded.getString(SourceInfo.COMMIT_LSN_KEY))
+>                             .compareTo(Lsn.valueOf(desired.getString(SourceInfo.COMMIT_LSN_KEY))) < 1;
+>                 }
+>                 return recordedChangeLsn.compareTo(desiredChangeLsn) < 1;
+
+== 3.7.0 Lsn.compareTo (debezium-connector-sqlserver-3.7.0.Final-sources.jar, io/debezium/connector/sqlserver/Lsn.java)
+    @Override
+    public int compareTo(Lsn o) {
+        if (this == o) {
+            return 0;
+        }
+        if (!this.isAvailable()) {
+            if (!o.isAvailable()) {
+                return 0;
+            }
+            return -1;
+        }
+        if (!o.isAvailable()) {
+            return 1;
+        }
+        final int[] thisU = getUnsignedBinary();
+        final int[] thatU = o.getUnsignedBinary();
+        for (int i = 0; i < thisU.length; i++) {
+            final int diff = thisU[i] - thatU[i];
+            if (diff != 0) {
+                return diff;
+            }
+        }
+        return 0;
+    }
+
+== 3.7.0 AbstractSchemaHistory.recover (debezium-connector-common, unchanged in 3.7.1: diff empty)
+    public void recover(Map<Map<String, ?>, Map<String, ?>> offsets, Tables schema, DdlParser ddlParser) throws InterruptedException {
+        listener.recoveryStarted();
+        Map<Document, HistoryRecord> stopPoints = new HashMap<>();
+        offsets.forEach((Map<String, ?> source, Map<String, ?> position) -> {
+            Document srcDocument = Document.create();
+            if (source != null) {
+                source.forEach(srcDocument::set);
+            }
+            stopPoints.put(srcDocument, new HistoryRecord(source, position, null, null, null, null, null));
+        });
+
+        recoverRecords(recovered -> {
+            listener.onChangeFromHistory(recovered);
+            Document srcDocument = recovered.document().getDocument(HistoryRecord.Fields.SOURCE);
+            if (stopPoints.containsKey(srcDocument) && comparator.isAtOrBefore(recovered, stopPoints.get(srcDocument))) {
+                Array tableChanges = recovered.tableChanges();
+                String ddl = recovered.ddl();
+(AbstractSchemaHistory.java identical in both tags)
+
+== 3.7.0 SqlServerStreamingChangeEventSource: where the schema change record takes its position
+-- at the start of an iteration (offset of the previous iteration; after one without data: toLsn, change_lsn NULL)
+                while (!schemaChangeCheckpoints.isEmpty()) {
+                    migrateTable(partition, schemaChangeCheckpoints, offsetContext);
+                }
+-- inside the change loop, before setChangePosition of the change read (offset of the change read before it)
+                        if (!schemaChangeCheckpoints.isEmpty()) {
+                            if (tableWithSmallestLsn.getChangePosition().getCommitLsn().compareTo(schemaChangeCheckpoints.peek().getStartLsn()) >= 0) {
+                                migrateTable(partition, schemaChangeCheckpoints, offsetContext);
+                            }
+                        }
+                        offsetContext.setChangePosition(tableWithSmallestLsn.getChangePosition(), eventCount);
+-- iteration without data
+                    if (!anyData) {
+                        offsetContext.setChangePosition(TxLogPosition.valueOf(toLsn, directMode ? -1 : null), 0);
+                        dispatcher.dispatchHeartbeatEvent(partition, offsetContext);
+                    }
+
+== SqlServerStreamingChangeEventSource.java, 3.7.0.Final (sources jar) < > 3.7.1.Final (gh api ...?ref=v3.7.1.Final): migrateTable writes the schema change record at the new capture instance's start LSN
+33a34
+> import io.debezium.function.BlockingRunnable;
+492,494c493,496
+<         dispatcher.dispatchSchemaChangeEvent(partition, offsetContext, newTable.getSourceTableId(),
+<                 new SqlServerSchemaChangeEventEmitter(partition, offsetContext, newTable, tableSchema, schema,
+<                         SchemaChangeEventType.ALTER));
+---
+>         withCaptureStartPosition(offsetContext, newTable,
+>                 () -> dispatcher.dispatchSchemaChangeEvent(partition, offsetContext, newTable.getSourceTableId(),
+>                         new SqlServerSchemaChangeEventEmitter(partition, offsetContext, newTable, tableSchema, schema,
+>                                 SchemaChangeEventType.ALTER)));
+495a498,512
+>     }
+> 
+>     static void withCaptureStartPosition(SqlServerOffsetContext offsetContext, SqlServerChangeTable newTable, BlockingRunnable action)
+>             throws InterruptedException {
+>         final TxLogPosition currentPosition = offsetContext.getChangePosition();
+>         final long eventSerialNo = offsetContext.getEventSerialNo();
+>         // The schema-change record is emitted at the capture start so it sorts after the last old-structure row.
+>         // If that record is the last committed offset, a restart re-reads from the capture start. That duplicates one poll. It does not drop rows.
+>         offsetContext.assignChangePosition(TxLogPosition.valueOf(newTable.getStartLsn(), newTable.getStartLsn(), currentPosition.getCommandId()), 0);
+>         try {
+>             action.run();
+>         }
+>         finally {
+>             offsetContext.assignChangePosition(currentPosition, eventSerialNo);
+>         }

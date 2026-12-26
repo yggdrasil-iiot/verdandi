@@ -1,0 +1,63 @@
+{
+  "experiment": "R21",
+  "final_state_vs_replay_mismatch": 0,
+  "mined_changes": 125650,
+  "mined_rolled_back_values": 0,
+  "mined_transactions": 66720,
+  "modes": {
+    "asof": {
+      "statements": 6369,
+      "rows_compared": 12730498,
+      "rows_with_wrong_value": 0,
+      "rows_expected_not_read": 0,
+      "rows_read_not_expected": 0,
+      "rolled_back_values_read": 0,
+      "multi_transactions_seen_in_part": 0,
+      "rows_changed_at_commit_scn_equal_s": 3,
+      "rows_changed_at_commit_scn_equal_s_visible": 3,
+      "changes_within_1000_scn_above_s": 3210658,
+      "statements_with_any_violation": 0,
+      "changes_within_1000_scn_at_or_below_s_by_operation": {
+        "delete": 568781,
+        "insert": 568622,
+        "update": 2074282
+      }
+    },
+    "back": {
+      "statements": 6301,
+      "rows_compared": 12594947,
+      "rows_with_wrong_value": 0,
+      "rows_expected_not_read": 0,
+      "rows_read_not_expected": 0,
+      "rolled_back_values_read": 0,
+      "multi_transactions_seen_in_part": 0,
+      "rows_changed_at_commit_scn_equal_s": 2718,
+      "rows_changed_at_commit_scn_equal_s_visible": 2718,
+      "changes_within_1000_scn_above_s": 3177527,
+      "statements_with_any_violation": 0,
+      "changes_within_1000_scn_at_or_below_s_by_operation": {
+        "delete": 559094,
+        "insert": 559376,
+        "update": 2040344
+      }
+    }
+  },
+  "operations": {
+    "delete": 7453,
+    "insert": 7453,
+    "multi": 14720,
+    "reins": 14770,
+    "rollback": 14728,
+    "update": 22324
+  },
+  "readers": 4,
+  "rolled_back_values": 29456,
+  "rows": 2000,
+  "scn_end": 9943792,
+  "scn_start": 9694479,
+  "seconds": 60,
+  "statements": 12670,
+  "version": "Oracle AI Database 26ai Free Release 23.26.3.0.0 - Develop, Learn, and Run for Free\nVersion 23.26.3.0.0",
+  "write_errors": 0,
+  "writers": 16
+}

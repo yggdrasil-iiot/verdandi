@@ -1,0 +1,407 @@
+{
+ "node": "source",
+ "chunk": "5000",
+ "steps": "R2,R3",
+ "budget": 20000,
+ "preflight": {
+  "passed": true,
+  "problems": [],
+  "host_before": {
+   "utc": 1794709032223238300,
+   "scheme": "381b4222-f694-41f0-9685-ff5bb260df2e",
+   "overlay": "ded574b5-45a0-4f42-8737-46345c09c238",
+   "ac_line": "ac",
+   "processor_performance_pct_median": 200.522,
+   "processor_time_pct_median": 13.7,
+   "errors": [],
+   "py_lcg": {
+    "wall_ms_median": 539.91,
+    "cpu_ms_median": 546.88,
+    "cpu_per_wall": 0.994,
+    "spread_pct": 6.55,
+    "check_ok": true
+   },
+   "sha256_1mib": {
+    "wall_ms_median": 575.28,
+    "cpu_ms_median": 562.5,
+    "cpu_per_wall": 0.9963,
+    "spread_pct": 11.92,
+    "check_ok": true
+   }
+  },
+  "host_after": {
+   "utc": 1794709834786292600,
+   "scheme": "381b4222-f694-41f0-9685-ff5bb260df2e",
+   "overlay": "ded574b5-45a0-4f42-8737-46345c09c238",
+   "ac_line": "ac",
+   "processor_performance_pct_median": 269.422,
+   "processor_time_pct_median": 2.583,
+   "errors": [],
+   "py_lcg": {
+    "wall_ms_median": 519.84,
+    "cpu_ms_median": 515.62,
+    "cpu_per_wall": 0.9898,
+    "spread_pct": 1.64,
+    "check_ok": true
+   },
+   "sha256_1mib": {
+    "wall_ms_median": 556.89,
+    "cpu_ms_median": 546.88,
+    "cpu_per_wall": 0.9793,
+    "spread_pct": 2.44,
+    "check_ok": true
+   }
+  }
+ },
+ "source": "lot=114574 inspection=773149 defect=92068 audit=211594",
+ "initial_sync_s": 80.0,
+ "R2": {
+  "seconds": 150.1,
+  "partial": {
+   "seconds": 16.3,
+   "cut_without": {
+    "coverage": "INITIAL_SNAPSHOT",
+    "id": "0000000000073d2f-5b94def6",
+    "manifest": "D:\\Eidos-Reference-Archive\\working\\runtime\\vslice\\mysql-calrep-prE2-3\\store\\snapshots\\0000000000073d2f-5b94def6\\manifest.json",
+    "manifest_sha": "86b076ab86de5b0c047e733b56b019890d1176012615a169ee2e47c381db2271",
+    "objects": {
+     "verdandimes.defect": {
+      "bytes": 2486282,
+      "rows": 92068,
+      "sha": "6700c776eb7fdc8689bdc33636265de9569c92780b03131766f9747005dfa1d8"
+     },
+     "verdandimes.lot": {
+      "bytes": 6125907,
+      "rows": 114574,
+      "sha": "210027ad8c28db0b1b4ee2c93dc4b97c5c4caf1d72d494306493119d6ebf9ebb"
+     }
+    },
+    "position": "0000000000073d2f",
+    "sink_txns": 0,
+    "source_lsn": "49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-474415",
+    "type": "cut",
+    "utc": 1794709155348557900,
+    "exit": 0,
+    "seconds": 2.11
+   },
+   "cut_with": {
+    "reason": "reconcile_diverged",
+    "slot": "vs_reconcile_my",
+    "tables": [
+     "verdandimes.inspection"
+    ],
+    "type": "cut_refused",
+    "utc": 1794709155425786800,
+    "exit": 3,
+    "seconds": 0.08
+   }
+  },
+  "nolog": {
+   "inserted": "3",
+   "node": "source",
+   "collector_errors": []
+  },
+  "diverged": [
+   {
+    "keys": 3,
+    "l1": "gno 474415",
+    "pass": 1,
+    "sample": [
+     "sink_state:1",
+     "sink_state:2",
+     "sink_state:3"
+    ],
+    "snapshot": "mysql:49b3f06b-deb4-11f1-b8b3-0242c0a81005:g0=474415,g1=474415,g2=474415",
+    "table": "verdandimes.inspection",
+    "type": "reconcile_diverged",
+    "utc": 1794709152634325000
+   },
+   {
+    "keys": 3,
+    "l1": "gno 474415",
+    "pass": 1,
+    "sample": [
+     "sink_state:L0000001",
+     "sink_state:L0000002",
+     "sink_state:L0000003"
+    ],
+    "snapshot": "mysql:49b3f06b-deb4-11f1-b8b3-0242c0a81005:g0=474415,g1=474415,g2=474415",
+    "table": "verdandimes.lot",
+    "type": "reconcile_diverged",
+    "utc": 1794709270039344800
+   },
+   {
+    "keys": 3,
+    "l1": "gno 474415",
+    "pass": 2,
+    "sample": [
+     "missing:900001001",
+     "missing:900001002",
+     "missing:900001003"
+    ],
+    "snapshot": "mysql:49b3f06b-deb4-11f1-b8b3-0242c0a81005:g0=474415,g1=474415,g2=474415",
+    "table": "verdandimes.defect",
+    "type": "reconcile_diverged",
+    "utc": 1794709285990411200
+   },
+   {
+    "keys": 3,
+    "l1": "gno 474415",
+    "pass": 2,
+    "sample": [
+     "sink_state:1",
+     "sink_state:2",
+     "sink_state:3"
+    ],
+    "snapshot": "mysql:49b3f06b-deb4-11f1-b8b3-0242c0a81005:g0=474415,g1=474415,g2=474415",
+    "table": "verdandimes.inspection",
+    "type": "reconcile_diverged",
+    "utc": 1794709286674870700
+   }
+  ],
+  "kinds": [
+   "verdandimes.defect:missing:3",
+   "verdandimes.inspection:sink_state:6",
+   "verdandimes.lot:sink_state:3"
+  ],
+  "coverage": "INITIAL_SNAPSHOT",
+  "cut": {
+   "reason": "reconcile_diverged",
+   "slot": "vs_reconcile_my",
+   "tables": [
+    "verdandimes.lot",
+    "verdandimes.inspection",
+    "verdandimes.defect"
+   ],
+   "type": "cut_refused",
+   "utc": 1794709287040679400,
+   "exit": 3,
+   "seconds": 0.24
+  },
+  "states": [
+   "verdandimes.defect:DIVERGED:3",
+   "verdandimes.inspection:DIVERGED:3",
+   "verdandimes.lot:DIVERGED:3"
+  ]
+ },
+ "R3": {
+  "seconds": 480.2,
+  "request": "{\"seq\":1,\"slot\":\"vs_reconcile_my\",\"tables\":\"verdandimes.defect,verdandimes.inspection,verdandimes.lot\",\"type\":\"resync_request\",\"utc\":1794709287887144600}",
+  "restarts": 1,
+  "restart": [
+   {
+    "seq": 1,
+    "tables": "verdandimes.defect,verdandimes.inspection,verdandimes.lot",
+    "type": "resync_restart",
+    "utc": 1794709293360000000
+   }
+  ],
+  "requested": [
+   {
+    "seq": 1,
+    "tables": "verdandimes.defect,verdandimes.inspection,verdandimes.lot",
+    "type": "resync_requested",
+    "utc": 1794709296065000000
+   }
+  ],
+  "signaled": [
+   {
+    "tables": "verdandimes.lot,verdandimes.inspection,verdandimes.defect",
+    "type": "resync_snapshot_signaled",
+    "utc": 1794709302885000000
+   }
+  ],
+  "applied": [
+   {
+    "version": 1,
+    "snapshot": true,
+    "tables": "verdandimes.lot,verdandimes.inspection,verdandimes.defect",
+    "rows": 979794,
+    "point": "0000000000073d2f",
+    "consistent": "0000000000073d2f",
+    "type": "approval_applied",
+    "utc": 1794709389123000000
+   }
+  ],
+  "consistent": [],
+  "released": [
+   {
+    "pass": 2,
+    "table": "verdandimes.lot",
+    "type": "reconcile_released",
+    "utc": 1794709587604439700
+   },
+   {
+    "pass": 3,
+    "table": "verdandimes.defect",
+    "type": "reconcile_released",
+    "utc": 1794709596405622900
+   },
+   {
+    "pass": 3,
+    "table": "verdandimes.inspection",
+    "type": "reconcile_released",
+    "utc": 1794709767516860100
+   }
+  ],
+  "times": {
+   "chunks": 352,
+   "via": {
+    "cursor": 352
+   },
+   "read_ms": {
+    "median": 28,
+    "max": 45,
+    "sum": 10189
+   },
+   "wait_ms": {
+    "median": 0,
+    "max": 2,
+    "sum": 131
+   },
+   "judge_ms": {
+    "median": 213,
+    "max": 368,
+    "sum": 74760
+   },
+   "behind": {
+    "median": 0,
+    "max": 0,
+    "sum": 0
+   }
+  },
+  "pending_requests": "0",
+  "coverage": "INITIAL_SNAPSHOT:initial sync; snapshot rows=979791 tombstoned=0\nAPPROVAL_RESYNCED:operator resync verdandimes.lot,verdandimes.inspection,verdandimes.defect; approval version 1; tables=verdandimes.lot,verdandimes.inspection,verdandimes.defect; snapshot rows=979794; tombstoned=0",
+  "diverged_after": [],
+  "verify": {
+   "audit_txns": 0,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "mysqlmes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 1959585,
+   "sink_live_rows": 979794,
+   "sink_txns": 0,
+   "source_rows": 979794,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794709816705432200
+  },
+  "catch_up_s": 48.3,
+  "cut": {
+   "coverage": "APPROVAL_RESYNCED",
+   "id": "0000000000073d2f-e0582312",
+   "manifest": "D:\\Eidos-Reference-Archive\\working\\runtime\\vslice\\mysql-calrep-prE2-3\\store\\snapshots\\0000000000073d2f-e0582312\\manifest.json",
+   "manifest_sha": "31fbe4e12d54ceb0f8ec74565dabf8b7c3bd7f6c71ab45a5ae7ffda995acc538",
+   "objects": {
+    "verdandimes.defect": {
+     "bytes": 2486381,
+     "rows": 92071,
+     "sha": "9ba299cc5a1d19f437a68767c586bca48874c7e069dde942797bd52bf348e051"
+    },
+    "verdandimes.inspection": {
+     "bytes": 47353684,
+     "rows": 773149,
+     "sha": "1dffa26fe4ac690a6ff92be13cbe858c9778d26444384bdbe67a9e6e16a8b192"
+    },
+    "verdandimes.lot": {
+     "bytes": 6125907,
+     "rows": 114574,
+     "sha": "210027ad8c28db0b1b4ee2c93dc4b97c5c4caf1d72d494306493119d6ebf9ebb"
+    }
+   },
+   "position": "0000000000073d2f",
+   "sink_txns": 0,
+   "source_lsn": "49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-474415",
+   "type": "cut",
+   "utc": 1794709830692495500,
+   "exit": 0,
+   "seconds": 13.96
+  }
+ },
+ "reconciler_statements": 3794,
+ "reconciler_shapes": [
+  "Execute: SELECT /*+ MAX_EXECUTION_TIME(?) */ CAST(`defect_id` AS CHAR), JSON_OBJECT(?, `code`, ?, `defect_id`, ?, `lot_id`, ?, `qty`, ?, `station`) FROM `verdandimes`.`defect` WHERE `defect_id` > ? OR",
+  "Execute: SELECT /*+ MAX_EXECUTION_TIME(?) */ CAST(`defect_id` AS CHAR), JSON_OBJECT(?, `code`, ?, `defect_id`, ?, `lot_id`, ?, `qty`, ?, `station`) FROM `verdandimes`.`defect` WHERE `defect_id` IN (?,",
+  "Execute: SELECT /*+ MAX_EXECUTION_TIME(?) */ CAST(`insp_id` AS CHAR), JSON_OBJECT(?, `insp_id`, ?, `lot_id`, ?, DATE_FORMAT(`measured_at`, ?), ?, `result`, ?, `station`, ?, `value`) FROM `verdandimes`",
+  "Execute: SELECT /*+ MAX_EXECUTION_TIME(?) */ CAST(`lot_id` AS CHAR), JSON_OBJECT(?, `line`, ?, `lot_id`, ?, `product`, ?, DATE_FORMAT(`started_at`, ?), ?, `state`) FROM `verdandimes`.`lot` WHERE `lot_",
+  "Execute: SELECT COLUMN_NAME FROM information_schema.COLUMNS    WHERE TABLE_SCHEMA = ? AND TABLE_NAME = ? AND DATA_TYPE IN (?, ?)",
+  "Execute: SELECT k.COLUMN_NAME, c.DATA_TYPE, c.COLUMN_TYPE LIKE ?,      COALESCE(c.COLLATION_NAME, ?), COALESCE(co.PAD_ATTRIBUTE, ?)    FROM information_schema.KEY_COLUMN_USAGE k JOIN information_schem",
+  "Query: COMMIT",
+  "Query: SELECT /*+ MAX_EXECUTION_TIME(?) */ CAST(`defect_id` AS CHAR), JSON_OBJECT(?, `code`, ?, `defect_id`, ?, `lot_id`, ?, `qty`, ?, `station`) FROM `verdandimes`.`defect` ORDER BY `defect_id` LIMIT",
+  "Query: SELECT /*+ MAX_EXECUTION_TIME(?) */ CAST(`insp_id` AS CHAR), JSON_OBJECT(?, `insp_id`, ?, `lot_id`, ?, DATE_FORMAT(`measured_at`, ?), ?, `result`, ?, `station`, ?, `value`) FROM `verdandimes`.`",
+  "Query: SELECT /*+ MAX_EXECUTION_TIME(?) */ CAST(`lot_id` AS CHAR), JSON_OBJECT(?, `line`, ?, `lot_id`, ?, `product`, ?, DATE_FORMAT(`started_at`, ?), ?, `state`) FROM `verdandimes`.`lot` ORDER BY `lot",
+  "Query: SELECT @@GLOBAL.gtid_executed",
+  "Query: SET SESSION max_execution_time = ?",
+  "Query: SET SESSION time_zone = ?",
+  "Query: START TRANSACTION WITH CONSISTENT SNAPSHOT, READ ONLY"
+ ],
+ "reconciler_writes": [],
+ "gaps": "0",
+ "collector_fatal": [],
+ "checks": {
+  "no_reconciler_writes": true,
+  "reconciler_statements_logged": true,
+  "no_gap": true,
+  "collector_ok": true,
+  "no_read_overran_lease": true,
+  "R2_three_tables": true,
+  "R2_three_keys_each": true,
+  "R2_other_tables_served": true,
+  "R2_partial_refused": true,
+  "R2_cut_refused": true,
+  "R3_released": true,
+  "R3_sink_equals_source": true,
+  "R3_cut_served": true,
+  "permit_snapshot_seen": true,
+  "permit_last_snapshot_completed": true,
+  "permit_snapshot_not_passed": true,
+  "permit_snapshot_wait_bounded": true,
+  "permit_no_grant_while_held": true,
+  "permit_reconciler_resumed": true
+ },
+ "reads_overran_lease": [],
+ "reads_cut_at_lease": [],
+ "permit_order": {
+  "audit_format": 2,
+  "ttl_s": 10.0,
+  "since": 1794709287.8871448,
+  "snapshots": [
+   {
+    "wait_s": 0.0,
+    "held_s": 77.452,
+    "ended_by": "released",
+    "passed_by": 0,
+    "grants_while_held": 0,
+    "resumed_s": 1.79,
+    "snapshot_waiting": 0,
+    "priority": "no_contention"
+   },
+   {
+    "wait_s": 1.032,
+    "held_s": 91.909,
+    "ended_by": "released",
+    "passed_by": 0,
+    "grants_while_held": 0,
+    "resumed_s": 0.615,
+    "snapshot_waiting": 1,
+    "priority": "fired"
+   }
+  ],
+  "checks": {
+   "permit_snapshot_seen": true,
+   "permit_last_snapshot_completed": true,
+   "permit_snapshot_not_passed": true,
+   "permit_snapshot_wait_bounded": true,
+   "permit_no_grant_while_held": true,
+   "permit_reconciler_resumed": true
+  },
+  "uncertain": []
+ },
+ "passed": true
+}

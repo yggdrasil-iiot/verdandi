@@ -1,0 +1,22 @@
+no_truststore: before audit_table=VERDANDIMES.MES_AUDIT;columns=*;source_read_rate=20000;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT;
+no_truststore: now    audit_table=VERDANDIMES.MES_AUDIT;columns=*;source_read_rate=20000;ssl_truststore=;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT;
+no_truststore: differs in ssl_truststore (before None, now '')
+plain_port: before audit_table=VERDANDIMES.MES_AUDIT;columns=*;source_read_rate=20000;ssl_truststore=<repo>/experiments/vslice/tls/oracle-truststore.p12;ssl_truststore_password=verdandi-prot-only;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT;
+plain_port: now    audit_table=VERDANDIMES.MES_AUDIT;columns=*;source_read_rate=20000;ssl_truststore=<repo>/experiments/vslice/tls/oracle-truststore.p12;ssl_truststore_password=verdandi-prot-only;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT;
+plain_port: same keys
+name_mismatch: before audit_table=VERDANDIMES.MES_AUDIT;columns=*;source_read_rate=20000;ssl_mode=verify_identity;ssl_truststore=<repo>/experiments/vslice/tls/oracle-truststore.p12;ssl_truststore_password=verdandi-prot-only;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT;
+name_mismatch: now    audit_table=VERDANDIMES.MES_AUDIT;columns=*;source_read_rate=20000;ssl_mode=verify_identity;ssl_truststore=<repo>/experiments/vslice/tls/oracle-truststore.p12;ssl_truststore_password=verdandi-prot-only;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT;
+name_mismatch: same keys
+other_ca: before audit_table=VERDANDIMES.MES_AUDIT;columns=*;source_read_rate=20000;ssl_mode=verify_identity;ssl_truststore=<tmp>/<dir>/other-truststore.p12;ssl_truststore_password=verdandi-prot-only;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT;
+other_ca: now    audit_table=VERDANDIMES.MES_AUDIT;columns=*;source_read_rate=20000;ssl_mode=verify_identity;ssl_truststore=<tmp>/<dir>/other-truststore.p12;ssl_truststore_password=verdandi-prot-only;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT;
+other_ca: same keys
+verify_ca: before audit_table=VERDANDIMES.MES_AUDIT;columns=*;source_read_rate=20000;ssl_mode=verify_ca;ssl_truststore=<repo>/experiments/vslice/tls/oracle-truststore.p12;ssl_truststore_password=verdandi-prot-only;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT;
+verify_ca: now    audit_table=VERDANDIMES.MES_AUDIT;columns=*;source_read_rate=20000;ssl_mode=verify_ca;ssl_truststore=<repo>/experiments/vslice/tls/oracle-truststore.p12;ssl_truststore_password=verdandi-prot-only;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT;
+verify_ca: same keys
+verify_identity: before audit_table=VERDANDIMES.MES_AUDIT;columns=*;source_read_rate=20000;ssl_mode=verify_identity;ssl_truststore=<repo>/experiments/vslice/tls/oracle-truststore.p12;ssl_truststore_password=verdandi-prot-only;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT;
+verify_identity: now    audit_table=VERDANDIMES.MES_AUDIT;columns=*;source_read_rate=20000;ssl_mode=verify_identity;ssl_truststore=<repo>/experiments/vslice/tls/oracle-truststore.p12;ssl_truststore_password=verdandi-prot-only;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT;
+verify_identity: same keys
+disabled: before audit_table=VERDANDIMES.MES_AUDIT;columns=*;source_read_rate=20000;ssl_mode=disabled;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT;
+disabled: now    audit_table=VERDANDIMES.MES_AUDIT;columns=*;source_read_rate=20000;ssl_mode=disabled;ssl_truststore=;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT;
+disabled: differs in ssl_truststore (before None, now '')
+M2 CONFIG EQUIV OK

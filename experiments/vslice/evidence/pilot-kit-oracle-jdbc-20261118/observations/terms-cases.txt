@@ -1,0 +1,5 @@
+A all four | ojdbc11-23.26.1.0.0.jar, orai18n-23.26.1.0.0.jar, xdb-23.26.1.0.0.jar, xmlparserv2-23.26.1.0.0.jar | ok, terms sha256 6e2b82bc4990f8dfc8b4c64a802b6c89262e035aefc79672563db36d19b8a839
+B xmlparserv2 missing | ojdbc11-23.26.1.0.0.jar, orai18n-23.26.1.0.0.jar, xdb-23.26.1.0.0.jar | stopped: expected one xmlparserv2-*.jar in <work>\b, found 0
+C two ojdbc11, xmlparserv2 missing (four jars) | ojdbc11-23.0.0.0.0.jar, ojdbc11-23.26.1.0.0.jar, orai18n-23.26.1.0.0.jar, xdb-23.26.1.0.0.jar | stopped: expected one ojdbc11-*.jar in <work>\c, found 2
+D xdb without META-INF/license.txt | ojdbc11-23.26.1.0.0.jar, orai18n-23.26.1.0.0.jar, xdb-23.26.1.0.0.jar, xmlparserv2-23.26.1.0.0.jar | stopped: no META-INF/license.txt in xdb-23.26.1.0.0.jar
+E orai18n terms differ in the case of one letter | ojdbc11-23.26.1.0.0.jar, orai18n-23.26.1.0.0.jar, xdb-23.26.1.0.0.jar, xmlparserv2-23.26.1.0.0.jar | stopped: META-INF/license.txt of orai18n-23.26.1.0.0.jar differs from ojdbc11-23.26.1.0.0.jar

@@ -1,0 +1,273 @@
+{
+ "bundle": "experiments/vslice/evidence/pilot-least-privilege-20261117",
+ "note": "code paths are relative to the repository root",
+ "files": [
+  {
+   "path": "observations/i35-approve.txt",
+   "bytes": 1785,
+   "sha256": "2a74c30d5bf430b88c037749b13481fa8c8cd06ba8609fed554bc6224d3c54e5"
+  },
+  {
+   "path": "observations/mssql-cert.txt",
+   "bytes": 970,
+   "sha256": "b1521646c75504dea6852341ed0f95730fdfddb87a4ef7970daaf18ffb8e0d28"
+  },
+  {
+   "path": "observations/package.log",
+   "bytes": 161,
+   "sha256": "f06f426bfd3ffdb7c82a31db2e5338cb5bb2b97b9ceb3825c007e74c4e402982"
+  },
+  {
+   "path": "observations/pg-privileges.txt",
+   "bytes": 411,
+   "sha256": "97c81eb47a00a9f75327e2525f36915b42b17a516ef2996014ba8c667410520f"
+  },
+  {
+   "path": "observations/pg-withdrawal-guarded.txt",
+   "bytes": 1455,
+   "sha256": "b9be102996976570f3997ec27d528426e96faa702e744a0213bb70685b0ae154"
+  },
+  {
+   "path": "observations/pg-withdrawal.txt",
+   "bytes": 443,
+   "sha256": "ed0f41b86a4aa37ffc9e14adc8ab7e7358ea845b2fd67d50b34cd7a9e0d7a6f3"
+  },
+  {
+   "path": "README.md",
+   "bytes": 1725,
+   "sha256": "89470fe4ca06a3c4e7a7a473c05578a214aa8586666b05f47106d263f383e4d7"
+  },
+  {
+   "path": "runs/r8-pg/collector.properties",
+   "bytes": 749,
+   "sha256": "afc4984ac47696189936a0bdad814b614fb530244f90e8ec123d33064ff5f2a4"
+  },
+  {
+   "path": "runs/r8-pg/pilot.json",
+   "bytes": 549,
+   "sha256": "57b6f6affbc2d82b2826d7c4f000bd60abd70a2f61b13ab5385b2fa411f81005"
+  },
+  {
+   "path": "runs/r8-pg/procedure.log",
+   "bytes": 1480,
+   "sha256": "0c8b6d720ed946db8bbf2089e6da981630d18842c655b716678cb62d5d28803f"
+  },
+  {
+   "path": "runs/r8-pg/secrets.redacted.json",
+   "bytes": 597,
+   "sha256": "cc3d19ab5a474075d0a47a439f4e26c5f8f632d056db1680361e8f205a187dd1"
+  },
+  {
+   "path": "runs/r8-pg/state/control/admission.jsonl",
+   "bytes": 3951,
+   "sha256": "c75eaa6862383cc7505b8a91264a54ef95519838b01c9aec5bc94e54a7f5206a"
+  },
+  {
+   "path": "runs/r8-pg/state/control/controller-owner.json",
+   "bytes": 160,
+   "sha256": "133a7b3111802e040c5e244e7bb4310a2b374930b984ef410618a6bcd4eebebf"
+  },
+  {
+   "path": "runs/r8-pg/state/logs/collector.err.log",
+   "bytes": 30741,
+   "sha256": "7d21cf29ff75602e18947c2f4f8be62d3b787cfbe7ffd3c79bf4e70453040e6a"
+  },
+  {
+   "path": "runs/r8-pg/state/logs/collector.out.log",
+   "bytes": 3511,
+   "sha256": "79273ba3ae305547407df9509188c9e04e8689b53098609186487c9d35b941fc"
+  },
+  {
+   "path": "runs/r8-pg/state/logs/controller.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r8-pg/state/logs/controller.out.log",
+   "bytes": 838,
+   "sha256": "7f532130b04f5f6c8bebed4120d3902583beee7e742df24e34a53f83cddd2df4"
+  },
+  {
+   "path": "runs/r8-pg/state/logs/reconciler.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r8-pg/state/logs/reconciler.out.log",
+   "bytes": 77937,
+   "sha256": "6b02bb82dc185bede7a70c507f8c99f7d441a702c63fa8d2ed1a19fe7e950a37"
+  },
+  {
+   "path": "runs/r8-pg/state/run/intake.properties",
+   "bytes": 1163,
+   "sha256": "b52088eee0a299ce95d66a8e10d6ec8e07882b68350f00e12b88cb9704f41806"
+  },
+  {
+   "path": "runs/r8-sqlserver/collector.properties",
+   "bytes": 1016,
+   "sha256": "5c0c5afe04f069d2515c1a85ebe7a64f8dd326b5aa7ce95046eb472e7d8e5ea7"
+  },
+  {
+   "path": "runs/r8-sqlserver/pilot.json",
+   "bytes": 700,
+   "sha256": "41361e4942da81c96b32c7d37be8784931d66943bfff05cb0299e0d610bf7b02"
+  },
+  {
+   "path": "runs/r8-sqlserver/procedure.log",
+   "bytes": 1487,
+   "sha256": "eba570dfe20700fe8e143c503961e069cb857cf5251e483356a5c3515b0f400c"
+  },
+  {
+   "path": "runs/r8-sqlserver/secrets.redacted.json",
+   "bytes": 570,
+   "sha256": "6099c9c82b9de11ef96b3a5cc419751f74e3325829108c46588d8c5e5ffe2560"
+  },
+  {
+   "path": "runs/r8-sqlserver/state/control/admission.jsonl",
+   "bytes": 3241,
+   "sha256": "05d15d8909319ed6a34b5ed52030229e14fddc28e51f40b43348a5a315ebaf68"
+  },
+  {
+   "path": "runs/r8-sqlserver/state/control/controller-owner.json",
+   "bytes": 167,
+   "sha256": "6f75700a93752bffb4725a7dc9c16192821bce65a5f83aef7236c863a5826820"
+  },
+  {
+   "path": "runs/r8-sqlserver/state/logs/collector.err.log",
+   "bytes": 26327,
+   "sha256": "274c8f8fa9f00a8eea56cc434c857dd33db5b8ec691855608510d7c6a6c845c6"
+  },
+  {
+   "path": "runs/r8-sqlserver/state/logs/collector.out.log",
+   "bytes": 12597,
+   "sha256": "4937d328588450be37cca4f8e1d65f12f7a30a8ba9b7742de4e453126676a59b"
+  },
+  {
+   "path": "runs/r8-sqlserver/state/logs/controller.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r8-sqlserver/state/logs/controller.out.log",
+   "bytes": 737,
+   "sha256": "f74ff98bee023a806b4512a766f223db5402ea0c398c95648f8b922e05c6e1f8"
+  },
+  {
+   "path": "runs/r8-sqlserver/state/logs/reconciler.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r8-sqlserver/state/logs/reconciler.out.log",
+   "bytes": 175731,
+   "sha256": "26ee4fe8bf932f6cf7113e9df81792474f3b1706652ceefb1ce45d7def194093"
+  },
+  {
+   "path": "runs/r8-sqlserver/state/run/intake.properties",
+   "bytes": 1382,
+   "sha256": "a489795ca2d220e65908beff938d4b25dd7f6f0b60a3f8f1678bd281cbdd2b82"
+  },
+  {
+   "path": "scripts/collect.py",
+   "bytes": 2392,
+   "sha256": "b739332b6f64c2023b91858fc594d44e36620d89a6231f085559fbf4d510c134"
+  },
+  {
+   "path": "scripts/i35.py",
+   "bytes": 3237,
+   "sha256": "62d416d621f88f2eb686cb2ae7522b58403e4551ce633ab080c8bf3d3e6e84c6"
+  },
+  {
+   "path": "scripts/manifest.py",
+   "bytes": 2091,
+   "sha256": "16ccfddb3504649655209ecc155edb9fc235cae10a729f4b1a21395b5a15f94c"
+  },
+  {
+   "path": "scripts/mssql_cert.py",
+   "bytes": 2157,
+   "sha256": "c481ecdf09f47f2722461e82cc16b521330f5cbbf50e9284755619afd6bfaed4"
+  },
+  {
+   "path": "scripts/setup.py",
+   "bytes": 2508,
+   "sha256": "521579ee76a5997c0d7c7036956134f10dd316724ede882541fd17f5944aae69"
+  },
+  {
+   "path": "scripts/step.ps1",
+   "bytes": 1825,
+   "sha256": "6ec2647355b244c050e910bd3d89e25145589e0072f25d4a13c63029facd243f"
+  }
+ ],
+ "code": [
+  {
+   "path": "experiments/vslice/mes_env.py",
+   "bytes": 9253,
+   "sha256": "0f66132cf521097bd8f5dfedfe1e4f65a787b0e38bf92fb827283ff8e6221c32"
+  },
+  {
+   "path": "experiments/vslice/mes_env_mssql.py",
+   "bytes": 11686,
+   "sha256": "36fdd1ad488d796608e52e80b5515a915cbe975ac5c712356316204ef07d91ed"
+  },
+  {
+   "path": "experiments/vslice/s6_least_privilege.py",
+   "bytes": 20476,
+   "sha256": "4b74fe5850d78ee3b0e2e0b6539a44364488d79f250565bd9838c4033613b128"
+  },
+  {
+   "path": "pilot/sql/postgresql/accounts.sql",
+   "bytes": 3600,
+   "sha256": "4669480dfb9c5cb5afca22647c8100bf4f7610a22850fa53690d311cdec0bd2e"
+  },
+  {
+   "path": "pilot/sql/sqlserver/accounts.sql",
+   "bytes": 4984,
+   "sha256": "3386697543d6ea9508cb31ddc121bacf68bdb586fba676435500515ae2ccd582"
+  },
+  {
+   "path": "src/intake-pg/src/main/java/verdandi/intake/Main.java",
+   "bytes": 79277,
+   "sha256": "f39caf1703932a127fa9b5aa1f45692b9a4915631688307643149fdbd4791e53"
+  },
+  {
+   "path": "pilot/config/secrets.example.json",
+   "bytes": 678,
+   "sha256": "945ee5e1b0366bd3910b906633bc6f3a8e818e42094a810ab791065e4bf4ffeb"
+  },
+  {
+   "path": "docs/PILOT-LEAST-PRIVILEGE-20261117.md",
+   "bytes": 12063,
+   "sha256": "124598f6371561d319fc08e94d6a6c06af63359e6fb6824d867e67ebc533bdc4"
+  },
+  {
+   "path": "docs/PILOT-KIT-REHEARSAL-20261117.md",
+   "bytes": 16361,
+   "sha256": "de2eda5185f3db07242bac12845fd4350f9d734ba9c0199985a612a968156701"
+  },
+  {
+   "path": "docs/PILOT-KIT-GUIDE.md",
+   "bytes": 14008,
+   "sha256": "4717c37337d3e2dc22ccaed8faf83faaa8f7d74d4f5be00e65ba405de03c6b1a"
+  },
+  {
+   "path": "docs/PILOT-KIT-SETTINGS.md",
+   "bytes": 8790,
+   "sha256": "30f126501500ce0be4fa437c70e2d8b4b0e4ec79bd09608953e3d70ae63b69fa"
+  },
+  {
+   "path": "docs/SOURCE-DBA-CHECKLIST-PG.md",
+   "bytes": 23374,
+   "sha256": "aee4a9885861ece0dc8247fea6a53775557053a8cc516b6f2c2037779901a5bc"
+  },
+  {
+   "path": "docs/SOURCE-DBA-CHECKLIST-MSSQL.md",
+   "bytes": 27897,
+   "sha256": "b6aad40320f849a03697109ab4cdbb4afdd4ae4a73018c674b586c35915654ce"
+  },
+  {
+   "path": "tools/export_dba_sql.py",
+   "bytes": 6406,
+   "sha256": "23347094f623d6d5ab0316afa620f6191b88a77c87d8acb9fce22b715f0041cb"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+﻿ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58102 free
+WARN  secrets_file can be read by NT AUTHORITY\Authenticated Users, BUILTIN\Users; limit it to the operator, e.g. icacls <file> /inheritance:r /grant:r <user>:F
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal4>/pg/state
+exit 0
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58202 free
+WARN  secrets_file can be read by NT AUTHORITY\Authenticated Users, BUILTIN\Users; limit it to the operator, e.g. icacls <file> /inheritance:r /grant:r <user>:F
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal4>/mysql/state
+exit 0
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58102 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal4>/pg/state
+exit 0
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58202 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal4>/mysql/state
+exit 0
+{"approver":"pilot","engine":"postgres","fences_lifted":0,"fingerprint":"49c008964cc09bb7309fe125599f7c4164f85bdc8b67daa752a73ec1ebe01997","head":"5/D4D31F8","source":"127.0.0.1:58110/verdandimes","tables":["public.defect","public.inspection","public.lot"],"type":"schema_approved","unapproved_published":1,"utc":1794887575846731200,"version":1,"wal_head":"5/D4D31F8"}
+ok    approval recorded in <rehearsal4>\pg\state\catalog.sqlite
+exit 0
+{"approver":"pilot","engine":"mysql","fences_lifted":0,"fingerprint":"3ad83de8a3ed81c3203d61cb29d2b3047bf2ecd5120e7b9870f65e7f3a4c7f1b","head":"49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-524417","source":"127.0.0.1:58120/verdandimes","tables":["verdandimes.defect","verdandimes.inspection","verdandimes.lot"],"type":"schema_approved","unapproved_readable":4,"utc":1794887576483238900,"version":1}
+ok    approval recorded in <rehearsal4>\mysql\state\catalog.sqlite
+exit 0
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58102 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal4>/pg/state
+ok    controller PID 13388
+ok    collector PID 27664 (capture_started)
+ok    reconciler PID 25160
+ok    started; logs in <rehearsal4>\pg\state\logs
+exit 0
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58202 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal4>/mysql/state
+ok    controller PID 12384
+ok    collector PID 31600 (capture_started)
+ok    reconciler PID 26728
+ok    started; logs in <rehearsal4>\mysql\state\logs
+exit 0

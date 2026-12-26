@@ -1,0 +1,7 @@
+{
+    "mysql":  {
+                  "artifact":  "com.mysql:mysql-connector-j:26.10.0",
+                  "file":  "mysql-connector-j-26.10.0.jar",
+                  "sha256":  "cef70caf532833c9ab8f41f74773ce22c08bf503fad215c9c2ee1e9db87e759e"
+              }
+}

@@ -1,0 +1,48 @@
+{
+  "Mode": "ref",
+  "Name": "defect_by_product",
+  "Root": "<runs>\\core371-mysqlmes-2\\recovery\\control\\executions\\431630ff32b8d94172ff35fbe28e29771c9bf2082c30066ac1c94d43f4dfca40\\attempt-1-epoch-2",
+  "URL": "",
+  "SQL": "SELECT l.product, d.code, sum(d.qty) AS qty FROM defect d JOIN lot l USING (lot_id) GROUP BY l.product, d.code ORDER BY l.product, d.code",
+  "Output": "<runs>\\core371-mysqlmes-2\\recovery\\control\\executions\\431630ff32b8d94172ff35fbe28e29771c9bf2082c30066ac1c94d43f4dfca40\\attempt-1-epoch-2\\output.part.csv",
+  "Fault": "",
+  "Attempt": 1,
+  "Managed": true,
+  "Barrier": false,
+  "Inputs": [
+    {
+      "Path": "<runs>\\core371-mysqlmes-2\\recovery\\store\\snapshots\\000000000007fa8e-e0582312\\verdandimes.defect.csv",
+      "SHA": "2c5814aaeb93c6d2eb38798faaad718646874573c71985f921c70e5b0754fb60",
+      "Bytes": 2797948,
+      "Rows": 103085
+    },
+    {
+      "Path": "<runs>\\core371-mysqlmes-2\\recovery\\store\\snapshots\\000000000007fa8e-e0582312\\verdandimes.lot.csv",
+      "SHA": "568858c93bef63bb4477c827ed25d0ccf82a53d5abff388d1d6a2d5937e6882d",
+      "Bytes": 6883124,
+      "Rows": 128795
+    }
+  ],
+  "Views": [
+    {
+      "Name": "defect",
+      "Columns": [
+        "defect_id BIGINT",
+        "lot_id VARCHAR",
+        "station VARCHAR",
+        "code VARCHAR",
+        "qty INTEGER"
+      ]
+    },
+    {
+      "Name": "lot",
+      "Columns": [
+        "lot_id VARCHAR",
+        "product VARCHAR",
+        "line VARCHAR",
+        "started_at VARCHAR",
+        "state VARCHAR"
+      ]
+    }
+  ]
+}

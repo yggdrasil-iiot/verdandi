@@ -1,0 +1,183 @@
+{
+ "bundle": "experiments/vslice/evidence/sink-state-isolation-20261115",
+ "line_endings": "normalized to LF when copied",
+ "paths": "local user paths replaced by <home>, <repo>, <work>; the host name in host.csv by <host>",
+ "full_run_directories": "D:/Eidos-Reference-Archive/working/runtime/vslice/<run>",
+ "files": [
+  {
+   "path": "observations/disk-mysql-tmp.txt",
+   "bytes": 1228,
+   "sha256": "5774d56bd318522fd46da9f73671133c52dcd0f4add926c5425167e950b3115f"
+  },
+  {
+   "path": "observations/host-state.txt",
+   "bytes": 1530,
+   "sha256": "6422df824b3c35d94557bd85da04601e3cdf3c763af60d4024ff6de49b436451"
+  },
+  {
+   "path": "observations/restart.txt",
+   "bytes": 54,
+   "sha256": "d4440194421c4ab1ba66291f93e8e16dbe6a314f1ffd74b752a423ff5ff02f43"
+  },
+  {
+   "path": "observations/state-0-now.txt",
+   "bytes": 5594,
+   "sha256": "8a3a4e36607d06dab8c7706b8f3bd261e798a3ba9041a116de74af1dc8ec6e58"
+  },
+  {
+   "path": "observations/state-1-before-restart.txt",
+   "bytes": 5596,
+   "sha256": "c08ef5024ec4714e4036795e6f48a37ad8dd2ab0e3d5f02cfc7cd665da8167cd"
+  },
+  {
+   "path": "observations/state-2-after-restart.txt",
+   "bytes": 5597,
+   "sha256": "93b668411267bae60a1f41496acec237f313f15be05ac87156b4fbd5674b1bbb"
+  },
+  {
+   "path": "observations/state-3-after-run-1.txt",
+   "bytes": 5602,
+   "sha256": "382269ad17e9ba745c6d95fb03e32f540178c9614073f8f83cfd8acc688e7afa"
+  },
+  {
+   "path": "observations/state-3-after-run-2.txt",
+   "bytes": 5604,
+   "sha256": "7056027546c90cba331ecabe84099093660ef0bf96df22089bc52c0802be60d4"
+  },
+  {
+   "path": "README.md",
+   "bytes": 6770,
+   "sha256": "74be80ca3c126c4eaab7edc1c8a1ae4fa6a7c763c528a3dfc2409d1762f8a394"
+  },
+  {
+   "path": "runs/oracle-sinkrestart-prE2-1/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-sinkrestart-prE2-1/catchup.jsonl",
+   "bytes": 357,
+   "sha256": "d445ce01c85ef7337478535c914cee0430f39b0bc09ba5b70fd03ae0ae49e0cb"
+  },
+  {
+   "path": "runs/oracle-sinkrestart-prE2-1/collector.jsonl",
+   "bytes": 31972,
+   "sha256": "fd262512a174db9ae7f6cae4cda50de2704414d4578d6c8c5b66be428d55cf1a"
+  },
+  {
+   "path": "runs/oracle-sinkrestart-prE2-1/dstats.txt",
+   "bytes": 89843,
+   "sha256": "deb497ee5441f144a982028b8164c70cfd54daa0343797936f53bc2f2e7ef92d"
+  },
+  {
+   "path": "runs/oracle-sinkrestart-prE2-1/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/oracle-sinkrestart-prE2-1/host.csv",
+   "bytes": 34106,
+   "sha256": "9738802f2305bb4677e3b5c1d0fb5e13ba54fee59fbe661f670fe474d892b2ea"
+  },
+  {
+   "path": "runs/oracle-sinkrestart-prE2-1/preflight.json",
+   "bytes": 1812,
+   "sha256": "9dfbe5396a46b500ac65622b20f98745a82db32f91803f1dd8da1f0331ae80a3"
+  },
+  {
+   "path": "runs/oracle-sinkrestart-prE2-1/reconcile.jsonl",
+   "bytes": 138283,
+   "sha256": "c8ca95b03ddfaa60ec9a84cf84b7f804f7d73e19cb67f59b5a3f42b2dbc75e56"
+  },
+  {
+   "path": "runs/oracle-sinkrestart-prE2-1/run.log",
+   "bytes": 987,
+   "sha256": "34693e48b38b0a3f2c3f5b1b890ce1c07302fbdac7d9861415c70b4370a9a381"
+  },
+  {
+   "path": "runs/oracle-sinkrestart-prE2-1/steps.json",
+   "bytes": 456,
+   "sha256": "b93ac35c004a9f3748642421bf739efcb0eddf953ee56c3ba349b8f8cb889d16"
+  },
+  {
+   "path": "runs/oracle-sinkrestart-prE2-1/summary.json",
+   "bytes": 10430,
+   "sha256": "06580eca7d5c4c4281656980e11bce114ffbe130ae0e68a2f435c7567d8ea278"
+  },
+  {
+   "path": "runs/oracle-sinkrestart-prE2-2/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-sinkrestart-prE2-2/catchup.jsonl",
+   "bytes": 357,
+   "sha256": "16450e7439e0428d3f1faf1aa0ea5e3619d5514b54ee9e67b4d5d06c43a28ad4"
+  },
+  {
+   "path": "runs/oracle-sinkrestart-prE2-2/collector.jsonl",
+   "bytes": 31715,
+   "sha256": "45fa105b710e0caa21603e61d6b8933b55f5f8cb2106d5a1dd429fd9f9594a7e"
+  },
+  {
+   "path": "runs/oracle-sinkrestart-prE2-2/dstats.txt",
+   "bytes": 89531,
+   "sha256": "935f71029a5c7c321931b92a43b2c85264114e24d795e826fed6a96cb362f4ff"
+  },
+  {
+   "path": "runs/oracle-sinkrestart-prE2-2/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/oracle-sinkrestart-prE2-2/host.csv",
+   "bytes": 33841,
+   "sha256": "0bfcd9916bd5a873554373a865a0c842e95aaebd1b0ad2eb074663b4a3dc8383"
+  },
+  {
+   "path": "runs/oracle-sinkrestart-prE2-2/preflight.json",
+   "bytes": 1811,
+   "sha256": "de2db744b33670676df35affe43bbdf32007cf24beef079288cea2079336e775"
+  },
+  {
+   "path": "runs/oracle-sinkrestart-prE2-2/reconcile.jsonl",
+   "bytes": 137649,
+   "sha256": "c970d692c243496f208b33a882743adfda3a488951f4a3787e2493af4c34b6d1"
+  },
+  {
+   "path": "runs/oracle-sinkrestart-prE2-2/run.log",
+   "bytes": 987,
+   "sha256": "fc8093b9961e3198d491f8f1a19552d9e563a46d506e2be48122c5cce581f2fc"
+  },
+  {
+   "path": "runs/oracle-sinkrestart-prE2-2/steps.json",
+   "bytes": 456,
+   "sha256": "29cee07304d02a4a3c9299a3c405a55afa4fe4b802e5f43fc5705a288add8196"
+  },
+  {
+   "path": "runs/oracle-sinkrestart-prE2-2/summary.json",
+   "bytes": 10430,
+   "sha256": "ff40367f9a2fc4cc0d1da978758d43b15601b8d32352f8ea5777195c4c404ccc"
+  },
+  {
+   "path": "scripts/analyze.py",
+   "bytes": 3302,
+   "sha256": "7b1b320625040be93dcd100747a2db880165fe4162347aa06eca03a208448e12"
+  },
+  {
+   "path": "scripts/bundle.py",
+   "bytes": 2565,
+   "sha256": "d4f12f4cc003438849183088081b3938806a15ca47d73d354f037bc075af05aa"
+  },
+  {
+   "path": "scripts/run-isolate.sh",
+   "bytes": 1800,
+   "sha256": "a8413c027b57825dc1571f2d135d2911641a39d4f770bfec4e26d9349281e769"
+  },
+  {
+   "path": "scripts/sink-state.sh",
+   "bytes": 2621,
+   "sha256": "f10518d0d7e6753d18518c920718bedb893128a722ff9164c9e9c8997eaa7e86"
+  }
+ ]
+}

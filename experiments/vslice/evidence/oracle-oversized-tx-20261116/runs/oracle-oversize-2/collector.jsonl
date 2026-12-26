@@ -1,0 +1,34 @@
+{"columns":16,"out":"<runs>\\oracle-oversize-2\\intake.properties","type":"schema_intake_config","utc":1794821656389131900,"version":1}
+{"approval_version":1,"memory_mib":768,"pid":32584,"type":"collector_job_started","utc":1794821656397155800}
+{"ssl_mode":"verify_identity","truststore":"<repo>\\experiments\\vslice\\tls\\oracle-truststore.p12","type":"source_tls","utc":1794821657064000000}
+{"holder":"intake-vs_oversize","reason":"initial sync","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794821657551000000}
+{"rate":20000.0,"reason":"GRANTED","governor_mode":"NORMAL","after":"","type":"snapshot_permit_granted","utc":1794821657661000000}
+{"rows":96518,"rate":20000.0,"rows_per_s":19283,"type":"snapshot_progress","utc":1794821665472000000}
+{"rows":196590,"rate":20000.0,"rows_per_s":20002,"type":"snapshot_progress","utc":1794821670475000000}
+{"rows":296636,"rate":20000.0,"rows_per_s":19995,"type":"snapshot_progress","utc":1794821675479000000}
+{"rows":396683,"rate":20000.0,"rows_per_s":20005,"type":"snapshot_progress","utc":1794821680480000000}
+{"rows":496764,"rate":20000.0,"rows_per_s":20000,"type":"snapshot_progress","utc":1794821685484000000}
+{"rows":596835,"rate":20000.0,"rows_per_s":19999,"type":"snapshot_progress","utc":1794821690488000000}
+{"rows":696864,"rate":20000.0,"rows_per_s":20001,"type":"snapshot_progress","utc":1794821695489000000}
+{"rows":796913,"rate":20000.0,"rows_per_s":20001,"type":"snapshot_progress","utc":1794821700491000000}
+{"rows":897001,"rate":20000.0,"rows_per_s":19920,"type":"snapshot_progress","utc":1794821705516000000}
+{"rows":997286,"rate":20000.0,"rows_per_s":20057,"type":"snapshot_progress","utc":1794821710516000000}
+{"rows":1097437,"rate":20000.0,"rows_per_s":20018,"type":"snapshot_progress","utc":1794821715519000000}
+{"scn":24920897,"offset":"{commit_scn=null, snapshot_scn=24920897, snapshot=INITIAL, snapshot_completed=true, scn=24920897}","type":"snapshot_point","utc":1794821716622000000}
+{"state":"INITIAL_SNAPSHOT","point":"00000000017c4341","rows":1117733,"tombstoned":0,"reason":"initial sync","type":"resync","utc":1794821752675000000}
+{"holder":"intake-vs_oversize","type":"snapshot_permit_released","utc":1794821752676000000}
+{"slot":"vs_oversize","start":"24920897","type":"capture_started","utc":1794821752718000000}
+{"read_through":24920897,"type":"heartbeat_scn","utc":1794821752723000000}
+{"read_through":24921073,"type":"heartbeat_scn","utc":1794821762954000000}
+{"success":false,"message":"java.lang.OutOfMemoryError: Java heap space java.lang.OutOfMemoryError: Java heap space","type":"engine_stopped","utc":1794821789330000000}
+{"where":"engine","max_heap_mib":256,"error":"java.lang.OutOfMemoryError: Java heap space java.lang.OutOfMemoryError: Java heap space","type":"collector_out_of_memory","utc":1794821789330000000}
+{"exit":78,"memory_mib":768,"peak_job_mib":482.15625,"type":"collector_job_exit","utc":1794821789683275700}
+{"exit":78,"memory_mib":768,"peak_job_mib":482.15625,"reason":"out_of_memory","remedy":"raise the collector's Java heap (-Xmx) within its memory limit, or split the source transaction","type":"collector_supervise_stopped","utc":1794821789683275700}
+{"columns":16,"out":"<runs>\\oracle-oversize-2\\intake.properties","type":"schema_intake_config","utc":1794821790673243500,"version":1}
+{"approval_version":1,"memory_mib":5120,"pid":18796,"type":"collector_job_started","utc":1794821790683684600}
+{"ssl_mode":"verify_identity","truststore":"<repo>\\experiments\\vslice\\tls\\oracle-truststore.p12","type":"source_tls","utc":1794821791506000000}
+{"slot":"vs_oversize","start":"24921073","type":"capture_started","utc":1794821793993000000}
+{"read_through":24921660,"type":"heartbeat_scn","utc":1794821964363000000}
+{"read_through":24922708,"type":"heartbeat_scn","utc":1794821975227000000}
+{"read_through":24923011,"type":"heartbeat_scn","utc":1794821985214000000}
+{"read_through":24923266,"type":"heartbeat_scn","utc":1794822017425000000}

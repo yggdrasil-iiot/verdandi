@@ -1,0 +1,39 @@
+[
+ {
+  "counts": "lot=136439 inspection=906507 defect=110801 mes_audit=285594",
+  "step": "source",
+  "t": 2.9
+ },
+ {
+  "exit": null,
+  "pass_s": 354.5,
+  "rows": 1153747,
+  "min_pass_s_at_budget": 57.7,
+  "step": "reconciler",
+  "t": 551.5
+ },
+ {
+  "inventory_three_accounts_only": true,
+  "inventory_no_write_statement": true,
+  "inventory_temp_writes_logminer_only": true,
+  "inventory_reads_approved_tables_only": true,
+  "inventory_monitor_reads_no_table": true,
+  "inventory_logminer_by_capture_only": true,
+  "inventory_one_logminer_session": true,
+  "inventory_no_owned_objects": true,
+  "snapshot_granted_before_stream": true,
+  "reconciler_granted_controller_budget": true,
+  "reconciler_pass_within_budget": true,
+  "reconciler_no_divergence": true,
+  "stop_reconciler_sessions_10s": true,
+  "stop_reconciler_lease_free_15s": true,
+  "stop_collector_sessions_30s": true,
+  "stop_controller_sessions_10s": true,
+  "stop_no_source_work_after": true,
+  "withdrawal_steps_succeeded": true,
+  "withdrawal_nothing_left": true,
+  "restored": true,
+  "step": "result",
+  "t": 595.2
+ }
+]

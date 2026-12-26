@@ -1,0 +1,21 @@
+{
+  "engine": "mysql",
+  "state_dir": "<rehearsal10>/mysql/state",
+  "secrets_file": "<rehearsal10>/mysql/secrets.json",
+  "java": "C:/Program Files/Java/jdk-25.0.2/bin/java.exe",
+  "collector_config": "config/intake-mysql.example.properties",
+  "slot": "verdandi_pilot_mysql",
+  "approver": "pilot",
+  "tables": [
+    "verdandimes.lot",
+    "verdandimes.inspection",
+    "verdandimes.defect"
+  ],
+  "source_budget_rows_per_s": 20000,
+  "reconcile": {
+    "enabled": true,
+    "chunk_rows": 5000,
+    "gap_ms": 200
+  },
+  "log_keep": 5
+}

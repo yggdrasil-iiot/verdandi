@@ -1,0 +1,753 @@
+{
+ "bundle": "experiments/vslice/evidence/reconcile-slowdown-20261114",
+ "line_endings": "normalized to LF when copied",
+ "paths": "local user paths replaced by <home>, <repo>, <work>; the host name in host.csv by <host>",
+ "full_run_directories": "D:/Eidos-Reference-Archive/working/runtime/vslice/<run> (store/, dbz-state/, control/ and the other collector.err files stay there)",
+ "files": [
+  {
+   "path": "observations/origin-session-excerpt.json",
+   "bytes": 14207,
+   "sha256": "d89388f6ecd88625d315de797b4c7c35ee166d0b9258187c13aeada01cd4516d"
+  },
+  {
+   "path": "observations/pr59-reset-live-3-go-test.log",
+   "bytes": 1564,
+   "sha256": "116461bf71e265a16f6301406f707fc7783affed2301f2ef379157e9878383da"
+  },
+  {
+   "path": "observations/session-observations.txt",
+   "bytes": 4899,
+   "sha256": "d3a00fe7a61109b8d99f663d0e90a11a98d552a223cb7e5395e40ea979618eaf"
+  },
+  {
+   "path": "README.md",
+   "bytes": 1563,
+   "sha256": "32b6c53f02be73d54cec69e583923cc0b9848ed760d26ce016786d441b2058c4"
+  },
+  {
+   "path": "runs/mysql-ab-1-prC/bin.sha",
+   "bytes": 199,
+   "sha256": "a0fa517c6278bd9d4a6716d30415033661742897b4dea4d0f3414caeaed01a89"
+  },
+  {
+   "path": "runs/mysql-ab-1-prC/catchup.jsonl",
+   "bytes": 353,
+   "sha256": "1cc9065109d1d47479c08c24a96c262758cb61dba110f752492c82ad4b17e249"
+  },
+  {
+   "path": "runs/mysql-ab-1-prC/collector.jsonl",
+   "bytes": 3952,
+   "sha256": "d2b46f695271e7b68c58a15e6b371772a1fcb3494b6eddc723cffe9b7a4b8ddd"
+  },
+  {
+   "path": "runs/mysql-ab-1-prC/cut-lot-defect.json",
+   "bytes": 237,
+   "sha256": "5b94def6702971ca9079d9248a107036fc218dd5503e98e1e55cfaa5204de753"
+  },
+  {
+   "path": "runs/mysql-ab-1-prC/dstats.txt",
+   "bytes": 69373,
+   "sha256": "b9e1c58c40a4c5ac608cec3004c7ab1b2ddfdb660c78345d7993e50eecc996a7"
+  },
+  {
+   "path": "runs/mysql-ab-1-prC/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/mysql-ab-1-prC/host.csv",
+   "bytes": 22917,
+   "sha256": "ee89bc78f7ba0e06faef54e853dfb9b2c29645d4de2487118b35d6ae53d4251f"
+  },
+  {
+   "path": "runs/mysql-ab-1-prC/reconcile.jsonl",
+   "bytes": 117725,
+   "sha256": "91a81cba8e43ede48e754dcd72c916903d64a8520e71770b5d44a0c7d6b55ea8"
+  },
+  {
+   "path": "runs/mysql-ab-1-prC/run.log",
+   "bytes": 1026,
+   "sha256": "5905dd03b9028a6e0a94488acd4b2a1f697fc362785ced693252d95d257134b7"
+  },
+  {
+   "path": "runs/mysql-ab-1-prC/start.txt",
+   "bytes": 21,
+   "sha256": "8d55fadbb9544f99babe3dd6ef2ee73297ac4d7b83d3d941623031272b4a9ecb"
+  },
+  {
+   "path": "runs/mysql-ab-1-prC/steps.json",
+   "bytes": 455,
+   "sha256": "a27fcd642f07c6bb648381566c72ac77fd4f07d1359a5936934f11e90a15617f"
+  },
+  {
+   "path": "runs/mysql-ab-1-prC/summary.json",
+   "bytes": 10816,
+   "sha256": "15fc8ae5dbecab415bc91b5d8b70486c61c1b44b5949c426fcabdcfa59c37e8d"
+  },
+  {
+   "path": "runs/mysql-ab-2-prE2/bin.sha",
+   "bytes": 201,
+   "sha256": "2db6e1aa5b8863326d1099bc4cc4475b51769e080f810fe34ee63339ca470d0c"
+  },
+  {
+   "path": "runs/mysql-ab-2-prE2/catchup.jsonl",
+   "bytes": 353,
+   "sha256": "dcc582268686117ce92c52911cdb855c867aff577622a19f68ed988df0ca70b1"
+  },
+  {
+   "path": "runs/mysql-ab-2-prE2/collector.jsonl",
+   "bytes": 3952,
+   "sha256": "d43c6443899d6fae25039d8935bb3674cb392af6e19037d5f035c2406f0602ad"
+  },
+  {
+   "path": "runs/mysql-ab-2-prE2/cut-lot-defect.json",
+   "bytes": 237,
+   "sha256": "5b94def6702971ca9079d9248a107036fc218dd5503e98e1e55cfaa5204de753"
+  },
+  {
+   "path": "runs/mysql-ab-2-prE2/dstats.txt",
+   "bytes": 70852,
+   "sha256": "c9c4aa7ed9c47a51a03817982a3dd294dad4dfab35e50acd03f763844bcc83ce"
+  },
+  {
+   "path": "runs/mysql-ab-2-prE2/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/mysql-ab-2-prE2/host.csv",
+   "bytes": 23418,
+   "sha256": "ea6ec3a3e8c9f766c9341d1bc3f0d16e360b033618d5fca18ae190822da1dbce"
+  },
+  {
+   "path": "runs/mysql-ab-2-prE2/reconcile.jsonl",
+   "bytes": 124365,
+   "sha256": "b16754e06357ec5dab094963535cf2dd9ac1d1d8efe00a545547f9065b2c70d0"
+  },
+  {
+   "path": "runs/mysql-ab-2-prE2/run.log",
+   "bytes": 1026,
+   "sha256": "d3fc62a64c02968b0c373fda8ad2579e251921ebde0fdf5d3cbb65741a221887"
+  },
+  {
+   "path": "runs/mysql-ab-2-prE2/start.txt",
+   "bytes": 21,
+   "sha256": "2e28c218aa1786cbf7f5c6ae5273e5aabc393d110da8a7ac61a4656615363397"
+  },
+  {
+   "path": "runs/mysql-ab-2-prE2/steps.json",
+   "bytes": 455,
+   "sha256": "3101b4782476f457458a642a2cf1eaffcd807ebb89bc2a5b48b10f9a9e898f8a"
+  },
+  {
+   "path": "runs/mysql-ab-2-prE2/summary.json",
+   "bytes": 10697,
+   "sha256": "9f0ec71f600cf0391a6e265a4c1a90909df73790b8e5cd54d2c3dd2cb85f004d"
+  },
+  {
+   "path": "runs/mysql-ab-3-prE2/bin.sha",
+   "bytes": 201,
+   "sha256": "2db6e1aa5b8863326d1099bc4cc4475b51769e080f810fe34ee63339ca470d0c"
+  },
+  {
+   "path": "runs/mysql-ab-3-prE2/catchup.jsonl",
+   "bytes": 353,
+   "sha256": "805915351cfb04e9a4cc13bfc4681710e20ca0d2a1edd373e391c5d8dc02ed3b"
+  },
+  {
+   "path": "runs/mysql-ab-3-prE2/collector.jsonl",
+   "bytes": 3952,
+   "sha256": "7410f6a156b1413a1c5169ee57b1bdedfe6ccbb1fc5f7910eb073185283232fa"
+  },
+  {
+   "path": "runs/mysql-ab-3-prE2/cut-lot-defect.json",
+   "bytes": 237,
+   "sha256": "5b94def6702971ca9079d9248a107036fc218dd5503e98e1e55cfaa5204de753"
+  },
+  {
+   "path": "runs/mysql-ab-3-prE2/dstats.txt",
+   "bytes": 65219,
+   "sha256": "0fce57d75767683ae9dfe4af8bd9cc36ae363d6f442144f4e720d2ace8cddbf8"
+  },
+  {
+   "path": "runs/mysql-ab-3-prE2/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/mysql-ab-3-prE2/host.csv",
+   "bytes": 21526,
+   "sha256": "4b2317edff5493328019bb9b383d6eca8da508a435d18aa5bd3d6c70de5378e4"
+  },
+  {
+   "path": "runs/mysql-ab-3-prE2/reconcile.jsonl",
+   "bytes": 124167,
+   "sha256": "64bfa15a5789d6ceb311fed6fd16f3b6f0f1e95430bc7573b9b2a4dcfc84daac"
+  },
+  {
+   "path": "runs/mysql-ab-3-prE2/run.log",
+   "bytes": 1026,
+   "sha256": "7279041a037b6b9c606d0b48cd983fcfab66f56e2daf8369a155c1b479ac9644"
+  },
+  {
+   "path": "runs/mysql-ab-3-prE2/start.txt",
+   "bytes": 21,
+   "sha256": "218d24fb880164ad482f7203073d4978c69cfce7c506c87a6e776782b38990f2"
+  },
+  {
+   "path": "runs/mysql-ab-3-prE2/steps.json",
+   "bytes": 455,
+   "sha256": "7a09944c71bbe556e3887dc388a50757a107b93727fb76c872439a324b328a4c"
+  },
+  {
+   "path": "runs/mysql-ab-3-prE2/summary.json",
+   "bytes": 10353,
+   "sha256": "158afb47d3794f3e6038155e1e9c57e36eb9444d5505e9fec09ce3030b26b622"
+  },
+  {
+   "path": "runs/mysql-ab-4-prC/bin.sha",
+   "bytes": 199,
+   "sha256": "a0fa517c6278bd9d4a6716d30415033661742897b4dea4d0f3414caeaed01a89"
+  },
+  {
+   "path": "runs/mysql-ab-4-prC/catchup.jsonl",
+   "bytes": 353,
+   "sha256": "d4d14e0ca5f15b1f6b436d39613b4fe2db11c2410c0956e74e3b94b4cc471255"
+  },
+  {
+   "path": "runs/mysql-ab-4-prC/collector.jsonl",
+   "bytes": 3952,
+   "sha256": "e7af8944e9deb9cb3a0da73f7eae85f65daccccd51606d47ead33511d6e03673"
+  },
+  {
+   "path": "runs/mysql-ab-4-prC/cut-lot-defect.json",
+   "bytes": 237,
+   "sha256": "5b94def6702971ca9079d9248a107036fc218dd5503e98e1e55cfaa5204de753"
+  },
+  {
+   "path": "runs/mysql-ab-4-prC/dstats.txt",
+   "bytes": 66872,
+   "sha256": "20cac5041e95717ba04149fdf9e716580e67e9d8500042af25bd5388a48ae013"
+  },
+  {
+   "path": "runs/mysql-ab-4-prC/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/mysql-ab-4-prC/host.csv",
+   "bytes": 21784,
+   "sha256": "83d5930e79bf86b797414a58591889b4404399de9b92c828afc746e5a3c632da"
+  },
+  {
+   "path": "runs/mysql-ab-4-prC/reconcile.jsonl",
+   "bytes": 117910,
+   "sha256": "03d80dc7f19cba30a9d6ce7fccf64d0de9a972e07ccfcd70f3dc087765d40483"
+  },
+  {
+   "path": "runs/mysql-ab-4-prC/run.log",
+   "bytes": 1026,
+   "sha256": "bcfc832fb0e32680be7f70425f57dd3ba74529031d0e59946f414292f77477f0"
+  },
+  {
+   "path": "runs/mysql-ab-4-prC/start.txt",
+   "bytes": 21,
+   "sha256": "f41dbbdae5ded1fda0c4a31618e2029a2b26968c31f5f15ab3a04f0c74744596"
+  },
+  {
+   "path": "runs/mysql-ab-4-prC/steps.json",
+   "bytes": 455,
+   "sha256": "b9cdf78d062aa88f73dcfc715d886b12b65291c1659f8ef01a59ab06c328dc02"
+  },
+  {
+   "path": "runs/mysql-ab-4-prC/summary.json",
+   "bytes": 10468,
+   "sha256": "ac002bac6ec62494a636dcf0bd9780787fc645902a698e407cb9b6937a55fe77"
+  },
+  {
+   "path": "runs/mysql-afterkill-prC/bin.sha",
+   "bytes": 98,
+   "sha256": "3c0654555ebde8094368d3c4bd7b5f7b58d6ee4c194fee97a962bb6c33eeedde"
+  },
+  {
+   "path": "runs/mysql-afterkill-prC/catchup.jsonl",
+   "bytes": 353,
+   "sha256": "503ee836e43a12be34b0a13212dcc42cacc39183d0ee6e8ee9fd2331ebbe94f3"
+  },
+  {
+   "path": "runs/mysql-afterkill-prC/collector.jsonl",
+   "bytes": 3746,
+   "sha256": "93bfaff6fe0d8f9abe42f0823cfa368a82da47343b78ba3876cb40c829fc00e8"
+  },
+  {
+   "path": "runs/mysql-afterkill-prC/cut-lot-defect.json",
+   "bytes": 237,
+   "sha256": "5b94def6702971ca9079d9248a107036fc218dd5503e98e1e55cfaa5204de753"
+  },
+  {
+   "path": "runs/mysql-afterkill-prC/dstats.txt",
+   "bytes": 46080,
+   "sha256": "fe8ad5610883dc4d0254f0ae5b483473e848fcc2ff7b38635ddf866fa50469ac"
+  },
+  {
+   "path": "runs/mysql-afterkill-prC/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/mysql-afterkill-prC/reconcile.jsonl",
+   "bytes": 117723,
+   "sha256": "1146291ef3bfe3be80dc6a21a4a677e0864c4b171aceb5ddabd73c6bca7ce62c"
+  },
+  {
+   "path": "runs/mysql-afterkill-prC/run.log",
+   "bytes": 1026,
+   "sha256": "6c4102ef542d5a37aa985716f8c1c4e1dabb54263311008ba4a5f3c81a93fbc7"
+  },
+  {
+   "path": "runs/mysql-afterkill-prC/steps.json",
+   "bytes": 455,
+   "sha256": "e1a5050fd9e5ce72f15c7ee504c7ee5536f2067114463756e9155a471efbb121"
+  },
+  {
+   "path": "runs/mysql-afterkill-prC/summary.json",
+   "bytes": 10823,
+   "sha256": "abf7ad414894f373fba590f435702ea438110db596050461907741eb7bd3c3ed"
+  },
+  {
+   "path": "runs/mysql-afterkill-prE2/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/mysql-afterkill-prE2/catchup.jsonl",
+   "bytes": 353,
+   "sha256": "333183bd80b21872802b6891e0a29acae09d0181cf8831f989a31e0dcd1cc707"
+  },
+  {
+   "path": "runs/mysql-afterkill-prE2/collector.jsonl",
+   "bytes": 3746,
+   "sha256": "8c782c4bfdff1d4c1f474b6f382fdd2c0896958c7e8b8ce963678d2dc7555f25"
+  },
+  {
+   "path": "runs/mysql-afterkill-prE2/cut-lot-defect.json",
+   "bytes": 237,
+   "sha256": "5b94def6702971ca9079d9248a107036fc218dd5503e98e1e55cfaa5204de753"
+  },
+  {
+   "path": "runs/mysql-afterkill-prE2/dstats.txt",
+   "bytes": 43769,
+   "sha256": "d67c1c7c1e802c6c1778e2fbf83c2129e33266f54191e50fe255516e33680ba8"
+  },
+  {
+   "path": "runs/mysql-afterkill-prE2/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/mysql-afterkill-prE2/reconcile.jsonl",
+   "bytes": 123968,
+   "sha256": "cdbd78dae582d24df4b0d49aa8ae88df3c1275ff38cbb805ed68160c6eeec864"
+  },
+  {
+   "path": "runs/mysql-afterkill-prE2/run.log",
+   "bytes": 1026,
+   "sha256": "6dc3ed07fb21fc720c2b58f9352cb85247d8dce3d0f33dd50b706eb0c1cf1ff4"
+  },
+  {
+   "path": "runs/mysql-afterkill-prE2/steps.json",
+   "bytes": 455,
+   "sha256": "420e6f56df34ce3a0ad7d017f8bb7f71bdd20f7af9708194f3fb387fa0cbe92b"
+  },
+  {
+   "path": "runs/mysql-afterkill-prE2/summary.json",
+   "bytes": 10705,
+   "sha256": "a394aa6205ba10169b9ea5c59cb14e0fd0fe9f621c38f680f4c30996bc59fc26"
+  },
+  {
+   "path": "runs/mysql-reconcile-r3-final-1/catchup.jsonl",
+   "bytes": 706,
+   "sha256": "466b791a71031a6c46d703bd082264df33554d589cdadcbe3633976283c77414"
+  },
+  {
+   "path": "runs/mysql-reconcile-r3-final-1/collector.jsonl",
+   "bytes": 7904,
+   "sha256": "0da249b093e6e61fe93cd76a3b2d2767a2d80e8e9cfe82c6fd31e3231242c39d"
+  },
+  {
+   "path": "runs/mysql-reconcile-r3-final-1/cut-lot-defect.json",
+   "bytes": 237,
+   "sha256": "5b94def6702971ca9079d9248a107036fc218dd5503e98e1e55cfaa5204de753"
+  },
+  {
+   "path": "runs/mysql-reconcile-r3-final-1/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/mysql-reconcile-r3-final-1/mem.txt",
+   "bytes": 5871,
+   "sha256": "b03604f77262c4178dbc3c301d24d920678239f11fd320a9cf5619335f6ce85a"
+  },
+  {
+   "path": "runs/mysql-reconcile-r3-final-1/reconcile.jsonl",
+   "bytes": 248543,
+   "sha256": "23fb3de02979f1fb2c983711f1ef04cb83142174d17b97b3934d38325046336f"
+  },
+  {
+   "path": "runs/mysql-reconcile-r3-final-1/run.log",
+   "bytes": 1026,
+   "sha256": "9e71738f1aa439cccc8e1d4a5a7ffda12c1c7b87667bec01d22740813ae3ab3b"
+  },
+  {
+   "path": "runs/mysql-reconcile-r3-final-1/steps.json",
+   "bytes": 455,
+   "sha256": "b07359349d2615b862d96ec83b27929be722d6e64d21c7cf30f05f9d9ddfa1f2"
+  },
+  {
+   "path": "runs/mysql-reconcile-r3-final-1/summary.json",
+   "bytes": 11137,
+   "sha256": "70073bd677b327267848a6226558851d8cfe5e4e2821920107f5bbd9cd79f916"
+  },
+  {
+   "path": "runs/mysql-reconcile-r3-lease-3/catchup.jsonl",
+   "bytes": 353,
+   "sha256": "38e04d91a6d591d44daf7b4b05da39c169f679620e8238e0c93c00fb419eb7b4"
+  },
+  {
+   "path": "runs/mysql-reconcile-r3-lease-3/collector.jsonl",
+   "bytes": 3746,
+   "sha256": "c35d057223ee22df52fcf12dc41a2a97a75b2dd70c62909b255ad97d5c9e1f8e"
+  },
+  {
+   "path": "runs/mysql-reconcile-r3-lease-3/cut-lot-defect.json",
+   "bytes": 237,
+   "sha256": "5b94def6702971ca9079d9248a107036fc218dd5503e98e1e55cfaa5204de753"
+  },
+  {
+   "path": "runs/mysql-reconcile-r3-lease-3/mem.txt",
+   "bytes": 2251,
+   "sha256": "d39a3062abadfa0008cbebef8d848b2df95dd94940c4c21d5e72d9e9783ca775"
+  },
+  {
+   "path": "runs/mysql-reconcile-r3-lease-3/reconcile.jsonl",
+   "bytes": 117711,
+   "sha256": "92ad35e2dd95635151dbe32932bc5e92de4cc54f851f7ee9588c4bfc96f8b679"
+  },
+  {
+   "path": "runs/mysql-reconcile-r3-lease-3/run.log",
+   "bytes": 1026,
+   "sha256": "457e100a858c65c2f0e490ded11fe5bec5dce6d6b667bd99ce8a199fd42eca34"
+  },
+  {
+   "path": "runs/mysql-reconcile-r3-lease-3/steps.json",
+   "bytes": 455,
+   "sha256": "f23723dbbcaf3e2236e780d3b55093fa48009469ed426c08b1088f10dacf291d"
+  },
+  {
+   "path": "runs/mysql-reconcile-r3-lease-3/summary.json",
+   "bytes": 10791,
+   "sha256": "c7d57c6bd03c38c489780d6d77559f51704b9b1e934ccc6019128a9a52e0166a"
+  },
+  {
+   "path": "runs/oracle-afterfra-prE/bin.sha",
+   "bytes": 98,
+   "sha256": "6745f3b9a3ec1cdab911e7c9ba401ed5a45deaa0588710d55febde94188640a6"
+  },
+  {
+   "path": "runs/oracle-afterfra-prE/catchup.jsonl",
+   "bytes": 357,
+   "sha256": "6570a86fd4f58e6f959779229bf0522a8e5130bfc81707c2946f09ece34836c0"
+  },
+  {
+   "path": "runs/oracle-afterfra-prE/collector.jsonl",
+   "bytes": 31416,
+   "sha256": "1edd93bc8fc8cb7dc1f23da0b04c1d3d40cf1896fa44ecb4430d4f7596d11148"
+  },
+  {
+   "path": "runs/oracle-afterfra-prE/cut-lot-defect.json",
+   "bytes": 237,
+   "sha256": "cd10e03f46be31218547af2da7d19b5f00e5958bac71c9d36e1794b16c744cf2"
+  },
+  {
+   "path": "runs/oracle-afterfra-prE/dstats.txt",
+   "bytes": 85427,
+   "sha256": "4d4f3e902019a24ca80a74e97fdee4e52434d0cdf193a1c4d217dc4dd6cb0a64"
+  },
+  {
+   "path": "runs/oracle-afterfra-prE/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/oracle-afterfra-prE/reconcile.jsonl",
+   "bytes": 137501,
+   "sha256": "0e7a96c3411d6d2c8f66e2e7b1d7eea5c6fe1eec8643a17e34879dca366e7128"
+  },
+  {
+   "path": "runs/oracle-afterfra-prE/run.log",
+   "bytes": 987,
+   "sha256": "be47fdf4e8205c8a12b31a6ce11420c1ed36e28848b302600808aef6c04df8b7"
+  },
+  {
+   "path": "runs/oracle-afterfra-prE/steps.json",
+   "bytes": 456,
+   "sha256": "04a6681f5df342154c5771e15dfc9d15d71aa7e701fdd18c5edd60c12cbccb0a"
+  },
+  {
+   "path": "runs/oracle-afterfra-prE/summary.json",
+   "bytes": 9977,
+   "sha256": "4844072aa7afe336b2b859a57e853a85ca6ae40869a16e1aa6842184a16c7b66"
+  },
+  {
+   "path": "runs/oracle-afterfra-prE2/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-afterfra-prE2/catchup.jsonl",
+   "bytes": 357,
+   "sha256": "83f35e12dc38c6906c5e58650c04ec083ec0bed0588ac44a9ef7dd4bcb9393da"
+  },
+  {
+   "path": "runs/oracle-afterfra-prE2/collector.jsonl",
+   "bytes": 31233,
+   "sha256": "73b8aae1c048d15480a47e5d2a22cf239ae5d4c9e3c06ace2d1c0bb130071550"
+  },
+  {
+   "path": "runs/oracle-afterfra-prE2/cut-lot-defect.json",
+   "bytes": 237,
+   "sha256": "cd10e03f46be31218547af2da7d19b5f00e5958bac71c9d36e1794b16c744cf2"
+  },
+  {
+   "path": "runs/oracle-afterfra-prE2/dstats.txt",
+   "bytes": 85424,
+   "sha256": "c8068506450bd711fea9e933579b358cd78726674e569697b2260ac1f25f13a3"
+  },
+  {
+   "path": "runs/oracle-afterfra-prE2/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/oracle-afterfra-prE2/reconcile.jsonl",
+   "bytes": 137280,
+   "sha256": "681dccad305ea806cecabd2a79f858da68eb556573ec3984ceeb24d9764ae11b"
+  },
+  {
+   "path": "runs/oracle-afterfra-prE2/run.log",
+   "bytes": 987,
+   "sha256": "82d6c3426de357da6efc0e699cea8ca83e861ee348cb12fdb149a001aff8fcde"
+  },
+  {
+   "path": "runs/oracle-afterfra-prE2/steps.json",
+   "bytes": 456,
+   "sha256": "20f45293487c86564a208dd1b81b26fd5e9104c41d77305dfc02dbe0551d2e03"
+  },
+  {
+   "path": "runs/oracle-afterfra-prE2/summary.json",
+   "bytes": 9678,
+   "sha256": "c09eed6630974b59df7b035c4a644d0dbb42ba51d0422aff18d329c5ab5070d9"
+  },
+  {
+   "path": "runs/oracle-afterkill-prE2/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-afterkill-prE2/collector.err",
+   "bytes": 67766,
+   "sha256": "c07f360e41b096be4374bf554f701cf5a39ba660dc74fb53fca2078854bdb7d7"
+  },
+  {
+   "path": "runs/oracle-afterkill-prE2/collector.jsonl",
+   "bytes": 21530,
+   "sha256": "6f803881d05e1586106c952552b8be770080857bf07a20fe63c5ea6b162a70fc"
+  },
+  {
+   "path": "runs/oracle-afterkill-prE2/cut-lot-defect.json",
+   "bytes": 237,
+   "sha256": "cd10e03f46be31218547af2da7d19b5f00e5958bac71c9d36e1794b16c744cf2"
+  },
+  {
+   "path": "runs/oracle-afterkill-prE2/dstats.txt",
+   "bytes": 64217,
+   "sha256": "c8e38620ea7b1f7f295365490d8758c0d7789ff426dd480a73800c8509a52d0d"
+  },
+  {
+   "path": "runs/oracle-afterkill-prE2/exit.txt",
+   "bytes": 7,
+   "sha256": "cf205dbb8cea84897b488abcc281bf96698d5e94b1096b16657b4caba9082a22"
+  },
+  {
+   "path": "runs/oracle-afterkill-prE2/reconcile.jsonl",
+   "bytes": 83465,
+   "sha256": "66a2990ca1797caf9e24b7ba69090a65d14d2f803729b27c0fd80d91316fce0d"
+  },
+  {
+   "path": "runs/oracle-afterkill-prE2/run.log",
+   "bytes": 922,
+   "sha256": "f1d1d38e673644a8ca10c401afe23714326e3d9034a46d4b1538071e0d8692f7"
+  },
+  {
+   "path": "runs/oracle-afterkill-prE2/steps.json",
+   "bytes": 387,
+   "sha256": "17c1652608022639b03253e057e58c18ea4dc5b2d966dfaba7a19097f50cc411"
+  },
+  {
+   "path": "runs/oracle-inject-prE2/catchup.jsonl",
+   "bytes": 357,
+   "sha256": "7942d3f97640c4834af60922c9a10d1ae14ce1c1f5c0ff395a71bf1857a1eae2"
+  },
+  {
+   "path": "runs/oracle-inject-prE2/collector.jsonl",
+   "bytes": 32990,
+   "sha256": "a5c0b40a0b92ded9ea3fead7e84fa0c987ae5046e6c82c6c176cf90013cb19cc"
+  },
+  {
+   "path": "runs/oracle-inject-prE2/cut-lot-defect.json",
+   "bytes": 237,
+   "sha256": "cd10e03f46be31218547af2da7d19b5f00e5958bac71c9d36e1794b16c744cf2"
+  },
+  {
+   "path": "runs/oracle-inject-prE2/dstats.txt",
+   "bytes": 99386,
+   "sha256": "8174d96ee2269de5c8e499cea0d8ec8e31d737da37dfe4baf480349c76941e43"
+  },
+  {
+   "path": "runs/oracle-inject-prE2/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/oracle-inject-prE2/inject.txt",
+   "bytes": 16,
+   "sha256": "5115bdb45965711a4684ce1cea481b883882ca64d7ce152587e6e90dea5f9efc"
+  },
+  {
+   "path": "runs/oracle-inject-prE2/reconcile.jsonl",
+   "bytes": 137208,
+   "sha256": "f78639e25fecf1b9207cfa9e55de1ab710ef9850c2672b7dab4e432bee260ab1"
+  },
+  {
+   "path": "runs/oracle-inject-prE2/run.log",
+   "bytes": 987,
+   "sha256": "948ea9d7ec4fa0c9557748c88aff33c16929ae488433eadad66490b93801267e"
+  },
+  {
+   "path": "runs/oracle-inject-prE2/steps.json",
+   "bytes": 456,
+   "sha256": "c186b273ffff6473012dbd910a1530d669c472329f00a8c529442a8ddfa34620"
+  },
+  {
+   "path": "runs/oracle-inject-prE2/summary.json",
+   "bytes": 9681,
+   "sha256": "8e0985e406941bc2c7e4903e1393a82678cdd68d87c5a1ad4f40c3202cd09d11"
+  },
+  {
+   "path": "runs/oracle-reconcile-r3-batch-1/catchup.jsonl",
+   "bytes": 357,
+   "sha256": "6069159a35caf1ea070612f2ab770cae16e1d2fae80a753a82b362767a84befd"
+  },
+  {
+   "path": "runs/oracle-reconcile-r3-batch-1/collector.jsonl",
+   "bytes": 31265,
+   "sha256": "7ae7f5427416c3e41d0aa249f5c0f93633f5db70e31bc734a9c6e7abc241353d"
+  },
+  {
+   "path": "runs/oracle-reconcile-r3-batch-1/cut-lot-defect.json",
+   "bytes": 237,
+   "sha256": "cd10e03f46be31218547af2da7d19b5f00e5958bac71c9d36e1794b16c744cf2"
+  },
+  {
+   "path": "runs/oracle-reconcile-r3-batch-1/reconcile.jsonl",
+   "bytes": 137472,
+   "sha256": "29dc2e16490350ef49de232f3d40b47574712966a7c9f8c10d427ce4e371ae92"
+  },
+  {
+   "path": "runs/oracle-reconcile-r3-batch-1/run.log",
+   "bytes": 987,
+   "sha256": "ae0bbd155e74a922a5ab6b8ef79631491fd47e4750d52dee5741a99c0e9062f6"
+  },
+  {
+   "path": "runs/oracle-reconcile-r3-batch-1/steps.json",
+   "bytes": 456,
+   "sha256": "a120b89bc530b157c9b0ab862380a2f25942cc0bc5849f46271154eca537c271"
+  },
+  {
+   "path": "runs/oracle-reconcile-r3-batch-1/summary.json",
+   "bytes": 9948,
+   "sha256": "5ae8e68ccdc76c14e189445a1e32b52a9f6c3985eb393f112ab6a39c9c84e7c9"
+  },
+  {
+   "path": "runs/oracle-reconcile-r3-final-1/catchup.jsonl",
+   "bytes": 714,
+   "sha256": "bf36cb19cbe9c90424321d2c07f04e332cf3bae17c1d8adff8dc87683d18481d"
+  },
+  {
+   "path": "runs/oracle-reconcile-r3-final-1/collector.jsonl",
+   "bytes": 66634,
+   "sha256": "18c95ad24806d99cfd7bc259861dcfb0de055f7de1432a1d9ae770744222e0b1"
+  },
+  {
+   "path": "runs/oracle-reconcile-r3-final-1/cut-lot-defect.json",
+   "bytes": 237,
+   "sha256": "cd10e03f46be31218547af2da7d19b5f00e5958bac71c9d36e1794b16c744cf2"
+  },
+  {
+   "path": "runs/oracle-reconcile-r3-final-1/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/oracle-reconcile-r3-final-1/reconcile.jsonl",
+   "bytes": 278322,
+   "sha256": "22ca8a7297536d3cf8665680d56982b381f6804c958500c37c34575da88d9a8f"
+  },
+  {
+   "path": "runs/oracle-reconcile-r3-final-1/run.log",
+   "bytes": 988,
+   "sha256": "9fa896888fd1ed1a03aab767659c372a0093a28009a5b23d8abee7696a0fbd52"
+  },
+  {
+   "path": "runs/oracle-reconcile-r3-final-1/steps.json",
+   "bytes": 457,
+   "sha256": "c4405ffdd8bfac1348551145ce39996d738cb9bb8574e4e24b4d9d9670c8f3cd"
+  },
+  {
+   "path": "runs/oracle-reconcile-r3-final-1/summary.json",
+   "bytes": 10124,
+   "sha256": "e23f95986a082711b5b01663a9cbf4d006e6bbdcc3a54a4c752cc789e8c2de3e"
+  },
+  {
+   "path": "scripts/analyze.py",
+   "bytes": 7126,
+   "sha256": "fd52ee809b14585fb332a68c29d70157e0f78a9016b2827652ddcee5ae25f4d9"
+  },
+  {
+   "path": "scripts/run-ab.sh",
+   "bytes": 1389,
+   "sha256": "809e53daf83aceb4139f6580f5b6364f3ba3180a2a0efbe6594b8a7c0bcae1b4"
+  },
+  {
+   "path": "scripts/run-after-fra.sh",
+   "bytes": 1081,
+   "sha256": "a153af8ad120b4264dd8dd98e116ccd176fd6ef1e2828487646e6c22627bbb80"
+  },
+  {
+   "path": "scripts/run-after-kill.sh",
+   "bytes": 1093,
+   "sha256": "5b20b38bd0dedf4599cec1318ff1644ecda4af9df5331f22e6a36fe47c09bfcb"
+  },
+  {
+   "path": "scripts/run-inject.sh",
+   "bytes": 1603,
+   "sha256": "c08548e8dfd0ce430228ac6343626f55b06ea81b66b5f769328443da339c140b"
+  },
+  {
+   "path": "scripts/run-r3-final.sh",
+   "bytes": 1158,
+   "sha256": "d00238735bb7bc834be7de10607a930f0c33971c6e68cc3af52985dc18936a5d"
+  }
+ ]
+}

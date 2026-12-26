@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "<repo>\experiments\vslice\v1_oversized_tx_oracle.py", line 91, in <module>
+    ctl = Controller(s.out / 'control', a.bin_dir, vslice.healthy_metrics(), env={'VERDANDI_SOURCE_BUDGET': str(a.budget)})
+                                                   ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "<repo>\experiments\vslice\vslice.py", line 393, in healthy_metrics
+    stats = healthy_stats()
+  File "<repo>\experiments\vslice\vslice.py", line 288, in healthy_stats
+    limits = json.loads((Path(os.environ['VERDANDI_VS_BIN']) / 'frozen-limits.json').read_text())
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "<home>\miniconda3\Lib\pathlib\_local.py", line 546, in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\miniconda3\Lib\pathlib\_abc.py", line 632, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\miniconda3\Lib\pathlib\_local.py", line 537, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '<bin>\\frozen-limits.json'

@@ -1,0 +1,2 @@
+# java.exe command line of the running collector (cases.ps1, after status), -cp value; path replaced
+cp: <rehearsal10>\verdandi-0.1.0-pilot.6ce0fb6-windows-amd64\collector\verdandi-intake-pg.jar;<rehearsal10>\verdandi-0.1.0-pilot.6ce0fb6-windows-amd64\collector\lib\*;<rehearsal10>\verdandi-0.1.0-pilot.6ce0fb6-windows-amd64\collector\drivers\*

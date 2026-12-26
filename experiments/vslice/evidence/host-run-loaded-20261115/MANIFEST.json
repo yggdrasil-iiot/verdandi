@@ -1,0 +1,108 @@
+{
+ "bundle": "experiments/vslice/evidence/host-run-loaded-20261115",
+ "line_endings": "normalized to LF when copied",
+ "paths": "replaced while copying (scrub()): the worktree path by <repo>, the user home by <home> (also in the MSYS form C:/c/Users/...), any other Users/<name> by Users/<user>, the host name by <host>; archive paths (D:/Eidos-Reference-Archive/...) are kept",
+ "host_csv": "host.csv cut at the run end (exit.txt modification time)",
+ "transcoded": {
+  "files": [],
+  "how": "not valid UTF-8: decoded as cp949 (undecodable bytes replaced by U+FFFD), written as UTF-8"
+ },
+ "full_run_directories": "D:/Eidos-Reference-Archive/working/runtime/vslice/<run>",
+ "files": [
+  {
+   "path": "observations/collector-build.txt",
+   "bytes": 532,
+   "sha256": "17738f9f74e844dd7aa0ea04b60b596a72e27dc2755cc38e305da748f9ecd215"
+  },
+  {
+   "path": "observations/run-1.log",
+   "bytes": 212,
+   "sha256": "4c5a03c93e9d7f2e782837fb91fabb68a3e186ed5e80bb8a8db0e231f1d9937b"
+  },
+  {
+   "path": "observations/trap-test.txt",
+   "bytes": 918,
+   "sha256": "50d3070af70b5772e7fc37f313d2e155eef92826cdec7a55dde2350f3eb92792"
+  },
+  {
+   "path": "README.md",
+   "bytes": 2637,
+   "sha256": "3376b7e2d0ae7cef031db8f565a686f532d21cf311b97cd348941800dc9d7f58"
+  },
+  {
+   "path": "runs/oracle-hostrun-load-prE2-1/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-hostrun-load-prE2-1/catchup.jsonl",
+   "bytes": 357,
+   "sha256": "1559a7b963a5f2899afd3d384b65b91bc9b0dde6398f7c31600407dadbc44285"
+  },
+  {
+   "path": "runs/oracle-hostrun-load-prE2-1/collector.err",
+   "bytes": 55626,
+   "sha256": "26efbdebf2afc322ff6170b5ffad1fc1e1809e66bf4bddacaf89852622068f9a"
+  },
+  {
+   "path": "runs/oracle-hostrun-load-prE2-1/collector.jsonl",
+   "bytes": 33324,
+   "sha256": "998c78d623bd24af1ea4d38693a801689543ac31913a3f1c5470c6325d637c13"
+  },
+  {
+   "path": "runs/oracle-hostrun-load-prE2-1/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/oracle-hostrun-load-prE2-1/host.csv",
+   "bytes": 35853,
+   "sha256": "dcb5023672fe284916a89134436ebb3ff7a09d1ecf85870650eb26c524e7c407"
+  },
+  {
+   "path": "runs/oracle-hostrun-load-prE2-1/load.txt",
+   "bytes": 17,
+   "sha256": "15b294dfe04a98c998d6c1f1ae2b95795c9d6b21533717914e4b40957529caa5"
+  },
+  {
+   "path": "runs/oracle-hostrun-load-prE2-1/preflight.json",
+   "bytes": 57310,
+   "sha256": "0e0b3b55f0f4a5fd7ad523f39439df7d316891da4fe6ccfc85e4cd3c713dc349"
+  },
+  {
+   "path": "runs/oracle-hostrun-load-prE2-1/reconcile.jsonl",
+   "bytes": 138200,
+   "sha256": "5e4a5980998436d8495fd644a3f0a84dc59c3a201146bc9528a6a58537365ce2"
+  },
+  {
+   "path": "runs/oracle-hostrun-load-prE2-1/run.log",
+   "bytes": 987,
+   "sha256": "51a03d2448b03968a70555d051528f4709abd5852128c4d0b635e773d4600f9a"
+  },
+  {
+   "path": "runs/oracle-hostrun-load-prE2-1/steps.json",
+   "bytes": 456,
+   "sha256": "8246af570f7cf184391d29e82b959a7a92e20a0953f5308d761cd24a150f6c7c"
+  },
+  {
+   "path": "runs/oracle-hostrun-load-prE2-1/summary.json",
+   "bytes": 12230,
+   "sha256": "e61135760b5520cbb3ae8ca7266eea886bf833bb85023f9d25cced5c305c47a7"
+  },
+  {
+   "path": "scripts/analyze.py",
+   "bytes": 6807,
+   "sha256": "3e28d2b7066815b765ccbfb689b80bb56cefd30c944e663d4746703b2933d10b"
+  },
+  {
+   "path": "scripts/bundle.py",
+   "bytes": 6470,
+   "sha256": "4f615c470e53eb19f5b45f2a69679a699a012e5e9c38948bf6d50049a5120b52"
+  },
+  {
+   "path": "scripts/run-loaded.sh",
+   "bytes": 3307,
+   "sha256": "b7a7910d4b97f913ea22b47214d6f0e347b57251e26c14ea0b8d60bf910fa8aa"
+  }
+ ]
+}

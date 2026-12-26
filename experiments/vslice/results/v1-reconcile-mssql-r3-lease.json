@@ -1,0 +1,392 @@
+{
+ "node": "primary",
+ "chunk": "5000",
+ "steps": "R4,R2,R3",
+ "budget": 20000,
+ "cdc_bin": "D:\\vs\\obin\\mssql-lease\\verdandi-cdc.exe",
+ "source": "lot=114506 inspection=779991 defect=91198 audit=214516 cdc_tables=4 max_lsn=0x000000D200006E500007",
+ "initial_sync_s": 82.2,
+ "R4": {
+  "chunks": 5,
+  "seconds": 4.5,
+  "cursor_before": [
+   "000000d200006e500007",
+   ""
+  ],
+  "cursor_after": [
+   "000000d200006e500007",
+   ""
+  ],
+  "lsns_before": [
+   "000000d200006e500007",
+   "000000d200006e500007"
+  ],
+  "lsns_after": [
+   "000000d200006e500007",
+   "000000d200006e500007"
+  ],
+  "wait_timeouts": 0,
+  "quiet_events": 0,
+  "times": {
+   "chunks": 10,
+   "via": {
+    "cursor": 10
+   },
+   "read_ms": {
+    "median": 48,
+    "max": 64,
+    "sum": 510
+   },
+   "wait_ms": {
+    "median": 1,
+    "max": 2,
+    "sum": 11
+   },
+   "judge_ms": {
+    "median": 214,
+    "max": 265,
+    "sum": 2045
+   },
+   "behind": {
+    "median": 0,
+    "max": 0,
+    "sum": 0
+   }
+  },
+  "diverged": []
+ },
+ "R2": {
+  "seconds": 166.8,
+  "partial": {
+   "seconds": 8.4,
+   "cut_without": {
+    "coverage": "INITIAL_SNAPSHOT",
+    "id": "000000d200006e500007-114ae04c",
+    "manifest": "D:\\vs\\vr4\\store\\snapshots\\000000d200006e500007-114ae04c\\manifest.json",
+    "manifest_sha": "52f459ad1f673ef4deae06a7fd40343ab45ccaffd9c9c559bc15e783bae142b9",
+    "objects": {
+     "dbo.defect": {
+      "bytes": 2464845,
+      "rows": 91198,
+      "sha": "ae0535f41d7ddcbe1be89655bb1095062566b2f3632434e64ddeeceb1f69fd06"
+     },
+     "dbo.lot": {
+      "bytes": 6122260,
+      "rows": 114506,
+      "sha": "3c45792d9b8a450e6463dfe3f22afd29af37a1032472f1ebc63031f7c96ed1d0"
+     }
+    },
+    "position": "000000d200006e500007",
+    "sink_txns": 0,
+    "source_lsn": "000000d2:00006e50:0007",
+    "type": "cut",
+    "utc": 1794641336747379700,
+    "exit": 0,
+    "seconds": 4.24
+   },
+   "cut_with": {
+    "reason": "reconcile_diverged",
+    "slot": "vs_reconcile",
+    "tables": [
+     "dbo.inspection"
+    ],
+    "type": "cut_refused",
+    "utc": 1794641336868329700,
+    "exit": 3,
+    "seconds": 0.12
+   }
+  },
+  "nolog": {
+   "inserted": "3",
+   "in_change_table": "0",
+   "collector_errors": [],
+   "in_change_table_after": "0"
+  },
+  "diverged": [
+   {
+    "keys": 3,
+    "l1": "000000D2:00006E50:0007",
+    "pass": 1,
+    "sample": [
+     "sink_state:1",
+     "sink_state:2",
+     "sink_state:3"
+    ],
+    "snapshot": "mssql:l0=000000D2:00006E50:0007,l1=000000D2:00006E50:0007",
+    "table": "dbo.inspection",
+    "type": "reconcile_diverged",
+    "utc": 1794641331813299400
+   },
+   {
+    "keys": 3,
+    "l1": "000000D2:00006E50:0007",
+    "pass": 1,
+    "sample": [
+     "sink_state:L0000001",
+     "sink_state:L0000002",
+     "sink_state:L0000003"
+    ],
+    "snapshot": "mssql:l0=000000D2:00006E50:0007,l1=000000D2:00006E50:0007",
+    "table": "dbo.lot",
+    "type": "reconcile_diverged",
+    "utc": 1794641470594420700
+   },
+   {
+    "keys": 3,
+    "l1": "000000D2:00006E50:0007",
+    "pass": 2,
+    "sample": [
+     "missing:900002871",
+     "missing:900002872",
+     "missing:900002873"
+    ],
+    "snapshot": "mssql:l0=000000D2:00006E50:0007,l1=000000D2:00006E50:0007",
+    "table": "dbo.defect",
+    "type": "reconcile_diverged",
+    "utc": 1794641489813052600
+   },
+   {
+    "keys": 3,
+    "l1": "000000D2:00006E50:0007",
+    "pass": 2,
+    "sample": [
+     "sink_state:1",
+     "sink_state:2",
+     "sink_state:3"
+    ],
+    "snapshot": "mssql:l0=000000D2:00006E50:0007,l1=000000D2:00006E50:0007",
+    "table": "dbo.inspection",
+    "type": "reconcile_diverged",
+    "utc": 1794641490759332800
+   }
+  ],
+  "kinds": [
+   "dbo.defect:missing:3",
+   "dbo.inspection:sink_state:3",
+   "dbo.lot:sink_state:3"
+  ],
+  "coverage": "INITIAL_SNAPSHOT",
+  "cut": {
+   "reason": "reconcile_diverged",
+   "slot": "vs_reconcile",
+   "tables": [
+    "dbo.lot",
+    "dbo.inspection",
+    "dbo.defect"
+   ],
+   "type": "cut_refused",
+   "utc": 1794641490858605200,
+   "exit": 3,
+   "seconds": 0.27
+  },
+  "states": [
+   "dbo.defect:DIVERGED:3",
+   "dbo.inspection:DIVERGED:3",
+   "dbo.lot:DIVERGED:3"
+  ]
+ },
+ "R3": {
+  "seconds": 562.4,
+  "request": "{\"seq\":1,\"slot\":\"vs_reconcile\",\"tables\":\"dbo.defect,dbo.inspection,dbo.lot\",\"type\":\"resync_request\",\"utc\":1794641491945101000}",
+  "restarts": 1,
+  "restart": [
+   {
+    "seq": 1,
+    "tables": "dbo.defect,dbo.inspection,dbo.lot",
+    "type": "resync_restart",
+    "utc": 1794641493202000000
+   }
+  ],
+  "requested": [
+   {
+    "seq": 1,
+    "tables": "dbo.defect,dbo.inspection,dbo.lot",
+    "type": "resync_requested",
+    "utc": 1794641496379000000
+   }
+  ],
+  "signaled": [
+   {
+    "tables": "dbo.lot,dbo.inspection,dbo.defect",
+    "type": "resync_snapshot_signaled",
+    "utc": 1794641503270000000
+   }
+  ],
+  "applied": [
+   {
+    "version": 1,
+    "snapshot": true,
+    "tables": "dbo.lot,dbo.inspection,dbo.defect",
+    "rows": 985698,
+    "point": "000000d200006e500007",
+    "consistent": "000000d200006e500007",
+    "type": "approval_applied",
+    "utc": 1794641598009000000
+   }
+  ],
+  "consistent": [],
+  "released": [
+   {
+    "pass": 2,
+    "table": "dbo.lot",
+    "type": "reconcile_released",
+    "utc": 1794641829842632000
+   },
+   {
+    "pass": 3,
+    "table": "dbo.defect",
+    "type": "reconcile_released",
+    "utc": 1794641839286996500
+   },
+   {
+    "pass": 3,
+    "table": "dbo.inspection",
+    "type": "reconcile_released",
+    "utc": 1794642053931946300
+   }
+  ],
+  "times": {
+   "chunks": 353,
+   "via": {
+    "cursor": 353
+   },
+   "read_ms": {
+    "median": 55,
+    "max": 253,
+    "sum": 20596
+   },
+   "wait_ms": {
+    "median": 1,
+    "max": 2,
+    "sum": 239
+   },
+   "judge_ms": {
+    "median": 251,
+    "max": 1040,
+    "sum": 91076
+   },
+   "behind": {
+    "median": 0,
+    "max": 0,
+    "sum": 0
+   }
+  },
+  "pending_requests": "0",
+  "coverage": "INITIAL_SNAPSHOT:initial sync; snapshot rows=985695 tombstoned=0\nAPPROVAL_RESYNCED:operator resync dbo.lot,dbo.inspection,dbo.defect; approval version 1; tables=dbo.lot,dbo.inspection,dbo.defect; snapshot rows=985698; tombstoned=0",
+  "diverged_after": [],
+  "verify": {
+   "audit_txns": 0,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "mssqlmes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 1971396,
+   "sink_live_rows": 985698,
+   "sink_txns": 1,
+   "source_rows": 985698,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794642126336184900
+  },
+  "catch_up_s": 71.7,
+  "cut": {
+   "coverage": "APPROVAL_RESYNCED",
+   "id": "000000d200006e500007-a5a859c6",
+   "manifest": "D:\\vs\\vr4\\store\\snapshots\\000000d200006e500007-a5a859c6\\manifest.json",
+   "manifest_sha": "831817c05cb7ebcf34cdf432218a700235209f77fe354a9474a2ab64791cecbb",
+   "objects": {
+    "dbo.defect": {
+     "bytes": 2464944,
+     "rows": 91201,
+     "sha": "f1c6ee3c2ec06a4cff64933c09634907cc59e8907e78ed498e880130a1564d26"
+    },
+    "dbo.inspection": {
+     "bytes": 47772336,
+     "rows": 779991,
+     "sha": "8890a71f4608e5a474cd08a2cd7ca842754c38cae42f23cb364e79513900631f"
+    },
+    "dbo.lot": {
+     "bytes": 6122260,
+     "rows": 114506,
+     "sha": "3c45792d9b8a450e6463dfe3f22afd29af37a1032472f1ebc63031f7c96ed1d0"
+    }
+   },
+   "position": "000000d200006e500007",
+   "sink_txns": 1,
+   "source_lsn": "000000d2:000082a8:0003",
+   "type": "cut",
+   "utc": 1794642146170580900,
+   "exit": 0,
+   "seconds": 19.79
+  }
+ },
+ "gaps": "0",
+ "collector_fatal": [],
+ "reconcile_errors": "",
+ "checks": {
+  "no_gap": true,
+  "collector_ok": true,
+  "R4_chunks_on_idle": true,
+  "R2_three_tables": true,
+  "R2_three_keys_each": true,
+  "R2_nolog_not_captured": true,
+  "R2_other_tables_served": true,
+  "R2_partial_refused": true,
+  "R2_cut_refused": true,
+  "R3_collector_restarted": true,
+  "R3_released": true,
+  "R3_sink_equals_source": true,
+  "R3_cut_served": true,
+  "permit_snapshot_seen": true,
+  "permit_last_snapshot_completed": true,
+  "permit_snapshot_not_passed": true,
+  "permit_snapshot_wait_bounded": true,
+  "permit_no_grant_while_held": true,
+  "permit_reconciler_resumed": true,
+  "no_read_overran_lease": true
+ },
+ "permit_order": {
+  "audit_format": 2,
+  "ttl_s": 10.0,
+  "since": 1794641491.945101,
+  "snapshots": [
+   {
+    "wait_s": 0.0,
+    "held_s": 79.526,
+    "ended_by": "released",
+    "passed_by": 0,
+    "grants_while_held": 0,
+    "resumed_s": 2.851,
+    "snapshot_waiting": 0,
+    "priority": "no_contention"
+   },
+   {
+    "wait_s": 1.044,
+    "held_s": 100.443,
+    "ended_by": "released",
+    "passed_by": 0,
+    "grants_while_held": 0,
+    "resumed_s": 0.174,
+    "snapshot_waiting": 1,
+    "priority": "fired"
+   }
+  ],
+  "checks": {
+   "permit_snapshot_seen": true,
+   "permit_last_snapshot_completed": true,
+   "permit_snapshot_not_passed": true,
+   "permit_snapshot_wait_bounded": true,
+   "permit_no_grant_while_held": true,
+   "permit_reconciler_resumed": true
+  },
+  "uncertain": []
+ },
+ "reads_overran_lease": [],
+ "reads_cut_at_lease": [],
+ "passed": true
+}

@@ -1,0 +1,76 @@
+{
+  "experiment": "E3",
+  "started_utc": "2026-11-11T12:48:52Z",
+  "source_global": "8.4.11\tFULL\tROW",
+  "replica_global": "8.4.11\tFULL\t1",
+  "update_gtid": "5ceb518a-ccd3-11f1-9cfd-0242c0a83002:934359",
+  "source_event": {
+    "events": [
+      {
+        "after_image_columns": [
+          4
+        ],
+        "before_image_columns": [
+          1
+        ],
+        "columns": 4,
+        "rows": [
+          [
+            1,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            101
+          ]
+        ],
+        "table": "w",
+        "type": "UpdateRowsEventV2"
+      }
+    ],
+    "gtid": "5ceb518a-ccd3-11f1-9cfd-0242c0a83002:934359"
+  },
+  "replica_event": {
+    "events": [
+      {
+        "after_image_columns": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "before_image_columns": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "columns": 4,
+        "rows": [
+          [
+            1,
+            10,
+            "keep",
+            100
+          ],
+          [
+            1,
+            10,
+            "keep",
+            101
+          ]
+        ],
+        "table": "w",
+        "type": "UpdateRowsEventV2"
+      }
+    ],
+    "gtid": "5ceb518a-ccd3-11f1-9cfd-0242c0a83002:934359"
+  },
+  "replica_row": "1\t10\tkeep\t101",
+  "source_full_image": false,
+  "replica_full_image": true
+}

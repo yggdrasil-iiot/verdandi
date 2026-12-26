@@ -1,0 +1,22 @@
+kit verdandi-0.1.0-pilot.741e46e-windows-amd64.zip sha256 5ccc6de7fcd399a68c001c083d6fd2ed69b2070cc919b003b00a04d53a17e3e6
+
+## ORACLE-JDBC-LICENSE.txt at the top level of the kit
+6e2b82bc4990f8dfc8b4c64a802b6c89262e035aefc79672563db36d19b8a839 6551 bytes
+first line: Your use of this Program is governed by the Oracle Free Distribution, Hosting, and Use Terms and Conditions set forth be
+
+## META-INF/license.txt inside each Oracle JDBC jar of the kit; equal to the copy
+6e2b82bc4990f8dfc8b4c64a802b6c89262e035aefc79672563db36d19b8a839 ojdbc11-23.26.1.0.0.jar equal
+6e2b82bc4990f8dfc8b4c64a802b6c89262e035aefc79672563db36d19b8a839 orai18n-23.26.1.0.0.jar equal
+6e2b82bc4990f8dfc8b4c64a802b6c89262e035aefc79672563db36d19b8a839 xdb-23.26.1.0.0.jar equal
+6e2b82bc4990f8dfc8b4c64a802b6c89262e035aefc79672563db36d19b8a839 xmlparserv2-23.26.1.0.0.jar equal
+
+## jar sha256: this kit | earlier kit | local Maven repository (origin from _remote.repositories)
+ojdbc11-23.26.1.0.0.jar 94ff71df1cb409bf355b61f2e485994231cda233f918594f63b605a4da92c792 | 94ff71df1cb409bf355b61f2e485994231cda233f918594f63b605a4da92c792 | 94ff71df1cb409bf355b61f2e485994231cda233f918594f63b605a4da92c792 (ojdbc11-23.26.1.0.0.jar>central=) same
+orai18n-23.26.1.0.0.jar 6ec548dd6fb544bfed968d4a7fd7764d83ee6e6770ca60a6fac02f15387662d9 | 6ec548dd6fb544bfed968d4a7fd7764d83ee6e6770ca60a6fac02f15387662d9 | 6ec548dd6fb544bfed968d4a7fd7764d83ee6e6770ca60a6fac02f15387662d9 (orai18n-23.26.1.0.0.jar>central=) same
+xdb-23.26.1.0.0.jar 5b108449ab579065aaa747e31c6e2f486c8eacfad52023f2b906b1d3ed5202d9 | 5b108449ab579065aaa747e31c6e2f486c8eacfad52023f2b906b1d3ed5202d9 | 5b108449ab579065aaa747e31c6e2f486c8eacfad52023f2b906b1d3ed5202d9 (xdb-23.26.1.0.0.jar>central=) same
+xmlparserv2-23.26.1.0.0.jar 2718ba7041b26c2d19e9267623b45412707bb4522ae29ea9b82dac671192e3f1 | 2718ba7041b26c2d19e9267623b45412707bb4522ae29ea9b82dac671192e3f1 | 2718ba7041b26c2d19e9267623b45412707bb4522ae29ea9b82dac671192e3f1 (xmlparserv2-23.26.1.0.0.jar>central=) same
+
+## THIRD-PARTY.txt, the Oracle JDBC paragraph
+Oracle JDBC (ojdbc11-23.26.1.0.0, orai18n-23.26.1.0.0, xdb-23.26.1.0.0, xmlparserv2-23.26.1.0.0): redistributed unmodified under the Oracle
+Free Distribution, Hosting, and Use Terms and Conditions, a copy of which is ORACLE-JDBC-LICENSE.txt;
+no fee is charged for them.

@@ -1,0 +1,14 @@
+{"ssl_mode":"disabled","truststore":"","type":"source_tls","utc":1794800408982000000}
+{"running":"1","type":"agent_status","utc":1794800409784000000}
+{"slot":"vs_inventory","type":"unfinished_resync_restarted","utc":1794800426112000000}
+{"holder":"intake-vs_inventory","reason":"resync restarted after crash","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794800426114000000}
+{"rate":20000.0,"reason":"GRANTED","governor_mode":"NORMAL","after":"","type":"snapshot_permit_granted","utc":1794800426266000000}
+{"rows":93497,"rate":20000.0,"rows_per_s":18688,"type":"snapshot_progress","utc":1794800432170000000}
+{"rows":193555,"rate":20000.0,"rows_per_s":20002,"type":"snapshot_progress","utc":1794800437173000000}
+{"rows":292901,"rate":20000.0,"rows_per_s":19858,"type":"snapshot_progress","utc":1794800442175000000}
+{"rows":393001,"rate":20000.0,"rows_per_s":19935,"type":"snapshot_progress","utc":1794800447197000000}
+{"rows":493001,"rate":20000.0,"rows_per_s":19968,"type":"snapshot_progress","utc":1794800452205000000}
+{"rows":593582,"rate":20000.0,"rows_per_s":20098,"type":"snapshot_progress","utc":1794800457209000000}
+{"rows":693611,"rate":20000.0,"rows_per_s":20000,"type":"snapshot_progress","utc":1794800462211000000}
+{"rows":793197,"rate":20000.0,"rows_per_s":19916,"type":"snapshot_progress","utc":1794800467211000000}
+{"rows":893691,"rate":20000.0,"rows_per_s":20084,"type":"snapshot_progress","utc":1794800472215000000}

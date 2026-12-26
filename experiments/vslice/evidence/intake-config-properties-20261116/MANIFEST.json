@@ -1,0 +1,133 @@
+{
+ "bundle": "experiments/vslice/evidence/intake-config-properties-20261116",
+ "note": "code paths are relative to the repository root",
+ "files": [
+  {
+   "path": "observations/config-copy-compat.txt",
+   "bytes": 23122,
+   "sha256": "13677a79f5c4add2d97db50592233ff25ea5cd6e0f045c23b7c3533ca9b7bdca"
+  },
+  {
+   "path": "observations/go-test-all.txt",
+   "bytes": 118,
+   "sha256": "1afb3a4cbc6433c33647f82df02acf85a36a5e41b066bb2f1dfe3a12b29e29cc"
+  },
+  {
+   "path": "observations/go-test-intake.txt",
+   "bytes": 591,
+   "sha256": "a94f49912fee37aa14f5fc35541b906ce41ddae9246e322f981c3007e5dac917"
+  },
+  {
+   "path": "observations/java-version.txt",
+   "bytes": 37,
+   "sha256": "62584f90912f4a7119f28a93fa24f4e53adcc3bd5074ce83a5fa3e2f05088252"
+  },
+  {
+   "path": "observations/test-preflight.txt",
+   "bytes": 4580,
+   "sha256": "81b2fd5047b011bde7d0ef85171c80b335f8e328dff1e45bd25f2be023eb8782"
+  },
+  {
+   "path": "README.md",
+   "bytes": 6534,
+   "sha256": "75e9437b1d20aeb15db163d435b5b806ad78d533a38ef5b075d6235766d55016"
+  },
+  {
+   "path": "scripts/config-copy-compat.py",
+   "bytes": 13503,
+   "sha256": "d235058e134a1b8f5c11fd82aba34a2b21d829520c29ca64c63588cd20960b55"
+  },
+  {
+   "path": "scripts/KeysProbe.java",
+   "bytes": 1854,
+   "sha256": "91f723a3b580afc74437e0dac2f5c4f3f6c135b66abc776f332cda66aff4fbf0"
+  },
+  {
+   "path": "scripts/manifest.py",
+   "bytes": 2123,
+   "sha256": "c405dac08fa4db3e951cb95dbea2f1b05061e8b243c6d911fea349a71842ff8e"
+  }
+ ],
+ "code": [
+  {
+   "path": "src/properties.go",
+   "bytes": 5854,
+   "sha256": "0189381e8842f4971db711fe5cd88baaeedd29e5ab1a6ae81e8fc815dfba4741"
+  },
+  {
+   "path": "src/properties_probe_test.go",
+   "bytes": 2464,
+   "sha256": "a54f11cfc92f6a658569f3a6115ed3975c278d44ae3c677c28494f3cfbd32994"
+  },
+  {
+   "path": "src/schema_check.go",
+   "bytes": 24398,
+   "sha256": "24f14369fce8373e7140ab7b16b77b7d92f45a2d3fe49fb21e0127a4369d257a"
+  },
+  {
+   "path": "src/schema_check_test.go",
+   "bytes": 7751,
+   "sha256": "4efd5b9ee4e889c4b4506c96433eac618132b942df32785f6170763c8294e2d7"
+  },
+  {
+   "path": "experiments/vslice/preflight.py",
+   "bytes": 54914,
+   "sha256": "2288da00f2eb2301c61d6195a2d65ae1043564e3d4a88eaa86ec80940a51deff"
+  },
+  {
+   "path": "experiments/vslice/test_preflight.py",
+   "bytes": 46747,
+   "sha256": "4f7824b77f4b5328d532a44311d466c1e4b124ce68487b2af12edae83937d49e"
+  },
+  {
+   "path": "experiments/vslice/v1_approval_apply_oracle.py",
+   "bytes": 13048,
+   "sha256": "06692ccb71e12d930fe634570018479e2d6e182bdbd45fe2f19a0a56ad413bb0"
+  },
+  {
+   "path": "experiments/vslice/v1_reconcile_mssql.py",
+   "bytes": 17614,
+   "sha256": "e975b5e0ea31ea9601f60cd8be2d7310e05fbc2616f90e85d5abaaaad942e978"
+  },
+  {
+   "path": "experiments/vslice/v1_reconcile_mysql.py",
+   "bytes": 28425,
+   "sha256": "3c0b575d65019b2ac5c94508688bf5525c811b3450244d5b3dfc3a4e59e9d13b"
+  },
+  {
+   "path": "experiments/vslice/v1_reconcile_oracle.py",
+   "bytes": 23723,
+   "sha256": "f31203b34798978b4beb7f03aa989b2b428ade209a9c7fcbbb309ef7b80a1684"
+  },
+  {
+   "path": "experiments/vslice/v1_resync_approval_mysql.py",
+   "bytes": 15847,
+   "sha256": "cfd396a9af45d3dc04f7d8a4c5dd5e2b66e877d986b1d4f758d189d509d420ba"
+  },
+  {
+   "path": "experiments/vslice/v1_resync_lifecycle_oracle.py",
+   "bytes": 10641,
+   "sha256": "f520145a8d1e7cd18ef23d46a3bf59e570f359bc24df7fe07dab46d3d1c63b94"
+  },
+  {
+   "path": "experiments/vslice/v1_supervise_oracle.py",
+   "bytes": 9107,
+   "sha256": "e8bde025e0763570342d802eec30d3c55b847432d9e4ab12fbb2e342326c582c"
+  },
+  {
+   "path": "experiments/vslice/v2_inventory_withdraw_mysql.py",
+   "bytes": 22113,
+   "sha256": "f9c76868ddee26ce7631b5401c6c965dc9f8ca9c306935dbeb6e4a4bce357fd4"
+  },
+  {
+   "path": "experiments/vslice/v2_inventory_withdraw_oracle.py",
+   "bytes": 24854,
+   "sha256": "077e901fc14a9035122997510688fd4843d0bc79b2c8f5ac722c8f504c3997a5"
+  },
+  {
+   "path": "experiments/vslice/v2_source_budget.py",
+   "bytes": 14874,
+   "sha256": "949c43d3fea5c0f3e1322086e80249c01e022de3b8d55e02d6c549aff4f6ae0c"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+[
+ {
+  "counts": "lot=237670 inspection=1411730 defect=184947 audit=777718",
+  "step": "source",
+  "t": 1.6
+ },
+ {
+  "out": "27.0.0.1:58110/verdandimes\",\"tables\":[\"public.defect\",\"public.inspection\",\"public.lot\"],\"type\":\"schema_approved\",\"unapproved_published\":1,\"utc\":1794840316566572500,\"version\":1,\"wal_head\":\"5/C368020\"}\n",
+  "step": "approved",
+  "t": 2.0
+ },
+ {
+  "exit": null,
+  "pass_s": 868.8,
+  "rows": 1834347,
+  "min_pass_s_at_budget": 91.7,
+  "step": "reconciler",
+  "t": 1109.9
+ },
+ {
+  "reconciler": {
+   "sessions_gone_s": 0.23,
+   "lease_free_s": 9.52,
+   "lease_free_s_after_kill": 9.76
+  },
+  "collector": {
+   "sessions_gone_s": 0.22,
+   "slot_inactive_s": 0.22
+  },
+  "controller": {
+   "sessions_gone_s": 0.22
+  },
+  "step": "stop",
+  "t": 1140.4
+ },
+ {
+  "steps": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "as_written": 3,
+  "step": "withdrawal",
+  "t": 1154.4
+ }
+]

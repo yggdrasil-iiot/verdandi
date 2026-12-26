@@ -1,0 +1,279 @@
+{
+  "run": "D:\\Eidos-Reference-Archive\\working\\runtime\\combo-recovery-20261020-114705",
+  "unit_tests": 16,
+  "cases": {
+    "after_file_commit": {
+      "admitted": 7,
+      "released": 6,
+      "reconciliation_drops": 1,
+      "max_reserved": {
+        "memory_mib": 576,
+        "cpu_milli": 800,
+        "spill_mib": 2048,
+        "slots": 1
+      },
+      "final_reserved": {
+        "memory_mib": 0,
+        "cpu_milli": 0,
+        "spill_mib": 0,
+        "slots": 0
+      },
+      "publications": 5,
+      "journal_records": 122,
+      "sqlite_integrity": "ok"
+    },
+    "after_capture_spool": {
+      "admitted": 7,
+      "released": 6,
+      "reconciliation_drops": 1,
+      "max_reserved": {
+        "memory_mib": 576,
+        "cpu_milli": 800,
+        "spill_mib": 2048,
+        "slots": 1
+      },
+      "final_reserved": {
+        "memory_mib": 0,
+        "cpu_milli": 0,
+        "spill_mib": 0,
+        "slots": 0
+      },
+      "publications": 5,
+      "journal_records": 124,
+      "sqlite_integrity": "ok"
+    },
+    "after_capture_commit": {
+      "admitted": 7,
+      "released": 6,
+      "reconciliation_drops": 1,
+      "max_reserved": {
+        "memory_mib": 576,
+        "cpu_milli": 800,
+        "spill_mib": 2048,
+        "slots": 1
+      },
+      "final_reserved": {
+        "memory_mib": 0,
+        "cpu_milli": 0,
+        "spill_mib": 0,
+        "slots": 0
+      },
+      "publications": 5,
+      "journal_records": 130,
+      "sqlite_integrity": "ok"
+    },
+    "after_backfill_commit": {
+      "admitted": 7,
+      "released": 6,
+      "reconciliation_drops": 1,
+      "max_reserved": {
+        "memory_mib": 576,
+        "cpu_milli": 800,
+        "spill_mib": 2048,
+        "slots": 1
+      },
+      "final_reserved": {
+        "memory_mib": 0,
+        "cpu_milli": 0,
+        "spill_mib": 0,
+        "slots": 0
+      },
+      "publications": 5,
+      "journal_records": 126,
+      "sqlite_integrity": "ok"
+    },
+    "after_generation_intent": {
+      "admitted": 7,
+      "released": 6,
+      "reconciliation_drops": 1,
+      "max_reserved": {
+        "memory_mib": 576,
+        "cpu_milli": 800,
+        "spill_mib": 2048,
+        "slots": 1
+      },
+      "final_reserved": {
+        "memory_mib": 0,
+        "cpu_milli": 0,
+        "spill_mib": 0,
+        "slots": 0
+      },
+      "publications": 5,
+      "journal_records": 123,
+      "sqlite_integrity": "ok"
+    },
+    "after_generation_rename": {
+      "admitted": 7,
+      "released": 6,
+      "reconciliation_drops": 1,
+      "max_reserved": {
+        "memory_mib": 576,
+        "cpu_milli": 800,
+        "spill_mib": 2048,
+        "slots": 1
+      },
+      "final_reserved": {
+        "memory_mib": 0,
+        "cpu_milli": 0,
+        "spill_mib": 0,
+        "slots": 0
+      },
+      "publications": 5,
+      "journal_records": 122,
+      "sqlite_integrity": "ok"
+    },
+    "after_generation_commit": {
+      "admitted": 7,
+      "released": 6,
+      "reconciliation_drops": 1,
+      "max_reserved": {
+        "memory_mib": 576,
+        "cpu_milli": 800,
+        "spill_mib": 2048,
+        "slots": 1
+      },
+      "final_reserved": {
+        "memory_mib": 0,
+        "cpu_milli": 0,
+        "spill_mib": 0,
+        "slots": 0
+      },
+      "publications": 5,
+      "journal_records": 118,
+      "sqlite_integrity": "ok"
+    },
+    "dag_publish": {
+      "admitted": 7,
+      "released": 5,
+      "reconciliation_drops": 2,
+      "max_reserved": {
+        "memory_mib": 576,
+        "cpu_milli": 800,
+        "spill_mib": 2048,
+        "slots": 1
+      },
+      "final_reserved": {
+        "memory_mib": 0,
+        "cpu_milli": 0,
+        "spill_mib": 0,
+        "slots": 0
+      },
+      "publications": 5,
+      "journal_records": 139,
+      "sqlite_integrity": "ok"
+    },
+    "after_background_complete": {
+      "admitted": 7,
+      "released": 6,
+      "reconciliation_drops": 1,
+      "max_reserved": {
+        "memory_mib": 576,
+        "cpu_milli": 800,
+        "spill_mib": 2048,
+        "slots": 1
+      },
+      "final_reserved": {
+        "memory_mib": 0,
+        "cpu_milli": 0,
+        "spill_mib": 0,
+        "slots": 0
+      },
+      "publications": 5,
+      "journal_records": 120,
+      "sqlite_integrity": "ok"
+    }
+  },
+  "source_sha256": {
+    "src/causal_extra.go": "9c745b616c80e8291b1569667e4b9996ff5f0dca440bafa92c300887c3ea6bab",
+    "src/combo_recovery.go": "95fa68fc8f1d9dcd272a4d7b2fc5a3b0103d32b6a3409b52d79eb84c75d7b07d",
+    "src/controller_recovery.go": "53cb27577ee915d0488f63c74671dbd21a9d60aa2ca12b8a8373bf09a58db456",
+    "src/control_integration.go": "d3d9fe3ecd2959017ea0cb3951e3e29cc1c9c89b157a96bddc3ba516004b421f",
+    "src/go.mod": "cc051297929730c3ab535ad70b302dd80041ba3b4a36fd61896e0cce4b2de9f4",
+    "src/go.sum": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834",
+    "src/input_guard_windows.go": "a9423f8036b998dc60741dc785d7932db3983824580e9634fa01e89731d3755a",
+    "src/main.go": "f688c6b841211f373bd0871003201605688aeb3feaff6d402f291035ba999871",
+    "src/native.go": "ee39dfa0072fbd7e6507761d6bd16bf5ac274ab194e39ba2ffb1dbc4f0372382",
+    "src/pgseed.go": "9595638d0e7796e76ea7537ae87639a051cf6504cb2e28c2ced9f2dac8a3b7f8",
+    "src/policies.go": "cbb17f7b80fd51c23c5809ae87dbf2bb382ff7c1afcdc1dbf7d54693194d6fe7",
+    "src/task_service.go": "28a046af4bde690775ec3654e0f0a2849d7d1ec2bcdeed12c2502f8545845780",
+    "src/task_service_test.go": "9b969db1515b9be091c5e1c96eee350a2304f121bbe1453b593a30b4f805f5a6",
+    "src/pgengine/credits.go": "462c2e2bb47cbab7287e2958d22dbc30fef85880fa60a3ef7933f772912047ac",
+    "src/pgengine/go.mod": "54ab7d246ac4a05a12103e04a8a977af8963fd7e979bb00888ed55eda21785d6",
+    "src/pgengine/go.sum": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834",
+    "src/pgengine/main.go": "8feeefaf306f321cc9c00c5bec5c2cd5fc87309bc72f2af12c3bf9d5d70878c6",
+    "src/pgengine/native.go": "758e7e1b6cf6944ebc2afe8acf5335cca09efbf47827e73bdbbaaddfcacca74a",
+    "src/pgengine/recovery.go": "cea3718ab2138130725adbc6951ea299e127863ee9a7e983b83e8ee99295f761",
+    "src/pgengine/recovery_test.go": "a1ac77d2c214ef75d77662311321591a1c37700d80edec1cb01ae580ad20023a",
+    "src/pgengine/supervision.go": "6e647bdd81ec50e9a713d5365eae006d850095e1a82ae3ec965763598a7d54ec",
+    "src/internal/control/control.go": "47576e25fd843d00543bb1e2db1e975c6d999a2e971b6969a573422e4e1be320",
+    "src/internal/control/control_test.go": "14ce1f5b8fac64962eab92f36a9bfdf6bd78cfe8de1b38abcfb7abf50d9ba5e4",
+    "src/internal/control/recovery.go": "c29dd7bfb4bf15be802893515be045b42fab11bf923286af17016f3b671c67a7",
+    "src/internal/control/recovery_test.go": "cf225ce3492c4b94e63b7d58c0cb6c19d23e3f0434485ea8fdcf189d5ee7b7a5",
+    "src/internal/local/controller_windows.go": "b640758a12ef1cbe49573d3246e0587975a7ff4ab8e3b285d5effa1cfe13e285",
+    "src/internal/local/local_windows.go": "033854a68a52af6eac646d69bea6af1cbf5a111518bf2cf24cf693bbfec5bdb3",
+    "tools/build.ps1": "2dd942ac7b432350c59e80ba8b77751394eabce732d3f6d717ea621b9370e891",
+    "tools/cleanup_reference_archive.py": "2b29ae763f0cf4c371cca1a168307d1312d0429728631cb5b30c95be521dabfa",
+    "tools/layout.py": "0d8e09de446d3dab6069dbd378ca5790916e5c19a55aa071e4f0cd9d08a0b7c5",
+    "tools/prepare_inputs.py": "136ae9755f73405eeab0887bedccd7ddcb95309cbd4637d62790fbe713d40a71",
+    "tools/run_experiment.py": "50c78e75a86d29c1d22a8853cb6aa612f02fe60bf058a83b2d906373cc72eb1c",
+    "tools/test.ps1": "3a71a26f843a930db7c431ed76988d55270a6b90329cb99f5ae7f250d07d844a",
+    "tools/verify_archive.py": "7addefc518f6d0493ed41f9c056e70f70a143fb8296136bd70c24e5c5e0f6632",
+    "tools/verify_combo_recovery.py": "19165d5c41956ef6f18111c222c06d1e929be2e83d38e32600f1d86641d27e0f",
+    "tools/verify_migration.py": "9cffe985b38c1fde4bea9fc17a11b357ac9dc944f42ca1c6ae4828ec567e73bd",
+    "experiments/control/analyze_failure_window.py": "e2b51c1cb509d08319da253e8177896682ddd43bfa3f110c4a6a04ef33698b50",
+    "experiments/control/analyze_guard.py": "47fd71e55bf42715a880c36e6e57237a0a3b68eb0cabe3de15421650dc94dfac",
+    "experiments/control/audit_candidate.py": "0df8defd026409d762528326a85cee4c14c204fd7ba95e26b37d12bf3aecc3ae",
+    "experiments/control/audit_control.py": "2ca1311f1e6043d275944626faa61d9264e348f41fd87c1b7770d7d3900c4f0c",
+    "experiments/control/audit_diagnostic.py": "6d54c06225dbc8dd2226dfeda4e6dca4025efd82403b36c94bc448d37bc30734",
+    "experiments/control/audit_guard.py": "6bacd45d0bd08bf33bc918730047c96915c8be7a9a3abbee86d1c8c0af613e24",
+    "experiments/control/audit_guard_common.py": "ac7b539b4c71804cf27acb2b8634acfee586626f7b36e5c94613ff0ca41dda28",
+    "experiments/control/audit_mixed.py": "7dab7f52a20574b6dceeae7caca8a92f9cdb35c6371485b7fc4de15c58d9a753",
+    "experiments/control/automatic_recovery.py": "b0fc4885aad956a6a2d15d55ae12b92141dc8b7498e57f3e5acaec24223f6690",
+    "experiments/control/bench.py": "42a64badf0479ed8508957a186e456e4c1063c0a934379d76071b559b9a08a62",
+    "experiments/control/campaign_causal.py": "48855bd746b943842b48d7353315d356b8a73dda9ce76e6cbcdd056f3198a9b5",
+    "experiments/control/campaign_light.py": "b1fd71b0f73ff9cb31150a5942ecf0bcdb111b9795698705e9b353ca70feb365",
+    "experiments/control/cause.py": "264056bfebbaffacaa452b8009e6b6b42ee31f4398fd563b437caa73df9a5f57",
+    "experiments/control/combine_campaigns.py": "28fe4b07af1503dfcf87e4d24c934b49855395224bcd36f029f99a802fe9c4a3",
+    "experiments/control/combo_recovery.py": "7fc8d2f382e8291da53dfa0aeae96772b4baa8329f3d678607f5d3d7eb0e284c",
+    "experiments/control/controller_recovery.py": "eecb39e446249dce0dc21ebf77052096cec8b714c64452ad14a333a18f941fab",
+    "experiments/control/disk_pdh.py": "d60907cf78e9100fe2881e2728f795adb543787e7abbab0f22120a6442601684",
+    "experiments/control/fast_oracle.py": "30fb5753a897782385251cd11037b507c210d2b661daa09fc5740e0e879383df",
+    "experiments/control/functional_burst.py": "46f27b100c2fcd46e5d1654521368f361ff416d0f5543265d03d08ec91f139a1",
+    "experiments/control/functional_confirmed.py": "36d40a2ff198b64644a95d6d69382ca961e7739a4b0bf65057b62de2f5e232df",
+    "experiments/control/functional_guard.py": "bebf98422b0d7455df47a34d55d0417f240f575da53da5cc0032def2f5469527",
+    "experiments/control/gomax_control.py": "d94568720400855b934eb1e54910d721ffea4e981d108cd62690ea99f501613e",
+    "experiments/control/guard_campaign.py": "0c4af0e0f24d09644a0e22f8b8c0714b855dad417a72722e2efdd4857b824c41",
+    "experiments/control/guard_direct.py": "0b3d8346e4949a5a16f9052a19a45924f2655cbbd4bc7658f17740d36072c7e7",
+    "experiments/control/host_probe.py": "42148f1fdbc36fb259d7e9e20806131ac7b0db23df89fa7599915c129b0ff81f",
+    "experiments/control/make_guard_report.py": "b6729c2b6aa988303d9bf62aec79f6d92914f4239c38cc94bff2346761cd062c",
+    "experiments/control/make_report.py": "bf3e50ed7cb5c92fcf0c176f1c806e877849e3e179a74fa0c508dc15020f6ed0",
+    "experiments/control/mixed.py": "aeda2673f8ad1713c5877db27b20e5a72c97d5eec594dc570613e9b1fbabb8f9",
+    "experiments/control/mixed_recovery.py": "5e20bcfb9d44e93eb4e93b27cc1387fc995f6200ef3392da069a11acf022461f",
+    "experiments/control/mixed_validated.py": "92b8e3c49ed5f0230c5ba08cca4ca8a6907eff3823ab34ca9f5e416117a0df0e",
+    "experiments/control/ops.py": "7beece57ab821eb0fea41be972b4d8882e934d84008e63dbb853bb0ce7b4b556",
+    "experiments/control/pack_admission.py": "eb234a93f207a940f42bdf361db66c4637a39f84c2d36fe85ab58c69277c07dd",
+    "experiments/control/phase_match.py": "4d2ff4e5cb815fb5280a7b9b4068924b70791e7842c271daf876dd0ddb50c39b",
+    "experiments/control/plot_causes.py": "f7025f89074beb28661295cb93dcbbeabb923208bc8a42c1753825805cf85449",
+    "experiments/control/profile_mixed.py": "c0572417acebef556e048a442e3680b4f709d08f9ad6b638180d2a490ef11869",
+    "experiments/control/profile_startup.py": "9704ac0392168da9e15ed7cdc9a0cda2f529e7ab99ea5e67bf879d51a798668b",
+    "experiments/control/ramp_final.py": "8e765ea4c93ffdafc4ea0437d4655ee1368d570562d8fb1577f94fc36e71c5c3",
+    "experiments/control/ramp_profile.py": "c73cbbb2b075c67951bd3c6a6ab0783cd7aea9fbe7bda5e5be94fdd898392c76",
+    "experiments/control/ramp_stage.py": "c231aacb4872a865a3078d6a44f07591690b8df9bdf96502a05c592164564a3c",
+    "experiments/control/real_guard.py": "fe7ac660aaddc6c9d9f79d536e76886473573b51b2d45437a44109217ebb881c",
+    "experiments/control/report.py": "2bcb6aed31ea588cd204afbd65d6c9182a971ead8941cf8322c9441a9cee0a6e",
+    "experiments/control/report_admission.py": "d435666e7635e371663223422d4f13a77a2ce766e37d76bcfb7f56ad32869fc7",
+    "experiments/control/validate_candidate.py": "76648a07c553e4236d8cf5007f80c30d4d286aa491bdf9aacb5479bff4d7336e",
+    "experiments/control/validate_diagnostic.py": "2603c49a1125a46e362ddda0b79c4d55189920afc906d2735f767dffe7a6dad3",
+    "experiments/control/validate_placement.py": "d09315bb54e34a9402c3b37cf1cb05a5e3c7335f8c93fdfea98c7408d91052bc",
+    "experiments/control/validate_strict.py": "94a3a1efdcf4680199598736e8ad57bd6df898437281dc1c360dd378c4cb1f4b",
+    "experiments/control/winjob.py": "e558fd8dbc6ebd65dda20e0ad0fb6a4022d706d25622d60637f5e899ea4dbcf3"
+  },
+  "binary_sha256": {
+    "eidos-fanout.exe": "6a78b26807b7ea8e816dbc051375b76ba7a0e19e1ae927256772be63b237a91d",
+    "eidos-bg.exe": "8ed15289517b96dc0edac27a3d98d1b350da5ef70543220bafbffaa9295b4524",
+    "duckdb.exe": "2c6a856516a9efb863482a9146242eba5ad919029a082ff773f4770ae0a7816b",
+    "sqlite3.dll": "b70b696ed2e198dc338e903df2b7569c4bb732e746af36d74d68687b06ccce68",
+    "frozen-limits.json": "83228e5a87a0cd5daa266fad7ca72aa2bcc50a5a58e39a875255716c9ac678f2"
+  },
+  "passed": true
+}

@@ -1,0 +1,5 @@
+## 2026-11-17T02:46:45Z source sessions while running
+verdandi_capture	Sleep	2
+verdandi_capture	Binlog Dump GTID	1
+verdandi_reconcile	Sleep	1
+verdandi_monitor	Sleep	1

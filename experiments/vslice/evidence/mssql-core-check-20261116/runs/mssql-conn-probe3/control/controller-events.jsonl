@@ -1,0 +1,4 @@
+{"cpu_flags": 5, "cpu_rate": 1000, "exclusive_owner": true, "job": 428, "job_name": "Local\\Verdandi-Controller-88ff5548f72bbdaebae56653ae53cb5d7d7aa53ba97690921bf6aec55361a9a0", "memory_mib": 1024, "owner": "Go Local Executor", "previous_job_found": false, "previous_tree_fenced": true, "type": "local_root_limits", "utc": 1794800489825946600}
+{"slot": "vs_inventory", "source_engine": "mssql", "type": "capture_metrics_started", "utc": 1794800489828592400}
+{"epoch": 1, "pending": 0, "previous_tree_fenced": true, "tasks": 0, "type": "controller_reconciled", "utc": 1794800489843021400}
+{"capacity": {"memory_mib": 768, "cpu_milli": 800, "spill_mib": 4096, "slots": 3}, "epoch": 1, "slots": 3, "type": "controller_ready", "url": "http://127.0.0.1:58102", "utc": 1794800489843021400}

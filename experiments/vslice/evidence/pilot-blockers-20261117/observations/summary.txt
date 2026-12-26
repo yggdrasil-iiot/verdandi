@@ -1,0 +1,47 @@
+[pg]
+  2026-11-17T03:52:47Z check    exit 0 1.8 s  WARN  secrets_file can be read by NT AUTHORITY\Authenticated Users, BUILTIN\Users; limit it to the operator, e
+  2026-11-17T03:52:50Z check    exit 0 1.1 s
+  2026-11-17T03:52:52Z approve  exit 0 3.4 s
+  2026-11-17T03:52:56Z start    exit 0 193.8 s
+  2026-11-17T03:58:42Z status   exit 0 0.8 s
+  2026-11-17T03:58:44Z check    exit 0 2.1 s
+  2026-11-17T04:14:16Z stop     exit 0 1.2 s
+  2026-11-17T04:14:18Z start    exit 0 8.8 s
+  2026-11-17T04:14:27Z stop     exit 0 0.8 s
+[mysql]
+  2026-11-17T03:52:48Z check    exit 0 1 s  WARN  secrets_file can be read by NT AUTHORITY\Authenticated Users, BUILTIN\Users; limit it to the operator, e
+  2026-11-17T03:52:51Z check    exit 0 1.2 s
+  2026-11-17T03:52:55Z approve  exit 0 0.6 s
+  2026-11-17T03:56:10Z start    exit 0 128.8 s
+  2026-11-17T03:58:43Z status   exit 0 0.7 s
+  2026-11-17T03:58:46Z check    exit 0 2.2 s
+  2026-11-17T04:14:15Z stop     exit 0 1.3 s
+[conflict]
+  2026-11-17T03:58:48Z check    exit 1 2 s  FAIL  port 58202 is in use by PID 12384
+[component events, all starts of each kit]
+  pg: controller_ready 2, capture_started 2, resync 1, reconcile_pass 1, reconcile_diverged 0
+    controller_ready url http://127.0.0.1:58102 (logs)
+    controller_ready url http://127.0.0.1:58102 (20261117-131420)
+  mysql: controller_ready 1, capture_started 1, resync 1, reconcile_pass 3, reconcile_diverged 0
+    controller_ready url http://127.0.0.1:58202 (logs)
+[command lines]
+  ## 2026-11-17T03:58:42Z both kits running
+  processes: 8; passwords checked: 1; password occurrences in command lines: 0; @ references: 14
+  ## 2026-11-17T04:14:18Z both kits stopped
+  processes: 0; passwords checked: 1; password occurrences in command lines: 0; @ references: 0
+  ## 2026-11-17T04:14:27Z pg restarted
+  processes: 4; passwords checked: 1; password occurrences in command lines: 0; @ references: 8
+  ## 2026-11-17T04:14:28Z all stopped
+  processes: 0; passwords checked: 1; password occurrences in command lines: 0; @ references: 0
+[DSN folders]
+  2026-11-17T03:52:55Z after pg approve <rehearsal4>\pg\state\secrets-approve -> absent
+  2026-11-17T03:52:56Z after mysql approve <rehearsal4>\mysql\state\secrets-approve -> absent
+  2026-11-17T03:58:42Z pg running <rehearsal4>\pg\state\secrets -> rehearsal 4\pg\state\secrets <host>\<operator>:(OI)(CI)(F)
+  2026-11-17T03:58:42Z mysql running <rehearsal4>\mysql\state\secrets -> rehearsal 4\mysql\state\secrets <host>\<operator>:(OI)(CI)(F)
+  2026-11-17T04:14:16Z mysql stopped <rehearsal4>\mysql\state\secrets -> absent
+  2026-11-17T04:14:18Z pg stopped <rehearsal4>\pg\state\secrets -> absent
+  2026-11-17T04:14:27Z pg restarted <rehearsal4>\pg\state\secrets -> rehearsal 4\pg\state\secrets <host>\<operator>:(OI)(CI)(F)
+  2026-11-17T04:14:28Z pg stopped again <rehearsal4>\pg\state\secrets -> absent
+[reconcile wait]
+  pg reconcile_pass after 717.7 s of waiting
+  mysql reconcile_pass after 0 s of waiting

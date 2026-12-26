@@ -1,0 +1,15 @@
+=== RUN   TestPropsProbe
+    properties_probe_test.go:21: VERDANDI_PROPS_LIST not set
+--- SKIP: TestPropsProbe (<t>s)
+=== RUN   TestIntakeConfigReplacesColumns
+--- PASS: TestIntakeConfigReplacesColumns (<t>s)
+=== RUN   TestIntakeConfigReadsLogicalLines
+--- PASS: TestIntakeConfigReadsLogicalLines (<t>s)
+=== RUN   TestJavaSplitComma
+--- PASS: TestJavaSplitComma (<t>s)
+=== RUN   TestIntakeConfigRefusesNames
+--- PASS: TestIntakeConfigRefusesNames (<t>s)
+=== RUN   TestIntakeConfigTablesMustMatchApproval
+--- PASS: TestIntakeConfigTablesMustMatchApproval (<t>s)
+PASS
+ok  	verdandifanout	<t>s

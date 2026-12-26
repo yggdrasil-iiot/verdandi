@@ -1,0 +1,157 @@
+{"cpu_flags": 5, "cpu_rate": 1000, "exclusive_owner": true, "job": 408, "job_name": "Local\\Verdandi-Controller-632f8f8d02a50539b868f71a4e3a5c69b5bc198bb657ed6213424a1a0217e304", "memory_mib": 1024, "owner": "Go Local Executor", "previous_job_found": false, "previous_tree_fenced": true, "type": "local_root_limits", "utc": 1794844033435810800}
+{"slot": "vs_s5", "source_engine": "oracle", "type": "capture_metrics_started", "utc": 1794844033438414500}
+{"epoch": 1, "pending": 0, "previous_tree_fenced": true, "tasks": 0, "type": "controller_reconciled", "utc": 1794844033451933600}
+{"capacity": {"memory_mib": 768, "cpu_milli": 800, "spill_mib": 4096, "slots": 3}, "epoch": 1, "slots": 3, "type": "controller_ready", "url": "http://127.0.0.1:58102", "utc": 1794844033452456700}
+{"attempt": 1, "error": "", "id": "lot_trace-worker-kill", "state": "RUNNING", "type": "task_state", "utc": 1794844087962902200}
+{"attempt": 1, "id": "lot_trace-worker-kill", "spec_sha": "9bbf93c7be63bcc1bc796bc48c0826b2a21cf840af07bdbf3c5305ea0d81c055", "type": "task_attempt_started", "utc": 1794844088189319600, "work_file": "<runs>\\core371-oraclemes\\recovery\\control\\executions\\076efb3c29a32ed837246fffd52ffd4928f5aa4093407365a5db54c3718731d5\\attempt-1-epoch-1\\work.json", "worker_pid": 2816}
+{"attempt": 1, "error": "exit status 15", "id": "lot_trace-worker-kill", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794844088221453200, "worker_pid": 2816}
+{"attempt": 1, "id": "lot_trace-worker-kill", "type": "task_attempt_storage_cleaned", "utc": 1794844088221997900}
+{"attempt": 1, "error": "exit status 15", "id": "lot_trace-worker-kill", "state": "RETRY_WAIT", "type": "task_state", "utc": 1794844088224686400}
+{"attempt": 1, "id": "lot_trace-worker-kill", "next_attempt": 2, "type": "task_retry_scheduled", "utc": 1794844088224686400}
+{"attempt": 2, "error": "", "id": "lot_trace-worker-kill", "state": "RUNNING", "type": "task_state", "utc": 1794844088811483700}
+{"attempt": 2, "id": "lot_trace-worker-kill", "spec_sha": "9bbf93c7be63bcc1bc796bc48c0826b2a21cf840af07bdbf3c5305ea0d81c055", "type": "task_attempt_started", "utc": 1794844088827093400, "work_file": "<runs>\\core371-oraclemes\\recovery\\control\\executions\\076efb3c29a32ed837246fffd52ffd4928f5aa4093407365a5db54c3718731d5\\attempt-2-epoch-1\\work.json", "worker_pid": 30440}
+{"name": "lot_trace", "type": "inputs_ready", "utc": 1794844088940080800, "worker_pid": 30440}
+{"attempt": 2, "engine_pid": 25304, "name": "lot_trace", "type": "engine_started", "utc": 1794844089099176100, "worker_pid": 30440}
+{"lease_age_ms": 143, "pid": 30440, "reason": "policy_NORMAL", "role": "compute", "type": "health_diagnostic", "utc": 1794844089203985000}
+{"attempt": 2, "name": "lot_trace", "type": "staging_ready", "utc": 1794844089917282000, "worker_pid": 30440}
+{"bytes": 414, "name": "lot_trace", "sha": "60cf56b04ddbd66b9ffec58575742cc92d32792f86c466cd3d24b6f399bf0ee1", "type": "result", "utc": 1794844089921964500}
+{"attempt": 2, "error": "<nil>", "id": "lot_trace-worker-kill", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794844089926303700, "worker_pid": 30440}
+{"attempt": 2, "id": "lot_trace-worker-kill", "type": "task_attempt_storage_cleaned", "utc": 1794844089926839100}
+{"attempt": 2, "id": "lot_trace-worker-kill", "output": {"Path": "<runs>\\core371-oraclemes\\recovery\\control\\lot_trace-worker-kill\\output.csv", "SHA": "60cf56b04ddbd66b9ffec58575742cc92d32792f86c466cd3d24b6f399bf0ee1", "Bytes": 414, "Rows": 16}, "type": "task_published", "utc": 1794844090023899700}
+{"id": "lot_trace-worker-kill", "type": "external_execution_finished", "utc": 1794844090025002900}
+{"attempt": 1, "error": "", "id": "yield-controller-kill", "state": "RUNNING", "type": "task_state", "utc": 1794844092539192900}
+{"attempt": 1, "id": "yield-controller-kill", "spec_sha": "699c4524edce2db68885333df21c0ac1e7d6769bab3fe1e9afcbd73ff6d3de4b", "type": "task_attempt_started", "utc": 1794844092554037600, "work_file": "<runs>\\core371-oraclemes\\recovery\\control\\executions\\a216bfc25f95dbe466238cdd93c317e697ac6bcc1d7a609d0254bc0f1907c46b\\attempt-1-epoch-1\\work.json", "worker_pid": 22904}
+{"cpu_flags": 5, "cpu_rate": 1000, "exclusive_owner": true, "job": 408, "job_name": "Local\\Verdandi-Controller-632f8f8d02a50539b868f71a4e3a5c69b5bc198bb657ed6213424a1a0217e304", "memory_mib": 1024, "owner": "Go Local Executor", "previous_job_found": false, "previous_tree_fenced": true, "type": "local_root_limits", "utc": 1794844092615809400}
+{"slot": "vs_s5", "source_engine": "oracle", "type": "capture_metrics_started", "utc": 1794844092631504100}
+{"attempt": 2, "epoch": 2, "id": "lot_trace-worker-kill", "type": "task_committed_reconciled", "utc": 1794844092651373800}
+{"epoch": 2, "pending": 1, "previous_tree_fenced": true, "tasks": 2, "type": "controller_reconciled", "utc": 1794844092734361100}
+{"capacity": {"memory_mib": 768, "cpu_milli": 800, "spill_mib": 4096, "slots": 3}, "epoch": 2, "slots": 3, "type": "controller_ready", "url": "http://127.0.0.1:58102", "utc": 1794844092734886400}
+{"attempt": 2, "error": "", "id": "yield-controller-kill", "state": "RUNNING", "type": "task_state", "utc": 1794844093610300400}
+{"attempt": 2, "id": "yield-controller-kill", "spec_sha": "699c4524edce2db68885333df21c0ac1e7d6769bab3fe1e9afcbd73ff6d3de4b", "type": "task_attempt_started", "utc": 1794844093807682700, "work_file": "<runs>\\core371-oraclemes\\recovery\\control\\executions\\a216bfc25f95dbe466238cdd93c317e697ac6bcc1d7a609d0254bc0f1907c46b\\attempt-2-epoch-2\\work.json", "worker_pid": 30996}
+{"name": "yield", "type": "inputs_ready", "utc": 1794844093903568500, "worker_pid": 30996}
+{"attempt": 2, "engine_pid": 28820, "name": "yield", "type": "engine_started", "utc": 1794844093915926100, "worker_pid": 30996}
+{"lease_age_ms": 217, "pid": 30996, "reason": "policy_NORMAL", "role": "compute", "type": "health_diagnostic", "utc": 1794844094019644400}
+{"attempt": 2, "name": "yield", "type": "staging_ready", "utc": 1794844094699925200, "worker_pid": 30996}
+{"bytes": 288, "name": "yield", "sha": "223a2e0d9605108d0a13ff1bd2375cda61b65e0af1c46182a919613476a2d991", "type": "result", "utc": 1794844094702046300}
+{"attempt": 2, "error": "<nil>", "id": "yield-controller-kill", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794844094706356400, "worker_pid": 30996}
+{"attempt": 2, "id": "yield-controller-kill", "type": "task_attempt_storage_cleaned", "utc": 1794844094706356400}
+{"attempt": 2, "id": "yield-controller-kill", "output": {"Path": "<runs>\\core371-oraclemes\\recovery\\control\\yield-controller-kill\\output.csv", "SHA": "223a2e0d9605108d0a13ff1bd2375cda61b65e0af1c46182a919613476a2d991", "Bytes": 288, "Rows": 12}, "type": "task_published", "utc": 1794844094786617300}
+{"id": "yield-controller-kill", "type": "external_execution_finished", "utc": 1794844094787322600}
+{"attempt": 1, "error": "", "id": "yield-m1", "state": "RUNNING", "type": "task_state", "utc": 1794844262924923600}
+{"attempt": 1, "id": "yield-m1", "spec_sha": "b8987bc52f0be0545a654080fba9a9804b3616f9e55d8c008fda82c9b2e3e460", "type": "task_attempt_started", "utc": 1794844263108951600, "work_file": "<runs>\\core371-oraclemes\\recovery\\control\\executions\\df035bf2dd6c108c6127434168d30f0d2b19a52592f2e5869b13565b7efa9b6b\\attempt-1-epoch-2\\work.json", "worker_pid": 33340}
+{"name": "yield", "type": "inputs_ready", "utc": 1794844263180693700, "worker_pid": 33340}
+{"attempt": 1, "engine_pid": 16896, "name": "yield", "type": "engine_started", "utc": 1794844263298651900, "worker_pid": 33340}
+{"lease_age_ms": 191, "pid": 33340, "reason": "policy_NORMAL", "role": "compute", "type": "health_diagnostic", "utc": 1794844263402050300}
+{"attempt": 1, "name": "yield", "type": "staging_ready", "utc": 1794844263831180100, "worker_pid": 33340}
+{"bytes": 288, "name": "yield", "sha": "fe8a050c7ef40c997df603e14462120957b56017048f32a0d97db04fdaa36dcf", "type": "result", "utc": 1794844263833296400}
+{"attempt": 1, "error": "<nil>", "id": "yield-m1", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794844263836168000, "worker_pid": 33340}
+{"attempt": 1, "id": "yield-m1", "type": "task_attempt_storage_cleaned", "utc": 1794844263836168000}
+{"attempt": 1, "id": "yield-m1", "output": {"Path": "<runs>\\core371-oraclemes\\recovery\\control\\yield-m1\\output.csv", "SHA": "fe8a050c7ef40c997df603e14462120957b56017048f32a0d97db04fdaa36dcf", "Bytes": 288, "Rows": 12}, "type": "task_published", "utc": 1794844263899334200}
+{"id": "yield-m1", "type": "external_execution_finished", "utc": 1794844263899863800}
+{"attempt": 1, "error": "", "id": "yield-m3", "state": "RUNNING", "type": "task_state", "utc": 1794844303551318200}
+{"attempt": 1, "id": "yield-m3", "spec_sha": "c9940e79b84428e333e62656c7e2bffdb48f94a73e80a316e158e035983e5465", "type": "task_attempt_started", "utc": 1794844303673154700, "work_file": "<runs>\\core371-oraclemes\\recovery\\control\\executions\\087ce1def7bdb63feafa569106114e881e687d0c868edf25af2bd9c5e3e9d6bd\\attempt-1-epoch-2\\work.json", "worker_pid": 10380}
+{"name": "yield", "type": "inputs_ready", "utc": 1794844303733685500, "worker_pid": 10380}
+{"attempt": 1, "engine_pid": 23500, "name": "yield", "type": "engine_started", "utc": 1794844303811457500, "worker_pid": 10380}
+{"lease_age_ms": 191, "pid": 10380, "reason": "policy_NORMAL", "role": "compute", "type": "health_diagnostic", "utc": 1794844303914016000}
+{"attempt": 1, "name": "yield", "type": "staging_ready", "utc": 1794844304251279700, "worker_pid": 10380}
+{"bytes": 288, "name": "yield", "sha": "fe8a050c7ef40c997df603e14462120957b56017048f32a0d97db04fdaa36dcf", "type": "result", "utc": 1794844304252818200}
+{"attempt": 1, "error": "<nil>", "id": "yield-m3", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794844304255526600, "worker_pid": 10380}
+{"attempt": 1, "id": "yield-m3", "type": "task_attempt_storage_cleaned", "utc": 1794844304255526600}
+{"attempt": 1, "id": "yield-m3", "output": {"Path": "<runs>\\core371-oraclemes\\recovery\\control\\yield-m3\\output.csv", "SHA": "fe8a050c7ef40c997df603e14462120957b56017048f32a0d97db04fdaa36dcf", "Bytes": 288, "Rows": 12}, "type": "task_published", "utc": 1794844304306854800}
+{"id": "yield-m3", "type": "external_execution_finished", "utc": 1794844304307851700}
+{"attempt": 1, "error": "", "id": "defect_pareto-m3", "state": "RUNNING", "type": "task_state", "utc": 1794844304534344600}
+{"attempt": 1, "id": "defect_pareto-m3", "spec_sha": "e27f8a9c222a94c67aefecd5f1828d8e6e48e01adfc251735a78bbf1581bc874", "type": "task_attempt_started", "utc": 1794844304545072700, "work_file": "<runs>\\core371-oraclemes\\recovery\\control\\executions\\12e3cbe216d9be639ca99c5cee85dbdec531a85b754fc1b6f76582c431a07678\\attempt-1-epoch-2\\work.json", "worker_pid": 26664}
+{"name": "defect_pareto", "type": "inputs_ready", "utc": 1794844304558405500, "worker_pid": 26664}
+{"attempt": 1, "engine_pid": 32584, "name": "defect_pareto", "type": "engine_started", "utc": 1794844304565885500, "worker_pid": 26664}
+{"attempt": 1, "name": "defect_pareto", "type": "staging_ready", "utc": 1794844304657563200, "worker_pid": 26664}
+{"bytes": 976, "name": "defect_pareto", "sha": "23b1743cf1aede1b2d52a89688dc99cf6e385ce1da2e42eb9e9d154701efafa3", "type": "result", "utc": 1794844304659006700}
+{"attempt": 1, "error": "<nil>", "id": "defect_pareto-m3", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794844304661976800, "worker_pid": 26664}
+{"attempt": 1, "id": "defect_pareto-m3", "type": "task_attempt_storage_cleaned", "utc": 1794844304661976800}
+{"attempt": 1, "id": "defect_pareto-m3", "output": {"Path": "<runs>\\core371-oraclemes\\recovery\\control\\defect_pareto-m3\\output.csv", "SHA": "23b1743cf1aede1b2d52a89688dc99cf6e385ce1da2e42eb9e9d154701efafa3", "Bytes": 976, "Rows": 49}, "type": "task_published", "utc": 1794844304666086600}
+{"id": "defect_pareto-m3", "type": "external_execution_finished", "utc": 1794844304666615700}
+{"attempt": 1, "error": "", "id": "lot_trace-m3", "state": "RUNNING", "type": "task_state", "utc": 1794844305632340200}
+{"attempt": 1, "id": "lot_trace-m3", "spec_sha": "22b300dc675eb97d684d70c3b4273ec5595bf9b21a56d21f3f92cee553c2b44c", "type": "task_attempt_started", "utc": 1794844305643408100, "work_file": "<runs>\\core371-oraclemes\\recovery\\control\\executions\\152543d3b774e1aea5135a8ab268ff44b3ae68cdb09e2afddce578f116919586\\attempt-1-epoch-2\\work.json", "worker_pid": 19052}
+{"name": "lot_trace", "type": "inputs_ready", "utc": 1794844305708053900, "worker_pid": 19052}
+{"attempt": 1, "engine_pid": 17212, "name": "lot_trace", "type": "engine_started", "utc": 1794844305716860500, "worker_pid": 19052}
+{"lease_age_ms": 194, "pid": 19052, "reason": "policy_NORMAL", "role": "compute", "type": "health_diagnostic", "utc": 1794844305818990500}
+{"attempt": 1, "name": "lot_trace", "type": "staging_ready", "utc": 1794844306216774700, "worker_pid": 19052}
+{"bytes": 443, "name": "lot_trace", "sha": "55d005ee1da66447cea58e55bf4681dfaa35533d844c94b3421530ccff2496b9", "type": "result", "utc": 1794844306218345200}
+{"attempt": 1, "error": "<nil>", "id": "lot_trace-m3", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794844306221406900, "worker_pid": 19052}
+{"attempt": 1, "id": "lot_trace-m3", "type": "task_attempt_storage_cleaned", "utc": 1794844306221406900}
+{"attempt": 1, "id": "lot_trace-m3", "output": {"Path": "<runs>\\core371-oraclemes\\recovery\\control\\lot_trace-m3\\output.csv", "SHA": "55d005ee1da66447cea58e55bf4681dfaa35533d844c94b3421530ccff2496b9", "Bytes": 443, "Rows": 17}, "type": "task_published", "utc": 1794844306273964800}
+{"id": "lot_trace-m3", "type": "external_execution_finished", "utc": 1794844306274481900}
+{"attempt": 1, "error": "", "id": "yield-m6", "state": "RUNNING", "type": "task_state", "utc": 1794844344131295100}
+{"attempt": 1, "id": "yield-m6", "spec_sha": "cd7f66e3b4c0d007362d39505c2ff9384adda4223ab80483de672f04530d64c6", "type": "task_attempt_started", "utc": 1794844344244559000, "work_file": "<runs>\\core371-oraclemes\\recovery\\control\\executions\\b0ad1927ad512455e6d49a097c98e85e2dd106412f85dafd6856050df4c9c98b\\attempt-1-epoch-2\\work.json", "worker_pid": 452}
+{"name": "yield", "type": "inputs_ready", "utc": 1794844344308617300, "worker_pid": 452}
+{"attempt": 1, "engine_pid": 8916, "name": "yield", "type": "engine_started", "utc": 1794844344374673800, "worker_pid": 452}
+{"lease_age_ms": 118, "pid": 452, "reason": "policy_NORMAL", "role": "compute", "type": "health_diagnostic", "utc": 1794844344477471900}
+{"attempt": 1, "name": "yield", "type": "staging_ready", "utc": 1794844344824242800, "worker_pid": 452}
+{"bytes": 288, "name": "yield", "sha": "fe8a050c7ef40c997df603e14462120957b56017048f32a0d97db04fdaa36dcf", "type": "result", "utc": 1794844344826103800}
+{"attempt": 1, "error": "<nil>", "id": "yield-m6", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794844344828637900, "worker_pid": 452}
+{"attempt": 1, "id": "yield-m6", "type": "task_attempt_storage_cleaned", "utc": 1794844344828637900}
+{"attempt": 1, "id": "yield-m6", "output": {"Path": "<runs>\\core371-oraclemes\\recovery\\control\\yield-m6\\output.csv", "SHA": "fe8a050c7ef40c997df603e14462120957b56017048f32a0d97db04fdaa36dcf", "Bytes": 288, "Rows": 12}, "type": "task_published", "utc": 1794844344878252000}
+{"id": "yield-m6", "type": "external_execution_finished", "utc": 1794844344878776600}
+{"attempt": 1, "error": "", "id": "defect_pareto-m6", "state": "RUNNING", "type": "task_state", "utc": 1794844345142645400}
+{"attempt": 1, "id": "defect_pareto-m6", "spec_sha": "c336fa7f58f014ff9864b78829a5fd41cbd082e81e6e8237bd7e1dff7724c7d6", "type": "task_attempt_started", "utc": 1794844345152438500, "work_file": "<runs>\\core371-oraclemes\\recovery\\control\\executions\\15b19c20fd888de3552815fe05a0f3a441f60565f5725a6245469bcd4ba6161d\\attempt-1-epoch-2\\work.json", "worker_pid": 24480}
+{"name": "defect_pareto", "type": "inputs_ready", "utc": 1794844345165704700, "worker_pid": 24480}
+{"attempt": 1, "engine_pid": 31520, "name": "defect_pareto", "type": "engine_started", "utc": 1794844345173300800, "worker_pid": 24480}
+{"attempt": 1, "name": "defect_pareto", "type": "staging_ready", "utc": 1794844345260084600, "worker_pid": 24480}
+{"bytes": 976, "name": "defect_pareto", "sha": "23b1743cf1aede1b2d52a89688dc99cf6e385ce1da2e42eb9e9d154701efafa3", "type": "result", "utc": 1794844345261761200}
+{"attempt": 1, "error": "<nil>", "id": "defect_pareto-m6", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794844345264296600, "worker_pid": 24480}
+{"attempt": 1, "id": "defect_pareto-m6", "type": "task_attempt_storage_cleaned", "utc": 1794844345264296600}
+{"attempt": 1, "id": "defect_pareto-m6", "output": {"Path": "<runs>\\core371-oraclemes\\recovery\\control\\defect_pareto-m6\\output.csv", "SHA": "23b1743cf1aede1b2d52a89688dc99cf6e385ce1da2e42eb9e9d154701efafa3", "Bytes": 976, "Rows": 49}, "type": "task_published", "utc": 1794844345269523300}
+{"id": "defect_pareto-m6", "type": "external_execution_finished", "utc": 1794844345270123700}
+{"attempt": 1, "error": "", "id": "lot_trace-m6", "state": "RUNNING", "type": "task_state", "utc": 1794844346217054800}
+{"attempt": 1, "id": "lot_trace-m6", "spec_sha": "d4b7afefba6df1f5f4ad8c1689b8d32904b645d66adc80f8bf744f5ff906a5db", "type": "task_attempt_started", "utc": 1794844346225418300, "work_file": "<runs>\\core371-oraclemes\\recovery\\control\\executions\\3cd13ecf83331531573ed48fe7b53478788d8bb38b78cb4a8bca748f3664c314\\attempt-1-epoch-2\\work.json", "worker_pid": 28560}
+{"name": "lot_trace", "type": "inputs_ready", "utc": 1794844346285481200, "worker_pid": 28560}
+{"attempt": 1, "engine_pid": 25912, "name": "lot_trace", "type": "engine_started", "utc": 1794844346293685000, "worker_pid": 28560}
+{"lease_age_ms": 155, "pid": 28560, "reason": "policy_NORMAL", "role": "compute", "type": "health_diagnostic", "utc": 1794844346396423300}
+{"attempt": 1, "name": "lot_trace", "type": "staging_ready", "utc": 1794844346720920600, "worker_pid": 28560}
+{"bytes": 443, "name": "lot_trace", "sha": "55d005ee1da66447cea58e55bf4681dfaa35533d844c94b3421530ccff2496b9", "type": "result", "utc": 1794844346723164400}
+{"attempt": 1, "error": "<nil>", "id": "lot_trace-m6", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794844346726323600, "worker_pid": 28560}
+{"attempt": 1, "id": "lot_trace-m6", "type": "task_attempt_storage_cleaned", "utc": 1794844346726323600}
+{"attempt": 1, "id": "lot_trace-m6", "output": {"Path": "<runs>\\core371-oraclemes\\recovery\\control\\lot_trace-m6\\output.csv", "SHA": "55d005ee1da66447cea58e55bf4681dfaa35533d844c94b3421530ccff2496b9", "Bytes": 443, "Rows": 17}, "type": "task_published", "utc": 1794844346778327800}
+{"id": "lot_trace-m6", "type": "external_execution_finished", "utc": 1794844346778860000}
+{"attempt": 1, "error": "", "id": "station_yield-m6", "state": "RUNNING", "type": "task_state", "utc": 1794844347257236400}
+{"attempt": 1, "id": "station_yield-m6", "spec_sha": "13231977de15eee449cfb1017ec366eb8b0c58686adc4209fa44c185e8a3174b", "type": "task_attempt_started", "utc": 1794844347265778500, "work_file": "<runs>\\core371-oraclemes\\recovery\\control\\executions\\bc8638b37185529aa7c1c9de5b43d3645dd9cfca29009646d73e6f049f80dd3f\\attempt-1-epoch-2\\work.json", "worker_pid": 25256}
+{"name": "station_yield", "type": "inputs_ready", "utc": 1794844347320412400, "worker_pid": 25256}
+{"attempt": 1, "engine_pid": 20688, "name": "station_yield", "type": "engine_started", "utc": 1794844347327556800, "worker_pid": 25256}
+{"lease_age_ms": 143, "pid": 25256, "reason": "policy_NORMAL", "role": "compute", "type": "health_diagnostic", "utc": 1794844347432496700}
+{"attempt": 1, "name": "station_yield", "type": "staging_ready", "utc": 1794844347613109200, "worker_pid": 25256}
+{"bytes": 120, "name": "station_yield", "sha": "6af53319c5ea8f81fa5e95457c7920922fd92737eac046a83fb66b5903b5db96", "type": "result", "utc": 1794844347614138400}
+{"attempt": 1, "error": "<nil>", "id": "station_yield-m6", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794844347617200000, "worker_pid": 25256}
+{"attempt": 1, "id": "station_yield-m6", "type": "task_attempt_storage_cleaned", "utc": 1794844347617200000}
+{"attempt": 1, "id": "station_yield-m6", "output": {"Path": "<runs>\\core371-oraclemes\\recovery\\control\\station_yield-m6\\output.csv", "SHA": "6af53319c5ea8f81fa5e95457c7920922fd92737eac046a83fb66b5903b5db96", "Bytes": 120, "Rows": 6}, "type": "task_published", "utc": 1794844347661216000}
+{"id": "station_yield-m6", "type": "external_execution_finished", "utc": 1794844347661216000}
+{"attempt": 1, "error": "", "id": "lot_state_mix-m6", "state": "RUNNING", "type": "task_state", "utc": 1794844348244444300}
+{"attempt": 1, "id": "lot_state_mix-m6", "spec_sha": "c2928ee74cad88063e62dd439c7f9cbc280b7b712cb4c1567398edf70c3d8f87", "type": "task_attempt_started", "utc": 1794844348256846900, "work_file": "<runs>\\core371-oraclemes\\recovery\\control\\executions\\28a74a61eae783992e3a37e88f3b30b1da485b2c9be6b6e20315a8a02b8958af\\attempt-1-epoch-2\\work.json", "worker_pid": 15612}
+{"name": "lot_state_mix", "type": "inputs_ready", "utc": 1794844348273439000, "worker_pid": 15612}
+{"attempt": 1, "engine_pid": 7696, "name": "lot_state_mix", "type": "engine_started", "utc": 1794844348280229200, "worker_pid": 15612}
+{"lease_age_ms": 35, "pid": 15612, "reason": "policy_NORMAL", "role": "compute", "type": "health_diagnostic", "utc": 1794844348382694400}
+{"attempt": 1, "name": "lot_state_mix", "type": "staging_ready", "utc": 1794844348407689100, "worker_pid": 15612}
+{"bytes": 156, "name": "lot_state_mix", "sha": "6a57cd7a1dacda938e41d48922b9fbc94ab30b4abbb97ba1c6acf858cae68e3a", "type": "result", "utc": 1794844348408807200}
+{"attempt": 1, "error": "<nil>", "id": "lot_state_mix-m6", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794844348412535400, "worker_pid": 15612}
+{"attempt": 1, "id": "lot_state_mix-m6", "type": "task_attempt_storage_cleaned", "utc": 1794844348412535400}
+{"attempt": 1, "id": "lot_state_mix-m6", "output": {"Path": "<runs>\\core371-oraclemes\\recovery\\control\\lot_state_mix-m6\\output.csv", "SHA": "6a57cd7a1dacda938e41d48922b9fbc94ab30b4abbb97ba1c6acf858cae68e3a", "Bytes": 156, "Rows": 9}, "type": "task_published", "utc": 1794844348419753000}
+{"id": "lot_state_mix-m6", "type": "external_execution_finished", "utc": 1794844348419753000}
+{"attempt": 1, "error": "", "id": "defect_by_product-m6", "state": "RUNNING", "type": "task_state", "utc": 1794844349303630200}
+{"attempt": 1, "id": "defect_by_product-m6", "spec_sha": "c97b380abb86a891277333379a522a4dfc026b6d758ce314dd8338e8629422ed", "type": "task_attempt_started", "utc": 1794844349418230000, "work_file": "<runs>\\core371-oraclemes\\recovery\\control\\executions\\431630ff32b8d94172ff35fbe28e29771c9bf2082c30066ac1c94d43f4dfca40\\attempt-1-epoch-2\\work.json", "worker_pid": 3148}
+{"name": "defect_by_product", "type": "inputs_ready", "utc": 1794844349438823200, "worker_pid": 3148}
+{"attempt": 1, "engine_pid": 12780, "name": "defect_by_product", "type": "engine_started", "utc": 1794844349525988400, "worker_pid": 3148}
+{"lease_age_ms": 219, "pid": 3148, "reason": "policy_NORMAL", "role": "compute", "type": "health_diagnostic", "utc": 1794844349629109200}
+{"attempt": 1, "name": "defect_by_product", "type": "staging_ready", "utc": 1794844349748507000, "worker_pid": 3148}
+{"bytes": 489, "name": "defect_by_product", "sha": "42123d3fdfdf254a5b67dbe0868b8c661336fb6435931988283aaacd397c78d0", "type": "result", "utc": 1794844349750567500}
+{"attempt": 1, "error": "<nil>", "id": "defect_by_product-m6", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794844349753553100, "worker_pid": 3148}
+{"attempt": 1, "id": "defect_by_product-m6", "type": "task_attempt_storage_cleaned", "utc": 1794844349753553100}
+{"attempt": 1, "id": "defect_by_product-m6", "output": {"Path": "<runs>\\core371-oraclemes\\recovery\\control\\defect_by_product-m6\\output.csv", "SHA": "42123d3fdfdf254a5b67dbe0868b8c661336fb6435931988283aaacd397c78d0", "Bytes": 489, "Rows": 33}, "type": "task_published", "utc": 1794844349763727400}
+{"id": "defect_by_product-m6", "type": "external_execution_finished", "utc": 1794844349764260800}
+{"attempt": 1, "error": "", "id": "defect_pareto-offline", "state": "RUNNING", "type": "task_state", "utc": 1794844456058546500}
+{"attempt": 1, "id": "defect_pareto-offline", "spec_sha": "13df5e2e64b48b7f3b34edef9c5ebe7fb34ccf8043aec6b08bbd6a42fcba7b4d", "type": "task_attempt_started", "utc": 1794844456186126200, "work_file": "<runs>\\core371-oraclemes\\recovery\\control\\executions\\79c7f0d780a9155dcf7e499708a5c8123c042088f4b406d0f9fd7c589581417d\\attempt-1-epoch-2\\work.json", "worker_pid": 13776}
+{"name": "defect_pareto", "type": "inputs_ready", "utc": 1794844456200034200, "worker_pid": 13776}
+{"attempt": 1, "engine_pid": 33084, "name": "defect_pareto", "type": "engine_started", "utc": 1794844456284299700, "worker_pid": 13776}
+{"attempt": 1, "name": "defect_pareto", "type": "staging_ready", "utc": 1794844456384671300, "worker_pid": 13776}
+{"bytes": 976, "name": "defect_pareto", "sha": "23b1743cf1aede1b2d52a89688dc99cf6e385ce1da2e42eb9e9d154701efafa3", "type": "result", "utc": 1794844456387029300}
+{"attempt": 1, "error": "<nil>", "id": "defect_pareto-offline", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794844456390639100, "worker_pid": 13776}
+{"attempt": 1, "id": "defect_pareto-offline", "type": "task_attempt_storage_cleaned", "utc": 1794844456390639100}
+{"attempt": 1, "id": "defect_pareto-offline", "output": {"Path": "<runs>\\core371-oraclemes\\recovery\\control\\defect_pareto-offline\\output.csv", "SHA": "23b1743cf1aede1b2d52a89688dc99cf6e385ce1da2e42eb9e9d154701efafa3", "Bytes": 976, "Rows": 49}, "type": "task_published", "utc": 1794844456396538300}
+{"id": "defect_pareto-offline", "type": "external_execution_finished", "utc": 1794844456397730000}

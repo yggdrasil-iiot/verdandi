@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:verdandi:openlineage:facets:1-0-0:VerdandiMetricVerificationDatasetFacet.json",
+  "$defs": {
+    "VerdandiMetricVerificationDatasetFacet": {
+      "allOf": [
+        { "$ref": "https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/DatasetFacet" },
+        {
+          "type": "object",
+          "description": "Output columns that compute an approved metric. Each metric is pinned by digest to a Bifrost mapping release and a metric-definition file; before the file was published, the attempt that produced it ran the SQL with sql_sha256 on the engine with engine_sha256, and that engine's bound plan of the SQL matched the plan of the approved definition, the canonical metric expression having expression_sha256. The bindings are the view columns read as the metric's inputs, through the semantic pins of the snapshot columns they read.",
+          "properties": {
+            "metrics": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "column": { "type": "string" },
+                  "stream_id": { "type": "string" },
+                  "release_id": { "type": "string" },
+                  "version": { "type": "string" },
+                  "release_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+                  "file": { "type": "string" },
+                  "file_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+                  "digest_rule": { "const": "raw-bytes-sha256" },
+                  "metric_id": { "type": "string" },
+                  "metric_version": { "type": "string" },
+                  "semantic_id": { "type": "string" },
+                  "expression_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+                  "sql_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+                  "engine": { "type": "string" },
+                  "engine_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+                  "output_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+                  "bindings": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "view": { "type": "string" },
+                        "column": { "type": "string" },
+                        "table": { "type": "string" },
+                        "field_id": { "type": "string" }
+                      },
+                      "required": ["view", "column", "table", "field_id"],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "required": ["column", "stream_id", "release_id", "version", "release_sha256", "file", "file_sha256", "digest_rule",
+                  "metric_id", "metric_version", "semantic_id", "expression_sha256", "sql_sha256", "engine", "engine_sha256", "output_sha256", "bindings"],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": ["metrics"]
+        }
+      ],
+      "type": "object"
+    }
+  },
+  "type": "object",
+  "properties": {
+    "verdandi_metricVerification": { "$ref": "#/$defs/VerdandiMetricVerificationDatasetFacet" }
+  }
+}

@@ -1,0 +1,4 @@
+start 1 2026-11-15T09:47:04Z H=1
+end 1 2026-11-15T10:13:56Z exit=0
+after end: D:/vs/measure.lock absent, D:/vs/hostrun-attr.run absent, 0 typeperf.exe processes (Get-CimInstance Win32_Process)
+pids-idle.txt, pids-hog.txt, pids-run.txt (every image name of the host) kept in the archive run directory only

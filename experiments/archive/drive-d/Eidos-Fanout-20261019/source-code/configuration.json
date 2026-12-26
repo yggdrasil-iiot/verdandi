@@ -1,0 +1,78 @@
+{
+  "frozen_after_pilots": true,
+  "rows_per_source": 600000,
+  "sources": {
+    "A": "CSV file",
+    "B": "SQLite DB",
+    "C": "SQLite DB"
+  },
+  "go_max_procs_each": 2,
+  "go_memory_soft_limit_each": "128MiB",
+  "job_cpu_hard_rate_percent_host": 10,
+  "job_private_commit_limit_bytes": 1073741824,
+  "affinity": [
+    16,
+    17
+  ],
+  "max_parallel_tasks": 4,
+  "duckdb_threads_each": 1,
+  "duckdb_memory_limit": "32MB",
+  "duckdb_temp_limit_each": "2GB",
+  "csv_buffer_bytes_each": 1048576,
+  "delivery_copy": "HTTP loopback streaming to per-attempt private CSV; file Sync before SQL",
+  "delivery_ref": "shared immutable file path, SHA256, length, row count; independent CSV scan per operator",
+  "output_policy": "all modes: staged CSV, file Sync, SHA256 verification, rename, SQLite WAL FULL publication",
+  "source_policy": "capture once then rename original A.csv/B.sqlite/C.sqlite offline for entire campaign",
+  "normal_order": [
+    "copy",
+    "ref",
+    "ref",
+    "copy",
+    "copy",
+    "ref"
+  ],
+  "fault_order": [
+    "copy/AB-engine",
+    "ref/AB-engine",
+    "ref/M-staging",
+    "copy/M-staging"
+  ],
+  "fault_unit": "Go worker plus its DuckDB descendant processes, killed by external harness",
+  "scope": "single host, bounded keyed joins, warm/mixed OS caches, no production PostgreSQL load or Backfill/Compaction in this campaign",
+  "provenance": {
+    "main.go": {
+      "bytes": 8568,
+      "sha256": "8bc2766770aaa5176c5a2b7857d58c9d064eb899435044fd03f9628ae17cfd78"
+    },
+    "native.go": {
+      "bytes": 4545,
+      "sha256": "c72da3b092c1e7d2f83089afd26eca954f81b9afadde8a6047f87da5ab5545f7"
+    },
+    "bench.py": {
+      "bytes": 7250,
+      "sha256": "42a64badf0479ed8508957a186e456e4c1063c0a934379d76071b559b9a08a62"
+    },
+    "winjob.py": {
+      "bytes": 3372,
+      "sha256": "462c40a7070e7ec0439041ea88d6bb5f72892822416ac7261bd6c104e6e41194"
+    },
+    "go.mod": {
+      "bytes": 29,
+      "sha256": "10447ae979a74f20c961abb561c98cf4622e2b1b25d5ec329a3842a0141897d6"
+    },
+    "eidos-fanout.exe": {
+      "bytes": 9809920,
+      "sha256": "1ad90ec4cbc4575c9b19aadbd9b9b49f3185fa8b8174a9c80a16eb04fde46b45"
+    },
+    "duckdb.exe": {
+      "bytes": 37043496,
+      "sha256": "2c6a856516a9efb863482a9146242eba5ad919029a082ff773f4770ae0a7816b"
+    },
+    "sqlite3.dll": {
+      "bytes": 1623344,
+      "sha256": "b70b696ed2e198dc338e903df2b7569c4bb732e746af36d74d68687b06ccce68"
+    }
+  },
+  "go_version": "go version go1.26.4 windows/amd64",
+  "duckdb_version": "v1.5.6 (Variegata) 069cc9f9b5"
+}

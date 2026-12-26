@@ -1,0 +1,57 @@
+## 2026-11-17T05:14:48Z verdandi.ps1 check
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58202 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+FAIL  collector_config: ssl_truststore must be an absolute path (the copy is written under state_dir)
+## exit 1 after 1.4 s
+## 2026-11-17T05:14:50Z verdandi.ps1 approve
+{"approver":"pilot","engine":"oracle","fences_lifted":0,"fingerprint":"eda03a24ae407550fd676374e1667eabd78edeab4a6bd5040029eafa0a2f6eb9","head":"25518235","source":"127.0.0.1:58240/FREEPDB1","tables":["VERDANDIMES.DEFECT","VERDANDIMES.INSPECTION","VERDANDIMES.LOT"],"type":"schema_approved","unapproved_readable":1,"utc":1794892492237285000,"version":1}
+ok    approval recorded in <rehearsal7>\oracle\state\catalog.sqlite
+## exit 0 after 2.2 s
+## 2026-11-17T05:14:59Z verdandi.ps1 check
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58202 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal7>\oracle\state
+## exit 0 after 1.7 s
+## 2026-11-17T05:16:48Z verdandi.ps1 start
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58202 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal7>\oracle\state
+ok    controller PID 13336
+FAIL  collector did not report capture_started in 900 s; see <rehearsal7>\oracle\state\logs\collector.out.log and <rehearsal7>\oracle\state\logs\collector.err.log
+start failed: stopping the components this start launched
+ok    controller PID 13336 stopped
+## exit 1 after 15.4 s
+## 2026-11-17T05:27:13Z verdandi.ps1 start
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58202 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal7>\oracle\state
+ok    controller PID 34152
+ok    collector PID 35812 (capture_started)
+ok    reconciler PID 13384
+ok    started; logs in <rehearsal7>\oracle\state\logs
+## exit 0 after 181.7 s
+## 2026-11-17T05:53:35Z verdandi.ps1 status
+controller  PID 34152   running
+collector   PID 35812   running
+reconciler  PID 13384   running
+controller  mode=PAUSED capture="NORMAL" streaming=
+collector last event: {"read_through":25530656,"type":"heartbeat_scn","utc":1794894636432000000}
+reconciler last event: {"behind":10653,"l1":"scn 25531142","table":"VERDANDIMES.INSPECTION","type":"reconcile_wait_timeout","utc":1794894759493769700}
+## exit 0 after 0.9 s
+## 2026-11-17T05:53:35Z verdandi.ps1 stop
+ok    reconciler PID 13384 stopped
+ok    collector PID 35812 stopped
+ok    controller PID 34152 stopped
+## exit 0 after 2.3 s

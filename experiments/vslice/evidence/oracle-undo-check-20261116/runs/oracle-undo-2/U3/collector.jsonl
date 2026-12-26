@@ -1,0 +1,8 @@
+{"columns":16,"out":"<runs>\\oracle-undo-2\\U3\\intake.properties","type":"schema_intake_config","utc":1794830513293419900,"version":1}
+{"approval_version":1,"memory_mib":768,"pid":25556,"type":"collector_job_started","utc":1794830513301939500}
+{"ssl_mode":"verify_identity","truststore":"<repo>\\experiments\\vslice\\tls\\oracle-truststore.p12","type":"source_tls","utc":1794830513970000000}
+{"holder":"intake-vs_undo_u3","reason":"initial sync","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794830514415000000}
+{"rate":20000.0,"reason":"GRANTED","governor_mode":"NORMAL","after":"","type":"snapshot_permit_granted","utc":1794830514538000000}
+{"tables":"VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT","rows_estimate":1011602,"tables_without_statistics":"VERDANDIMES.DEFECT","rate":20000.0,"estimate_s":-1,"undo_retention_s":900,"tuned_undo_retention_s":900,"retention_compared_s":900,"retention_guarantee":"NOGUARANTEE","warning":"no_statistics","type":"snapshot_undo_check","utc":1794830515226000000}
+{"warning":"no_statistics","estimate_s":-1,"retention_compared_s":900,"remedy":"raise UNDO_RETENTION and the undo tablespace above the snapshot read time (rows / rate), or raise source_read_rate; gather table statistics for an estimate","type":"snapshot_undo_warning","utc":1794830515226000000}
+{"rows":99001,"rate":20000.0,"rows_per_s":19720,"type":"snapshot_progress","utc":1794830521821000000}

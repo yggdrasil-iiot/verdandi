@@ -1,0 +1,37 @@
+{
+  "engine": "postgresql",
+  "state_dir": "C:/verdandi-pilot/state",
+  "secrets_file": "C:/verdandi-pilot/secrets.json",
+  "java": "C:/Program Files/Java/jdk-21/bin/java.exe",
+  "collector_config": "config/intake-postgresql.example.properties",
+  "slot": "verdandi_pilot",
+  "publication": "verdandi_mes_pub",
+  "approver": "pilot",
+  "tables": [
+    "public.lot",
+    "public.inspection",
+    "public.defect"
+  ],
+  "source_budget_rows_per_s": 20000,
+  "sqlserver_capture_instances": [],
+  "controller": {
+    "listen": "127.0.0.1:58102",
+    "worker_limit": 3,
+    "gomaxprocs": 2,
+    "gomemlimit": "128MiB"
+  },
+  "collector": {
+    "job_mib": 768,
+    "java_options": [
+      "-Xmx256m"
+    ],
+    "poll_s": 5,
+    "start_wait_s": 900
+  },
+  "reconcile": {
+    "enabled": true,
+    "chunk_rows": 5000,
+    "gap_ms": 200
+  },
+  "log_keep": 5
+}

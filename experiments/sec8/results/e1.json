@@ -1,0 +1,74 @@
+{
+  "experiment": "E1",
+  "started_utc": "2026-11-11T12:44:30Z",
+  "primary_version": "PostgreSQL 16.15 (Debian 16.15-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+  "standby_in_recovery": true,
+  "trials": [
+    {
+      "trial": 0,
+      "v_before": 0,
+      "replay_before": "84/C61231B8",
+      "v_primary_after_commit": 1,
+      "commit_end_lsn": "84/C6123238",
+      "wait_s": 0.001,
+      "v_in_same_tx": 0,
+      "replay_in_same_tx": "84/C6123238",
+      "replay_past_commit": true,
+      "v_new_tx": 1,
+      "decoupled": true
+    },
+    {
+      "trial": 1,
+      "v_before": 1,
+      "replay_before": "84/C6123238",
+      "v_primary_after_commit": 2,
+      "commit_end_lsn": "84/C61232B8",
+      "wait_s": 0.001,
+      "v_in_same_tx": 1,
+      "replay_in_same_tx": "84/C61232B8",
+      "replay_past_commit": true,
+      "v_new_tx": 2,
+      "decoupled": true
+    },
+    {
+      "trial": 2,
+      "v_before": 2,
+      "replay_before": "84/C61232B8",
+      "v_primary_after_commit": 3,
+      "commit_end_lsn": "84/C6123338",
+      "wait_s": 0.001,
+      "v_in_same_tx": 2,
+      "replay_in_same_tx": "84/C6123338",
+      "replay_past_commit": true,
+      "v_new_tx": 3,
+      "decoupled": true
+    },
+    {
+      "trial": 3,
+      "v_before": 3,
+      "replay_before": "84/C6123338",
+      "v_primary_after_commit": 4,
+      "commit_end_lsn": "84/C61233B8",
+      "wait_s": 0.001,
+      "v_in_same_tx": 3,
+      "replay_in_same_tx": "84/C61233B8",
+      "replay_past_commit": true,
+      "v_new_tx": 4,
+      "decoupled": true
+    },
+    {
+      "trial": 4,
+      "v_before": 4,
+      "replay_before": "84/C61233B8",
+      "v_primary_after_commit": 5,
+      "commit_end_lsn": "84/C6123438",
+      "wait_s": 0.001,
+      "v_in_same_tx": 4,
+      "replay_in_same_tx": "84/C6123438",
+      "replay_past_commit": true,
+      "v_new_tx": 5,
+      "decoupled": true
+    }
+  ],
+  "all_decoupled": true
+}

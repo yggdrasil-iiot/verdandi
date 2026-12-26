@@ -1,0 +1,29 @@
+### date 2026-11-14T19:01:41Z (after oracle-sinkrestart-prE2-2; PowerShell Get-CimInstance, powercfg, Get-Counter, Get-Process)
+### power scheme
+전원 구성표 GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (균형 조정)
+### last boot
+2026-11-08T08:36:49
+### cpu
+Intel(R) Core(TM) Ultra 5 125H cores=14 lp=18 max_mhz=3600 cur_mhz=1200
+### processor performance % (5 samples, 2 s)
+% processor performance=261.9 % processor time=5.8
+% processor performance=288.2 % processor time=5.0
+% processor performance=303.5 % processor time=7.3
+% processor performance=259.1 % processor time=4.2
+% processor performance=262.3 % processor time=4.3
+### top processes by CPU seconds
+dllhost cpu_s=18,731 ws_mb=10 start=2026-11-10T00:07:07
+com.docker.backend cpu_s=17,873 ws_mb=151 start=2026-11-10T16:05:53
+claude cpu_s=7,085 ws_mb=160 start=2026-11-13T23:17:28
+claude cpu_s=4,179 ws_mb=742 start=2026-11-13T23:17:29
+explorer cpu_s=3,282 ws_mb=281 start=2026-11-08T08:37:07
+wsl cpu_s=3,064 ws_mb=11 start=2026-11-10T16:06:03
+GoogleDriveFS cpu_s=1,884 ws_mb=79 start=2026-11-11T19:23:54
+claude cpu_s=1,006 ws_mb=301 start=2026-11-13T23:23:21
+claude cpu_s=724 ws_mb=317 start=2026-11-13T23:17:27
+ipf_helper cpu_s=690 ws_mb=11 start=2026-11-08T08:37:01
+claude cpu_s=596 ws_mb=243 start=2026-11-14T00:19:34
+sihost cpu_s=435 ws_mb=54 start=2026-11-08T08:37:06
+MaximAudioService64 cpu_s=417 ws_mb=14 start=2026-11-08T08:37:31
+Docker Desktop cpu_s=252 ws_mb=87 start=2026-11-10T16:05:53
+LGDisplayExtension cpu_s=219 ws_mb=37 start=2026-11-08T08:38:27

@@ -1,0 +1,32 @@
+{
+  "Mode": "ref",
+  "Name": "lot_state_mix",
+  "Root": "<runs>\\core371-mysqlmes-2\\recovery\\control\\executions\\28a74a61eae783992e3a37e88f3b30b1da485b2c9be6b6e20315a8a02b8958af\\attempt-1-epoch-2",
+  "URL": "",
+  "SQL": "SELECT line, state, count(*) AS lots FROM lot GROUP BY line, state ORDER BY line, state",
+  "Output": "<runs>\\core371-mysqlmes-2\\recovery\\control\\executions\\28a74a61eae783992e3a37e88f3b30b1da485b2c9be6b6e20315a8a02b8958af\\attempt-1-epoch-2\\output.part.csv",
+  "Fault": "",
+  "Attempt": 1,
+  "Managed": true,
+  "Barrier": false,
+  "Inputs": [
+    {
+      "Path": "<runs>\\core371-mysqlmes-2\\recovery\\store\\snapshots\\000000000007fa8e-e0582312\\verdandimes.lot.csv",
+      "SHA": "568858c93bef63bb4477c827ed25d0ccf82a53d5abff388d1d6a2d5937e6882d",
+      "Bytes": 6883124,
+      "Rows": 128795
+    }
+  ],
+  "Views": [
+    {
+      "Name": "lot",
+      "Columns": [
+        "lot_id VARCHAR",
+        "product VARCHAR",
+        "line VARCHAR",
+        "started_at VARCHAR",
+        "state VARCHAR"
+      ]
+    }
+  ]
+}

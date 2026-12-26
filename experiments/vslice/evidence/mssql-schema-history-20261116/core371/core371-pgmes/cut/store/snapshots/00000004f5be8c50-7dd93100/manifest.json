@@ -1,0 +1,70 @@
+{
+  "id": "00000004f5be8c50-7dd93100",
+  "slot": "vs_s2",
+  "position": "00000004f5be8c50",
+  "source_lsn": "4/F5BE8C50",
+  "spec_sha": "7dd9310065034466204ccf828657f288df824a565441cdfda86dc401cec3c3d4",
+  "tables": [
+    {
+      "name": "public.lot",
+      "key": "lot_id",
+      "columns": [
+        "lot_id",
+        "product",
+        "line",
+        "started_at",
+        "state"
+      ]
+    },
+    {
+      "name": "public.inspection",
+      "key": "insp_id",
+      "columns": [
+        "insp_id",
+        "lot_id",
+        "station",
+        "measured_at",
+        "value",
+        "result"
+      ]
+    },
+    {
+      "name": "public.defect",
+      "key": "defect_id",
+      "columns": [
+        "defect_id",
+        "lot_id",
+        "station",
+        "code",
+        "qty"
+      ]
+    }
+  ],
+  "coverage": "INITIAL_SNAPSHOT",
+  "coverage_seq": 1,
+  "sink_txns": 7501,
+  "objects": [
+    {
+      "table": "public.lot",
+      "Path": "<runs>\\core371-pgmes\\cut\\store\\snapshots\\00000004f5be8c50-7dd93100\\public.lot.csv",
+      "SHA": "81a30cd5d5c5241f4308bf255ffd056ab733f3bd5db1629a779ee9df28059806",
+      "Bytes": 12559774,
+      "Rows": 235368
+    },
+    {
+      "table": "public.inspection",
+      "Path": "<runs>\\core371-pgmes\\cut\\store\\snapshots\\00000004f5be8c50-7dd93100\\public.inspection.csv",
+      "SHA": "70ad3061f1a29f944b4e9bb7fbf4595e8ee9e34a85cce559e096556cc11e2e6c",
+      "Bytes": 86131723,
+      "Rows": 1398360
+    },
+    {
+      "table": "public.defect",
+      "Path": "<runs>\\core371-pgmes\\cut\\store\\snapshots\\00000004f5be8c50-7dd93100\\public.defect.csv",
+      "SHA": "bfe3b4d54deefcc5bba609b6b1085e10212c8a619e0f7ac7515664d84450de6e",
+      "Bytes": 5064105,
+      "Rows": 183116
+    }
+  ],
+  "created_utc": 1794838966083922200
+}

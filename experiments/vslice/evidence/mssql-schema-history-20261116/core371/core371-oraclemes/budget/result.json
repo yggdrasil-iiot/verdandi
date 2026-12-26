@@ -1,0 +1,95 @@
+{
+ "source": "lot=131835 inspection=879767 defect=106131 mes_audit=270592",
+ "U": {
+  "initial_sync_s": 64.1,
+  "read_s": 62.3,
+  "mean_rows_per_s": 17930,
+  "source_bytes_per_row": 41.0,
+  "source_peak_10s_rows_per_s": 42947,
+  "handler_peak_5s_rows_per_s": 43599,
+  "budget": null,
+  "source_bytes_per_row_by_table": {
+   "inspection": 47.7,
+   "lot": 24.8
+  },
+  "unlabelled_bytes": 606826,
+  "source_peak_10s_rows_per_s_window_bpr": 48089,
+  "source_peak_10s_rows_per_s_table_bpr": 41354,
+  "source_rows_returned": 1117733,
+  "source_rate_basis": "v$sql rows_processed",
+  "peak_over_budget": null
+ },
+ "N": {
+  "exit": 2,
+  "stderr": "BUDGET_NOT_SET: set source_read_rate in the configuration or VERDANDI_CONTROL_URL (VERDANDI_ALLOW_UNBUDGETED=1 for measurement only) (<runs>\\core371-oraclemes\\budget\\intake-None.properties)",
+  "slot_created": false,
+  "capture_sessions_open_before": 0
+ },
+ "L": {
+  "initial_sync_s": 144.3,
+  "read_s": 142.8,
+  "mean_rows_per_s": 7827,
+  "source_bytes_per_row": 41.0,
+  "source_peak_10s_rows_per_s": 10088,
+  "handler_peak_5s_rows_per_s": 10002,
+  "budget": 10000,
+  "source_bytes_per_row_by_table": {
+   "defect": 34.3,
+   "inspection": 42.5,
+   "lot": 34.3
+  },
+  "unlabelled_bytes": 226101,
+  "source_peak_10s_rows_per_s_window_bpr": 11308,
+  "source_peak_10s_rows_per_s_table_bpr": 10896,
+  "source_rows_returned": 1117733,
+  "source_rate_basis": "v$sql rows_processed",
+  "peak_over_budget": 1.009
+ },
+ "C": {
+  "blocker_first": {
+   "allowed": true,
+   "breaker": {
+    "mode": "OFF"
+   },
+   "governor_mode": "NORMAL",
+   "governor_reason": "HEALTHY",
+   "lease_ms": 10000,
+   "rate_rows_per_s": 8000,
+   "reason": "GRANTED"
+  },
+  "initial_sync_s": 198.4,
+  "read_s": 169.8,
+  "mean_rows_per_s": 6582,
+  "source_bytes_per_row": 41.0,
+  "source_peak_10s_rows_per_s": 8087,
+  "handler_peak_5s_rows_per_s": 8029,
+  "budget": 8000,
+  "source_bytes_per_row_by_table": {
+   "defect": 33.4,
+   "inspection": 42.9,
+   "lot": 32.5
+  },
+  "unlabelled_bytes": 196112,
+  "source_peak_10s_rows_per_s_window_bpr": 9063,
+  "source_peak_10s_rows_per_s_table_bpr": 9218,
+  "source_rows_returned": 1117733,
+  "source_rate_basis": "v$sql rows_processed",
+  "peak_over_budget": 1.011,
+  "permit_events": [
+   "snapshot_permit_wait",
+   "snapshot_permit_denied",
+   "snapshot_permit_granted",
+   "snapshot_permit_released"
+  ],
+  "denied_reason": "SOURCE_READ_BUSY",
+  "granted_rate": 8000.0,
+  "waited_s": 29.0,
+  "source_bytes_sent_while_waiting": 0
+ },
+ "checks": {
+  "N_refused_without_slot": true,
+  "L_within_budget": true,
+  "C_waited_for_lease": true,
+  "C_controller_rate": true
+ }
+}

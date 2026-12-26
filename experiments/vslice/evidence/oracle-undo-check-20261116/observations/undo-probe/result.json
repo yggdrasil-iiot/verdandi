@@ -1,0 +1,163 @@
+{
+ "fits": {
+  "args": [
+   1117733,
+   false,
+   20000.0,
+   900,
+   0
+  ],
+  "got": [
+   56,
+   900,
+   ""
+  ],
+  "want": [
+   56,
+   900,
+   ""
+  ],
+  "ok": true
+ },
+ "over": {
+  "args": [
+   1117733,
+   false,
+   500.0,
+   900,
+   0
+  ],
+  "got": [
+   2236,
+   900,
+   "estimate_over_retention"
+  ],
+  "want": [
+   2236,
+   900,
+   "estimate_over_retention"
+  ],
+  "ok": true
+ },
+ "equal": {
+  "args": [
+   900000,
+   false,
+   1000.0,
+   900,
+   0
+  ],
+  "got": [
+   900,
+   900,
+   ""
+  ],
+  "want": [
+   900,
+   900,
+   ""
+  ],
+  "ok": true
+ },
+ "tuned_lower": {
+  "args": [
+   1117733,
+   false,
+   1000.0,
+   3600,
+   600
+  ],
+  "got": [
+   1118,
+   600,
+   "estimate_over_retention"
+  ],
+  "want": [
+   1118,
+   600,
+   "estimate_over_retention"
+  ],
+  "ok": true
+ },
+ "tuned_higher": {
+  "args": [
+   1117733,
+   false,
+   1000.0,
+   900,
+   4000
+  ],
+  "got": [
+   1118,
+   900,
+   "estimate_over_retention"
+  ],
+  "want": [
+   1118,
+   900,
+   "estimate_over_retention"
+  ],
+  "ok": true
+ },
+ "no_statistics": {
+  "args": [
+   0,
+   true,
+   20000.0,
+   900,
+   0
+  ],
+  "got": [
+   -1,
+   900,
+   "no_statistics"
+  ],
+  "want": [
+   -1,
+   900,
+   "no_statistics"
+  ],
+  "ok": true
+ },
+ "unbudgeted": {
+  "args": [
+   1117733,
+   false,
+   0.0,
+   900,
+   0
+  ],
+  "got": [
+   -1,
+   900,
+   ""
+  ],
+  "want": [
+   -1,
+   900,
+   ""
+  ],
+  "ok": true
+ },
+ "stall": {
+  "exit": 0,
+  "seconds": 10.8,
+  "returned_ms": [
+   10157
+  ],
+  "failed_error": "no answer within 10000 ms",
+  "other_undo_events": [],
+  "ok": true
+ },
+ "refused": {
+  "exit": 0,
+  "seconds": 1.1,
+  "returned_ms": [
+   803
+  ],
+  "failed_error": "ORA-12541: Cannot connect. No listener at host 127.0.0.1 port 52398. (CONNECTION_ID=rb33RTgORYyqwhaa0XNh8A==)\r\nhttps://docs.oracle.com/error-help/db/ora-12541/",
+  "other_undo_events": [],
+  "ok": true
+ },
+ "pass": true
+}

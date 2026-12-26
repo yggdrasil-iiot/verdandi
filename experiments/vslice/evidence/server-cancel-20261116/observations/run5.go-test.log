@@ -1,0 +1,11 @@
+=== RUN   TestCancelServerLive
+    reconcile_cancel_live_test.go:50: CANCEL_LIVE {"engine":"oracle","statement":"cpu","client":"cut","executing_after_ms":4,"session_gone_after_ms":-1,"ended_by_observer":false,"client_error":"ORA-01013: User requested cancel of current operation."}
+    reconcile_cancel_live_test.go:50: CANCEL_LIVE {"engine":"oracle","statement":"cpu","client":"kill","executing_after_ms":54,"session_gone_after_ms":0,"ended_by_observer":false,"client_error":"killed"}
+    reconcile_cancel_live_test.go:50: CANCEL_LIVE {"engine":"oracle","statement":"stream","client":"cut","executing_after_ms":3,"session_gone_after_ms":-1,"ended_by_observer":false,"client_error":"context deadline exceeded"}
+    reconcile_cancel_live_test.go:50: CANCEL_LIVE {"engine":"oracle","statement":"stream","client":"kill","executing_after_ms":0,"session_gone_after_ms":0,"ended_by_observer":false,"client_error":"killed"}
+    reconcile_cancel_live_test.go:50: CANCEL_LIVE {"engine":"mssql","statement":"cpu","client":"cut","executing_after_ms":5,"session_gone_after_ms":-1,"ended_by_observer":false,"client_error":"context deadline exceeded"}
+    reconcile_cancel_live_test.go:50: CANCEL_LIVE {"engine":"mssql","statement":"cpu","client":"kill","executing_after_ms":52,"session_gone_after_ms":52,"ended_by_observer":false,"client_error":"killed"}
+    reconcile_cancel_live_test.go:50: CANCEL_LIVE {"engine":"mssql","statement":"stream","client":"cut","executing_after_ms":125,"session_gone_after_ms":-1,"ended_by_observer":false,"client_error":"context deadline exceeded"}
+    reconcile_cancel_live_test.go:50: CANCEL_LIVE {"engine":"mssql","statement":"stream","client":"kill","executing_after_ms":0,"session_gone_after_ms":0,"ended_by_observer":false,"client_error":"killed"}
+--- PASS: TestCancelServerLive (3.21s)
+PASS

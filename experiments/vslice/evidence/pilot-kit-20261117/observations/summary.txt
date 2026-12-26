@@ -1,0 +1,50 @@
+== pg
+step check: exit 0, 1.1 s
+step approve: exit 0, 0.7 s
+step start: exit 0, 167.8 s
+step status: exit 0, 0.5 s
+step stop: exit 0, 0.9 s
+step start: exit 0, 6.6 s
+step status: exit 0, 0.6 s
+step stop: exit 0, 1.1 s
+first start: collector events capture_started, collector_job_started, reconcile_quiet, resync, schema_intake_config, snapshot_permit_denied, snapshot_permit_granted, snapshot_permit_released, snapshot_permit_wait; initial sync 1837879 rows, 152.4 s from permit to resync committed; permit governor_mode PAUSED
+first start: reconciler passes 0, diverged 0
+restart: collector events capture_started, collector_job_started, reconcile_quiet, schema_intake_config
+restart: reconciler passes 1, diverged 0
+sink-1.txt: ## 2026-11-17T02:38:10Z sink after insert+update
+sink-1.txt: public.lot|{"lot_id": "PILOTREH2"}|CLOSED|f
+sink-2.txt: ## 2026-11-17T02:38:51Z sink after restart (delete made while stopped)
+sink-2.txt: public.lot|{"lot_id": "PILOTREH2"}|t
+inventory-running.txt: ## 2026-11-17T02:38:12Z source inventory while running
+inventory-running.txt: slot|verdandi_pilot|true|reserved
+inventory-running.txt: session|verdandi_monitor|verdandi-capture-metrics|idle
+inventory-running.txt: session|verdandi_capture|Debezium General|idle
+inventory-running.txt: session|verdandi_capture|Debezium Streaming|active
+inventory-running.txt: session|verdandi_reconcile|verdandi-reconcile|idle
+inventory-running.txt: publication|verdandi_mes_pub||
+inventory-stopped.txt: ## 2026-11-17T02:38:34Z source inventory 15 s after stop
+inventory-stopped.txt: slot|verdandi_pilot|false|reserved
+inventory-stopped.txt: ## verdandi/java processes: 0
+== mysql
+step check: exit 0, 1.1 s
+step approve: exit 0, 0.6 s
+step start: exit 0, 97.6 s
+step status: exit 0, 0.6 s
+step stop: exit 0, 1 s
+step start: exit 0, 7.3 s
+step stop: exit 0, 0.9 s
+first start: collector events capture_started, collector_job_started, resync, schema_intake_config, snapshot_permit_denied, snapshot_permit_granted, snapshot_permit_released, snapshot_permit_wait; initial sync 1091141 rows, 82.3 s from permit to resync committed; permit governor_mode PAUSED
+first start: reconciler passes 0, diverged 0
+restart: collector events capture_started, collector_job_started, resume_end_skipped, schema_intake_config
+restart: reconciler passes 1, diverged 0
+sink-1.txt: ## 2026-11-17T02:46:44Z sink after insert+update
+sink-1.txt: verdandimes.lot|{"lot_id": "PILOTMY2"}|CLOSED|f
+sink-2.txt: ## 2026-11-17T02:47:29Z sink after restart (delete made while stopped)
+sink-2.txt: verdandimes.lot|{"lot_id": "PILOTMY2"}|t
+inventory-running.txt: ## 2026-11-17T02:46:45Z source sessions while running
+inventory-running.txt: verdandi_capture	Sleep	2
+inventory-running.txt: verdandi_capture	Binlog Dump GTID	1
+inventory-running.txt: verdandi_reconcile	Sleep	1
+inventory-running.txt: verdandi_monitor	Sleep	1
+inventory-stopped.txt: ## 2026-11-17T02:47:08Z source sessions 15 s after stop
+inventory-stopped.txt: ## verdandi/java processes: 0

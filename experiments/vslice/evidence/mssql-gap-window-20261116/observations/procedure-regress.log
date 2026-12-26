@@ -1,0 +1,8 @@
+2026-11-16T01:10:15Z lock taken
+2026-11-16T01:10:15Z code: f5b4646 dirty=1
+2026-11-16T01:10:15Z SqlServerMain.java sha256=b1a9069401103b8e
+2026-11-16T01:10:15Z SqlServerMain$Handler.class sha256=fd15110806c3e765
+2026-11-16T01:10:15Z start m2_mssql_collector
+2026-11-16T01:19:46Z end m2_mssql_collector exit=0
+2026-11-16T01:19:46Z result: <runs>/regress/result.json
+2026-11-16T01:19:46Z lock released exit=0

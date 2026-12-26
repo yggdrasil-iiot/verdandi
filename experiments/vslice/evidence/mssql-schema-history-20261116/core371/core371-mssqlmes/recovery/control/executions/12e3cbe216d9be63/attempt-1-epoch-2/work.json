@@ -1,0 +1,32 @@
+{
+  "Mode": "ref",
+  "Name": "defect_pareto",
+  "Root": "<runs>\\core371-mssqlmes\\recovery\\control\\executions\\12e3cbe216d9be639ca99c5cee85dbdec531a85b754fc1b6f76582c431a07678\\attempt-1-epoch-2",
+  "URL": "",
+  "SQL": "SELECT station, code, sum(qty) AS qty, count(*) AS records FROM defect GROUP BY station, code ORDER BY qty DESC, station, code",
+  "Output": "<runs>\\core371-mssqlmes\\recovery\\control\\executions\\12e3cbe216d9be639ca99c5cee85dbdec531a85b754fc1b6f76582c431a07678\\attempt-1-epoch-2\\output.part.csv",
+  "Fault": "",
+  "Attempt": 1,
+  "Managed": true,
+  "Barrier": false,
+  "Inputs": [
+    {
+      "Path": "<runs>\\core371-mssqlmes\\recovery\\store\\snapshots\\00000108000034180007-a5a859c6\\dbo.defect.csv",
+      "SHA": "c7c9b0e7f211fb746ef28a5cb2c9e6353f7adba2cd995982b86a3a44bbcee8c8",
+      "Bytes": 3407530,
+      "Rows": 121607
+    }
+  ],
+  "Views": [
+    {
+      "Name": "defect",
+      "Columns": [
+        "defect_id BIGINT",
+        "lot_id VARCHAR",
+        "station VARCHAR",
+        "code VARCHAR",
+        "qty INTEGER"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "experiment": "M1",
+  "first_gno_after": 136804,
+  "markers": 21747,
+  "markers_in_binlog": 21746,
+  "mysql_version": "8.4.11",
+  "nodes": {
+    "replica": {
+      "snapshots": 2240,
+      "covered": 2240,
+      "missed_below_g0": 0,
+      "seen_above_g1": 0,
+      "seen_above_g2": 0,
+      "max_visible_gno_over_g1": 0,
+      "undecided": 1565,
+      "undecided_visible": 763,
+      "max_g1_minus_g0": 5,
+      "mean_g1_minus_g0": 0.6986607142857143,
+      "snapshots_not_gno_prefix": 0
+    },
+    "source": {
+      "snapshots": 3362,
+      "covered": 3362,
+      "missed_below_g0": 0,
+      "seen_above_g1": 0,
+      "seen_above_g2": 0,
+      "max_visible_gno_over_g1": 0,
+      "undecided": 3406,
+      "undecided_visible": 1738,
+      "max_g1_minus_g0": 8,
+      "mean_g1_minus_g0": 1.0130874479476502,
+      "snapshots_not_gno_prefix": 0
+    }
+  },
+  "replica_setting": "4 workers, preserve_commit_order=1, LOGICAL_CLOCK",
+  "rule_holds": true,
+  "seconds": 60,
+  "source_setting": "binlog_order_commits=1, sync_binlog=1, isolation=REPEATABLE-READ",
+  "started_utc": "2026-11-12T16:32:48Z",
+  "write_errors": 0,
+  "writers": 8
+}

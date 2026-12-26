@@ -1,0 +1,9 @@
+{"columns":16,"out":"<rehearsal9>\\oracle\\state\\run\\intake.properties","type":"schema_intake_config","utc":1794901124115455300,"version":1}
+{"approval_version":1,"memory_mib":768,"pid":25668,"type":"collector_job_started","utc":1794901124120643200}
+{"ssl_mode":"verify_identity","truststore":"<rehearsal9>\\oracle\\oracle-truststore.p12","type":"source_tls","utc":1794901124604000000}
+{"holder":"intake-verdandi_pilot9_oracle","reason":"initial sync","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794901125031000000}
+{"reason":"CONTROLLER_STARTING","governor_mode":"PAUSED","type":"snapshot_permit_denied","utc":1794901125147000000}
+{"rate":20000.0,"reason":"GRANTED","governor_mode":"PAUSED","after":"CONTROLLER_STARTING","type":"snapshot_permit_granted","utc":1794901134178000000}
+{"error":"ORA-17965: ȣ��Ʈ �̸� '127.0.0.1'��(��) ���� �������� CN 'localhost' �Ǵ� SAN 'null'��(��) ��ġ���� �ʽ��ϴ�. (CONNECTION_ID=gH8BqjgVRuerJ71K9aK6xQ==)\u000d\u000ahttps://docs.oracle.com/error-help/db/ora-17965/","type":"snapshot_undo_check_failed","utc":1794901134426000000}
+{"success":false,"message":"Connector configuration is not valid. Unable to connect (primary): Failed to resolve Oracle database version io.debezium.DebeziumException: Connector configuration is not valid. Unable to connect (primary): Failed to resolve Oracle database version","type":"engine_stopped","utc":1794901134667000000}
+{"exit":1,"memory_mib":768,"peak_job_mib":427.94921875,"type":"collector_job_exit","utc":1794901134986069200}

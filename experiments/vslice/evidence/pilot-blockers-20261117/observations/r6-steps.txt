@@ -1,0 +1,12 @@
+﻿## 2026-11-17T04:53:03Z running: command lines of the kit processes (state folder as the components got it)
+PID 6244 verdandi-fanout.exe: "<rehearsal6>\verdandi-0.1.0-pilot.8da9f72-windows-amd64\bin\verdandi-fanout.exe" control-only "<rehearsal6>\pg\state\control" 
+PID 10988 verdandi-fanout.exe: "<rehearsal6>\verdandi-0.1.0-pilot.8da9f72-windows-amd64\bin\verdandi-fanout.exe" collector-supervise 768 "<rehearsal6>\pg\state\catalog.sqlite" "<rehearsal6>\verdandi-0.1.0-pilot.8da9f72-windows-amd64\config\intake-postgresql.example.properties" "<rehearsal6>\pg\state\run\intake.properties" 5 "C:/Program Files/Java/jdk-25.0.2/bin/java.exe" -Xmx256m -cp "<rehearsal6>\verdandi-0.1.0-pilot.8da9f72-windows-amd64\collector\verdandi-intake-pg.jar;<rehearsal6>\verdandi-0.1.0-pilot.8da9f72-windows-amd64\collector\lib\*" verdandi.intake.Main "@<rehearsal6>\pg\state\secrets\capture-0.dsn" "@<rehearsal6>\pg\state\secrets\capture-1.dsn" "@<rehearsal6>\pg\state\secrets\sink.dsn" verdandi_pilot 0 
+PID 2056 java.exe: "C:/Program Files/Java/jdk-25.0.2/bin/java.exe" -Xmx256m -cp "<rehearsal6>\verdandi-0.1.0-pilot.8da9f72-windows-amd64\collector\verdandi-intake-pg.jar;<rehearsal6>\verdandi-0.1.0-pilot.8da9f72-windows-amd64\collector\lib\*" verdandi.intake.Main "@<rehearsal6>\pg\state\secrets\capture-0.dsn" "@<rehearsal6>\pg\state\secrets\capture-1.dsn" "@<rehearsal6>\pg\state\secrets\sink.dsn" verdandi_pilot 0
+PID 15568 verdandi-cdc.exe: "<rehearsal6>\verdandi-0.1.0-pilot.8da9f72-windows-amd64\bin\verdandi-cdc.exe" reconcile "@<rehearsal6>\pg\state\secrets\reconcile.dsn" "@<rehearsal6>\pg\state\secrets\sink.dsn" verdandi_pilot primary 
+state folder written as x\..\pg\state in a command line: 0
+## 2026-11-17T04:53:03Z pids.json removed
+kit processes after stop: 0
+state_dir\secrets after stop: absent
+## 2026-11-17T04:53:05Z two stop commands in one PowerShell session
+first stop exit 
+second stop exit 

@@ -1,0 +1,62 @@
+{
+ "source": "lot=161587 inspection=958166 defect=125721 audit=525411",
+ "U": {
+  "initial_sync_s": 74.0,
+  "read_s": 73.0,
+  "mean_rows_per_s": 17051,
+  "source_bytes_per_row": 84.1,
+  "source_peak_10s_rows_per_s": 44213,
+  "handler_peak_5s_rows_per_s": 42793,
+  "budget": null,
+  "peak_over_budget": null
+ },
+ "N": {
+  "exit": 2,
+  "stderr": "BUDGET_NOT_SET: set source_read_rate in the configuration or EIDOS_CONTROL_URL (EIDOS_ALLOW_UNBUDGETED=1 for measurement only) (D:\\Eidos-Reference-Archive\\working\\runtime\\vslice\\v2-budget-2\\intake-None.properties)",
+  "slot_created": false
+ },
+ "L": {
+  "initial_sync_s": 164.1,
+  "read_s": 162.5,
+  "mean_rows_per_s": 7663,
+  "source_bytes_per_row": 84.1,
+  "source_peak_10s_rows_per_s": 10610,
+  "handler_peak_5s_rows_per_s": 10026,
+  "budget": 10000,
+  "peak_over_budget": 1.061
+ },
+ "C": {
+  "blocker_first": {
+   "allowed": false,
+   "governor_mode": "PAUSED",
+   "governor_reason": "METRICS_STALE",
+   "lease_ms": 10000,
+   "rate_rows_per_s": 0,
+   "reason": "METRICS_STALE"
+  },
+  "initial_sync_s": 220.1,
+  "read_s": 192.2,
+  "mean_rows_per_s": 6480,
+  "source_bytes_per_row": 84.1,
+  "source_peak_10s_rows_per_s": 8551,
+  "handler_peak_5s_rows_per_s": 8044,
+  "budget": 8000,
+  "peak_over_budget": 1.069,
+  "permit_events": [
+   "snapshot_permit_wait",
+   "snapshot_permit_denied",
+   "snapshot_permit_granted",
+   "snapshot_permit_released"
+  ],
+  "denied_reason": "SOURCE_READ_BUSY",
+  "granted_rate": 8000.0,
+  "waited_s": 28.7,
+  "source_bytes_sent_while_waiting": 1642
+ },
+ "checks": {
+  "N_refused_without_slot": true,
+  "L_within_budget": true,
+  "C_waited_for_lease": true,
+  "C_controller_rate": true
+ }
+}

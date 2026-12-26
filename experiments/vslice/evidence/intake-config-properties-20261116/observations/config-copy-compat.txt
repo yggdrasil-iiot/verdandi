@@ -1,0 +1,144 @@
+same plain: java=a=1;b=2;c=3; go=a=1;b=2;c=3;
+same written plain: java=a=1;approval_version=7;b=2;c=3;columns=S.T.C; expected=a=1;approval_version=7;b=2;c=3;columns=S.T.C;
+same last-wins: java=ssl_truststore=y.p12; go=ssl_truststore=y.p12;
+same written last-wins: java=approval_version=7;columns=S.T.C;ssl_truststore=y.p12; expected=approval_version=7;columns=S.T.C;ssl_truststore=y.p12;
+same comments: java=k=v; go=k=v;
+same written comments: java=approval_version=7;columns=S.T.C;k=v; expected=approval_version=7;columns=S.T.C;k=v;
+same continuation-odd: java=k=ab; go=k=ab;
+same written continuation-odd: java=approval_version=7;columns=S.T.C;k=ab; expected=approval_version=7;columns=S.T.C;k=ab;
+same continuation-even: java=b=2;k=a\u005c; go=b=2;k=a\u005c;
+same written continuation-even: java=approval_version=7;b=2;columns=S.T.C;k=a\u005c; expected=approval_version=7;b=2;columns=S.T.C;k=a\u005c;
+same continuation-comment-looking: java=k=a# not a comment; go=k=a# not a comment;
+same written continuation-comment-looking: java=approval_version=7;columns=S.T.C;k=a# not a comment; expected=approval_version=7;columns=S.T.C;k=a# not a comment;
+same empty-continuation-then-comment: java=ssl_truststore=missing.p12; go=ssl_truststore=missing.p12;
+same written empty-continuation-then-comment: java=approval_version=7;columns=S.T.C;ssl_truststore=missing.p12; expected=approval_version=7;columns=S.T.C;ssl_truststore=missing.p12;
+same whitespace-continuation-then-comment: java=ssl_truststore=m.p12; go=ssl_truststore=m.p12;
+same written whitespace-continuation-then-comment: java=approval_version=7;columns=S.T.C;ssl_truststore=m.p12; expected=approval_version=7;columns=S.T.C;ssl_truststore=m.p12;
+same whitespace-only-lines: java=k=v; go=k=v;
+same written whitespace-only-lines: java=approval_version=7;columns=S.T.C;k=v; expected=approval_version=7;columns=S.T.C;k=v;
+same trailing-backslash-eof: java=k=v; go=k=v;
+same written trailing-backslash-eof: java=approval_version=7;columns=S.T.C;k=v; expected=approval_version=7;columns=S.T.C;k=v;
+before-differs trailing-backslash-eof: java=approval_version=7;columns=S.T.C;k=v# Approval version 7 (schema-intake-config); expected=approval_version=7;columns=S.T.C;k=v;
+same form-feed-not-line-end: java=ssl_truststore=missing.p12\u000cssl_truststore\u003d; go=ssl_truststore=missing.p12\u000cssl_truststore\u003d;
+same written form-feed-not-line-end: java=approval_version=7;columns=S.T.C;ssl_truststore=missing.p12\u000cssl_truststore\u003d; expected=approval_version=7;columns=S.T.C;ssl_truststore=missing.p12\u000cssl_truststore\u003d;
+same cr-and-crlf: java=a=1;b=2;c=3; go=a=1;b=2;c=3;
+same written cr-and-crlf: java=a=1;approval_version=7;b=2;c=3;columns=S.T.C; expected=a=1;approval_version=7;b=2;c=3;columns=S.T.C;
+same escapes: java=k ey=vA\u0009x; go=k ey=vA\u0009x;
+same written escapes: java=approval_version=7;columns=S.T.C;k ey=vA\u0009x; expected=approval_version=7;columns=S.T.C;k ey=vA\u0009x;
+same malformed-u: java=IllegalArgumentException go=IllegalArgumentException
+refused malformed-u: REFUSED schema-intake-config: the base configuration cannot be read as the collector reads it: malformed \uxxxx encoding "\\uZZZZ"
+same short-u: java=IllegalArgumentException go=IllegalArgumentException
+refused short-u: REFUSED schema-intake-config: the base configuration cannot be read as the collector reads it: malformed \uxxxx encoding "\\u12"
+same em-space-value: java=ssl_truststore=\u2003; go=ssl_truststore=\u2003;
+same written em-space-value: java=approval_version=7;columns=S.T.C;ssl_truststore=\u2003; expected=approval_version=7;columns=S.T.C;ssl_truststore=\u2003;
+same key-only: java=ssl_truststore=; go=ssl_truststore=;
+same written key-only: java=approval_version=7;columns=S.T.C;ssl_truststore=; expected=approval_version=7;columns=S.T.C;ssl_truststore=;
+same separator-only: java=ssl_truststore=; go=ssl_truststore=;
+same written separator-only: java=approval_version=7;columns=S.T.C;ssl_truststore=; expected=approval_version=7;columns=S.T.C;ssl_truststore=;
+same eof-after-bs-lf: java==; go==;
+same written eof-after-bs-lf: java==;approval_version=7;columns=S.T.C; expected==;approval_version=7;columns=S.T.C;
+before-differs eof-after-bs-lf: java=approval_version=7;columns=S.T.C; expected==;approval_version=7;columns=S.T.C;
+same eof-after-bs-cr: java==; go==;
+same written eof-after-bs-cr: java==;approval_version=7;columns=S.T.C; expected==;approval_version=7;columns=S.T.C;
+before-differs eof-after-bs-cr: java=approval_version=7;columns=S.T.C; expected==;approval_version=7;columns=S.T.C;
+same eof-after-bs-crlf: java= go=
+same written eof-after-bs-crlf: java=approval_version=7;columns=S.T.C; expected=approval_version=7;columns=S.T.C;
+same eof-after-bs-lf-spaces: java= go=
+same written eof-after-bs-lf-spaces: java=approval_version=7;columns=S.T.C; expected=approval_version=7;columns=S.T.C;
+same eof-after-bs-cr-cr: java= go=
+same written eof-after-bs-cr-cr: java=approval_version=7;columns=S.T.C; expected=approval_version=7;columns=S.T.C;
+same eof-bs: java==; go==;
+same written eof-bs: java==;approval_version=7;columns=S.T.C; expected==;approval_version=7;columns=S.T.C;
+before-differs eof-bs: java=approval_version=7;columns=S.T.C; expected==;approval_version=7;columns=S.T.C;
+same value-then-eof-after-bs-lf: java==;a=1; go==;a=1;
+same written value-then-eof-after-bs-lf: java==;a=1;approval_version=7;columns=S.T.C; expected==;a=1;approval_version=7;columns=S.T.C;
+before-differs value-then-eof-after-bs-lf: java=a=1;approval_version=7;columns=S.T.C; expected==;a=1;approval_version=7;columns=S.T.C;
+same supplementary-value: java=ssl_truststore=trust\ud83d\ude00.p12; go=ssl_truststore=trust\ud83d\ude00.p12;
+same written supplementary-value: java=approval_version=7;columns=S.T.C;ssl_truststore=trust\ud83d\ude00.p12; expected=approval_version=7;columns=S.T.C;ssl_truststore=trust\ud83d\ude00.p12;
+same escaped-surrogate-pair: java=k=\ud83d\ude00; go=k=\ud83d\ude00;
+same written escaped-surrogate-pair: java=approval_version=7;columns=S.T.C;k=\ud83d\ude00; expected=approval_version=7;columns=S.T.C;k=\ud83d\ude00;
+same supervise-continued-lines: java=approval_version=ssl_truststore\u003dother.p12;columns=ssl_mode\u003dverify_identity;ssl_mode=disabled;ssl_truststore=;tables=VERDANDIMES.LOT; go=approval_version=ssl_truststore\u003dother.p12;columns=ssl_mode\u003dverify_identity;ssl_mode=disabled;ssl_truststore=;tables=VERDANDIMES.LOT;
+same written supervise-continued-lines: java=approval_version=7;columns=S.T.C;ssl_mode=disabled;ssl_truststore=;tables=VERDANDIMES.LOT; expected=approval_version=7;columns=S.T.C;ssl_mode=disabled;ssl_truststore=;tables=VERDANDIMES.LOT;
+before-differs supervise-continued-lines: java=approval_version=7;columns=S.T.C;ssl_mode=verify_identity;ssl_truststore=other.p12;tables=VERDANDIMES.LOT; expected=approval_version=7;columns=S.T.C;ssl_mode=disabled;ssl_truststore=;tables=VERDANDIMES.LOT;
+same columns-continued: java=columns=A,B;k=v;tables=S.T; go=columns=A,B;k=v;tables=S.T;
+same written columns-continued: java=approval_version=7;columns=S.T.C;k=v;tables=S.T; expected=approval_version=7;columns=S.T.C;k=v;tables=S.T;
+before-differs columns-continued: java=B=;approval_version=7;columns=S.T.C;k=v;tables=S.T; expected=approval_version=7;columns=S.T.C;k=v;tables=S.T;
+same columns-as-a-value: java=note=xcolumns\u003dkept as the value of note;tables=S.T; go=note=xcolumns\u003dkept as the value of note;tables=S.T;
+same written columns-as-a-value: java=approval_version=7;columns=S.T.C;note=xcolumns\u003dkept as the value of note;tables=S.T; expected=approval_version=7;columns=S.T.C;note=xcolumns\u003dkept as the value of note;tables=S.T;
+before-differs columns-as-a-value: java=approval_version=7;columns=S.T.C;note=x# Approval version 7 (schema-intake-config);tables=S.T; expected=approval_version=7;columns=S.T.C;note=xcolumns\u003dkept as the value of note;tables=S.T;
+same columns-escaped-key: java=columns=escaped key;k=v;tables=S.T; go=columns=escaped key;k=v;tables=S.T;
+same written columns-escaped-key: java=approval_version=7;columns=S.T.C;k=v;tables=S.T; expected=approval_version=7;columns=S.T.C;k=v;tables=S.T;
+same columns-comment: java=tables=S.T; go=tables=S.T;
+same written columns-comment: java=approval_version=7;columns=S.T.C;tables=S.T; expected=approval_version=7;columns=S.T.C;tables=S.T;
+same tables-in-a-continuation: java=x=tables\u003dS.T; go=x=tables\u003dS.T;
+same written tables-in-a-continuation: java=approval_version=7;columns=S.T.C;x=tables\u003dS.T; expected=approval_version=7;columns=S.T.C;x=tables\u003dS.T;
+same approval-version-key-only: java=approval_version=;k=v;tables=S.T; go=approval_version=;k=v;tables=S.T;
+same written approval-version-key-only: java=approval_version=7;columns=S.T.C;k=v;tables=S.T; expected=approval_version=7;columns=S.T.C;k=v;tables=S.T;
+same columns-crlf-continued: java=columns=ab;k=v;tables=S.T; go=columns=ab;k=v;tables=S.T;
+same written columns-crlf-continued: java=approval_version=7;columns=S.T.C;k=v;tables=S.T; expected=approval_version=7;columns=S.T.C;k=v;tables=S.T;
+before-differs columns-crlf-continued: java=approval_version=7;b=;columns=S.T.C;k=v;tables=S.T; expected=approval_version=7;columns=S.T.C;k=v;tables=S.T;
+same columns-last-line-continued: java=columns=a;tables=S.T; go=columns=a;tables=S.T;
+same written columns-last-line-continued: java=approval_version=7;columns=S.T.C;tables=S.T; expected=approval_version=7;columns=S.T.C;tables=S.T;
+same columns-then-empty-key-at-end: java==;columns=a;tables=S.T; go==;columns=a;tables=S.T;
+same written columns-then-empty-key-at-end: java==;approval_version=7;columns=S.T.C;tables=S.T; expected==;approval_version=7;columns=S.T.C;tables=S.T;
+before-differs columns-then-empty-key-at-end: java=approval_version=7;columns=S.T.C;tables=S.T; expected==;approval_version=7;columns=S.T.C;tables=S.T;
+go refuses to read unpaired-surrogate: java=k=\ud83d;tables=S.T; go=REFUSED an escaped UTF-16 surrogate that is not part of a pair
+same unpaired-surrogate: java=k=\ud83d;tables=S.T; go=REFUSED an escaped UTF-16 surrogate that is not part of a pair
+refused unpaired-surrogate: REFUSED schema-intake-config: the base configuration cannot be read as the collector reads it: an escaped UTF-16 surrogate that is not part of a pair
+same committed-mes-mssql.properties: java=agent_status_query=SELECT #db.dbo.verdandi_agent_running();audit_table=dbo.mes_audit;columns=*;source_read_rate=20000;ssl_mode=disabled;tables=dbo.lot,dbo.inspection,dbo.defect; go=agent_status_query=SELECT #db.dbo.verdandi_agent_running();audit_table=dbo.mes_audit;columns=*;source_read_rate=20000;ssl_mode=disabled;tables=dbo.lot,dbo.inspection,dbo.defect;
+same written committed-mes-mssql.properties: java=agent_status_query=SELECT #db.dbo.verdandi_agent_running();approval_version=7;audit_table=dbo.mes_audit;columns=S.T.C;source_read_rate=20000;ssl_mode=disabled;tables=dbo.lot,dbo.inspection,dbo.defect; expected=agent_status_query=SELECT #db.dbo.verdandi_agent_running();approval_version=7;audit_table=dbo.mes_audit;columns=S.T.C;source_read_rate=20000;ssl_mode=disabled;tables=dbo.lot,dbo.inspection,dbo.defect;
+same committed-mes-mysql.properties: java=audit_table=verdandimes.mes_audit;columns=*;server_id=5401;source_read_rate=20000;tables=verdandimes.lot,verdandimes.inspection,verdandimes.defect; go=audit_table=verdandimes.mes_audit;columns=*;server_id=5401;source_read_rate=20000;tables=verdandimes.lot,verdandimes.inspection,verdandimes.defect;
+same written committed-mes-mysql.properties: java=approval_version=7;audit_table=verdandimes.mes_audit;columns=S.T.C;server_id=5401;source_read_rate=20000;tables=verdandimes.lot,verdandimes.inspection,verdandimes.defect; expected=approval_version=7;audit_table=verdandimes.mes_audit;columns=S.T.C;server_id=5401;source_read_rate=20000;tables=verdandimes.lot,verdandimes.inspection,verdandimes.defect;
+same committed-mes-oracle.properties: java=audit_table=VERDANDIMES.MES_AUDIT;columns=*;source_read_rate=20000;ssl_truststore=../../experiments/vslice/tls/oracle-truststore.p12;ssl_truststore_password=verdandi-prot-only;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT; go=audit_table=VERDANDIMES.MES_AUDIT;columns=*;source_read_rate=20000;ssl_truststore=../../experiments/vslice/tls/oracle-truststore.p12;ssl_truststore_password=verdandi-prot-only;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT;
+same written committed-mes-oracle.properties: java=approval_version=7;audit_table=VERDANDIMES.MES_AUDIT;columns=S.T.C;source_read_rate=20000;ssl_truststore=../../experiments/vslice/tls/oracle-truststore.p12;ssl_truststore_password=verdandi-prot-only;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT; expected=approval_version=7;audit_table=VERDANDIMES.MES_AUDIT;columns=S.T.C;source_read_rate=20000;ssl_truststore=../../experiments/vslice/tls/oracle-truststore.p12;ssl_truststore_password=verdandi-prot-only;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT;
+same committed-mes.properties: java=audit_table=public.mes_audit;columns=*;publication=verdandi_mes_pub;source_read_rate=20000;tables=public.lot,public.inspection,public.defect; go=audit_table=public.mes_audit;columns=*;publication=verdandi_mes_pub;source_read_rate=20000;tables=public.lot,public.inspection,public.defect;
+same written committed-mes.properties: java=approval_version=7;audit_table=public.mes_audit;columns=S.T.C;publication=verdandi_mes_pub;source_read_rate=20000;tables=public.lot,public.inspection,public.defect; expected=approval_version=7;audit_table=public.mes_audit;columns=S.T.C;publication=verdandi_mes_pub;source_read_rate=20000;tables=public.lot,public.inspection,public.defect;
+24042 cases (20000 random, seed 20261116; 2000 truststore, seed 20261117; 2000 intake, seed 20261118)
+Go read the same keys as Java in 23257 cases; both refused 784 (malformed \uXXXX: Java throws IllegalArgumentException); Go refused to read 1 that Java reads
+23257 written by intakeRewrite and read by Java; 785 refused:
+  1 an escaped UTF-16 surrogate that is not part of a pair (Java reads the case)
+  784 malformed \uxxxx encoding (Java throws IllegalArgumentException)
+same collector_config plain: java=a=1;approval_version=7;b=2;c=3;columns=S.T.C;ssl_truststore=; python=a=1;approval_version=7;b=2;c=3;columns=S.T.C;ssl_truststore=;
+same collector_config last-wins: java=approval_version=7;columns=S.T.C;ssl_truststore=<tmp>/tmpvq57t6ke/y.p12; python=approval_version=7;columns=S.T.C;ssl_truststore=<tmp>/tmpvq57t6ke/y.p12;
+same collector_config comments: java=approval_version=7;columns=S.T.C;k=v;ssl_truststore=; python=approval_version=7;columns=S.T.C;k=v;ssl_truststore=;
+same collector_config continuation-odd: java=approval_version=7;columns=S.T.C;k=ab;ssl_truststore=; python=approval_version=7;columns=S.T.C;k=ab;ssl_truststore=;
+same collector_config continuation-even: java=approval_version=7;b=2;columns=S.T.C;k=a\u005c;ssl_truststore=; python=approval_version=7;b=2;columns=S.T.C;k=a\u005c;ssl_truststore=;
+same collector_config continuation-comment-looking: java=approval_version=7;columns=S.T.C;k=a# not a comment;ssl_truststore=; python=approval_version=7;columns=S.T.C;k=a# not a comment;ssl_truststore=;
+same collector_config empty-continuation-then-comment: java=approval_version=7;columns=S.T.C;ssl_truststore=<tmp>/tmpvq57t6ke/missing.p12; python=approval_version=7;columns=S.T.C;ssl_truststore=<tmp>/tmpvq57t6ke/missing.p12;
+same collector_config whitespace-continuation-then-comment: java=approval_version=7;columns=S.T.C;ssl_truststore=<tmp>/tmpvq57t6ke/m.p12; python=approval_version=7;columns=S.T.C;ssl_truststore=<tmp>/tmpvq57t6ke/m.p12;
+same collector_config whitespace-only-lines: java=approval_version=7;columns=S.T.C;k=v;ssl_truststore=; python=approval_version=7;columns=S.T.C;k=v;ssl_truststore=;
+same collector_config trailing-backslash-eof: java=approval_version=7;columns=S.T.C;k=v;ssl_truststore=; python=approval_version=7;columns=S.T.C;k=v;ssl_truststore=;
+same collector_config form-feed-not-line-end: java=approval_version=7;columns=S.T.C;ssl_truststore=<tmp>/tmpvq57t6ke/missing.p12\u000cssl_truststore\u003d; python=approval_version=7;columns=S.T.C;ssl_truststore=<tmp>/tmpvq57t6ke/missing.p12\u000cssl_truststore\u003d;
+same collector_config cr-and-crlf: java=a=1;approval_version=7;b=2;c=3;columns=S.T.C;ssl_truststore=; python=a=1;approval_version=7;b=2;c=3;columns=S.T.C;ssl_truststore=;
+same collector_config escapes: java=approval_version=7;columns=S.T.C;k ey=vA\u0009x;ssl_truststore=; python=approval_version=7;columns=S.T.C;k ey=vA\u0009x;ssl_truststore=;
+same collector_config em-space-value: java=approval_version=7;columns=S.T.C;ssl_truststore=<tmp>/tmpvq57t6ke/\u2003; python=approval_version=7;columns=S.T.C;ssl_truststore=<tmp>/tmpvq57t6ke/\u2003;
+same collector_config key-only: java=approval_version=7;columns=S.T.C;ssl_truststore=; python=approval_version=7;columns=S.T.C;ssl_truststore=;
+same collector_config separator-only: java=approval_version=7;columns=S.T.C;ssl_truststore=; python=approval_version=7;columns=S.T.C;ssl_truststore=;
+same collector_config eof-after-bs-lf: java==;approval_version=7;columns=S.T.C;ssl_truststore=; python==;approval_version=7;columns=S.T.C;ssl_truststore=;
+same collector_config eof-after-bs-cr: java==;approval_version=7;columns=S.T.C;ssl_truststore=; python==;approval_version=7;columns=S.T.C;ssl_truststore=;
+same collector_config eof-after-bs-crlf: java=approval_version=7;columns=S.T.C;ssl_truststore=; python=approval_version=7;columns=S.T.C;ssl_truststore=;
+same collector_config eof-after-bs-lf-spaces: java=approval_version=7;columns=S.T.C;ssl_truststore=; python=approval_version=7;columns=S.T.C;ssl_truststore=;
+same collector_config eof-after-bs-cr-cr: java=approval_version=7;columns=S.T.C;ssl_truststore=; python=approval_version=7;columns=S.T.C;ssl_truststore=;
+same collector_config eof-bs: java==;approval_version=7;columns=S.T.C;ssl_truststore=; python==;approval_version=7;columns=S.T.C;ssl_truststore=;
+same collector_config value-then-eof-after-bs-lf: java==;a=1;approval_version=7;columns=S.T.C;ssl_truststore=; python==;a=1;approval_version=7;columns=S.T.C;ssl_truststore=;
+same collector_config supplementary-value: java=approval_version=7;columns=S.T.C;ssl_truststore=<tmp>/tmpvq57t6ke/trust\ud83d\ude00.p12; python=approval_version=7;columns=S.T.C;ssl_truststore=<tmp>/tmpvq57t6ke/trust\ud83d\ude00.p12;
+same collector_config escaped-surrogate-pair: java=approval_version=7;columns=S.T.C;k=\ud83d\ude00;ssl_truststore=; python=approval_version=7;columns=S.T.C;k=\ud83d\ude00;ssl_truststore=;
+same collector_config supervise-continued-lines: java=approval_version=7;columns=S.T.C;ssl_mode=disabled;ssl_truststore=;tables=VERDANDIMES.LOT; python=approval_version=7;columns=S.T.C;ssl_mode=disabled;ssl_truststore=;tables=VERDANDIMES.LOT;
+same collector_config columns-continued: java=approval_version=7;columns=S.T.C;k=v;ssl_truststore=;tables=S.T; python=approval_version=7;columns=S.T.C;k=v;ssl_truststore=;tables=S.T;
+same collector_config columns-as-a-value: java=approval_version=7;columns=S.T.C;note=xcolumns\u003dkept as the value of note;ssl_truststore=;tables=S.T; python=approval_version=7;columns=S.T.C;note=xcolumns\u003dkept as the value of note;ssl_truststore=;tables=S.T;
+same collector_config columns-escaped-key: java=approval_version=7;columns=S.T.C;k=v;ssl_truststore=;tables=S.T; python=approval_version=7;columns=S.T.C;k=v;ssl_truststore=;tables=S.T;
+same collector_config columns-comment: java=approval_version=7;columns=S.T.C;ssl_truststore=;tables=S.T; python=approval_version=7;columns=S.T.C;ssl_truststore=;tables=S.T;
+same collector_config tables-in-a-continuation: java=approval_version=7;columns=S.T.C;ssl_truststore=;x=tables\u003dS.T; python=approval_version=7;columns=S.T.C;ssl_truststore=;x=tables\u003dS.T;
+same collector_config approval-version-key-only: java=approval_version=7;columns=S.T.C;k=v;ssl_truststore=;tables=S.T; python=approval_version=7;columns=S.T.C;k=v;ssl_truststore=;tables=S.T;
+same collector_config columns-crlf-continued: java=approval_version=7;columns=S.T.C;k=v;ssl_truststore=;tables=S.T; python=approval_version=7;columns=S.T.C;k=v;ssl_truststore=;tables=S.T;
+same collector_config columns-last-line-continued: java=approval_version=7;columns=S.T.C;ssl_truststore=;tables=S.T; python=approval_version=7;columns=S.T.C;ssl_truststore=;tables=S.T;
+same collector_config columns-then-empty-key-at-end: java==;approval_version=7;columns=S.T.C;ssl_truststore=;tables=S.T; python==;approval_version=7;columns=S.T.C;ssl_truststore=;tables=S.T;
+same collector_config unpaired-surrogate: java=approval_version=7;columns=S.T.C;k=\ud83d;ssl_truststore=;tables=S.T; python=approval_version=7;columns=S.T.C;k=\ud83d;ssl_truststore=;tables=S.T;
+same collector_config committed-mes-mssql.properties: java=agent_status_query=SELECT #db.dbo.verdandi_agent_running();approval_version=7;audit_table=dbo.mes_audit;columns=S.T.C;source_read_rate=20000;ssl_mode=disabled;ssl_truststore=;tables=dbo.lot,dbo.inspection,dbo.defect; python=agent_status_query=SELECT #db.dbo.verdandi_agent_running();approval_version=7;audit_table=dbo.mes_audit;columns=S.T.C;source_read_rate=20000;ssl_mode=disabled;ssl_truststore=;tables=dbo.lot,dbo.inspection,dbo.defect;
+same collector_config committed-mes-mysql.properties: java=approval_version=7;audit_table=verdandimes.mes_audit;columns=S.T.C;server_id=5401;source_read_rate=20000;ssl_truststore=;tables=verdandimes.lot,verdandimes.inspection,verdandimes.defect; python=approval_version=7;audit_table=verdandimes.mes_audit;columns=S.T.C;server_id=5401;source_read_rate=20000;ssl_truststore=;tables=verdandimes.lot,verdandimes.inspection,verdandimes.defect;
+same collector_config committed-mes-oracle.properties: java=approval_version=7;audit_table=VERDANDIMES.MES_AUDIT;columns=S.T.C;source_read_rate=20000;ssl_truststore=<repo>/experiments/vslice/tls/oracle-truststore.p12;ssl_truststore_password=verdandi-prot-only;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT; python=approval_version=7;audit_table=VERDANDIMES.MES_AUDIT;columns=S.T.C;source_read_rate=20000;ssl_truststore=<repo>/experiments/vslice/tls/oracle-truststore.p12;ssl_truststore_password=verdandi-prot-only;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT;
+same collector_config committed-mes.properties: java=approval_version=7;audit_table=public.mes_audit;columns=S.T.C;publication=verdandi_mes_pub;source_read_rate=20000;ssl_truststore=;tables=public.lot,public.inspection,public.defect; python=approval_version=7;audit_table=public.mes_audit;columns=S.T.C;publication=verdandi_mes_pub;source_read_rate=20000;ssl_truststore=;tables=public.lot,public.inspection,public.defect;
+preflight.collector_config: 23258 written (each read back by Python as its keys; Java read the same in 23258); 784 refused:
+  784 malformed \uxxxx encoding (Java throws IllegalArgumentException)
+line-by-line rule before this change: 2720 of the 23257 written cases read differently in Java
+CONFIG COPY COMPAT OK

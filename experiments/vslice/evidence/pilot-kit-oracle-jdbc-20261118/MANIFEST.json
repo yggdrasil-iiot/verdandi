@@ -1,0 +1,78 @@
+{
+ "bundle": "experiments/vslice/evidence/pilot-kit-oracle-jdbc-20261118",
+ "note": "code paths are relative to the repository root",
+ "files": [
+  {
+   "path": "observations/kit-MANIFEST.json",
+   "bytes": 52029,
+   "sha256": "336d0ead0f799b588549d4ea2559edfa991c539db5f71f327afec6f67cf362c1"
+  },
+  {
+   "path": "observations/kit-THIRD-PARTY.txt",
+   "bytes": 6620,
+   "sha256": "66f7131eae4923a9f0f4e036927b784fd7593c7b52d1b341061710ae8826c0c7"
+  },
+  {
+   "path": "observations/oracle-license-check.txt",
+   "bytes": 2319,
+   "sha256": "213a95f93cb84a1ea4f7d486b1e8d277fc7d5e613aa6be89200d69258a430036"
+  },
+  {
+   "path": "observations/package.log",
+   "bytes": 161,
+   "sha256": "b7cb91ab58cf951b10f72b887f1ad00b3ef923bba6b797bbaf0a987625333774"
+  },
+  {
+   "path": "observations/terms-cases.txt",
+   "bytes": 995,
+   "sha256": "3bc482eca74e78bb2a227793854290f3eb9f66ba693b797baa1c6c56d37e97e9"
+  },
+  {
+   "path": "README.md",
+   "bytes": 1081,
+   "sha256": "009589709e49907022acd2bb857ab7344f0e28850a3d955c2e5e3072a5467258"
+  },
+  {
+   "path": "scripts/check.py",
+   "bytes": 2677,
+   "sha256": "bf9c530ff95f9d7fc9d157180bd41451909f90d056b8accdbc6f7aff0acffb3d"
+  },
+  {
+   "path": "scripts/manifest.py",
+   "bytes": 1707,
+   "sha256": "a36a7615a18f3a15e50d0030aeb74649a00b0f909c38114d4f8317953f56bc0e"
+  },
+  {
+   "path": "scripts/terms-cases.ps1",
+   "bytes": 3394,
+   "sha256": "a61c40af713d22b91a5b0a3a734fc006d6ebea8a5ce2146e7d2472dd466e698b"
+  }
+ ],
+ "code": [
+  {
+   "path": "docs/PILOT-KIT-THIRD-PARTY-20261117.md",
+   "bytes": 24791,
+   "sha256": "6a407f9d7e520fd3be802e1a3b655e4d6f9e8dab961360acaaea20512577b878"
+  },
+  {
+   "path": "docs/PILOT-KIT-GUIDE.md",
+   "bytes": 16056,
+   "sha256": "3cfbc873796e28af5bd96744b2dcf08446a7a691cb56a03ad95c2da0d5f0b105"
+  },
+  {
+   "path": "tools/package.ps1",
+   "bytes": 11198,
+   "sha256": "ba207a15a497a7f291512b93eab1dd2e0cd63c523182fba8b5435d0571d3bd78"
+  },
+  {
+   "path": "pilot/verdandi.ps1",
+   "bytes": 26614,
+   "sha256": "b31925b228b40ff990aa05d975118ab3fd57295c486d17f9b88ef6111f278b62"
+  },
+  {
+   "path": "src/intake-pg/pom.xml",
+   "bytes": 4015,
+   "sha256": "3c5b7bb5f20bd70613e3801be95a3cefbf134ba549b0e4d5f70cb9cc0097cc79"
+  }
+ ]
+}

@@ -1,0 +1,523 @@
+{
+ "engine": "oracle",
+ "every": 10,
+ "initial_sync_s": 92.0,
+ "checks": {
+  "baseline_clean_with_references_only": true,
+  "each_change_within_one_interval": true,
+  "each_approval_cleared": true,
+  "revoked_fenced_with_detail": true,
+  "revoked_cut_refused": true,
+  "regranted_drift_clears_fence_stays": true,
+  "unchanged_reapproval_lifts_fence": true,
+  "none_visible_every_table_fenced": true,
+  "none_visible_cleared_by_approval": true,
+  "reach_not_compared": true,
+  "unapproved_names_never_stored": true,
+  "no_fences_left": true,
+  "monitor_select_refused": true,
+  "no_check_errors": true,
+  "no_capture_metrics_stale": true,
+  "no_capture_source_errors": true,
+  "recreated_missing_then_recreated": true
+ },
+ "passed": true,
+ "steps": [
+  {
+   "step": "baseline",
+   "detected_s": 18.9,
+   "drift": null,
+   "error": null
+  },
+  {
+   "step": "column_added",
+   "statement": "ALTER TABLE VERDANDI_PROBE_V1 ADD (c NUMBER(10));",
+   "expect": [
+    [
+     "VERDANDIMES.VERDANDI_PROBE_V1",
+     "column_added"
+    ]
+   ],
+   "detected_s": 6.9,
+   "drift": [
+    {
+     "table": "VERDANDIMES.VERDANDI_PROBE_V1",
+     "kind": "column_added",
+     "detail": "C"
+    }
+   ],
+   "fenced": [
+    "VERDANDIMES.VERDANDI_PROBE_V1"
+   ],
+   "cleared_s": 9.6
+  },
+  {
+   "step": "column_type",
+   "statement": "ALTER TABLE VERDANDI_PROBE_V1 MODIFY (c NUMBER(19));",
+   "expect": [
+    [
+     "VERDANDIMES.VERDANDI_PROBE_V1",
+     "column_type"
+    ]
+   ],
+   "detected_s": 9.8,
+   "drift": [
+    {
+     "table": "VERDANDIMES.VERDANDI_PROBE_V1",
+     "kind": "column_type",
+     "detail": "C NUMBER(10) -> NUMBER(19)"
+    }
+   ],
+   "fenced": [
+    "VERDANDIMES.VERDANDI_PROBE_V1"
+   ],
+   "cleared_s": 9.6
+  },
+  {
+   "step": "column_not_null",
+   "statement": "UPDATE VERDANDI_PROBE_V1 SET c = 0;\nALTER TABLE VERDANDI_PROBE_V1 MODIFY (c NOT NULL);",
+   "expect": [
+    [
+     "VERDANDIMES.VERDANDI_PROBE_V1",
+     "column_not_null"
+    ]
+   ],
+   "detected_s": 9.8,
+   "drift": [
+    {
+     "table": "VERDANDIMES.VERDANDI_PROBE_V1",
+     "kind": "column_not_null",
+     "detail": "C false -> true"
+    }
+   ],
+   "fenced": [
+    "VERDANDIMES.VERDANDI_PROBE_V1"
+   ],
+   "cleared_s": 9.6
+  },
+  {
+   "step": "column_removed",
+   "statement": "ALTER TABLE VERDANDI_PROBE_V1 DROP COLUMN c;",
+   "expect": [
+    [
+     "VERDANDIMES.VERDANDI_PROBE_V1",
+     "column_removed"
+    ]
+   ],
+   "detected_s": 9.8,
+   "drift": [
+    {
+     "table": "VERDANDIMES.VERDANDI_PROBE_V1",
+     "kind": "column_removed",
+     "detail": "C"
+    }
+   ],
+   "fenced": [
+    "VERDANDIMES.VERDANDI_PROBE_V1"
+   ],
+   "cleared_s": 9.6
+  },
+  {
+   "step": "primary_key",
+   "statement": "ALTER TABLE VERDANDI_PROBE_V1 DROP PRIMARY KEY;\nALTER TABLE VERDANDI_PROBE_V1 ADD PRIMARY KEY (id, a);",
+   "expect": [
+    [
+     "VERDANDIMES.VERDANDI_PROBE_V1",
+     "primary_key"
+    ]
+   ],
+   "detected_s": 9.8,
+   "drift": [
+    {
+     "table": "VERDANDIMES.VERDANDI_PROBE_V1",
+     "kind": "primary_key",
+     "detail": "[ID] -> [ID A]"
+    }
+   ],
+   "fenced": [
+    "VERDANDIMES.VERDANDI_PROBE_V1"
+   ],
+   "cleared_s": 9.5
+  },
+  {
+   "step": "replica_identity",
+   "statement": "ALTER TABLE VERDANDI_PROBE_V1 DROP SUPPLEMENTAL LOG DATA (ALL) COLUMNS;",
+   "expect": [
+    [
+     "VERDANDIMES.VERDANDI_PROBE_V1",
+     "replica_identity"
+    ]
+   ],
+   "detected_s": 9.8,
+   "drift": [
+    {
+     "table": "VERDANDIMES.VERDANDI_PROBE_V1",
+     "kind": "replica_identity",
+     "detail": "all column logging -> "
+    }
+   ],
+   "fenced": [
+    "VERDANDIMES.VERDANDI_PROBE_V1"
+   ],
+   "cleared_s": 9.6
+  },
+  {
+   "step": "recreated",
+   "missing_s": 9.9,
+   "missing_drift": [
+    {
+     "table": "VERDANDIMES.VERDANDI_PROBE_V1",
+     "kind": "table_missing",
+     "detail": "not visible to the monitoring account: dropped, or its REFERENCES grant not given"
+    }
+   ],
+   "missing_fenced": [
+    "VERDANDIMES.VERDANDI_PROBE_V1"
+   ],
+   "recreated_s": 10.0,
+   "recreated_drift": [
+    {
+     "table": "VERDANDIMES.VERDANDI_PROBE_V1",
+     "kind": "table_recreated",
+     "detail": "oid 73473 -> 73476"
+    },
+    {
+     "table": "VERDANDIMES.VERDANDI_PROBE_V1",
+     "kind": "primary_key",
+     "detail": "[ID A] -> [ID]"
+    },
+    {
+     "table": "VERDANDIMES.VERDANDI_PROBE_V1",
+     "kind": "replica_identity",
+     "detail": " -> all column logging"
+    }
+   ],
+   "recreated_fenced": [
+    "VERDANDIMES.VERDANDI_PROBE_V1"
+   ],
+   "cleared_s": 9.4
+  },
+  {
+   "step": "grant_revoked",
+   "detected_s": 10.0,
+   "drift": [
+    {
+     "table": "VERDANDIMES.LOT",
+     "kind": "table_missing",
+     "detail": "not visible to the monitoring account: dropped, or its REFERENCES grant not given"
+    }
+   ],
+   "fenced": [
+    "VERDANDIMES.LOT"
+   ],
+   "regranted_clean_s": 9.6,
+   "regranted_fenced": [
+    "VERDANDIMES.LOT"
+   ],
+   "approve": {
+    "approver": "v1-harness",
+    "engine": "oracle",
+    "fences_lifted": 1,
+    "fingerprint": "391bd51bc8df0f456ba161d57f93bee9b14a7ec741ecebb6800d399ab645ba15",
+    "head": "8908906",
+    "source": "127.0.0.1:58240/FREEPDB1",
+    "tables": [
+     "VERDANDIMES.DEFECT",
+     "VERDANDIMES.INSPECTION",
+     "VERDANDIMES.LOT",
+     "VERDANDIMES.VERDANDI_PROBE_V1"
+    ],
+    "type": "schema_approved",
+    "unapproved_readable": 1,
+    "utc": 1794588706085771600,
+    "version": 9
+   },
+   "approved_fenced": 9.7
+  },
+  {
+   "step": "none_visible",
+   "detected_s": 9.8,
+   "drift": [
+    {
+     "table": "VERDANDIMES.DEFECT",
+     "kind": "table_missing",
+     "detail": "not visible to the monitoring account: dropped, or its REFERENCES grant not given"
+    },
+    {
+     "table": "VERDANDIMES.INSPECTION",
+     "kind": "table_missing",
+     "detail": "not visible to the monitoring account: dropped, or its REFERENCES grant not given"
+    },
+    {
+     "table": "VERDANDIMES.LOT",
+     "kind": "table_missing",
+     "detail": "not visible to the monitoring account: dropped, or its REFERENCES grant not given"
+    },
+    {
+     "table": "VERDANDIMES.VERDANDI_PROBE_V1",
+     "kind": "table_missing",
+     "detail": "not visible to the monitoring account: dropped, or its REFERENCES grant not given"
+    }
+   ],
+   "fenced": [
+    "VERDANDIMES.DEFECT",
+    "VERDANDIMES.INSPECTION",
+    "VERDANDIMES.LOT",
+    "VERDANDIMES.VERDANDI_PROBE_V1"
+   ],
+   "cleared_s": 8.4
+  },
+  {
+   "step": "reach_not_compared",
+   "checked_s": 9.5,
+   "drift": null,
+   "error": null
+  }
+ ],
+ "cuts": {
+  "baseline": {
+   "exit": 0,
+   "type": "cut",
+   "reason": null,
+   "tables": null
+  },
+  "revoked": {
+   "exit": 3,
+   "type": "cut_refused",
+   "reason": "schema_drift",
+   "tables": [
+    "VERDANDIMES.LOT"
+   ]
+  },
+  "regranted_not_approved": {
+   "exit": 3,
+   "type": "cut_refused",
+   "reason": "schema_drift",
+   "tables": [
+    "VERDANDIMES.LOT"
+   ]
+  },
+  "regranted_approved": {
+   "exit": 0,
+   "type": "cut_exists",
+   "reason": null,
+   "tables": null
+  }
+ },
+ "approvals": [
+  {
+   "approver": "v1-harness",
+   "engine": "oracle",
+   "fences_lifted": 0,
+   "fingerprint": "f3fb2c0a36d1cc624e962b529f48d79bcfc9a90578259b4e9e6068df3ce5575e",
+   "head": "8906711",
+   "source": "127.0.0.1:58240/FREEPDB1",
+   "tables": [
+    "VERDANDIMES.DEFECT",
+    "VERDANDIMES.INSPECTION",
+    "VERDANDIMES.LOT",
+    "VERDANDIMES.VERDANDI_PROBE_V1"
+   ],
+   "type": "schema_approved",
+   "unapproved_readable": 1,
+   "utc": 1794588422944223000,
+   "version": 1,
+   "note": "initial"
+  },
+  {
+   "approver": "v1-harness",
+   "engine": "oracle",
+   "fences_lifted": 1,
+   "fingerprint": "3446401944549be095605da394f630f58a51c9edcca793887279277e645e3421",
+   "head": "8907518",
+   "source": "127.0.0.1:58240/FREEPDB1",
+   "tables": [
+    "VERDANDIMES.DEFECT",
+    "VERDANDIMES.INSPECTION",
+    "VERDANDIMES.LOT",
+    "VERDANDIMES.VERDANDI_PROBE_V1"
+   ],
+   "type": "schema_approved",
+   "unapproved_readable": 1,
+   "utc": 1794588545084477900,
+   "version": 2,
+   "note": "column_added"
+  },
+  {
+   "approver": "v1-harness",
+   "engine": "oracle",
+   "fences_lifted": 1,
+   "fingerprint": "339e3b8a3be351d8871227056ef0791d714ab2e34fa99748c26f601bc50d0ddd",
+   "head": "8907676",
+   "source": "127.0.0.1:58240/FREEPDB1",
+   "tables": [
+    "VERDANDIMES.DEFECT",
+    "VERDANDIMES.INSPECTION",
+    "VERDANDIMES.LOT",
+    "VERDANDIMES.VERDANDI_PROBE_V1"
+   ],
+   "type": "schema_approved",
+   "unapproved_readable": 1,
+   "utc": 1794588565234478700,
+   "version": 3,
+   "note": "column_type"
+  },
+  {
+   "approver": "v1-harness",
+   "engine": "oracle",
+   "fences_lifted": 1,
+   "fingerprint": "fd12b499e9e3f742602beb5a614a3133de68c0c621ec67630d8b5cac420f2f5d",
+   "head": "8907854",
+   "source": "127.0.0.1:58240/FREEPDB1",
+   "tables": [
+    "VERDANDIMES.DEFECT",
+    "VERDANDIMES.INSPECTION",
+    "VERDANDIMES.LOT",
+    "VERDANDIMES.VERDANDI_PROBE_V1"
+   ],
+   "type": "schema_approved",
+   "unapproved_readable": 1,
+   "utc": 1794588585359461500,
+   "version": 4,
+   "note": "column_not_null"
+  },
+  {
+   "approver": "v1-harness",
+   "engine": "oracle",
+   "fences_lifted": 1,
+   "fingerprint": "f3fb2c0a36d1cc624e962b529f48d79bcfc9a90578259b4e9e6068df3ce5575e",
+   "head": "8908025",
+   "source": "127.0.0.1:58240/FREEPDB1",
+   "tables": [
+    "VERDANDIMES.DEFECT",
+    "VERDANDIMES.INSPECTION",
+    "VERDANDIMES.LOT",
+    "VERDANDIMES.VERDANDI_PROBE_V1"
+   ],
+   "type": "schema_approved",
+   "unapproved_readable": 1,
+   "utc": 1794588605514850600,
+   "version": 5,
+   "note": "column_removed"
+  },
+  {
+   "approver": "v1-harness",
+   "engine": "oracle",
+   "fences_lifted": 1,
+   "fingerprint": "681eb3406d00528f6c18b5b11a4781880d4376abb9fa0d2da2768d3234617be6",
+   "head": "8908210",
+   "source": "127.0.0.1:58240/FREEPDB1",
+   "tables": [
+    "VERDANDIMES.DEFECT",
+    "VERDANDIMES.INSPECTION",
+    "VERDANDIMES.LOT",
+    "VERDANDIMES.VERDANDI_PROBE_V1"
+   ],
+   "type": "schema_approved",
+   "unapproved_readable": 1,
+   "utc": 1794588625697614100,
+   "version": 6,
+   "note": "primary_key"
+  },
+  {
+   "approver": "v1-harness",
+   "engine": "oracle",
+   "fences_lifted": 1,
+   "fingerprint": "af8dfc592005c6cc577be9cbcaf9042ca577f54cb291923f794effea885dbdcf",
+   "head": "8908370",
+   "source": "127.0.0.1:58240/FREEPDB1",
+   "tables": [
+    "VERDANDIMES.DEFECT",
+    "VERDANDIMES.INSPECTION",
+    "VERDANDIMES.LOT",
+    "VERDANDIMES.VERDANDI_PROBE_V1"
+   ],
+   "type": "schema_approved",
+   "unapproved_readable": 1,
+   "utc": 1794588645736105400,
+   "version": 7,
+   "note": "replica_identity"
+  },
+  {
+   "approver": "v1-harness",
+   "engine": "oracle",
+   "fences_lifted": 1,
+   "fingerprint": "391bd51bc8df0f456ba161d57f93bee9b14a7ec741ecebb6800d399ab645ba15",
+   "head": "8908668",
+   "source": "127.0.0.1:58240/FREEPDB1",
+   "tables": [
+    "VERDANDIMES.DEFECT",
+    "VERDANDIMES.INSPECTION",
+    "VERDANDIMES.LOT",
+    "VERDANDIMES.VERDANDI_PROBE_V1"
+   ],
+   "type": "schema_approved",
+   "unapproved_readable": 1,
+   "utc": 1794588676113306500,
+   "version": 8,
+   "note": "recreated"
+  },
+  {
+   "approver": "v1-harness",
+   "engine": "oracle",
+   "fences_lifted": 1,
+   "fingerprint": "391bd51bc8df0f456ba161d57f93bee9b14a7ec741ecebb6800d399ab645ba15",
+   "head": "8908906",
+   "source": "127.0.0.1:58240/FREEPDB1",
+   "tables": [
+    "VERDANDIMES.DEFECT",
+    "VERDANDIMES.INSPECTION",
+    "VERDANDIMES.LOT",
+    "VERDANDIMES.VERDANDI_PROBE_V1"
+   ],
+   "type": "schema_approved",
+   "unapproved_readable": 1,
+   "utc": 1794588706085771600,
+   "version": 9,
+   "note": "grant_revoked"
+  },
+  {
+   "approver": "v1-harness",
+   "engine": "oracle",
+   "fences_lifted": 4,
+   "fingerprint": "391bd51bc8df0f456ba161d57f93bee9b14a7ec741ecebb6800d399ab645ba15",
+   "head": "8909164",
+   "source": "127.0.0.1:58240/FREEPDB1",
+   "tables": [
+    "VERDANDIMES.DEFECT",
+    "VERDANDIMES.INSPECTION",
+    "VERDANDIMES.LOT",
+    "VERDANDIMES.VERDANDI_PROBE_V1"
+   ],
+   "type": "schema_approved",
+   "unapproved_readable": 1,
+   "utc": 1794588727473252700,
+   "version": 10,
+   "note": "none_visible"
+  }
+ ],
+ "observations": 24,
+ "monitor_select": "SELECT count(*) FROM VERDANDIMES.LOT\n                                 *\nERROR at line 1:\nORA-41900: missing READ privilege on \"VERDANDIMES\".\"LOT\"\nHelp: https://docs.oracle.com/error-help/db/ora-41900/",
+ "none_visible_events": [
+  {
+   "detail": "not visible to the monitoring account: dropped, or its REFERENCES grant not given",
+   "engine": "oracle",
+   "fenced": [
+    "VERDANDIMES.DEFECT",
+    "VERDANDIMES.INSPECTION",
+    "VERDANDIMES.LOT",
+    "VERDANDIMES.VERDANDI_PROBE_V1"
+   ],
+   "tables": [
+    "VERDANDIMES.DEFECT",
+    "VERDANDIMES.INSPECTION",
+    "VERDANDIMES.LOT",
+    "VERDANDIMES.VERDANDI_PROBE_V1"
+   ],
+   "type": "schema_check_none_visible",
+   "utc": 1794588725824831900
+  }
+ ],
+ "check_errors": [],
+ "samples": 240
+}

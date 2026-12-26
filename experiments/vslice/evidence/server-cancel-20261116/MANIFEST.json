@@ -1,0 +1,143 @@
+{
+ "bundle": "experiments/vslice/evidence/server-cancel-20261116",
+ "note": "code paths are relative to the repository root",
+ "files": [
+  {
+   "path": "observations/procedure-run1-failed-login.log",
+   "bytes": 356,
+   "sha256": "1fff1fc806f269158c0dcbdb97918b1b54c30c94131a84990a2f3e69fe2acb4f"
+  },
+  {
+   "path": "observations/procedure-run10.log",
+   "bytes": 358,
+   "sha256": "ba0d1fc5c18aa22ba19fea40f40ed03bd4db7d7a4311a93e2f13c719d499b6bb"
+  },
+  {
+   "path": "observations/procedure-run11.log",
+   "bytes": 358,
+   "sha256": "d9b327625ea73d46c87e22ee08564562300b3eb7e7ceadb15fb3d06281c535ff"
+  },
+  {
+   "path": "observations/procedure-run2-failed-id.log",
+   "bytes": 356,
+   "sha256": "222649306fc3f6b8f25fef77ab78b76d07bfab6a3f4473a0827ee01ed0b6c917"
+  },
+  {
+   "path": "observations/procedure-run3-failed-child.log",
+   "bytes": 356,
+   "sha256": "4b7df8365ddacb1a4eaba017cca6a56c2c72a4336d6bdb74ac29ba9e8562bf98"
+  },
+  {
+   "path": "observations/procedure-run4.log",
+   "bytes": 356,
+   "sha256": "091fb5abe1b020b58b064df2e1c9f2b48d3a2b18511bf9441fe6f78eefc74252"
+  },
+  {
+   "path": "observations/procedure-run5.log",
+   "bytes": 356,
+   "sha256": "45b96f46e64b39551564876da7e53762846fdd3bf0a3658f34358f0f897adfe5"
+  },
+  {
+   "path": "observations/procedure-run6-failed-mssql-id.log",
+   "bytes": 356,
+   "sha256": "4d18d43ed2d1c1798e2731a359e34eee776025c1b550be608772b83922dcdb23"
+  },
+  {
+   "path": "observations/procedure-run7-failed-mssql-id.log",
+   "bytes": 356,
+   "sha256": "3a4ba28eb89e5534d83fc7662550c9c95ee98be024b70c9c3f8fcd9cbe40b345"
+  },
+  {
+   "path": "observations/procedure-run8.log",
+   "bytes": 356,
+   "sha256": "743bceec3061aad3b7c82bdfc0f44ea70216254772e0d675584d748adadfcdcf"
+  },
+  {
+   "path": "observations/procedure-run9.log",
+   "bytes": 356,
+   "sha256": "806ef16ee74c6398e9ffc4de00f85fa3d2974e9885580d760fa80a3caf83c2bb"
+  },
+  {
+   "path": "observations/run1-failed-login.go-test.log",
+   "bytes": 212,
+   "sha256": "afe347237a41b031b318ea0323eb8d1ba88452062b62667663fc497283e15842"
+  },
+  {
+   "path": "observations/run10.go-test.log",
+   "bytes": 2393,
+   "sha256": "d7ac1a11a2dd9e765fe22a1508c88eabb957ec2130501f8111f6bb00e4cf892c"
+  },
+  {
+   "path": "observations/run11.go-test.log",
+   "bytes": 2392,
+   "sha256": "7133c50680b4f0e3c637115676ed04aa2ebf1f8c45e1c643bf9305f7ef414998"
+  },
+  {
+   "path": "observations/run2-failed-id.go-test.log",
+   "bytes": 339,
+   "sha256": "974c7a53957aa118af0bf99278d85e69585c44fcc94681ed135e36437c1bc4bb"
+  },
+  {
+   "path": "observations/run3-failed-child.go-test.log",
+   "bytes": 412,
+   "sha256": "22c95594f8d0bd4655a4fe2234b511e235d82e1162fe22380391c64207163838"
+  },
+  {
+   "path": "observations/run4.go-test.log",
+   "bytes": 1846,
+   "sha256": "8d2e1f6ddb15bf67e05c93164f69f4808e09684b391856c8705901cdd2bcd350"
+  },
+  {
+   "path": "observations/run5.go-test.log",
+   "bytes": 1817,
+   "sha256": "486cb67a5e5bdf7b430127624bca09c563cb7795b34cc3339d1e8a2aa0b4fb58"
+  },
+  {
+   "path": "observations/run6-failed-mssql-id.go-test.log",
+   "bytes": 1646,
+   "sha256": "9a48e0f264c09a74a91bafb9a4029874744543d6ef4824e99ecde609ae23b3e0"
+  },
+  {
+   "path": "observations/run7-failed-mssql-id.go-test.log",
+   "bytes": 1647,
+   "sha256": "21998f9b2202b7c7ead3fceb75e4820339948afe44e4915e53fa6e6014188e44"
+  },
+  {
+   "path": "observations/run8.go-test.log",
+   "bytes": 2394,
+   "sha256": "7a9299d3fdc39a057c795092cf124cce9973db749982f9704baa1fae007a0ccc"
+  },
+  {
+   "path": "observations/run9.go-test.log",
+   "bytes": 2392,
+   "sha256": "2b53dc5f02414a6aa93d42b2f1ef5c06bed60908c0a6f0a218462cfb8b97279a"
+  },
+  {
+   "path": "README.md",
+   "bytes": 1849,
+   "sha256": "43528ab5e6b0523cc3fa4cef6c0e134b4bb33a2c0ce550fb50bade05d10c047a"
+  },
+  {
+   "path": "scripts/manifest.py",
+   "bytes": 1532,
+   "sha256": "c0859f0ef2b7b4b622481b770aef6a5dfacb0f0787094d68ee24cf76712e67c6"
+  },
+  {
+   "path": "scripts/oracle-observer.sql",
+   "bytes": 743,
+   "sha256": "14e68615d3a27bf32a5d24889ebc29309ce67469b31ad63a15b5e2d4556b6881"
+  },
+  {
+   "path": "scripts/run.sh",
+   "bytes": 2230,
+   "sha256": "40a7d8165fcd9c58fee144e6a30fc6b5caba3710ac3ebfe3365499d2ba2403c8"
+  }
+ ],
+ "code": [
+  {
+   "path": "src/cdc/reconcile_cancel_live_test.go",
+   "bytes": 14489,
+   "sha256": "97a200283e024796b9829d393731955e598fece50101e2ca5ebd655965885862"
+  }
+ ]
+}

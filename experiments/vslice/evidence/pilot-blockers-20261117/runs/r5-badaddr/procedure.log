@@ -1,0 +1,3 @@
+﻿## 2026-11-17T04:34:47Z verdandi.ps1 check
+FAIL  controller.listen must be a loopback address and port such as 127.0.0.1:58102: 127.999.0.1:58202
+## exit 1 after 0.6 s

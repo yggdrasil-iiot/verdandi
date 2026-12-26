@@ -1,0 +1,9 @@
+{"initial_sync_s": 96.0, "step": "S1", "t": 118.6}
+{"supervise_exit": 78, "seconds": 38.2, "step": "S2", "t": 157.7}
+Traceback (most recent call last):
+  File "<repo>\experiments\vslice\v1_oversized_tx_oracle.py", line 118, in <module>
+    v, catch = s.catch_up()
+               ~~~~~~~~~~^^
+  File "<repo>\experiments\vslice\vslice.py", line 158, in catch_up
+    raise RuntimeError(f'collector exited {self.p.returncode}')
+RuntimeError: collector exited 78

@@ -1,0 +1,608 @@
+{
+ "debezium": "3.7.1.Final",
+ "utc": "2026-11-16T13:17:37Z",
+ "joined": true,
+ "other_table": true,
+ "steps": [
+  {
+   "s": 3.0,
+   "step": "A_started"
+  },
+  {
+   "s": 3.3,
+   "rows": [
+    {
+     "id": 1,
+     "source": {
+      "a": "a1"
+     },
+     "sink_keys": [
+      "a",
+      "id"
+     ],
+     "sink_b": "<absent>",
+     "b_equal": false
+    },
+    {
+     "id": 2,
+     "source": {
+      "a": "a2"
+     },
+     "sink_keys": [
+      "a",
+      "id"
+     ],
+     "sink_b": "<absent>",
+     "b_equal": false
+    },
+    {
+     "id": 3,
+     "source": {
+      "a": "a3"
+     },
+     "sink_keys": [
+      "a",
+      "id"
+     ],
+     "sink_b": "<absent>",
+     "b_equal": false
+    },
+    {
+     "id": 4,
+     "source": {
+      "a": "a4"
+     },
+     "sink_keys": [
+      "a",
+      "id"
+     ],
+     "sink_b": "<absent>",
+     "b_equal": false
+    },
+    {
+     "id": 5,
+     "source": {
+      "a": "a5"
+     },
+     "sink_keys": [
+      "a",
+      "id"
+     ],
+     "sink_b": "<absent>",
+     "b_equal": false
+    }
+   ],
+   "offset": {
+    "event_serial_no": 1,
+    "command_id": null,
+    "commit_lsn": "0000002c:00000308:0006",
+    "change_lsn": "0000002c:00000308:0005"
+   },
+   "step": "A_streamed"
+  },
+  {
+   "s": 4.0,
+   "rows": [
+    {
+     "id": 1,
+     "source": {
+      "a": "a1",
+      "b": null
+     },
+     "sink_keys": [
+      "a",
+      "id"
+     ],
+     "sink_b": "<absent>",
+     "b_equal": false
+    },
+    {
+     "id": 2,
+     "source": {
+      "a": "a2",
+      "b": null
+     },
+     "sink_keys": [
+      "a",
+      "id"
+     ],
+     "sink_b": "<absent>",
+     "b_equal": false
+    },
+    {
+     "id": 3,
+     "source": {
+      "a": "a3",
+      "b": null
+     },
+     "sink_keys": [
+      "a",
+      "id"
+     ],
+     "sink_b": "<absent>",
+     "b_equal": false
+    },
+    {
+     "id": 4,
+     "source": {
+      "a": "a4",
+      "b": null
+     },
+     "sink_keys": [
+      "a",
+      "id"
+     ],
+     "sink_b": "<absent>",
+     "b_equal": false
+    },
+    {
+     "id": 5,
+     "source": {
+      "a": "a5j",
+      "b": null
+     },
+     "sink_keys": [
+      "a",
+      "id"
+     ],
+     "sink_b": "<absent>",
+     "b_equal": false
+    },
+    {
+     "id": 6,
+     "source": {
+      "a": "a6",
+      "b": "b6"
+     },
+     "sink_keys": [
+      "a",
+      "b",
+      "id"
+     ],
+     "sink_b": "b6",
+     "b_equal": true
+    },
+    {
+     "id": 7,
+     "source": {
+      "a": "a7",
+      "b": "b7"
+     },
+     "sink_keys": [
+      "a",
+      "b",
+      "id"
+     ],
+     "sink_b": "b7",
+     "b_equal": true
+    },
+    {
+     "id": 8,
+     "source": {
+      "a": "a8",
+      "b": "b8"
+     },
+     "sink_keys": [
+      "a",
+      "b",
+      "id"
+     ],
+     "sink_b": "b8",
+     "b_equal": true
+    },
+    {
+     "id": 9,
+     "source": {
+      "a": "a9",
+      "b": "b9"
+     },
+     "sink_keys": [
+      "a",
+      "b",
+      "id"
+     ],
+     "sink_b": "b9",
+     "b_equal": true
+    },
+    {
+     "id": 10,
+     "source": {
+      "a": "a10",
+      "b": "b10"
+     },
+     "sink_keys": [
+      "a",
+      "b",
+      "id"
+     ],
+     "sink_b": "b10",
+     "b_equal": true
+    }
+   ],
+   "offset": {
+    "event_serial_no": 1,
+    "command_id": null,
+    "commit_lsn": "0000002c:00000cc0:0007",
+    "change_lsn": "0000002c:00000cc0:0006"
+   },
+   "capture_instances": "dbo_t\ndbo_u\ndbo_t_v2",
+   "step": "B_streamed_new_instance"
+  },
+  {
+   "s": 2.5,
+   "offset": {
+    "event_serial_no": 0,
+    "command_id": null,
+    "commit_lsn": "0000002c:00000f48:001c",
+    "change_lsn": "NULL"
+   },
+   "history": [
+    {
+     "position": {
+      "event_serial_no": 1,
+      "command_id": null,
+      "commit_lsn": "0000002b:00000f68:001c",
+      "change_lsn": "NULL",
+      "snapshot": "INITIAL",
+      "snapshot_completed": false
+     },
+     "type": [
+      "CREATE"
+     ],
+     "columns": [
+      [
+       "id",
+       "a"
+      ]
+     ]
+    },
+    {
+     "position": {
+      "transaction_id": "0000002c:000003f0:004c",
+      "event_serial_no": 0,
+      "command_id": null,
+      "transaction_data_collection_order_verdandi_i18.dbo.t": 1,
+      "commit_lsn": "0000002c:00000450:0040",
+      "change_lsn": "0000002c:00000450:0040"
+     },
+     "type": [
+      "ALTER"
+     ],
+     "columns": [
+      [
+       "id",
+       "a",
+       "b"
+      ]
+     ]
+    }
+   ],
+   "step": "C_idle_offset"
+  },
+  {
+   "s": 2.6,
+   "offset_at_start": {
+    "event_serial_no": 0,
+    "command_id": null,
+    "commit_lsn": "0000002c:00000f48:001c",
+    "change_lsn": "NULL"
+   },
+   "exit": null,
+   "events": [
+    "agent_status",
+    "snapshot_permit_wait",
+    "snapshot_permit_granted",
+    "snapshot_point",
+    "resync",
+    "snapshot_permit_released",
+    "capture_started",
+    "heartbeat_lsn",
+    "heartbeat_lsn",
+    "source_tls",
+    "agent_status",
+    "capture_started"
+   ],
+   "step": "D_restarted"
+  },
+  {
+   "s": 3.1,
+   "rows": [
+    {
+     "id": 1,
+     "source": {
+      "a": "a1",
+      "b": null
+     },
+     "sink_keys": [
+      "a",
+      "id"
+     ],
+     "sink_b": "<absent>",
+     "b_equal": false
+    },
+    {
+     "id": 2,
+     "source": {
+      "a": "a2",
+      "b": null
+     },
+     "sink_keys": [
+      "a",
+      "id"
+     ],
+     "sink_b": "<absent>",
+     "b_equal": false
+    },
+    {
+     "id": 3,
+     "source": {
+      "a": "a3",
+      "b": null
+     },
+     "sink_keys": [
+      "a",
+      "id"
+     ],
+     "sink_b": "<absent>",
+     "b_equal": false
+    },
+    {
+     "id": 4,
+     "source": {
+      "a": "a4",
+      "b": null
+     },
+     "sink_keys": [
+      "a",
+      "id"
+     ],
+     "sink_b": "<absent>",
+     "b_equal": false
+    },
+    {
+     "id": 5,
+     "source": {
+      "a": "a5j",
+      "b": null
+     },
+     "sink_keys": [
+      "a",
+      "id"
+     ],
+     "sink_b": "<absent>",
+     "b_equal": false
+    },
+    {
+     "id": 6,
+     "source": {
+      "a": "a6",
+      "b": "b6-updated"
+     },
+     "sink_keys": [
+      "a",
+      "b",
+      "id"
+     ],
+     "sink_b": "b6-updated",
+     "b_equal": true
+    },
+    {
+     "id": 7,
+     "source": {
+      "a": "a7",
+      "b": "b7"
+     },
+     "sink_keys": [
+      "a",
+      "b",
+      "id"
+     ],
+     "sink_b": "b7",
+     "b_equal": true
+    },
+    {
+     "id": 8,
+     "source": {
+      "a": "a8",
+      "b": "b8"
+     },
+     "sink_keys": [
+      "a",
+      "b",
+      "id"
+     ],
+     "sink_b": "b8",
+     "b_equal": true
+    },
+    {
+     "id": 9,
+     "source": {
+      "a": "a9",
+      "b": "b9"
+     },
+     "sink_keys": [
+      "a",
+      "b",
+      "id"
+     ],
+     "sink_b": "b9",
+     "b_equal": true
+    },
+    {
+     "id": 10,
+     "source": {
+      "a": "a10",
+      "b": "b10"
+     },
+     "sink_keys": [
+      "a",
+      "b",
+      "id"
+     ],
+     "sink_b": "b10",
+     "b_equal": true
+    },
+    {
+     "id": 11,
+     "source": {
+      "a": "a11",
+      "b": "b11"
+     },
+     "sink_keys": [
+      "a",
+      "b",
+      "id"
+     ],
+     "sink_b": "b11",
+     "b_equal": true
+    },
+    {
+     "id": 12,
+     "source": {
+      "a": "a12",
+      "b": "b12"
+     },
+     "sink_keys": [
+      "a",
+      "b",
+      "id"
+     ],
+     "sink_b": "b12",
+     "b_equal": true
+    },
+    {
+     "id": 13,
+     "source": {
+      "a": "a13",
+      "b": "b13"
+     },
+     "sink_keys": [
+      "a",
+      "b",
+      "id"
+     ],
+     "sink_b": "b13",
+     "b_equal": true
+    },
+    {
+     "id": 14,
+     "source": {
+      "a": "a14",
+      "b": "b14"
+     },
+     "sink_keys": [
+      "a",
+      "b",
+      "id"
+     ],
+     "sink_b": "b14",
+     "b_equal": true
+    },
+    {
+     "id": 15,
+     "source": {
+      "a": "a15",
+      "b": "b15"
+     },
+     "sink_keys": [
+      "a",
+      "b",
+      "id"
+     ],
+     "sink_b": "b15",
+     "b_equal": true
+    }
+   ],
+   "offset": {
+    "event_serial_no": 2,
+    "command_id": null,
+    "commit_lsn": "0000002d:00000248:0003",
+    "change_lsn": "0000002d:00000248:0002"
+   },
+   "exit": null,
+   "errors": "rconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.signal.SignalProcessor - SignalProcessor started. Scheduling it every 5000ms\n[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-sqlserverconnector-verdandi-SignalProcessor\n[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerChangeEventSourceCoordinator - Starting streaming\n[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerStreamingChangeEventSource - Last position recorded in offsets is 0000002c:00000f48:001c(NULL,0,null)[0]\n[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerStreamingChangeEventSource - CDC is enabled for table Capture instance \"dbo_u\" [sourceTableId=verdandi_i18.dbo.u, changeTableId=verdandi_i18.cdc.dbo_u_CT, startLsn=0000002b:00000468:0036, changeTableObjectId=1413580074, stopLsn=NULL] but the table is not on connector's table include list\n[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerStreamingChangeEventSource - Multiple capture instances present for the same table: Capture instance \"dbo_t\" [sourceTableId=verdandi_i18.dbo.t, changeTableId=verdandi_i18.cdc.dbo_t_CT, startLsn=0000002a:00000b38:003a, changeTableObjectId=1285579618, stopLsn=0000002c:00000450:0040] and Capture instance \"dbo_t_v2\" [sourceTableId=verdandi_i18.dbo.t, changeTableId=verdandi_i18.cdc.dbo_t_v2_CT, startLsn=0000002c:00000450:0040, changeTableObjectId=1509580416, stopLsn=NULL]\n[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerStreamingChangeEventSource - The stop lsn of Capture instance \"dbo_t\" [sourceTableId=verdandi_i18.dbo.t, changeTableId=verdandi_i18.cdc.dbo_t_CT, startLsn=0000002a:00000b38:003a, changeTableObjectId=1285579618, stopLsn=0000002c:00000450:0040] change table became known\n[pool-2-thread-1] INFO io.debezium.connector.sqlserver.SqlServerStreamingChangeEventSource - Complete reading from change table Capture instance \"dbo_t\" [sourceTableId=verdandi_i18.dbo.t, changeTableId=verdandi_i18.cdc.dbo_t_CT, startLsn=0000002a:00000b38:003a, changeTableObjectId=1285579618, stopLsn=0000002c:00000450:0040] as the committed change lsn ({event_serial_no=0, command_id=null, commit_lsn=0000002d:00000200:0005, change_lsn=NULL}) is greater than the table's stop lsn (0000002c:00000450:0040)\n[pool-2-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 14 records sent during previous 00:00:05.596, last recorded offset of {server=verdandi, database=verdandi_i18} partition is {transaction_id=0000002d:00000248:0003, event_serial_no=2, command_id=null, transaction_data_collection_order_verdandi_i18.dbo.t=1, commit_lsn=0000002d:00000248:0003, change_lsn=0000002d:00000248:0002}\n",
+   "events": [
+    {
+     "ssl_mode": "disabled",
+     "truststore": "",
+     "type": "source_tls",
+     "utc": 1794835069650000000
+    },
+    {
+     "running": "1",
+     "type": "agent_status",
+     "utc": 1794835070153000000
+    },
+    {
+     "holder": "intake-i18",
+     "reason": "initial sync",
+     "local_rate": 20000.0,
+     "type": "snapshot_permit_wait",
+     "utc": 1794835070410000000
+    },
+    {
+     "rate": 20000.0,
+     "reason": "LOCAL_BUDGET",
+     "governor_mode": "",
+     "after": "",
+     "type": "snapshot_permit_granted",
+     "utc": 1794835070410000000
+    },
+    {
+     "lsn": "0000002b:00000f68:001c",
+     "offset": "{event_serial_no=1, command_id=null, commit_lsn=0000002b:00000f68:001c, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=true}",
+     "type": "snapshot_point",
+     "utc": 1794835071682000000
+    },
+    {
+     "state": "INITIAL_SNAPSHOT",
+     "point": "0000002b00000f68001c",
+     "rows": 2,
+     "tombstoned": 0,
+     "reason": "initial sync",
+     "type": "resync",
+     "utc": 1794835071715000000
+    },
+    {
+     "holder": "intake-i18",
+     "type": "snapshot_permit_released",
+     "utc": 1794835071717000000
+    },
+    {
+     "slot": "i18",
+     "start": "0000002b:00000f68:001c",
+     "type": "capture_started",
+     "utc": 1794835071717000000
+    },
+    {
+     "ssl_mode": "disabled",
+     "truststore": "",
+     "type": "source_tls",
+     "utc": 1794835085485000000
+    },
+    {
+     "running": "1",
+     "type": "agent_status",
+     "utc": 1794835086063000000
+    },
+    {
+     "slot": "i18",
+     "start": "0000002c:00000cc0:0007",
+     "type": "capture_started",
+     "utc": 1794835087095000000
+    }
+   ],
+   "step": "D_after_restart"
+  },
+  {
+   "outcome": "columns_kept",
+   "step": "outcome"
+  }
+ ],
+ "condition": {
+  "stored_change_lsn_null": true,
+  "streaming_record_has_change_lsn": true
+ },
+ "outcome": "columns_kept",
+ "b_before_restart_equal": true
+}

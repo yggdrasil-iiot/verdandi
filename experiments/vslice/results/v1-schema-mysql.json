@@ -1,0 +1,426 @@
+{
+ "engine": "mysql",
+ "every": 10,
+ "initial_sync_s": 68.0,
+ "checks": {
+  "baseline_clean_with_references_only": true,
+  "each_change_within_one_interval": true,
+  "each_approval_cleared": true,
+  "revoked_fenced_with_detail": true,
+  "revoked_cut_refused": true,
+  "regranted_drift_clears_fence_stays": true,
+  "unchanged_reapproval_lifts_fence": true,
+  "none_visible_every_table_fenced": true,
+  "none_visible_cleared_by_approval": true,
+  "reach_not_compared": true,
+  "unapproved_names_never_stored": true,
+  "no_fences_left": true,
+  "monitor_select_refused": true,
+  "no_check_errors": true,
+  "no_capture_metrics_stale": true,
+  "no_capture_source_errors": true
+ },
+ "passed": true,
+ "steps": [
+  {
+   "step": "baseline",
+   "detected_s": 18.9,
+   "drift": null,
+   "error": null
+  },
+  {
+   "step": "column_added",
+   "statement": "ALTER TABLE verdandi_probe_v1 ADD COLUMN c int;",
+   "expect": [
+    [
+     "verdandimes.verdandi_probe_v1",
+     "column_added"
+    ]
+   ],
+   "detected_s": 3.5,
+   "drift": [
+    {
+     "table": "verdandimes.verdandi_probe_v1",
+     "kind": "column_added",
+     "detail": "c"
+    }
+   ],
+   "fenced": [
+    "verdandimes.verdandi_probe_v1"
+   ],
+   "cleared_s": 9.6
+  },
+  {
+   "step": "column_type",
+   "statement": "ALTER TABLE verdandi_probe_v1 MODIFY c bigint;",
+   "expect": [
+    [
+     "verdandimes.verdandi_probe_v1",
+     "column_type"
+    ]
+   ],
+   "detected_s": 9.8,
+   "drift": [
+    {
+     "table": "verdandimes.verdandi_probe_v1",
+     "kind": "column_type",
+     "detail": "c int -> bigint"
+    }
+   ],
+   "fenced": [
+    "verdandimes.verdandi_probe_v1"
+   ],
+   "cleared_s": 9.6
+  },
+  {
+   "step": "column_not_null",
+   "statement": "UPDATE verdandi_probe_v1 SET c = 0;\nALTER TABLE verdandi_probe_v1 MODIFY c bigint NOT NULL;",
+   "expect": [
+    [
+     "verdandimes.verdandi_probe_v1",
+     "column_not_null"
+    ]
+   ],
+   "detected_s": 9.8,
+   "drift": [
+    {
+     "table": "verdandimes.verdandi_probe_v1",
+     "kind": "column_not_null",
+     "detail": "c false -> true"
+    }
+   ],
+   "fenced": [
+    "verdandimes.verdandi_probe_v1"
+   ],
+   "cleared_s": 9.7
+  },
+  {
+   "step": "column_removed",
+   "statement": "ALTER TABLE verdandi_probe_v1 DROP COLUMN c;",
+   "expect": [
+    [
+     "verdandimes.verdandi_probe_v1",
+     "column_removed"
+    ]
+   ],
+   "detected_s": 9.9,
+   "drift": [
+    {
+     "table": "verdandimes.verdandi_probe_v1",
+     "kind": "column_removed",
+     "detail": "c"
+    }
+   ],
+   "fenced": [
+    "verdandimes.verdandi_probe_v1"
+   ],
+   "cleared_s": 9.7
+  },
+  {
+   "step": "primary_key",
+   "statement": "ALTER TABLE verdandi_probe_v1 DROP PRIMARY KEY, ADD PRIMARY KEY (id, a);",
+   "expect": [
+    [
+     "verdandimes.verdandi_probe_v1",
+     "primary_key"
+    ]
+   ],
+   "detected_s": 9.9,
+   "drift": [
+    {
+     "table": "verdandimes.verdandi_probe_v1",
+     "kind": "primary_key",
+     "detail": "[id] -> [id a]"
+    }
+   ],
+   "fenced": [
+    "verdandimes.verdandi_probe_v1"
+   ],
+   "cleared_s": 9.7
+  },
+  {
+   "step": "grant_revoked",
+   "detected_s": 9.8,
+   "drift": [
+    {
+     "table": "verdandimes.lot",
+     "kind": "table_missing",
+     "detail": "not visible to the monitoring account: dropped, or its REFERENCES grant not given"
+    }
+   ],
+   "fenced": [
+    "verdandimes.lot"
+   ],
+   "regranted_clean_s": 9.6,
+   "regranted_fenced": [
+    "verdandimes.lot"
+   ],
+   "approve": {
+    "approver": "v1-harness",
+    "engine": "mysql",
+    "fences_lifted": 1,
+    "fingerprint": "41852692c90733bec5d9e8ffcd7f6e7a6b8c9d4def98fd83b345e85780f8eec2",
+    "head": "49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-420086",
+    "source": "127.0.0.1:58120/verdandimes",
+    "tables": [
+     "verdandimes.defect",
+     "verdandimes.inspection",
+     "verdandimes.lot",
+     "verdandimes.verdandi_probe_v1"
+    ],
+    "type": "schema_approved",
+    "unapproved_readable": 1,
+    "utc": 1794587978743797000,
+    "version": 7
+   },
+   "approved_fenced": 9.7
+  },
+  {
+   "step": "none_visible",
+   "detected_s": 9.9,
+   "drift": [
+    {
+     "table": "verdandimes.defect",
+     "kind": "table_missing",
+     "detail": "not visible to the monitoring account: dropped, or its REFERENCES grant not given"
+    },
+    {
+     "table": "verdandimes.inspection",
+     "kind": "table_missing",
+     "detail": "not visible to the monitoring account: dropped, or its REFERENCES grant not given"
+    },
+    {
+     "table": "verdandimes.lot",
+     "kind": "table_missing",
+     "detail": "not visible to the monitoring account: dropped, or its REFERENCES grant not given"
+    },
+    {
+     "table": "verdandimes.verdandi_probe_v1",
+     "kind": "table_missing",
+     "detail": "not visible to the monitoring account: dropped, or its REFERENCES grant not given"
+    }
+   ],
+   "fenced": [
+    "verdandimes.defect",
+    "verdandimes.inspection",
+    "verdandimes.lot",
+    "verdandimes.verdandi_probe_v1"
+   ],
+   "cleared_s": 8.6
+  },
+  {
+   "step": "reach_not_compared",
+   "checked_s": 9.5,
+   "drift": null,
+   "error": null
+  }
+ ],
+ "cuts": {
+  "baseline": {
+   "exit": 0,
+   "type": "cut",
+   "reason": null,
+   "tables": null
+  },
+  "revoked": {
+   "exit": 3,
+   "type": "cut_refused",
+   "reason": "schema_drift",
+   "tables": [
+    "verdandimes.lot"
+   ]
+  },
+  "regranted_not_approved": {
+   "exit": 3,
+   "type": "cut_refused",
+   "reason": "schema_drift",
+   "tables": [
+    "verdandimes.lot"
+   ]
+  },
+  "regranted_approved": {
+   "exit": 0,
+   "type": "cut_exists",
+   "reason": null,
+   "tables": null
+  }
+ },
+ "approvals": [
+  {
+   "approver": "v1-harness",
+   "engine": "mysql",
+   "fences_lifted": 0,
+   "fingerprint": "8f30bbde08a97b7707be9c303d1968f32f02099dc21e31fe20fe013e997ab784",
+   "head": "49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-420079",
+   "source": "127.0.0.1:58120/verdandimes",
+   "tables": [
+    "verdandimes.defect",
+    "verdandimes.inspection",
+    "verdandimes.lot",
+    "verdandimes.verdandi_probe_v1"
+   ],
+   "type": "schema_approved",
+   "unapproved_readable": 1,
+   "utc": 1794587780442287900,
+   "version": 1,
+   "note": "initial"
+  },
+  {
+   "approver": "v1-harness",
+   "engine": "mysql",
+   "fences_lifted": 1,
+   "fingerprint": "2db37af0de1b35a49a5a1112ab7984d5d7528383d620b03ee57d7a745c915b37",
+   "head": "49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-420080",
+   "source": "127.0.0.1:58120/verdandimes",
+   "tables": [
+    "verdandimes.defect",
+    "verdandimes.inspection",
+    "verdandimes.lot",
+    "verdandimes.verdandi_probe_v1"
+   ],
+   "type": "schema_approved",
+   "unapproved_readable": 1,
+   "utc": 1794587868353958000,
+   "version": 2,
+   "note": "column_added"
+  },
+  {
+   "approver": "v1-harness",
+   "engine": "mysql",
+   "fences_lifted": 1,
+   "fingerprint": "8ee3f62644716b6d364e464dab123d590818ab3656aa0710c3536a1dfc3e00a8",
+   "head": "49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-420081",
+   "source": "127.0.0.1:58120/verdandimes",
+   "tables": [
+    "verdandimes.defect",
+    "verdandimes.inspection",
+    "verdandimes.lot",
+    "verdandimes.verdandi_probe_v1"
+   ],
+   "type": "schema_approved",
+   "unapproved_readable": 1,
+   "utc": 1794587888499136500,
+   "version": 3,
+   "note": "column_type"
+  },
+  {
+   "approver": "v1-harness",
+   "engine": "mysql",
+   "fences_lifted": 1,
+   "fingerprint": "055df5d049afa14ac82b02d2f0a780198854f81226dbb6ef9c13d7a4dfdf8c2e",
+   "head": "49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-420082",
+   "source": "127.0.0.1:58120/verdandimes",
+   "tables": [
+    "verdandimes.defect",
+    "verdandimes.inspection",
+    "verdandimes.lot",
+    "verdandimes.verdandi_probe_v1"
+   ],
+   "type": "schema_approved",
+   "unapproved_readable": 1,
+   "utc": 1794587908419047400,
+   "version": 4,
+   "note": "column_not_null"
+  },
+  {
+   "approver": "v1-harness",
+   "engine": "mysql",
+   "fences_lifted": 1,
+   "fingerprint": "8f30bbde08a97b7707be9c303d1968f32f02099dc21e31fe20fe013e997ab784",
+   "head": "49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-420083",
+   "source": "127.0.0.1:58120/verdandimes",
+   "tables": [
+    "verdandimes.defect",
+    "verdandimes.inspection",
+    "verdandimes.lot",
+    "verdandimes.verdandi_probe_v1"
+   ],
+   "type": "schema_approved",
+   "unapproved_readable": 1,
+   "utc": 1794587928582617700,
+   "version": 5,
+   "note": "column_removed"
+  },
+  {
+   "approver": "v1-harness",
+   "engine": "mysql",
+   "fences_lifted": 1,
+   "fingerprint": "41852692c90733bec5d9e8ffcd7f6e7a6b8c9d4def98fd83b345e85780f8eec2",
+   "head": "49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-420084",
+   "source": "127.0.0.1:58120/verdandimes",
+   "tables": [
+    "verdandimes.defect",
+    "verdandimes.inspection",
+    "verdandimes.lot",
+    "verdandimes.verdandi_probe_v1"
+   ],
+   "type": "schema_approved",
+   "unapproved_readable": 1,
+   "utc": 1794587948613596200,
+   "version": 6,
+   "note": "primary_key"
+  },
+  {
+   "approver": "v1-harness",
+   "engine": "mysql",
+   "fences_lifted": 1,
+   "fingerprint": "41852692c90733bec5d9e8ffcd7f6e7a6b8c9d4def98fd83b345e85780f8eec2",
+   "head": "49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-420086",
+   "source": "127.0.0.1:58120/verdandimes",
+   "tables": [
+    "verdandimes.defect",
+    "verdandimes.inspection",
+    "verdandimes.lot",
+    "verdandimes.verdandi_probe_v1"
+   ],
+   "type": "schema_approved",
+   "unapproved_readable": 1,
+   "utc": 1794587978743797000,
+   "version": 7,
+   "note": "grant_revoked"
+  },
+  {
+   "approver": "v1-harness",
+   "engine": "mysql",
+   "fences_lifted": 4,
+   "fingerprint": "41852692c90733bec5d9e8ffcd7f6e7a6b8c9d4def98fd83b345e85780f8eec2",
+   "head": "49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-420094",
+   "source": "127.0.0.1:58120/verdandimes",
+   "tables": [
+    "verdandimes.defect",
+    "verdandimes.inspection",
+    "verdandimes.lot",
+    "verdandimes.verdandi_probe_v1"
+   ],
+   "type": "schema_approved",
+   "unapproved_readable": 1,
+   "utc": 1794587999938570900,
+   "version": 8,
+   "note": "none_visible"
+  }
+ ],
+ "observations": 18,
+ "monitor_select": "mysql: [Warning] Using a password on the command line interface can be insecure.\nERROR 1142 (42000) at line 1: SELECT command denied to user 'verdandi_monitor'@'127.0.0.1' for table 'lot'",
+ "none_visible_events": [
+  {
+   "detail": "not visible to the monitoring account: dropped, or its REFERENCES grant not given",
+   "engine": "mysql",
+   "fenced": [
+    "verdandimes.defect",
+    "verdandimes.inspection",
+    "verdandimes.lot",
+    "verdandimes.verdandi_probe_v1"
+   ],
+   "tables": [
+    "verdandimes.defect",
+    "verdandimes.inspection",
+    "verdandimes.lot",
+    "verdandimes.verdandi_probe_v1"
+   ],
+   "type": "schema_check_none_visible",
+   "utc": 1794587998538799500
+  }
+ ],
+ "check_errors": [],
+ "samples": 180
+}

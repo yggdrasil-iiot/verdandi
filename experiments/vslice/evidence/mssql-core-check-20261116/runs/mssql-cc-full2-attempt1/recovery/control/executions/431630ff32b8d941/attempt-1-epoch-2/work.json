@@ -1,0 +1,48 @@
+{
+  "Mode": "ref",
+  "Name": "defect_by_product",
+  "Root": "<runs>\\mssql-cc-full2\\recovery\\control\\executions\\431630ff32b8d94172ff35fbe28e29771c9bf2082c30066ac1c94d43f4dfca40\\attempt-1-epoch-2",
+  "URL": "",
+  "SQL": "SELECT l.product, d.code, sum(d.qty) AS qty FROM defect d JOIN lot l USING (lot_id) GROUP BY l.product, d.code ORDER BY l.product, d.code",
+  "Output": "<runs>\\mssql-cc-full2\\recovery\\control\\executions\\431630ff32b8d94172ff35fbe28e29771c9bf2082c30066ac1c94d43f4dfca40\\attempt-1-epoch-2\\output.part.csv",
+  "Fault": "",
+  "Attempt": 1,
+  "Managed": true,
+  "Barrier": false,
+  "Inputs": [
+    {
+      "Path": "<runs>\\mssql-cc-full2\\recovery\\store\\snapshots\\00000100000133880006-a5a859c6\\dbo.defect.csv",
+      "SHA": "c2983ac5363172d92943e12b76ef5d2edb65e260580b8df94ff20a28fcdf41a8",
+      "Bytes": 3099080,
+      "Rows": 111657
+    },
+    {
+      "Path": "<runs>\\mssql-cc-full2\\recovery\\store\\snapshots\\00000100000133880006-a5a859c6\\dbo.lot.csv",
+      "SHA": "30ef55f7295c1f9152a1bbb68651d8a68b1d7f1d4b0867817b44b32a161851b7",
+      "Bytes": 7215828,
+      "Rows": 135040
+    }
+  ],
+  "Views": [
+    {
+      "Name": "defect",
+      "Columns": [
+        "defect_id BIGINT",
+        "lot_id VARCHAR",
+        "station VARCHAR",
+        "code VARCHAR",
+        "qty INTEGER"
+      ]
+    },
+    {
+      "Name": "lot",
+      "Columns": [
+        "lot_id VARCHAR",
+        "product VARCHAR",
+        "line VARCHAR",
+        "started_at VARCHAR",
+        "state VARCHAR"
+      ]
+    }
+  ]
+}

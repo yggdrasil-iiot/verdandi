@@ -1,0 +1,322 @@
+{
+ "type": "preflight",
+ "utc": 1794765303199094100,
+ "limits": {
+  "statement_s": 60,
+  "cpu_pct": 50.0,
+  "samples": 3,
+  "fra_pct": 50.0,
+  "archive_keep_min": 60
+ },
+ "problems": [
+  "collector: ssl_truststore experiments/vslice/tls/oracle-truststore.p12 not readable (FileNotFoundError); place it before the run (not in git: docs/HOST-CALIBRATION-20261115.md)"
+ ],
+ "containers": [
+  "verdandi-cdc-mssql",
+  "verdandi-cdc-mysql",
+  "verdandi-cdc-mysql-replica",
+  "verdandi-cdc-primary",
+  "verdandi-cdc-sink",
+  "verdandi-cdc-standby",
+  "verdandi-prot-oracle",
+  "verdandi-prot-oracle-tcps"
+ ],
+ "long_statements": {
+  "verdandi-cdc-primary": [],
+  "verdandi-cdc-standby": [],
+  "verdandi-cdc-sink": [],
+  "verdandi-cdc-mysql": [],
+  "verdandi-cdc-mysql-replica": [],
+  "verdandi-cdc-mssql": [],
+  "verdandi-prot-oracle": []
+ },
+ "container_cpu_pct": {
+  "verdandi-prot-oracle": [
+   1.48,
+   1.69,
+   1.59
+  ],
+  "verdandi-cdc-mssql": [
+   3.31,
+   2.96,
+   3.37
+  ],
+  "verdandi-prot-oracle-tcps": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "verdandi-cdc-standby": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "verdandi-cdc-primary": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "verdandi-cdc-mysql-replica": [
+   0.44,
+   0.46,
+   0.47
+  ],
+  "verdandi-cdc-mysql": [
+   0.44,
+   0.42,
+   0.43
+  ],
+  "verdandi-cdc-sink": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "collector_build": {
+  "main_class": "verdandi.intake.OracleMain",
+  "config": "mes-oracle.properties",
+  "sources": 5,
+  "created_files": 19,
+  "classes_tree_sha256": "b6fac516037963fb2722d6d2edeb44dca355c204fd2099f37a43899b519713a8",
+  "classes_files": 19,
+  "lib_files": 169,
+  "declared_jars": 10,
+  "truststore": "experiments/vslice/tls/oracle-truststore.p12"
+ },
+ "oracle_fra": {
+  "before": {
+   "limit_mb": 8192.0,
+   "used_mb": 2616.8,
+   "reclaimable_mb": 0.0,
+   "files": 16
+  },
+  "other_sessions": [],
+  "consumer_positions": {
+   "positions": [
+    {
+     "container": "verdandi-cdc-sink",
+     "db": "verdandivs_oracle",
+     "slot": "vs_reconcile",
+     "commit_scn": 24187707,
+     "restart_scn": 24538281,
+     "scn": 24187707
+    }
+   ],
+   "absent": [
+    "verdandi-prot-sink: no container"
+   ]
+  },
+  "cleanup": "skipped: other checks failed",
+  "after": {
+   "limit_mb": 8192.0,
+   "used_mb": 2616.8,
+   "reclaimable_mb": 0.0,
+   "files": 16
+  }
+ },
+ "host_before": {
+  "label": "before",
+  "utc": 1794765318478868000,
+  "errors": [],
+  "settings": {
+   "calibration_reps": 5,
+   "samples": 5
+  },
+  "power": {
+   "scheme": {
+    "guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+    "name": "균형 조정",
+    "raw": "전원 구성표 GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (균형 조정)",
+    "exit": 0
+   },
+   "overlay": {
+    "effective": "ded574b5-45a0-4f42-8737-46345c09c238",
+    "actual": "ded574b5-45a0-4f42-8737-46345c09c238"
+   },
+   "ac_line": "ac",
+   "battery_pct": 97,
+   "battery_flag": 1,
+   "battery_saver": false
+  },
+  "counters": {
+   "counters": [
+    "\\Processor Information(_Total)\\% Processor Performance",
+    "\\Processor Information(_Total)\\% Processor Time"
+   ],
+   "interval_s": 1,
+   "samples": [
+    {
+     "time": "11/16/2026 02:55:19.983",
+     "processor_performance_pct": 262.782,
+     "processor_time_pct": 2.042
+    },
+    {
+     "time": "11/16/2026 02:55:20.988",
+     "processor_performance_pct": 293.643,
+     "processor_time_pct": 2.679
+    },
+    {
+     "time": "11/16/2026 02:55:21.995",
+     "processor_performance_pct": 306.063,
+     "processor_time_pct": 3.273
+    },
+    {
+     "time": "11/16/2026 02:55:22.995",
+     "processor_performance_pct": 284.611,
+     "processor_time_pct": 2.325
+    },
+    {
+     "time": "11/16/2026 02:55:24.001",
+     "processor_performance_pct": 268.503,
+     "processor_time_pct": 1.28
+    }
+   ],
+   "processor_performance_pct_median": 284.611,
+   "processor_time_pct_median": 2.325
+  },
+  "lp_efficiency_class": {
+   "0": 1,
+   "1": 1,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0,
+   "10": 1,
+   "11": 1,
+   "12": 1,
+   "13": 1,
+   "14": 1,
+   "15": 1,
+   "16": 0,
+   "17": 0
+  },
+  "calibration": {
+   "version": 1,
+   "reps": 5,
+   "python": "3.13.5",
+   "utc_start": 1794765324006033600,
+   "kernels": {
+    "py_lcg": {
+     "work": 4000000,
+     "check": [
+      "2611398272"
+     ],
+     "check_ok": true,
+     "runs": [
+      {
+       "wall_ms": 444.31,
+       "cpu_ms": 453.12,
+       "lp": [
+        0,
+        10
+       ]
+      },
+      {
+       "wall_ms": 445.64,
+       "cpu_ms": 437.5,
+       "lp": [
+        10,
+        13
+       ]
+      },
+      {
+       "wall_ms": 463.57,
+       "cpu_ms": 468.75,
+       "lp": [
+        13,
+        13
+       ]
+      },
+      {
+       "wall_ms": 469.88,
+       "cpu_ms": 468.75,
+       "lp": [
+        13,
+        13
+       ]
+      },
+      {
+       "wall_ms": 509.88,
+       "cpu_ms": 515.62,
+       "lp": [
+        13,
+        14
+       ]
+      }
+     ],
+     "wall_ms_median": 463.57,
+     "wall_ms_min": 444.31,
+     "wall_ms_max": 509.88,
+     "cpu_ms_median": 468.75,
+     "cpu_ms_total": 2343.74,
+     "wall_ms_total": 2333.28,
+     "cpu_per_wall": 1.0045,
+     "spread_pct": 14.14
+    },
+    "sha256_1mib": {
+     "work": 1000,
+     "check": [
+      "55b86f60846f1615"
+     ],
+     "check_ok": true,
+     "runs": [
+      {
+       "wall_ms": 524.5,
+       "cpu_ms": 500.0,
+       "lp": [
+        14,
+        15
+       ]
+      },
+      {
+       "wall_ms": 524.66,
+       "cpu_ms": 531.25,
+       "lp": [
+        15,
+        15
+       ]
+      },
+      {
+       "wall_ms": 518.65,
+       "cpu_ms": 515.62,
+       "lp": [
+        15,
+        10
+       ]
+      },
+      {
+       "wall_ms": 520.72,
+       "cpu_ms": 500.0,
+       "lp": [
+        10,
+        13
+       ]
+      },
+      {
+       "wall_ms": 519.8,
+       "cpu_ms": 515.62,
+       "lp": [
+        13,
+        13
+       ]
+      }
+     ],
+     "wall_ms_median": 520.72,
+     "wall_ms_min": 518.65,
+     "wall_ms_max": 524.66,
+     "cpu_ms_median": 515.62,
+     "cpu_ms_total": 2562.49,
+     "wall_ms_total": 2608.33,
+     "cpu_per_wall": 0.9824,
+     "spread_pct": 1.15
+    }
+   },
+   "utc_end": 1794765328948149800
+  }
+ },
+ "passed": false
+}

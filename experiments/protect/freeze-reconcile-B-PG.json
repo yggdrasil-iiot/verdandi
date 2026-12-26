@@ -1,0 +1,56 @@
+{
+ "rehearsal": false,
+ "plan": "docs/PROTECTION-TEST-PLAN-RECONCILE-B-PG-20261112.md",
+ "plan_id": "B",
+ "cycle_s": 360,
+ "utc": "2026-11-11T18:12:25Z",
+ "commit": "6a8731d9f4668d1097c8e337eca97e04ca1e3193",
+ "worktree_clean": true,
+ "worktree_status": [],
+ "schedule": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\schedule.json",
+ "schedule_seed": 20261112,
+ "schedule_sha256": "d671284bba6dbe0e68ee70d8c9ecece79d85fc0e2ab5090603c2a8c8821527b1",
+ "poll_interval_ms": 100,
+ "reconciler_settings": {
+  "EIDOS_RECONCILE_RATE": "3000",
+  "EIDOS_RECONCILE_CHUNK": "1000",
+  "EIDOS_RECONCILE_GAP_MS": "1",
+  "EIDOS_RECONCILE_TIMEOUT_MS": "2000"
+ },
+ "reconciler_columns": "public.cdc_src.id,public.cdc_src.val,public.cdc_src.note,public.cdc_src.ver",
+ "reconciler_account": {
+  "replication": false,
+  "superuser": false,
+  "createdb": false,
+  "createrole": false,
+  "bypassrls": false,
+  "connection_limit": 1,
+  "config": [
+   "log_statement=all"
+  ],
+  "tables": [
+   "cdc_src:SELECT"
+  ]
+ },
+ "shakedown": {
+  "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\shakedown-0",
+  "valid": true,
+  "host_ok": true,
+  "lag_p50_ms": 120.895,
+  "lag_p99_ms": 209.781,
+  "write_p50_ms": 4.598,
+  "reconciler_ok": true,
+  "passes_complete_in_window": 1,
+  "passes_ending_in_window": 2,
+  "max_pass_s_ending_in_window": 334.1,
+  "statements_ok": true
+ },
+ "jdk_image": "sha256:8c5fe0d46c89ffdfe5f507da6e5bf10b604a5a953c53e1607716d77ca3326815",
+ "bin_sha256": {
+  "eidos-cdc": "9a635a44877ffff019009290db725edc9d463b879b315f110c353355536faea6",
+  "eidos-cdc.exe": "5872fb6688f9aa4e36d38ab16368b229608c028b66db928ea6807159ee6475f8",
+  "eidos-load": "123ed4f0409b91a7629d31ae35982e7019f5a51e43f875f50d79eb7393c3ccd1"
+ },
+ "reconcile_bin_sha256": "4dce8c60f977a8b441b40748710af8cbb989c53dd7a78daf086f6a0700bc9095",
+ "dbz_runtime_sha256": "2ae70d8963fcbeb7bc5d08d393114831e644b1e100efa481c30bffd82cc7a075"
+}

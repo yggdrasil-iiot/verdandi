@@ -1,0 +1,17 @@
+# Agent status certificate after `python experiments/vslice/mes_env_mssql.py accounts` twice (commit d248a89)
+## database verdandimes: certificate, private key; signature of the function
+verdandi_agent_status_cert NO_PRIVATE_KEY
+verdandi_agent_running verdandi_agent_status_cert
+## master: certificate, private key; certificate login and its permission
+verdandi_agent_status_cert NO_PRIVATE_KEY
+verdandi_agent_status_login CONNECT SQL
+verdandi_agent_status_login VIEW SERVER STATE
+## as verdandi_capture: the function, then sys.dm_server_services directly
+function 1
+Msg 300, Level 14, State 1, Server <container>, Line 1
+server permission was denied on object 'server', database 'VIEW SERVER PERFORMANCE STATE'.
+Msg 300, Level 14, State 1, Server <container>, Line 1
+server permission was denied on object 'server', database 'VIEW SERVER SECURITY STATE'.
+Msg 297, Level 16, State 1, Server <container>, Line 1
+The user does not have permission to perform this action.
+

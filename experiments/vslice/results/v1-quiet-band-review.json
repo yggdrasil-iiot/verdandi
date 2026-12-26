@@ -1,0 +1,402 @@
+{
+ "band_top_pct": 8.33,
+ "fast_max_s": 777.6,
+ "runs": [
+  {
+   "run": "oracle-hostcal-prE2-4",
+   "source": "PR #68 host.csv",
+   "sample": "in",
+   "induced_load": false,
+   "host_mean": 8.33,
+   "R3_s": 767.7,
+   "quiet": true,
+   "fast": true,
+   "agree": true
+  },
+  {
+   "run": "oracle-hostcal-prE2-5",
+   "source": "PR #68 host.csv",
+   "sample": "in",
+   "induced_load": false,
+   "host_mean": 7.07,
+   "R3_s": 777.6,
+   "quiet": true,
+   "fast": true,
+   "agree": true
+  },
+  {
+   "run": "oracle-hostcal-prE2-6",
+   "source": "PR #68 host.csv",
+   "sample": "in",
+   "induced_load": false,
+   "host_mean": 7.52,
+   "R3_s": 764.6,
+   "quiet": true,
+   "fast": true,
+   "agree": true
+  },
+  {
+   "run": "oracle-preflight-prE2-4",
+   "source": "PR #68 host.csv",
+   "sample": "in",
+   "induced_load": false,
+   "host_mean": 9.94,
+   "R3_s": 805.7,
+   "quiet": false,
+   "fast": false,
+   "agree": true
+  },
+  {
+   "run": "oracle-preflight-prE2-5",
+   "source": "PR #68 host.csv",
+   "sample": "in",
+   "induced_load": false,
+   "host_mean": 9.4,
+   "R3_s": 816.6,
+   "quiet": false,
+   "fast": false,
+   "agree": true
+  },
+  {
+   "run": "oracle-preflight-prE2-6",
+   "source": "PR #68 host.csv",
+   "sample": "in",
+   "induced_load": false,
+   "host_mean": 11.41,
+   "R3_s": 842.9,
+   "quiet": false,
+   "fast": false,
+   "agree": true
+  },
+  {
+   "run": "oracle-sinkrestart-prE2-1",
+   "source": "PR #68 host.csv",
+   "sample": "in",
+   "induced_load": false,
+   "host_mean": 9.23,
+   "R3_s": 797.6,
+   "quiet": false,
+   "fast": false,
+   "agree": true
+  },
+  {
+   "run": "oracle-sinkrestart-prE2-2",
+   "source": "PR #68 host.csv",
+   "sample": "in",
+   "induced_load": false,
+   "host_mean": 9.47,
+   "R3_s": 801.7,
+   "quiet": false,
+   "fast": false,
+   "agree": true
+  },
+  {
+   "run": "oracle-calrep-diag-prE2-1",
+   "source": "PR #68 host.csv",
+   "sample": "in",
+   "induced_load": false,
+   "host_mean": 7.49,
+   "R3_s": 759.6,
+   "quiet": true,
+   "fast": true,
+   "agree": true
+  },
+  {
+   "run": "oracle-calrep-diag-prE2-2",
+   "source": "PR #68 host.csv",
+   "sample": "in",
+   "induced_load": false,
+   "host_mean": 7.33,
+   "R3_s": 740.7,
+   "quiet": true,
+   "fast": true,
+   "agree": true
+  },
+  {
+   "run": "oracle-calrep-diag-prE2-3",
+   "source": "PR #68 host.csv",
+   "sample": "in",
+   "induced_load": false,
+   "host_mean": 7.37,
+   "R3_s": 743.6,
+   "quiet": true,
+   "fast": true,
+   "agree": true
+  },
+  {
+   "run": "oracle-calrep-diag-prE2-4",
+   "source": "PR #68 host.csv",
+   "sample": "in",
+   "induced_load": true,
+   "host_mean": 16.71,
+   "R3_s": 990.4,
+   "quiet": false,
+   "fast": false,
+   "agree": true
+  },
+  {
+   "run": "oracle-calrep-diag-prE2-5",
+   "source": "PR #68 host.csv",
+   "sample": "in",
+   "induced_load": true,
+   "host_mean": 13.85,
+   "R3_s": 878.0,
+   "quiet": false,
+   "fast": false,
+   "agree": true
+  },
+  {
+   "run": "oracle-calrep-diag-prE2-6",
+   "source": "PR #68 host.csv",
+   "sample": "in",
+   "induced_load": false,
+   "host_mean": 7.16,
+   "R3_s": 758.6,
+   "quiet": true,
+   "fast": true,
+   "agree": true
+  },
+  {
+   "run": "oracle-calrep-prE2-1",
+   "source": "PR #68 host.csv",
+   "sample": "in",
+   "induced_load": false,
+   "host_mean": 10.01,
+   "R3_s": 828.9,
+   "quiet": false,
+   "fast": false,
+   "agree": true
+  },
+  {
+   "run": "oracle-calrep-prE2-2",
+   "source": "PR #68 host.csv",
+   "sample": "in",
+   "induced_load": false,
+   "host_mean": 7.47,
+   "R3_s": 749.6,
+   "quiet": true,
+   "fast": true,
+   "agree": true
+  },
+  {
+   "run": "oracle-calrep-prE2-3",
+   "source": "PR #68 host.csv",
+   "sample": "in",
+   "induced_load": false,
+   "host_mean": 11.88,
+   "R3_s": 849.8,
+   "quiet": false,
+   "fast": false,
+   "agree": true
+  },
+  {
+   "run": "oracle-hostrun-prE2-1",
+   "source": "harness host_run",
+   "sample": "out",
+   "induced_load": false,
+   "host_mean": 7.97,
+   "R3_s": 776.7,
+   "quiet": true,
+   "fast": true,
+   "agree": true
+  },
+  {
+   "run": "oracle-hostrun-load-prE2-1",
+   "source": "harness host_run",
+   "sample": "out",
+   "induced_load": true,
+   "host_mean": 15.45,
+   "R3_s": 987.4,
+   "quiet": false,
+   "fast": false,
+   "agree": true
+  },
+  {
+   "run": "oracle-hostrun-attr-prE2-1",
+   "source": "harness host_run",
+   "sample": "out",
+   "induced_load": true,
+   "host_mean": 15.31,
+   "R3_s": 959.1,
+   "quiet": false,
+   "fast": false,
+   "agree": true
+  },
+  {
+   "run": "oracle-hostrun-attr-prE2-2",
+   "source": "harness host_run",
+   "sample": "out",
+   "induced_load": false,
+   "host_mean": 8.65,
+   "R3_s": 795.6,
+   "quiet": false,
+   "fast": false,
+   "agree": true
+  },
+  {
+   "run": "oracle-hostrun-attr-prE2-3",
+   "source": "harness host_run",
+   "sample": "out",
+   "induced_load": true,
+   "host_mean": 14.99,
+   "R3_s": 987.4,
+   "quiet": false,
+   "fast": false,
+   "agree": true
+  },
+  {
+   "run": "oracle-hostrun-attr-prE2-4",
+   "source": "harness host_run",
+   "sample": "out",
+   "induced_load": false,
+   "host_mean": 9.12,
+   "R3_s": 798.7,
+   "quiet": false,
+   "fast": false,
+   "agree": true
+  },
+  {
+   "run": "oracle-hostrun-attr-prE2-5",
+   "source": "harness host_run",
+   "sample": "out",
+   "induced_load": true,
+   "host_mean": 16.21,
+   "R3_s": 972.5,
+   "quiet": false,
+   "fast": false,
+   "agree": true
+  },
+  {
+   "run": "oracle-hostrun-attr-prE2-6",
+   "source": "harness host_run",
+   "sample": "out",
+   "induced_load": false,
+   "host_mean": 8.36,
+   "R3_s": 781.5,
+   "quiet": false,
+   "fast": false,
+   "agree": true
+  }
+ ],
+ "in_sample_no_load": {
+  "n": 15,
+  "fast_max_s": 777.6,
+  "quiet_and_fast": 8,
+  "quiet_not_fast": 0,
+  "not_quiet_fast": 0,
+  "not_quiet_not_fast": 7,
+  "disagree": []
+ },
+ "out_of_sample_no_load": {
+  "n": 4,
+  "fast_max_s": 777.6,
+  "quiet_and_fast": 1,
+  "quiet_not_fast": 0,
+  "not_quiet_fast": 0,
+  "not_quiet_not_fast": 3,
+  "disagree": []
+ },
+ "out_of_sample_all": {
+  "n": 8,
+  "fast_max_s": 777.6,
+  "quiet_and_fast": 1,
+  "quiet_not_fast": 0,
+  "not_quiet_fast": 0,
+  "not_quiet_not_fast": 7,
+  "disagree": []
+ },
+ "split_790": {
+  "in_sample_no_load": {
+   "n": 15,
+   "fast_max_s": 790,
+   "quiet_and_fast": 8,
+   "quiet_not_fast": 0,
+   "not_quiet_fast": 0,
+   "not_quiet_not_fast": 7,
+   "disagree": []
+  },
+  "out_of_sample_no_load": {
+   "n": 4,
+   "fast_max_s": 790,
+   "quiet_and_fast": 1,
+   "quiet_not_fast": 0,
+   "not_quiet_fast": 1,
+   "not_quiet_not_fast": 2,
+   "disagree": [
+    "oracle-hostrun-attr-prE2-6"
+   ]
+  }
+ },
+ "gap_runs": [
+  {
+   "run": "oracle-hostrun-attr-prE2-2",
+   "host_mean": 8.65,
+   "R3_s": 795.6
+  },
+  {
+   "run": "oracle-hostrun-attr-prE2-6",
+   "host_mean": 8.36,
+   "R3_s": 781.5
+  }
+ ],
+ "fit_no_load": {
+  "n": 19,
+  "slope_s_per_pct": 21.45,
+  "intercept_s": 600.8,
+  "pearson_r": 0.943,
+  "residual_s": {
+   "max_abs": 25.2,
+   "rms": 10.5
+  },
+  "R3_at_band_top_s": 779.4,
+  "host_mean_at_fast_max_pct": 8.24
+ },
+ "fit_all": {
+  "n": 25,
+  "slope_s_per_pct": 25.53,
+  "intercept_s": 566.1,
+  "pearson_r": 0.98,
+  "residual_s": {
+   "max_abs": 41.7,
+   "rms": 16.4
+  },
+  "R3_at_band_top_s": 778.8,
+  "host_mean_at_fast_max_pct": 8.28
+ },
+ "nearest_to_band_top": [
+  {
+   "run": "oracle-hostcal-prE2-4",
+   "host_mean": 8.33,
+   "R3_s": 767.7
+  },
+  {
+   "run": "oracle-hostrun-attr-prE2-6",
+   "host_mean": 8.36,
+   "R3_s": 781.5
+  },
+  {
+   "run": "oracle-hostrun-attr-prE2-2",
+   "host_mean": 8.65,
+   "R3_s": 795.6
+  },
+  {
+   "run": "oracle-hostrun-prE2-1",
+   "host_mean": 7.97,
+   "R3_s": 776.7
+  }
+ ],
+ "window_difference": [
+  {
+   "run": "oracle-hostrun-prE2-1",
+   "harness": 7.97,
+   "host_csv_pr68_window": 8.06,
+   "diff": -0.09
+  },
+  {
+   "run": "oracle-hostrun-load-prE2-1",
+   "harness": 15.45,
+   "host_csv_pr68_window": 15.42,
+   "diff": 0.03
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "go": "1.26.4",
+  "platform": "windows/amd64",
+  "python": {
+    "psutil": "7.2.2",
+    "psycopg": "3.3.4",
+    "psycopg-binary": "3.3.4",
+    "matplotlib": "3.10.8"
+  },
+  "legacy_rust": "1.92.0",
+  "legacy_dotnet_sdk": "10.0.402",
+  "portable_sources": "src",
+  "original_performance_layout": "Raw/output on D:, Docker PG on C:. Moving archives to C: changes I/O placement; old capacity results are not recertified."
+}

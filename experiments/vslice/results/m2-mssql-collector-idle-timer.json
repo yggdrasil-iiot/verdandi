@@ -1,0 +1,200 @@
+{
+ "source": "lot=113560 inspection=774669 defect=90334 audit=211512 cdc_tables=4 max_lsn=0x000000D00001DD880003",
+ "account_before": {
+  "owned": 0,
+  "view_server_state": "0"
+ },
+ "initial_sync_s": 74.1,
+ "initial": {
+  "verify": {
+   "audit_txns": 901,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "mssqlmes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 981033,
+   "sink_live_rows": 980700,
+   "sink_txns": 901,
+   "source_rows": 980700,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794628014908414600
+  },
+  "catch_up_s": 63.9
+ },
+ "kill": {
+  "verify": {
+   "audit_txns": 2102,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "mssqlmes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 984358,
+   "sink_live_rows": 983570,
+   "sink_txns": 2102,
+   "source_rows": 983570,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794628086495167700
+  },
+  "catch_up_s": 31.2,
+  "starts": 2
+ },
+ "cleanup": {
+  "cursor_before": [
+   "000000d1000054c80005",
+   "",
+   "000000d1:000054c8:0005"
+  ],
+  "min_lsn": [
+   "dbo_defect=0x000000D100006B600004",
+   "dbo_inspection=0x000000D100006B600004",
+   "dbo_lot=0x000000D100006B600004",
+   "dbo_mes_audit=0x000000D100006B600004"
+  ],
+  "verify": {
+   "audit_txns": 0,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "mssqlmes",
+   "extra": 0,
+   "gap_resynced": 1,
+   "gaps": 1,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 1968992,
+   "sink_live_rows": 984634,
+   "sink_txns": 2102,
+   "source_rows": 984634,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794628221895087800
+  },
+  "catch_up_s": 30.1,
+  "coverage": "GAP_RESYNCED",
+  "resync": [
+   {
+    "state": "GAP_RESYNCED",
+    "point": "000000d100006b600004",
+    "rows": 984634,
+    "tombstoned": 0,
+    "reason": "change rows unavailable: dbo.lot min LSN 000000d1:00006b60:0004 > 000000d1:000054c8:0005",
+    "type": "resync",
+    "utc": 1794628190162000000
+   }
+  ],
+  "states": "INITIAL_SNAPSHOT,GAP,GAP_RESYNCED",
+  "gap_detail": "change rows unavailable: dbo.lot min LSN 000000d1:00006b60:0004 > 000000d1:000054c8:0005"
+ },
+ "stream": {
+  "min_lsn": [
+   "dbo_defect=0x000000D10000B6E80004",
+   "dbo_inspection=0x000000D10000B6E80004",
+   "dbo_lot=0x000000D10000B6E80004",
+   "dbo_mes_audit=0x000000D10000B6E80004"
+  ],
+  "exit": 75,
+  "stopped_after_s": 126.0,
+  "events": [
+   {
+    "detail": "dbo.lot min LSN 000000d1:0000b6e8:0004 > 000000d1:00006b60:0004",
+    "type": "gap_while_streaming",
+    "utc": 1794628252034000000
+   }
+  ],
+  "start_events": [
+   {
+    "slot": "mssqlmes_m2",
+    "type": "unfinished_resync_restarted",
+    "utc": 1794628253675000000
+   },
+   {
+    "state": "GAP_RESYNCED",
+    "point": "000000d10000b6e80004",
+    "rows": 985698,
+    "tombstoned": 0,
+    "reason": "resync restarted after crash",
+    "type": "resync",
+    "utc": 1794628334484000000
+   }
+  ],
+  "gaps_before": 1,
+  "gaps": [
+   "change rows unavailable: dbo.lot min LSN 000000d1:00006b60:0004 > 000000d1:000054c8:0005",
+   "CDC cleanup while streaming: dbo.lot min LSN 000000d1:0000b6e8:0004 > 000000d1:00006b60:0004"
+  ],
+  "how": "gap_while_streaming",
+  "verify": {
+   "audit_txns": 0,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "mssqlmes",
+   "extra": 0,
+   "gap_resynced": 2,
+   "gaps": 2,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 2954690,
+   "sink_live_rows": 985698,
+   "sink_txns": 2103,
+   "source_rows": 985698,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794628367461108100
+  },
+  "catch_up_s": 33.0,
+  "states": "INITIAL_SNAPSHOT,GAP,GAP_RESYNCED,GAP,GAP_RESYNCED"
+ },
+ "idle": {
+  "cursor_before": [
+   "000000d10000b6e80004",
+   "",
+   "000000d1:0000d0b0:001a"
+  ],
+  "head": "000000d10000d138001b",
+  "reached_s": 2.7,
+  "via": "quiet",
+  "cursor_after": [
+   "000000d10000b6e80004",
+   "000000d10000d138001b",
+   "000000d1:0000d138:001b"
+  ],
+  "max_lsn": "000000d10000d138001b",
+  "resume_past_max_lsn_s": 2.7
+ },
+ "account_after": {
+  "owned": 0,
+  "view_server_state": "0"
+ },
+ "collector_events": {
+  "agent_status": 4,
+  "source_tls": 4,
+  "snapshot_permit_wait": 3,
+  "capture_started": 4,
+  "resync": 3,
+  "engine_stopped": 0,
+  "sink_error": 0
+ },
+ "checks": {
+  "read_only": true,
+  "no_view_server_state": true,
+  "initial_equal": true,
+  "kill_equal": true,
+  "cleanup_gap_resynced": true,
+  "stream_gap_resynced": true,
+  "idle_wait_reached": true
+ },
+ "pass": true
+}

@@ -1,0 +1,9 @@
+## one table fewer: schema-approve <copy> @<dsn file> - pilot dbo.lot,dbo.inspection
+panic: schema-approve: the approved columns of dbo.defect differ from version 1; the sqlserver collector does not read changed tables again yet, so it would refuse to start
+System.Management.Automation.RemoteException
+exit 2
+## another database: schema-approve <copy> @<dsn file> - pilot dbo.lot,dbo.inspection,dbo.defect
+panic: mssql: Cannot open database "verdandicdc" that was requested by the login. Using the user default database "verdandimes" instead. (4063)
+System.Management.Automation.RemoteException
+exit 2
+versions in the copy afterwards: max(version) = 1

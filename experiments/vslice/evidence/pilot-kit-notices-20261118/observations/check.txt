@@ -1,0 +1,14 @@
+ok    166 jars in collector/lib
+ok    no Linux-only netty-transport-native-epoll jar
+ok    no MySQL Connector/J
+ok    THIRD-PARTY.txt has one entry per jar (166)
+ok    THIRD-PARTY.txt has one entry per Go module (29)
+ok    entries for duckdb.exe and sqlite3.dll
+ok    141 texts referenced, all in the kit
+ok    141 files under licenses/, all referenced
+ok    licenses/*.txt equal to pilot/third-party/texts/
+ok    licenses/jars/ files equal to the entries inside their jars
+ok    MANIFEST.json lists every other file (339)
+ok    MANIFEST.json hashes match
+kit verdandi-0.1.0-pilot.6ffd767-windows-amd64.zip sha256 d7609a33b16faa17a678ebc8fa86389fd3f97dd1422862c64d405cabaf8c8bf2
+ALL OK

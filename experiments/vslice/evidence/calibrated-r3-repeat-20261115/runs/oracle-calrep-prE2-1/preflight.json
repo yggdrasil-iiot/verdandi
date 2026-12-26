@@ -1,0 +1,517 @@
+{
+ "type": "preflight",
+ "utc": 1794703090455330200,
+ "limits": {
+  "statement_s": 60,
+  "cpu_pct": 50.0,
+  "samples": 3,
+  "fra_pct": 50.0,
+  "archive_keep_min": 60
+ },
+ "problems": [],
+ "containers": [
+  "verdandi-cdc-mssql",
+  "verdandi-cdc-mysql",
+  "verdandi-cdc-mysql-replica",
+  "verdandi-cdc-primary",
+  "verdandi-cdc-sink",
+  "verdandi-cdc-standby",
+  "verdandi-prot-oracle",
+  "verdandi-prot-oracle-tcps"
+ ],
+ "long_statements": {
+  "verdandi-cdc-primary": [],
+  "verdandi-cdc-standby": [],
+  "verdandi-cdc-sink": [],
+  "verdandi-cdc-mysql": [],
+  "verdandi-cdc-mysql-replica": [],
+  "verdandi-cdc-mssql": [],
+  "verdandi-prot-oracle": []
+ },
+ "container_cpu_pct": {
+  "verdandi-cdc-sink": [
+   0.01,
+   0.0,
+   0.44
+  ],
+  "verdandi-cdc-primary": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "verdandi-cdc-standby": [
+   0.01,
+   0.0,
+   0.0
+  ],
+  "verdandi-cdc-mysql-replica": [
+   0.56,
+   0.52,
+   0.49
+  ],
+  "verdandi-cdc-mysql": [
+   0.55,
+   0.51,
+   0.43
+  ],
+  "verdandi-prot-oracle-tcps": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "verdandi-prot-oracle": [
+   1.65,
+   1.58,
+   1.26
+  ],
+  "verdandi-cdc-mssql": [
+   4.77,
+   4.04,
+   4.72
+  ]
+ },
+ "oracle_fra": {
+  "before": {
+   "limit_mb": 8192.0,
+   "used_mb": 2095.1,
+   "reclaimable_mb": 0.0,
+   "files": 13
+  },
+  "other_sessions": [],
+  "consumer_positions": {
+   "positions": [
+    {
+     "container": "verdandi-cdc-sink",
+     "db": "verdandivs_oracle",
+     "slot": "vs_reconcile",
+     "commit_scn": 17531084,
+     "restart_scn": 17882129,
+     "scn": 17531084
+    }
+   ],
+   "absent": [
+    "verdandi-prot-sink: no container"
+   ]
+  },
+  "cleanup": {
+   "bound_scn": 17531084,
+   "through_sequence": 229,
+   "deleted": 6
+  },
+  "after": {
+   "limit_mb": 8192.0,
+   "used_mb": 1055.3,
+   "reclaimable_mb": 0.0,
+   "files": 7
+  }
+ },
+ "host_before": {
+  "label": "before",
+  "utc": 1794703108459126300,
+  "errors": [],
+  "settings": {
+   "calibration_reps": 5,
+   "samples": 5
+  },
+  "power": {
+   "scheme": {
+    "guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+    "name": "균형 조정",
+    "raw": "전원 구성표 GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (균형 조정)",
+    "exit": 0
+   },
+   "overlay": {
+    "effective": "ded574b5-45a0-4f42-8737-46345c09c238",
+    "actual": "ded574b5-45a0-4f42-8737-46345c09c238"
+   },
+   "ac_line": "ac",
+   "battery_pct": 99,
+   "battery_flag": 1,
+   "battery_saver": false
+  },
+  "counters": {
+   "counters": [
+    "\\Processor Information(_Total)\\% Processor Performance",
+    "\\Processor Information(_Total)\\% Processor Time"
+   ],
+   "interval_s": 1,
+   "samples": [
+    {
+     "time": "11/15/2026 09:38:29.971",
+     "processor_performance_pct": 287.078,
+     "processor_time_pct": 2.019
+    },
+    {
+     "time": "11/15/2026 09:38:30.976",
+     "processor_performance_pct": 292.401,
+     "processor_time_pct": 4.003
+    },
+    {
+     "time": "11/15/2026 09:38:31.983",
+     "processor_performance_pct": 262.178,
+     "processor_time_pct": 13.231
+    },
+    {
+     "time": "11/15/2026 09:38:32.987",
+     "processor_performance_pct": 294.547,
+     "processor_time_pct": 2.33
+    },
+    {
+     "time": "11/15/2026 09:38:33.990",
+     "processor_performance_pct": 325.301,
+     "processor_time_pct": 6.812
+    }
+   ],
+   "processor_performance_pct_median": 292.401,
+   "processor_time_pct_median": 4.003
+  },
+  "lp_efficiency_class": {
+   "0": 1,
+   "1": 1,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0,
+   "10": 1,
+   "11": 1,
+   "12": 1,
+   "13": 1,
+   "14": 1,
+   "15": 1,
+   "16": 0,
+   "17": 0
+  },
+  "calibration": {
+   "version": 1,
+   "reps": 5,
+   "python": "3.13.5",
+   "utc_start": 1794703113995434900,
+   "kernels": {
+    "py_lcg": {
+     "work": 4000000,
+     "check": [
+      "2611398272"
+     ],
+     "check_ok": true,
+     "runs": [
+      {
+       "wall_ms": 736.97,
+       "cpu_ms": 625.0,
+       "lp": [
+        1,
+        1
+       ]
+      },
+      {
+       "wall_ms": 535.34,
+       "cpu_ms": 500.0,
+       "lp": [
+        1,
+        1
+       ]
+      },
+      {
+       "wall_ms": 496.86,
+       "cpu_ms": 484.38,
+       "lp": [
+        1,
+        13
+       ]
+      },
+      {
+       "wall_ms": 490.16,
+       "cpu_ms": 500.0,
+       "lp": [
+        13,
+        10
+       ]
+      },
+      {
+       "wall_ms": 500.86,
+       "cpu_ms": 484.38,
+       "lp": [
+        10,
+        13
+       ]
+      }
+     ],
+     "wall_ms_median": 500.86,
+     "wall_ms_min": 490.16,
+     "wall_ms_max": 736.97,
+     "cpu_ms_median": 500.0,
+     "cpu_ms_total": 2593.76,
+     "wall_ms_total": 2760.19,
+     "cpu_per_wall": 0.9397,
+     "spread_pct": 49.28
+    },
+    "sha256_1mib": {
+     "work": 1000,
+     "check": [
+      "55b86f60846f1615"
+     ],
+     "check_ok": true,
+     "runs": [
+      {
+       "wall_ms": 528.64,
+       "cpu_ms": 531.25,
+       "lp": [
+        13,
+        14
+       ]
+      },
+      {
+       "wall_ms": 528.27,
+       "cpu_ms": 515.62,
+       "lp": [
+        14,
+        15
+       ]
+      },
+      {
+       "wall_ms": 535.21,
+       "cpu_ms": 531.25,
+       "lp": [
+        15,
+        12
+       ]
+      },
+      {
+       "wall_ms": 533.9,
+       "cpu_ms": 531.25,
+       "lp": [
+        12,
+        15
+       ]
+      },
+      {
+       "wall_ms": 530.11,
+       "cpu_ms": 531.25,
+       "lp": [
+        15,
+        11
+       ]
+      }
+     ],
+     "wall_ms_median": 530.11,
+     "wall_ms_min": 528.27,
+     "wall_ms_max": 535.21,
+     "cpu_ms_median": 531.25,
+     "cpu_ms_total": 2640.62,
+     "wall_ms_total": 2656.13,
+     "cpu_per_wall": 0.9942,
+     "spread_pct": 1.31
+    }
+   },
+   "utc_end": 1794703119412262800
+  }
+ },
+ "passed": true,
+ "host_after": {
+  "label": "after",
+  "utc": 1794704532480696100,
+  "errors": [],
+  "settings": {
+   "calibration_reps": 5,
+   "samples": 5
+  },
+  "power": {
+   "scheme": {
+    "guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+    "name": "균형 조정",
+    "raw": "전원 구성표 GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (균형 조정)",
+    "exit": 0
+   },
+   "overlay": {
+    "effective": "ded574b5-45a0-4f42-8737-46345c09c238",
+    "actual": "ded574b5-45a0-4f42-8737-46345c09c238"
+   },
+   "ac_line": "ac",
+   "battery_pct": 99,
+   "battery_flag": 1,
+   "battery_saver": false
+  },
+  "counters": {
+   "counters": [
+    "\\Processor Information(_Total)\\% Processor Performance",
+    "\\Processor Information(_Total)\\% Processor Time"
+   ],
+   "interval_s": 1,
+   "samples": [
+    {
+     "time": "11/15/2026 10:02:13.978",
+     "processor_performance_pct": 293.678,
+     "processor_time_pct": 6.293
+    },
+    {
+     "time": "11/15/2026 10:02:14.982",
+     "processor_performance_pct": 281.008,
+     "processor_time_pct": 4.386
+    },
+    {
+     "time": "11/15/2026 10:02:15.989",
+     "processor_performance_pct": 285.022,
+     "processor_time_pct": 5.771
+    },
+    {
+     "time": "11/15/2026 10:02:16.996",
+     "processor_performance_pct": 286.263,
+     "processor_time_pct": 6.125
+    },
+    {
+     "time": "11/15/2026 10:02:18.003",
+     "processor_performance_pct": 317.445,
+     "processor_time_pct": 9.054
+    }
+   ],
+   "processor_performance_pct_median": 286.263,
+   "processor_time_pct_median": 6.125
+  },
+  "lp_efficiency_class": {
+   "0": 1,
+   "1": 1,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0,
+   "10": 1,
+   "11": 1,
+   "12": 1,
+   "13": 1,
+   "14": 1,
+   "15": 1,
+   "16": 0,
+   "17": 0
+  },
+  "calibration": {
+   "version": 1,
+   "reps": 5,
+   "python": "3.13.5",
+   "utc_start": 1794704538007759500,
+   "kernels": {
+    "py_lcg": {
+     "work": 4000000,
+     "check": [
+      "2611398272"
+     ],
+     "check_ok": true,
+     "runs": [
+      {
+       "wall_ms": 499.54,
+       "cpu_ms": 500.0,
+       "lp": [
+        12,
+        13
+       ]
+      },
+      {
+       "wall_ms": 455.99,
+       "cpu_ms": 453.12,
+       "lp": [
+        13,
+        1
+       ]
+      },
+      {
+       "wall_ms": 500.2,
+       "cpu_ms": 484.38,
+       "lp": [
+        1,
+        13
+       ]
+      },
+      {
+       "wall_ms": 476.55,
+       "cpu_ms": 484.38,
+       "lp": [
+        13,
+        14
+       ]
+      },
+      {
+       "wall_ms": 473.92,
+       "cpu_ms": 468.75,
+       "lp": [
+        14,
+        13
+       ]
+      }
+     ],
+     "wall_ms_median": 476.55,
+     "wall_ms_min": 455.99,
+     "wall_ms_max": 500.2,
+     "cpu_ms_median": 484.38,
+     "cpu_ms_total": 2390.63,
+     "wall_ms_total": 2406.2,
+     "cpu_per_wall": 0.9935,
+     "spread_pct": 9.28
+    },
+    "sha256_1mib": {
+     "work": 1000,
+     "check": [
+      "55b86f60846f1615"
+     ],
+     "check_ok": true,
+     "runs": [
+      {
+       "wall_ms": 520.34,
+       "cpu_ms": 500.0,
+       "lp": [
+        13,
+        1
+       ]
+      },
+      {
+       "wall_ms": 524.07,
+       "cpu_ms": 531.25,
+       "lp": [
+        1,
+        0
+       ]
+      },
+      {
+       "wall_ms": 520.52,
+       "cpu_ms": 515.62,
+       "lp": [
+        0,
+        14
+       ]
+      },
+      {
+       "wall_ms": 519.04,
+       "cpu_ms": 453.12,
+       "lp": [
+        14,
+        1
+       ]
+      },
+      {
+       "wall_ms": 530.64,
+       "cpu_ms": 515.62,
+       "lp": [
+        1,
+        0
+       ]
+      }
+     ],
+     "wall_ms_median": 520.52,
+     "wall_ms_min": 519.04,
+     "wall_ms_max": 530.64,
+     "cpu_ms_median": 515.62,
+     "cpu_ms_total": 2515.61,
+     "wall_ms_total": 2614.61,
+     "cpu_per_wall": 0.9621,
+     "spread_pct": 2.23
+    }
+   },
+   "utc_end": 1794704543029052800
+  }
+ }
+}

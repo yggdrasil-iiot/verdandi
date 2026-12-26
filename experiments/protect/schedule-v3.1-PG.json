@@ -1,0 +1,1065 @@
+{
+ "plan": "PROTECTION-TEST-PLAN-v3.1-PG",
+ "seed": 20261023,
+ "units": [
+  {
+   "id": "S14",
+   "kind": "set",
+   "rate": 400,
+   "blocks": [
+    "C1",
+    "C3",
+    "C2",
+    "C2s"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023000,
+    20261023001,
+    20261023002,
+    20261023003
+   ]
+  },
+  {
+   "id": "P06",
+   "kind": "pair",
+   "rate": 400,
+   "blocks": [
+    "C0",
+    "C1"
+   ],
+   "restart": true,
+   "load_seeds": [
+    20261023010,
+    20261023011
+   ]
+  },
+  {
+   "id": "P05",
+   "kind": "pair",
+   "rate": 400,
+   "blocks": [
+    "C1",
+    "C0"
+   ],
+   "restart": true,
+   "load_seeds": [
+    20261023020,
+    20261023021
+   ]
+  },
+  {
+   "id": "S08",
+   "kind": "set",
+   "rate": 400,
+   "blocks": [
+    "C3",
+    "C1",
+    "C2",
+    "C2s"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023030,
+    20261023031,
+    20261023032,
+    20261023033
+   ]
+  },
+  {
+   "id": "S12",
+   "kind": "set",
+   "rate": 400,
+   "blocks": [
+    "C2",
+    "C3",
+    "C1",
+    "C2s"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023040,
+    20261023041,
+    20261023042,
+    20261023043
+   ]
+  },
+  {
+   "id": "P13",
+   "kind": "pair",
+   "rate": 400,
+   "blocks": [
+    "C0",
+    "C1"
+   ],
+   "restart": true,
+   "load_seeds": [
+    20261023050,
+    20261023051
+   ]
+  },
+  {
+   "id": "A00",
+   "kind": "aa",
+   "aa_type": "restart",
+   "rate": 400,
+   "blocks": [
+    "C1",
+    "C1"
+   ],
+   "restart": true,
+   "aa_sign": 1,
+   "load_seeds": [
+    20261023060,
+    20261023061
+   ]
+  },
+  {
+   "id": "P15",
+   "kind": "pair",
+   "rate": 400,
+   "blocks": [
+    "C0",
+    "C1"
+   ],
+   "restart": true,
+   "load_seeds": [
+    20261023070,
+    20261023071
+   ]
+  },
+  {
+   "id": "S18",
+   "kind": "set",
+   "rate": 400,
+   "blocks": [
+    "C1",
+    "C2",
+    "C3",
+    "C2s"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023080,
+    20261023081,
+    20261023082,
+    20261023083
+   ]
+  },
+  {
+   "id": "S17",
+   "kind": "set",
+   "rate": 400,
+   "blocks": [
+    "C1",
+    "C2",
+    "C3",
+    "C2s"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023090,
+    20261023091,
+    20261023092,
+    20261023093
+   ]
+  },
+  {
+   "id": "P03",
+   "kind": "pair",
+   "rate": 400,
+   "blocks": [
+    "C1",
+    "C0"
+   ],
+   "restart": true,
+   "load_seeds": [
+    20261023100,
+    20261023101
+   ]
+  },
+  {
+   "id": "P14",
+   "kind": "pair",
+   "rate": 400,
+   "blocks": [
+    "C1",
+    "C0"
+   ],
+   "restart": true,
+   "load_seeds": [
+    20261023110,
+    20261023111
+   ]
+  },
+  {
+   "id": "S19",
+   "kind": "set",
+   "rate": 400,
+   "blocks": [
+    "C1",
+    "C3",
+    "C2",
+    "C2s"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023120,
+    20261023121,
+    20261023122,
+    20261023123
+   ]
+  },
+  {
+   "id": "A01",
+   "kind": "aa",
+   "aa_type": "set",
+   "rate": 400,
+   "blocks": [
+    "C1",
+    "C1"
+   ],
+   "restart": false,
+   "aa_sign": -1,
+   "load_seeds": [
+    20261023130,
+    20261023131
+   ]
+  },
+  {
+   "id": "S09",
+   "kind": "set",
+   "rate": 400,
+   "blocks": [
+    "C2",
+    "C3",
+    "C1",
+    "C2s"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023140,
+    20261023141,
+    20261023142,
+    20261023143
+   ]
+  },
+  {
+   "id": "P12",
+   "kind": "pair",
+   "rate": 400,
+   "blocks": [
+    "C0",
+    "C1"
+   ],
+   "restart": true,
+   "load_seeds": [
+    20261023150,
+    20261023151
+   ]
+  },
+  {
+   "id": "P04",
+   "kind": "pair",
+   "rate": 400,
+   "blocks": [
+    "C1",
+    "C0"
+   ],
+   "restart": true,
+   "load_seeds": [
+    20261023160,
+    20261023161
+   ]
+  },
+  {
+   "id": "P00",
+   "kind": "pair",
+   "rate": 400,
+   "blocks": [
+    "C1",
+    "C0"
+   ],
+   "restart": true,
+   "load_seeds": [
+    20261023170,
+    20261023171
+   ]
+  },
+  {
+   "id": "P11",
+   "kind": "pair",
+   "rate": 400,
+   "blocks": [
+    "C0",
+    "C1"
+   ],
+   "restart": true,
+   "load_seeds": [
+    20261023180,
+    20261023181
+   ]
+  },
+  {
+   "id": "S15",
+   "kind": "set",
+   "rate": 400,
+   "blocks": [
+    "C3",
+    "C1",
+    "C2",
+    "C2s"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023190,
+    20261023191,
+    20261023192,
+    20261023193
+   ]
+  },
+  {
+   "id": "A02",
+   "kind": "aa",
+   "aa_type": "restart",
+   "rate": 400,
+   "blocks": [
+    "C1",
+    "C1"
+   ],
+   "restart": true,
+   "aa_sign": -1,
+   "load_seeds": [
+    20261023200,
+    20261023201
+   ]
+  },
+  {
+   "id": "P08",
+   "kind": "pair",
+   "rate": 400,
+   "blocks": [
+    "C0",
+    "C1"
+   ],
+   "restart": true,
+   "load_seeds": [
+    20261023210,
+    20261023211
+   ]
+  },
+  {
+   "id": "S10",
+   "kind": "set",
+   "rate": 400,
+   "blocks": [
+    "C2",
+    "C1",
+    "C3",
+    "C2s"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023220,
+    20261023221,
+    20261023222,
+    20261023223
+   ]
+  },
+  {
+   "id": "P10",
+   "kind": "pair",
+   "rate": 400,
+   "blocks": [
+    "C0",
+    "C1"
+   ],
+   "restart": true,
+   "load_seeds": [
+    20261023230,
+    20261023231
+   ]
+  },
+  {
+   "id": "P07",
+   "kind": "pair",
+   "rate": 400,
+   "blocks": [
+    "C0",
+    "C1"
+   ],
+   "restart": true,
+   "load_seeds": [
+    20261023240,
+    20261023241
+   ]
+  },
+  {
+   "id": "S05",
+   "kind": "set",
+   "rate": 400,
+   "blocks": [
+    "C2",
+    "C1",
+    "C3",
+    "C2s"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023250,
+    20261023251,
+    20261023252,
+    20261023253
+   ]
+  },
+  {
+   "id": "S02",
+   "kind": "set",
+   "rate": 400,
+   "blocks": [
+    "C3",
+    "C2",
+    "C1",
+    "C2s"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023260,
+    20261023261,
+    20261023262,
+    20261023263
+   ]
+  },
+  {
+   "id": "A03",
+   "kind": "aa",
+   "aa_type": "set",
+   "rate": 400,
+   "blocks": [
+    "C1",
+    "C1"
+   ],
+   "restart": false,
+   "aa_sign": 1,
+   "load_seeds": [
+    20261023270,
+    20261023271
+   ]
+  },
+  {
+   "id": "S11",
+   "kind": "set",
+   "rate": 400,
+   "blocks": [
+    "C1",
+    "C2",
+    "C3",
+    "C2s"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023280,
+    20261023281,
+    20261023282,
+    20261023283
+   ]
+  },
+  {
+   "id": "S03",
+   "kind": "set",
+   "rate": 400,
+   "blocks": [
+    "C3",
+    "C1",
+    "C2",
+    "C2s"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023290,
+    20261023291,
+    20261023292,
+    20261023293
+   ]
+  },
+  {
+   "id": "S13",
+   "kind": "set",
+   "rate": 400,
+   "blocks": [
+    "C1",
+    "C3",
+    "C2",
+    "C2s"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023300,
+    20261023301,
+    20261023302,
+    20261023303
+   ]
+  },
+  {
+   "id": "S06",
+   "kind": "set",
+   "rate": 400,
+   "blocks": [
+    "C3",
+    "C2",
+    "C1",
+    "C2s"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023310,
+    20261023311,
+    20261023312,
+    20261023313
+   ]
+  },
+  {
+   "id": "S04",
+   "kind": "set",
+   "rate": 400,
+   "blocks": [
+    "C2",
+    "C3",
+    "C1",
+    "C2s"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023320,
+    20261023321,
+    20261023322,
+    20261023323
+   ]
+  },
+  {
+   "id": "S16",
+   "kind": "set",
+   "rate": 400,
+   "blocks": [
+    "C1",
+    "C2",
+    "C3",
+    "C2s"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023330,
+    20261023331,
+    20261023332,
+    20261023333
+   ]
+  },
+  {
+   "id": "A04",
+   "kind": "aa",
+   "aa_type": "restart",
+   "rate": 400,
+   "blocks": [
+    "C1",
+    "C1"
+   ],
+   "restart": true,
+   "aa_sign": -1,
+   "load_seeds": [
+    20261023340,
+    20261023341
+   ]
+  },
+  {
+   "id": "S07",
+   "kind": "set",
+   "rate": 400,
+   "blocks": [
+    "C3",
+    "C2",
+    "C1",
+    "C2s"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023350,
+    20261023351,
+    20261023352,
+    20261023353
+   ]
+  },
+  {
+   "id": "P09",
+   "kind": "pair",
+   "rate": 400,
+   "blocks": [
+    "C1",
+    "C0"
+   ],
+   "restart": true,
+   "load_seeds": [
+    20261023360,
+    20261023361
+   ]
+  },
+  {
+   "id": "S00",
+   "kind": "set",
+   "rate": 400,
+   "blocks": [
+    "C2",
+    "C1",
+    "C3",
+    "C2s"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023370,
+    20261023371,
+    20261023372,
+    20261023373
+   ]
+  },
+  {
+   "id": "S01",
+   "kind": "set",
+   "rate": 400,
+   "blocks": [
+    "C3",
+    "C2",
+    "C1",
+    "C2s"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023380,
+    20261023381,
+    20261023382,
+    20261023383
+   ]
+  },
+  {
+   "id": "P01",
+   "kind": "pair",
+   "rate": 400,
+   "blocks": [
+    "C1",
+    "C0"
+   ],
+   "restart": true,
+   "load_seeds": [
+    20261023390,
+    20261023391
+   ]
+  },
+  {
+   "id": "P02",
+   "kind": "pair",
+   "rate": 400,
+   "blocks": [
+    "C1",
+    "C0"
+   ],
+   "restart": true,
+   "load_seeds": [
+    20261023400,
+    20261023401
+   ]
+  },
+  {
+   "id": "A05",
+   "kind": "aa",
+   "aa_type": "set",
+   "rate": 400,
+   "blocks": [
+    "C1",
+    "C1"
+   ],
+   "restart": false,
+   "aa_sign": 1,
+   "load_seeds": [
+    20261023410,
+    20261023411
+   ]
+  },
+  {
+   "id": "E00",
+   "kind": "C4",
+   "rate": 400,
+   "blocks": [
+    "C2"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023420
+   ]
+  },
+  {
+   "id": "E01",
+   "kind": "C5",
+   "rate": 400,
+   "blocks": [
+    "C2"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023430
+   ]
+  },
+  {
+   "id": "E02",
+   "kind": "C4",
+   "rate": 400,
+   "blocks": [
+    "C2"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023440
+   ]
+  },
+  {
+   "id": "E03",
+   "kind": "C5",
+   "rate": 400,
+   "blocks": [
+    "C2"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023450
+   ]
+  },
+  {
+   "id": "E04",
+   "kind": "C4",
+   "rate": 400,
+   "blocks": [
+    "C2"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023460
+   ]
+  },
+  {
+   "id": "E05",
+   "kind": "C5",
+   "rate": 400,
+   "blocks": [
+    "C2"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023470
+   ]
+  },
+  {
+   "id": "E06",
+   "kind": "C4",
+   "rate": 400,
+   "blocks": [
+    "C2"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023480
+   ]
+  },
+  {
+   "id": "E07",
+   "kind": "C5",
+   "rate": 400,
+   "blocks": [
+    "C2"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023490
+   ]
+  },
+  {
+   "id": "E08",
+   "kind": "C4",
+   "rate": 400,
+   "blocks": [
+    "C2"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023500
+   ]
+  },
+  {
+   "id": "E09",
+   "kind": "C5",
+   "rate": 400,
+   "blocks": [
+    "C2"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023510
+   ]
+  },
+  {
+   "id": "p01",
+   "kind": "pair",
+   "rate": 200,
+   "blocks": [
+    "C0",
+    "C1"
+   ],
+   "restart": true,
+   "load_seeds": [
+    20261023520,
+    20261023521
+   ]
+  },
+  {
+   "id": "p02",
+   "kind": "pair",
+   "rate": 200,
+   "blocks": [
+    "C0",
+    "C1"
+   ],
+   "restart": true,
+   "load_seeds": [
+    20261023530,
+    20261023531
+   ]
+  },
+  {
+   "id": "s03",
+   "kind": "set3",
+   "rate": 200,
+   "blocks": [
+    "C1",
+    "C3",
+    "C2"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023540,
+    20261023541,
+    20261023542
+   ]
+  },
+  {
+   "id": "p05",
+   "kind": "pair",
+   "rate": 200,
+   "blocks": [
+    "C1",
+    "C0"
+   ],
+   "restart": true,
+   "load_seeds": [
+    20261023550,
+    20261023551
+   ]
+  },
+  {
+   "id": "s04",
+   "kind": "set3",
+   "rate": 200,
+   "blocks": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023560,
+    20261023561,
+    20261023562
+   ]
+  },
+  {
+   "id": "s02",
+   "kind": "set3",
+   "rate": 200,
+   "blocks": [
+    "C2",
+    "C3",
+    "C1"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023570,
+    20261023571,
+    20261023572
+   ]
+  },
+  {
+   "id": "p03",
+   "kind": "pair",
+   "rate": 200,
+   "blocks": [
+    "C0",
+    "C1"
+   ],
+   "restart": true,
+   "load_seeds": [
+    20261023580,
+    20261023581
+   ]
+  },
+  {
+   "id": "s00",
+   "kind": "set3",
+   "rate": 200,
+   "blocks": [
+    "C3",
+    "C1",
+    "C2"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023590,
+    20261023591,
+    20261023592
+   ]
+  },
+  {
+   "id": "s01",
+   "kind": "set3",
+   "rate": 200,
+   "blocks": [
+    "C2",
+    "C1",
+    "C3"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023600,
+    20261023601,
+    20261023602
+   ]
+  },
+  {
+   "id": "p00",
+   "kind": "pair",
+   "rate": 200,
+   "blocks": [
+    "C1",
+    "C0"
+   ],
+   "restart": true,
+   "load_seeds": [
+    20261023610,
+    20261023611
+   ]
+  },
+  {
+   "id": "p04",
+   "kind": "pair",
+   "rate": 200,
+   "blocks": [
+    "C1",
+    "C0"
+   ],
+   "restart": true,
+   "load_seeds": [
+    20261023620,
+    20261023621
+   ]
+  },
+  {
+   "id": "s05",
+   "kind": "set3",
+   "rate": 200,
+   "blocks": [
+    "C3",
+    "C2",
+    "C1"
+   ],
+   "restart": false,
+   "load_seeds": [
+    20261023630,
+    20261023631,
+    20261023632
+   ]
+  }
+ ],
+ "sessions": [
+  [
+   "S14",
+   "P06",
+   "P05",
+   "S08",
+   "S12",
+   "P13",
+   "A00",
+   "P15",
+   "S18",
+   "S17",
+   "P03"
+  ],
+  [
+   "P14",
+   "S19",
+   "A01",
+   "S09",
+   "P12",
+   "P04",
+   "P00",
+   "P11",
+   "S15",
+   "A02",
+   "P08",
+   "S10"
+  ],
+  [
+   "P10",
+   "P07",
+   "S05",
+   "S02",
+   "A03",
+   "S11",
+   "S03",
+   "S13",
+   "S06"
+  ],
+  [
+   "S04",
+   "S16",
+   "A04",
+   "S07",
+   "P09",
+   "S00",
+   "S01",
+   "P01",
+   "P02",
+   "A05",
+   "E00"
+  ],
+  [
+   "E01",
+   "E02",
+   "E03",
+   "E04",
+   "E05",
+   "E06",
+   "E07",
+   "E08",
+   "E09",
+   "p01",
+   "p02",
+   "s03"
+  ],
+  [
+   "p05",
+   "s04",
+   "s02",
+   "p03",
+   "s00",
+   "s01",
+   "p00",
+   "p04",
+   "s05"
+  ]
+ ],
+ "minutes_total": 2689.0
+}

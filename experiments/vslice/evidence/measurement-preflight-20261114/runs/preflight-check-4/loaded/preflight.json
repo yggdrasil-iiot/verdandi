@@ -1,0 +1,149 @@
+{
+ "type": "preflight",
+ "utc": 1794673409324895100,
+ "limits": {
+  "statement_s": 5,
+  "cpu_pct": 50.0,
+  "samples": 3,
+  "fra_pct": 50.0,
+  "archive_keep_min": 60
+ },
+ "problems": [
+  "verdandi-cdc-sink: statement 16708 (postgres) running 17 s: SELECT pg_sleep(120)",
+  "verdandi-cdc-mysql: statement 495 (root) running 17 s: SELECT /*+ MAX_EXECUTION_TIME(150000) */ count(*) FROM information_schema.columns a, information_sch",
+  "verdandi-cdc-mysql: statement 496 (root) running 16 s: SELECT /*+ MAX_EXECUTION_TIME(130000) */ SLEEP(120) /* pfcheck-25802-1794673393 */",
+  "verdandi-cdc-mssql: statement 59 (sa) running 17 s: WAITFOR DELAY '00:02:00'",
+  "verdandi-prot-oracle: statement 15 (SYS) running 18 s: BEGIN DBMS_SESSION.SLEEP(120); END;",
+  "verdandi-cdc-mysql: CPU over 50 % in every sample (99.51, 99.95, 99.48)"
+ ],
+ "containers": [
+  "verdandi-cdc-mssql",
+  "verdandi-cdc-mysql",
+  "verdandi-cdc-mysql-replica",
+  "verdandi-cdc-primary",
+  "verdandi-cdc-sink",
+  "verdandi-cdc-standby",
+  "verdandi-prot-oracle",
+  "verdandi-prot-oracle-tcps"
+ ],
+ "long_statements": {
+  "verdandi-cdc-primary": [],
+  "verdandi-cdc-standby": [],
+  "verdandi-cdc-sink": [
+   {
+    "id": "16708",
+    "user": "postgres",
+    "db": "postgres",
+    "seconds": "17",
+    "text": "SELECT pg_sleep(120)"
+   }
+  ],
+  "verdandi-cdc-mysql": [
+   {
+    "id": "495",
+    "user": "root",
+    "db": "",
+    "seconds": "17",
+    "text": "SELECT /*+ MAX_EXECUTION_TIME(150000) */ count(*) FROM information_schema.columns a, information_schema.columns b, information_schema.columns c /* pfcheck-25802"
+   },
+   {
+    "id": "496",
+    "user": "root",
+    "db": "",
+    "seconds": "16",
+    "text": "SELECT /*+ MAX_EXECUTION_TIME(130000) */ SLEEP(120) /* pfcheck-25802-1794673393 */"
+   }
+  ],
+  "verdandi-cdc-mysql-replica": [],
+  "verdandi-cdc-mssql": [
+   {
+    "id": "59",
+    "user": "sa",
+    "db": "master",
+    "seconds": "17",
+    "text": "WAITFOR DELAY '00:02:00'"
+   }
+  ],
+  "verdandi-prot-oracle": [
+   {
+    "id": "15",
+    "user": "SYS",
+    "program": "sqlplus@3d3e85551914 (TNS V1-V3)",
+    "seconds": "18",
+    "text": "BEGIN DBMS_SESSION.SLEEP(120); END;"
+   }
+  ]
+ },
+ "container_cpu_pct": {
+  "verdandi-cdc-mysql": [
+   99.51,
+   99.95,
+   99.48
+  ],
+  "verdandi-cdc-mssql": [
+   2.86,
+   2.74,
+   3.2
+  ],
+  "verdandi-cdc-mysql-replica": [
+   0.39,
+   0.45,
+   0.37
+  ],
+  "verdandi-cdc-sink": [
+   0.55,
+   0.0,
+   0.0
+  ],
+  "verdandi-cdc-primary": [
+   0.59,
+   0.01,
+   0.0
+  ],
+  "verdandi-prot-oracle": [
+   1.05,
+   1.03,
+   0.79
+  ],
+  "verdandi-prot-oracle-tcps": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "verdandi-cdc-standby": [
+   0.01,
+   0.01,
+   0.0
+  ]
+ },
+ "oracle_fra": {
+  "before": {
+   "limit_mb": 8192.0,
+   "used_mb": 1057.5,
+   "reclaimable_mb": 0.0,
+   "files": 7
+  },
+  "other_sessions": [
+   {
+    "id": "15",
+    "user": "SYS",
+    "program": "sqlplus@3d3e85551914 (TNS V1-V3)"
+   }
+  ],
+  "consumer_positions": [
+   {
+    "db": "verdandivs_oracle",
+    "slot": "vs_reconcile",
+    "scn": "14811577"
+   }
+  ],
+  "cleanup": "not asked (--no-cleanup)",
+  "after": {
+   "limit_mb": 8192.0,
+   "used_mb": 1057.5,
+   "reclaimable_mb": 0.0,
+   "files": 7
+  }
+ },
+ "passed": false
+}

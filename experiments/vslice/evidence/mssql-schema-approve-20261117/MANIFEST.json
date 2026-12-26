@@ -1,0 +1,338 @@
+{
+ "bundle": "experiments/vslice/evidence/mssql-schema-approve-20261117",
+ "note": "code paths are relative to the repository root",
+ "files": [
+  {
+   "path": "observations/package.log",
+   "bytes": 161,
+   "sha256": "812703443cc14c42726679f8d8dba87d7cc15df561e55ad61d4e82661856c581"
+  },
+  {
+   "path": "observations/package2.log",
+   "bytes": 161,
+   "sha256": "444e5d95e41c24003c1cf8c529a7c69a67b78774ab41659694fa4d7794f66726"
+  },
+  {
+   "path": "observations/r7-approvals.txt",
+   "bytes": 5403,
+   "sha256": "c904beccb1d7aa6585f9485cdbb43c4b435cbac7b1ea37b753d4a55038f1a4a4"
+  },
+  {
+   "path": "observations/r7-recheck.txt",
+   "bytes": 543,
+   "sha256": "305b2845a9e0336cd8fd51ad7b5a014e87bce6030f16ba73aa79f3d5f6e7fc40"
+  },
+  {
+   "path": "observations/r7-refusal.txt",
+   "bytes": 653,
+   "sha256": "fa222030ff179ef87c2cad91b901baa83f92c3fe9b3c3b4de420c0ad89a0ac4b"
+  },
+  {
+   "path": "README.md",
+   "bytes": 1813,
+   "sha256": "4542bb5e12121ce4fd64a6016e1ef280b8ab77f2b113d38012d8ead3128f66d2"
+  },
+  {
+   "path": "runs/r7-oracle/collector.properties",
+   "bytes": 890,
+   "sha256": "fb998e71de5e5d508b657094f07610493e170065031441570691ff195955da04"
+  },
+  {
+   "path": "runs/r7-oracle/pilot.json",
+   "bytes": 597,
+   "sha256": "941dfdc1d0c7f83155227e0d4c6f34fa915e4f50b3eab30416c43843634500f4"
+  },
+  {
+   "path": "runs/r7-oracle/procedure.log",
+   "bytes": 2961,
+   "sha256": "5f46fac78c43f957498a747df647e33ce757b073410682134ef56e13d0d795c7"
+  },
+  {
+   "path": "runs/r7-oracle/secrets.redacted.json",
+   "bytes": 470,
+   "sha256": "493384bd65a12830492017ebbfcfcde74e2859c00810d62c9bcffe85b38c0069"
+  },
+  {
+   "path": "runs/r7-oracle/state/control/admission.jsonl",
+   "bytes": 14913,
+   "sha256": "efaf3ae2a19722d5304a606dc3077b0773e50403559e43222fb8c28f97a2611e"
+  },
+  {
+   "path": "runs/r7-oracle/state/control/controller-owner.json",
+   "bytes": 164,
+   "sha256": "d89df2a348e701658cb4b062520ac7e77299d676344923e3606497ed77fff757"
+  },
+  {
+   "path": "runs/r7-oracle/state/logs/20261117-142715/collector.err.log",
+   "bytes": 11445,
+   "sha256": "da3130957425a2370091aea3c35a47e89a604db6ab8181d795d2a801701a13ba"
+  },
+  {
+   "path": "runs/r7-oracle/state/logs/20261117-142715/collector.out.log",
+   "bytes": 1591,
+   "sha256": "a59dec82c349504ee87fda554e6754ecc333edd5b5d0160748d880d12f88c0e8"
+  },
+  {
+   "path": "runs/r7-oracle/state/logs/20261117-142715/controller.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r7-oracle/state/logs/20261117-142715/controller.out.log",
+   "bytes": 738,
+   "sha256": "5f5f14ee94184adb0eafc563ae0b52bfab300a9dca26619a4a2eb51378b8ce8c"
+  },
+  {
+   "path": "runs/r7-oracle/state/logs/collector.err.log",
+   "bytes": 27764,
+   "sha256": "fa3c8f05ba5a8959b6a4f146f6834332ee3c5092cafed2e1c39eee79eae504f4"
+  },
+  {
+   "path": "runs/r7-oracle/state/logs/collector.out.log",
+   "bytes": 5201,
+   "sha256": "8801f5549ce8bc7de995a98de1fe205917f3de56698f4dafb3cf49b670e0e519"
+  },
+  {
+   "path": "runs/r7-oracle/state/logs/controller.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r7-oracle/state/logs/controller.out.log",
+   "bytes": 738,
+   "sha256": "19dae0df21ae34bc4428499f65c0a8c6c014703424efa606fc34b5c92cdc33a9"
+  },
+  {
+   "path": "runs/r7-oracle/state/logs/reconciler.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r7-oracle/state/logs/reconciler.out.log",
+   "bytes": 9146,
+   "sha256": "5072caaee41a4237741ea9543bd8e3204f765b3a5139433b636eca8fa50e7ca0"
+  },
+  {
+   "path": "runs/r7-oracle/state/run/intake.properties",
+   "bytes": 1384,
+   "sha256": "b5b112fe1a8fed71e23506fa272fc8349fabc161183edb2fee7555bcd895ca2f"
+  },
+  {
+   "path": "runs/r7-oracle-badhost/collector.properties",
+   "bytes": 890,
+   "sha256": "fb998e71de5e5d508b657094f07610493e170065031441570691ff195955da04"
+  },
+  {
+   "path": "runs/r7-oracle-badhost/pilot.json",
+   "bytes": 602,
+   "sha256": "3d4aff73cca03801820e1993d13b362226d387134a35de40684dadbab43c6954"
+  },
+  {
+   "path": "runs/r7-oracle-badhost/procedure.log",
+   "bytes": 1105,
+   "sha256": "56495fe1757fe70a32d20c8c8f7a4114d64c89ba43930362d657e1473fb1c6df"
+  },
+  {
+   "path": "runs/r7-oracle-badhost/secrets.redacted.json",
+   "bytes": 470,
+   "sha256": "63a6bf86ba6ee2a399e854a713d75f0d41fd805265ea7df8076512a4d7b760a0"
+  },
+  {
+   "path": "runs/r7-oracle-badhost/state/control/admission.jsonl",
+   "bytes": 1066,
+   "sha256": "3d278e895e7314cd45458f917926a5fcd43b5e05ac3ba6f853de1cbbcfe1994c"
+  },
+  {
+   "path": "runs/r7-oracle-badhost/state/control/controller-owner.json",
+   "bytes": 167,
+   "sha256": "760e779ee75b5de2c17cc36e9dec895c69460f943a6adcf154734b98433966b9"
+  },
+  {
+   "path": "runs/r7-oracle-badhost/state/logs/collector.err.log",
+   "bytes": 2229,
+   "sha256": "baf0020aea13ca2b35fb9693e7f028a759b335bfc39bddd29316600cf9972207"
+  },
+  {
+   "path": "runs/r7-oracle-badhost/state/logs/collector.out.log",
+   "bytes": 501,
+   "sha256": "f40bfcae2b624cdfac7328f332f0da9615f6af4db8268f3256784ad422fe8bfb"
+  },
+  {
+   "path": "runs/r7-oracle-badhost/state/logs/controller.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r7-oracle-badhost/state/logs/controller.out.log",
+   "bytes": 738,
+   "sha256": "b1e2637fc9e4642250f6eee9131d083d72649afb5b0691d745503b7d74827eb6"
+  },
+  {
+   "path": "runs/r7-oracle-badhost/state/run/intake.properties",
+   "bytes": 1384,
+   "sha256": "b5b112fe1a8fed71e23506fa272fc8349fabc161183edb2fee7555bcd895ca2f"
+  },
+  {
+   "path": "runs/r7-sqlserver/collector.properties",
+   "bytes": 1016,
+   "sha256": "5c0c5afe04f069d2515c1a85ebe7a64f8dd326b5aa7ce95046eb472e7d8e5ea7"
+  },
+  {
+   "path": "runs/r7-sqlserver/pilot.json",
+   "bytes": 699,
+   "sha256": "b581b04eee824e41e21be86ffe4fd10cb6c306bf4a333f5f0413a52e2b23bc9e"
+  },
+  {
+   "path": "runs/r7-sqlserver/procedure.log",
+   "bytes": 3248,
+   "sha256": "198579987dc936ea4a586a2ee70bba1c2120c115031790257a3686ca6f596d72"
+  },
+  {
+   "path": "runs/r7-sqlserver/secrets.redacted.json",
+   "bytes": 570,
+   "sha256": "48a88aad95028188964b3f3f121f9b7535884107f884475b78e16b3ec6adc37d"
+  },
+  {
+   "path": "runs/r7-sqlserver/state/control/admission.jsonl",
+   "bytes": 4267,
+   "sha256": "a8a9372d3c5ce2b9867571bdba9886bc6c88485457435d64bf396b2144f44376"
+  },
+  {
+   "path": "runs/r7-sqlserver/state/control/controller-owner.json",
+   "bytes": 167,
+   "sha256": "32d88c8c650b90662c9459d58deed3c4584d606edb22fecab4de096f867b2560"
+  },
+  {
+   "path": "runs/r7-sqlserver/state/logs/20261117-145108/collector.err.log",
+   "bytes": 26773,
+   "sha256": "8c7cc132d5282b0e5a6bd458f982ab38f14140a010f1ebd6ae37b012f1ce0e28"
+  },
+  {
+   "path": "runs/r7-sqlserver/state/logs/20261117-145108/collector.out.log",
+   "bytes": 20159,
+   "sha256": "50693584789e65bae6b7748ffac18f402a4e50fbf9612bdcbb04495e610fe2c6"
+  },
+  {
+   "path": "runs/r7-sqlserver/state/logs/20261117-145108/controller.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r7-sqlserver/state/logs/20261117-145108/controller.out.log",
+   "bytes": 736,
+   "sha256": "0fdb82900754ef521352ee691a46b9dafb001967c240e046fb647ad18e08f4b2"
+  },
+  {
+   "path": "runs/r7-sqlserver/state/logs/20261117-145108/reconciler.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r7-sqlserver/state/logs/20261117-145108/reconciler.out.log",
+   "bytes": 537587,
+   "sha256": "aaff5820df29bd78946546e0526579d38a06b67521db37e63c10e3c04806329f"
+  },
+  {
+   "path": "runs/r7-sqlserver/state/logs/collector.err.log",
+   "bytes": 17985,
+   "sha256": "e4b0ece089eed07bcd0448a10a54a2ed810b0472d76f195797190cd389705976"
+  },
+  {
+   "path": "runs/r7-sqlserver/state/logs/collector.out.log",
+   "bytes": 521,
+   "sha256": "8e7b2395592dad9d46e7ba67a4a00a34356c972e6c036707d308728cfa890806"
+  },
+  {
+   "path": "runs/r7-sqlserver/state/logs/controller.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r7-sqlserver/state/logs/controller.out.log",
+   "bytes": 736,
+   "sha256": "49854acf55eccf39adc9dca8472aa35d20929d5f23681d09fbb91bdbcd1d14cd"
+  },
+  {
+   "path": "runs/r7-sqlserver/state/logs/reconciler.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r7-sqlserver/state/logs/reconciler.out.log",
+   "bytes": 34368,
+   "sha256": "d36273a23dddb2c5a332bad03029e05b02e049b1ebfe6e41fef3f17ebd8b09d5"
+  },
+  {
+   "path": "runs/r7-sqlserver/state/run/intake.properties",
+   "bytes": 1382,
+   "sha256": "a489795ca2d220e65908beff938d4b25dd7f6f0b60a3f8f1678bd281cbdd2b82"
+  },
+  {
+   "path": "scripts/collect.py",
+   "bytes": 2921,
+   "sha256": "d11bff7391d279612f004ccddd753ebff59ce1e0d4f41702fe5ee89a5eb02176"
+  },
+  {
+   "path": "scripts/manifest.py",
+   "bytes": 1781,
+   "sha256": "ade1b101d6dfc5feffde8985f6ec81f72c4abcdbee0496e2edbeb00fe989df63"
+  },
+  {
+   "path": "scripts/recheck.ps1",
+   "bytes": 1455,
+   "sha256": "ef9d992f6c2afe89105ee46c75888a247406e30eae13b16b2071a039f715880b"
+  },
+  {
+   "path": "scripts/refusal.ps1",
+   "bytes": 2108,
+   "sha256": "5035c4a490bb048be075d2fd2c8f3b3d2b86c6912d5ed3f222fac87a70368b32"
+  },
+  {
+   "path": "scripts/setup.py",
+   "bytes": 4222,
+   "sha256": "5dad9e8ccbc2d6968d6fd9c30ef254c647f05b8d900281d0b0890580e77d15ea"
+  },
+  {
+   "path": "scripts/step.ps1",
+   "bytes": 1825,
+   "sha256": "6ec2647355b244c050e910bd3d89e25145589e0072f25d4a13c63029facd243f"
+  }
+ ],
+ "code": [
+  {
+   "path": "src/schema_observe_mssql.go",
+   "bytes": 5258,
+   "sha256": "d6cfa800e5f9a2e5a9bd1ab214ad9d165494c880a6d9f3c62ab7bd77147d4d0e"
+  },
+  {
+   "path": "src/schema_observe_mssql_test.go",
+   "bytes": 1220,
+   "sha256": "14a5e759c7299be9b098dbb617e8c16cbacd36633296b6fe3a4c1694e61149b1"
+  },
+  {
+   "path": "src/schema_observe_engines.go",
+   "bytes": 10827,
+   "sha256": "5fed874e1e52ec343941a4c829fdef2ae555c3ee34f732e617cff54ebcebc212"
+  },
+  {
+   "path": "src/schema_check.go",
+   "bytes": 24546,
+   "sha256": "4f55fe9e3987389403a0f0cce90839b0c56f908d6031fe8d0f78b52c02075b58"
+  },
+  {
+   "path": "pilot/verdandi.ps1",
+   "bytes": 25158,
+   "sha256": "91ed7dbcd47d13ddab5f45afdfd24fff7bdba47efdb0a14ba5b8609bf417a7ca"
+  },
+  {
+   "path": "docs/SQLSERVER-SCHEMA-APPROVE-20261117.md",
+   "bytes": 11257,
+   "sha256": "792a3bce87f6f1f2dfabd8ce18778e0010d23c3047648ff4df2b6486b9c22001"
+  },
+  {
+   "path": "docs/PILOT-KIT-REHEARSAL-20261117.md",
+   "bytes": 15288,
+   "sha256": "88fe2f36ee9495cc9a4ddd4fc54efcab9426c69d75870efde2499f66e770af50"
+  }
+ ]
+}

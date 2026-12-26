@@ -1,0 +1,21 @@
+MySQL core_check, first run with Debezium 3.7.1.Final (folder core371-mysqlmes, 2026-11-16 15:04:31-15:26:08 UTC)
+
+The rerun of cut, recovery and inventory into the same folder (core371-mysqlmes-rerun.log, 16:04:38-16:31:11 UTC)
+overwrote that folder's cut/, recovery/, inventory/ part files, its part logs and core-check.json/md. What remains of
+the first run: core371-mysqlmes.log (the first run's console output, including its part lines), unit/ and budget/
+(not rerun). The values below were read from the console at the time:
+
+- docker inspect verdandi-cdc-mysql after the first run:
+  exited exit=137 oom=true finished=2026-11-16T15:26:06.750403993Z mem=805306368
+- recovery.log ended with: RuntimeError: verdandi-cdc-mysql: ... ERROR 2013 (HY000) at line 1: Lost connection to
+  MySQL server during query (s5_recovery.py reading mysql.general_log)
+- inventory.log ended with: RuntimeError: verdandi-cdc-mysql: Error response from daemon: container ... is not running
+- cut/result.json: cuts 7, live_cuts 5, all_cuts_equal true, source_checked [quiesced, after_resync],
+  repeat_returns_registered true, open_gap_refused true, gap_resynced 1, recheck_equal true, catalog_snapshots 6,
+  pass false. The quiesced cut returned the registered cut of the last live cut (cut_exists, same id
+  0000000000076198-e0582312).
+
+The rerun into the same folder is not used as evidence: cut counted catalog_snapshots 12 for distinct_cuts 6 (the
+first run's snapshots stayed in the store), recovery timed out on task_attempt_started, inventory's sink did not
+catch up. After it the container was running, oom=false (mysql-rerun.log). The full run in a new folder,
+core371-mysqlmes-2, passed 7/7.

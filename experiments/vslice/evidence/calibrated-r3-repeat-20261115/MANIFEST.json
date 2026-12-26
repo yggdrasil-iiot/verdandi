@@ -1,0 +1,963 @@
+{
+ "bundle": "experiments/vslice/evidence/calibrated-r3-repeat-20261115",
+ "line_endings": "normalized to LF when copied",
+ "paths": "replaced while copying (scrub()): the worktree path by <repo>, the user home by <home> (also in the MSYS form C:/c/Users/...), any other Users/<name> by Users/<user>, the host name by <host>; archive paths (D:/Eidos-Reference-Archive/...) are kept",
+ "host_csv": "host.csv, lp.csv, proc.csv cut at the run end (exit.txt modification time)",
+ "proc_csv": "columns kept by a process-name allowlist (verdandi*, java*, python*, vmmem*, docker*, com.docker*, _Total, Idle; unrelated processes with those names would be kept too); every other process summed into one column without its name",
+ "transcoded": {
+  "files": [
+   "mysql-calrep-prE2-1/collector.err",
+   "mysql-calrep-prE2-2/collector.err",
+   "mysql-calrep-prE2-3/collector.err"
+  ],
+  "how": "not valid UTF-8: decoded as cp949 (undecodable bytes replaced by U+FFFD), written as UTF-8"
+ },
+ "full_run_directories": "D:/Eidos-Reference-Archive/working/runtime/vslice/<run>",
+ "files": [
+  {
+   "path": "observations/collector-build.txt",
+   "bytes": 783,
+   "sha256": "b6719fc29002dbab2eb622ae05c9accc6b8e688896ba2528761227215a17c6ae"
+  },
+  {
+   "path": "README.md",
+   "bytes": 3441,
+   "sha256": "2c34a4c08f87316d95af33f086ccf5f66881f601c6ca631bf573561b7a918969"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-1/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-1/catchup.jsonl",
+   "bytes": 353,
+   "sha256": "d2f5d6ab64dabab3d1b2377d98b415c75c1f3a43386b4f23c2e2995c353d9ffc"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-1/collector.err",
+   "bytes": 65875,
+   "sha256": "d569dafddcea3d8740dce51ebe946e9a4387ad954cd4f64203613a070af36234"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-1/collector.jsonl",
+   "bytes": 3849,
+   "sha256": "3bcf4c0761c7d7bf1fa9aa617ee6bdd1b0c052c80b96e98d9c76ff51a90f575b"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-1/dstats.txt",
+   "bytes": 51736,
+   "sha256": "2a146e250bc6b7e080d0beb87cdd3c66053dfc0137c48e7e5efe5c1554b3f53e"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-1/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-1/host.csv",
+   "bytes": 17768,
+   "sha256": "8b5263e148a97a801e94d18efba2ab1a299ab05a3bdcaf584378061c365b6800"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-1/preflight.json",
+   "bytes": 8801,
+   "sha256": "738a42728789ad077667a9637d9de7be4d84a9a6e7fdb09e9f46fa29e5b7567c"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-1/reconcile.jsonl",
+   "bytes": 124560,
+   "sha256": "94efac2e9998a9b69211786f14798e92b8206fc7e1c7dbd3d1eaa8cf705891cb"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-1/run.log",
+   "bytes": 1026,
+   "sha256": "4d339529aaa987b0a8a80601862611bc785eee19644746c8b1b0b2e57a193e44"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-1/steps.json",
+   "bytes": 455,
+   "sha256": "36d2747552aada75609414539d6f36ac65e65cc8fc5002e63d74fee2f4c4e41f"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-1/summary.json",
+   "bytes": 11948,
+   "sha256": "d4e311d86c5b559474596c4f51d7cf126852d0f8ffae239d2bc5ea8ad0d5cb3d"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-2/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-2/catchup.jsonl",
+   "bytes": 353,
+   "sha256": "ada50d5ac3f1c8e72e2907f39ffa0dcd8d817149e8940502f4e5fa7a48364e8d"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-2/collector.err",
+   "bytes": 65878,
+   "sha256": "4a6b91372f1103df139749ccf22f2a56597289b23f7f6da78011aae54c5078c8"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-2/collector.jsonl",
+   "bytes": 3849,
+   "sha256": "0a3dee26132057399210195ff99dd7802f40f9ebbb72c5cc04c21cc4f5e5775a"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-2/dstats.txt",
+   "bytes": 51275,
+   "sha256": "a4de74fb982743faa5c54bc812fa4a1eedbe500f734270b6f4805aba84c84bc5"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-2/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-2/host.csv",
+   "bytes": 17663,
+   "sha256": "460daec9d4305541d501e7158a717448bc1fd5a686608684c396c8b734db1241"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-2/preflight.json",
+   "bytes": 8795,
+   "sha256": "b99f84f21ebaeb588e82fab360a8a4f9afc8a4c3248ed858da584c014115a399"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-2/reconcile.jsonl",
+   "bytes": 123778,
+   "sha256": "7ab8d4aabcaf7b5a7efd540723f916fa3c9af26e2d714572e931c20e11cf3405"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-2/run.log",
+   "bytes": 1026,
+   "sha256": "a72823d8e212b9619c8f3e842e79e48211ab320c6c2f5cf58ff279d033762ead"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-2/steps.json",
+   "bytes": 455,
+   "sha256": "40dfd30c95f38b525886eaa1cad64557658a46afb2eceba1b6a2c7d60a013b36"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-2/summary.json",
+   "bytes": 11945,
+   "sha256": "19a963b70f1a32bedef01f0bfd981ab4925dafbc4e65d030c7b2d8318c9f56c8"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-3/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-3/catchup.jsonl",
+   "bytes": 353,
+   "sha256": "5f3f1bdb880ab61b0159647af2e572da08994ddcfef2c91a7650c826696472fe"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-3/collector.err",
+   "bytes": 65828,
+   "sha256": "95c1c0383d674cb8391f9f0e3db39cf1652d20e559d6944752df9acb88d8dd4b"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-3/collector.jsonl",
+   "bytes": 3746,
+   "sha256": "1f97f34e8029a7bc315e8a06120ea12bed98ec54fb5db8455f2d5c9b5311ad55"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-3/dstats.txt",
+   "bytes": 52487,
+   "sha256": "34c82157ab84664135d2d9e76cd568de8042cd72e139cffd6f2ccdf05a53450c"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-3/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-3/host.csv",
+   "bytes": 17984,
+   "sha256": "a9a8aaca202cfb2364cf5b62b93918962eecb5af232df526c465761b6f20979e"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-3/preflight.json",
+   "bytes": 8811,
+   "sha256": "2cc4744d2bcda13abc90c7b1bf239607ec1ddccd5e9410bf7381fe251188b635"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-3/reconcile.jsonl",
+   "bytes": 123974,
+   "sha256": "d0570cd018f3f751571b388ddee1519c448fe136d47e8d02aab13147e4042e16"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-3/run.log",
+   "bytes": 1026,
+   "sha256": "ecb5a589a188c959b3cd8c0df303a89671c11cb8d409a9d66e1df9078b4e62c9"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-3/steps.json",
+   "bytes": 455,
+   "sha256": "62002ce2ac36fcd6ee358cda8ddb0ee5732156c4e8c8e05111df6705dc1ab216"
+  },
+  {
+   "path": "runs/mysql-calrep-prE2-3/summary.json",
+   "bytes": 11950,
+   "sha256": "f7208883edaeaf2434e282d9d1cc443d5020a87f76f49e2c8e2a5f7517a95e56"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-1/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-1/catchup.jsonl",
+   "bytes": 357,
+   "sha256": "fd5704785084c3714d341166fe9b5bf15020f0bfa37827597e69bb720f86aaef"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-1/collector.err",
+   "bytes": 55138,
+   "sha256": "ac094689ec1cae06f620fa45e8841320a7a8e90e6ecd743389c4901493e7940c"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-1/collector.jsonl",
+   "bytes": 31597,
+   "sha256": "cd4ce6a66c52670d543253367fc97967d53371fdd60b9811346a9cd960e4e0f5"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-1/dstats.txt",
+   "bytes": 88434,
+   "sha256": "2730389be98d436055ffab65e2fdd3d7e9296b19111f987a5975fe836ec9f8f2"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-1/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-1/host.csv",
+   "bytes": 30130,
+   "sha256": "b083f2a29a13ed6a2d8d9598417194778c2e466a5f1ed31ee919534948d252db"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-1/lp.csv",
+   "bytes": 249708,
+   "sha256": "467b698579d4b5fddf1b8693e3ec05e9dfa5d67fb9322205bb99dc3d55b9cb50"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-1/preflight.json",
+   "bytes": 9458,
+   "sha256": "8bb41c8858b850cfd686c406d32e340ee101e55eba7332b1a8eeb5e28536e299"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-1/probe-after.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-1/probe-after.json",
+   "bytes": 611,
+   "sha256": "4df4a0306849bda90e1d346f1b5b9c7c2e6589aa81eaf4a8cffada50139c4e2f"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-1/probe-before.err",
+   "bytes": 173,
+   "sha256": "c926c5b1d9d3966c7e34b63fdbd8df2400e867981b65ade19901da9b7a54f52a"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-1/probe-before.json",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-1/proc.csv",
+   "bytes": 56272,
+   "sha256": "a71ae420564ff2b72ce454f983f5f1e02a053b0fe41c3224ebe3c9ebcb0056f8"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-1/reconcile.jsonl",
+   "bytes": 138094,
+   "sha256": "d706f4a8ec1526b37c19a4fb3c3875f15212a8a0f68884ef22b8f86953ec794b"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-1/run.log",
+   "bytes": 987,
+   "sha256": "4c9b02b3bf82f2b0b069726e8455c26c5708cacc0679395ddbae4f77aa41af40"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-1/steps.json",
+   "bytes": 456,
+   "sha256": "b2622efc92cd2763c93b31c9eb3d52616507bd80b9478da9fa22b3b2036f5a14"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-1/summary.json",
+   "bytes": 11919,
+   "sha256": "38afdc02fba49b86d09c34f8cd7d6e000452fc16f37f93af29840623793c70c6"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-2/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-2/catchup.jsonl",
+   "bytes": 357,
+   "sha256": "b7de9bd6df707258544d4453c70e12f9a4efca34fcfc639f4215dbc1ec804432"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-2/collector.err",
+   "bytes": 55573,
+   "sha256": "cf99adc45d8bb6129fadd6b515e740cf1ea192b500b5fca9b84c17a664167687"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-2/collector.jsonl",
+   "bytes": 31449,
+   "sha256": "40662feeaac15b1aec1f8216b539e83c2f4cfdd38ba063ee5871508865e1bf61"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-2/dstats.txt",
+   "bytes": 85917,
+   "sha256": "af2b4f5e9c4c35a203120d81858ff79d9ebc17a2a76b400bb30f75c2ed73c9a3"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-2/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-2/host.csv",
+   "bytes": 29511,
+   "sha256": "a7dd05e521f0a8f43db5c6a9b3d928adaac38fb5cf94cc35c4a8e96343e9c872"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-2/lp.csv",
+   "bytes": 242345,
+   "sha256": "b795fdf25cd8a492d40cb080aa7f38947bd9c251e28b02847cbb2f3f1c074dde"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-2/preflight.json",
+   "bytes": 9447,
+   "sha256": "5b2c775494153a2e0e81ae8bd2316d37a3b95a9c0d64443337b9f89da005142a"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-2/probe-after.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-2/probe-after.json",
+   "bytes": 533,
+   "sha256": "8ebec86a4f6615fb0daf3e03c4efb3109ef9ee126afd1361a2e108121514663e"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-2/probe-before.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-2/probe-before.json",
+   "bytes": 612,
+   "sha256": "5f106b2f67ea65715ff3295986ab132ecfef055baa91fb9452d3ada9245254d3"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-2/proc.csv",
+   "bytes": 54942,
+   "sha256": "6002acef48b415cad1d9f7ea48d4562b46e6f6aa86dd84de17f557a8360fd4f1"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-2/reconcile.jsonl",
+   "bytes": 138275,
+   "sha256": "16e96a7b916999dd1c9b99034750659ab32b7a98f8c7613f0859c8a8ab8dcf52"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-2/run.log",
+   "bytes": 987,
+   "sha256": "def5de9adf447bea1470957b235e81e0144cf22effc27333814d337a6f6cc4a6"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-2/steps.json",
+   "bytes": 456,
+   "sha256": "944ab5065ee4a35e9e2bec4dfa27f3bc68ac2cea790c9e39614c069a8514d1c4"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-2/summary.json",
+   "bytes": 11919,
+   "sha256": "3e86d7732047093718a623f42195ffd9e4ccffed9b7a60f0003a1edb22553287"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-3/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-3/catchup.jsonl",
+   "bytes": 357,
+   "sha256": "7db5be5dd2ad78b0ec7623271b47a44f62ed3ccce0cf824e3bfc2b4d33f3fa64"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-3/collector.err",
+   "bytes": 55240,
+   "sha256": "8197f35cdb1fb34ffab944a0b0b1783f8dbcf6e2fa7cd5740d354c2f5f97b650"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-3/collector.jsonl",
+   "bytes": 31415,
+   "sha256": "0edb4402c4ab8b17fac78b518e2b38e88dda7af82a93bc3de83298dd89420818"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-3/dstats.txt",
+   "bytes": 87124,
+   "sha256": "6742a133200b41807fbea30f985a0044f4158c81b2c5f685c1a47079822c93d2"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-3/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-3/host.csv",
+   "bytes": 29864,
+   "sha256": "a658035e96795dbfae0e43fe7fe8d6abf0ddd3a49b30103f1acb01055959c7df"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-3/lp.csv",
+   "bytes": 244526,
+   "sha256": "0d156a9c6389c1c8023acc29637061640e7c199647ecda39fb473b1bcd5329e1"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-3/preflight.json",
+   "bytes": 9453,
+   "sha256": "20beedf659d3e2ab22c2c0061ec640715455cc4c3a76d27af6d7d5641ea43afc"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-3/probe-after.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-3/probe-after.json",
+   "bytes": 531,
+   "sha256": "4afb38c7a08d6e258fdd3e233aa01843a4152aac6d8f999524d93e05e5db5c6a"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-3/probe-before.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-3/probe-before.json",
+   "bytes": 532,
+   "sha256": "b223c9bea56a9885e355867a2bd8307380d40eb7f218f4225bb63fce36869526"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-3/proc.csv",
+   "bytes": 55824,
+   "sha256": "18e0006e680e33950b2cf8b5f907b8c15f7c1fc5422885648379e6b6e2c7c222"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-3/reconcile.jsonl",
+   "bytes": 137475,
+   "sha256": "d9b219b18ca5b4bc700480247fc176478bac0a1544ddcd09b0d11a17628c049b"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-3/run.log",
+   "bytes": 987,
+   "sha256": "d8d319783fcf6a24eeb2b2df1a0698fe2cff45699a6b1a69ccf034c0feada9c9"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-3/steps.json",
+   "bytes": 456,
+   "sha256": "b15ade2ecfcbfc08d261f876708f7550e5c0da16530ada8264ccb6d439a49d8c"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-3/summary.json",
+   "bytes": 11918,
+   "sha256": "a7509db6e9413d5fd6304add737a6260051ae0a284b764dcbb53aa9ca900a7f6"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-4/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-4/catchup.jsonl",
+   "bytes": 357,
+   "sha256": "9c1d63811b3c34a533a9ee5e83e8e42b2dc2b0cec586c6e6e2754e7c69eb060d"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-4/collector.err",
+   "bytes": 55258,
+   "sha256": "ecfbf1d88e0de5074d4bdfa8ac4f6e18cfaade34bd230b688fbd1abec4f2e58f"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-4/collector.jsonl",
+   "bytes": 33397,
+   "sha256": "cc1bc79e81b8fd7920755db0c48da0b562a2bf438c52579ff29d5cd2f4ee6661"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-4/dstats.txt",
+   "bytes": 106171,
+   "sha256": "6ca7fa9d8668e71ebf2ac48d637905716e622c27963c0b3f437a2ccc157e9274"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-4/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-4/host.csv",
+   "bytes": 36826,
+   "sha256": "daa914037c2cf7bb782da28dceda471c5f8cc7a754217e9ba4ca791f2b49847b"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-4/load.txt",
+   "bytes": 17,
+   "sha256": "15b294dfe04a98c998d6c1f1ae2b95795c9d6b21533717914e4b40957529caa5"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-4/lp.csv",
+   "bytes": 320399,
+   "sha256": "6ea649f4e6881e143fae4506deda51670bd844c138f83698fa5448e335cfc076"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-4/preflight.json",
+   "bytes": 9464,
+   "sha256": "e9559f57a395495448a32d3794acdd7704417c45e7912124dcb6c4295e56f343"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-4/probe-after.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-4/probe-after.json",
+   "bytes": 539,
+   "sha256": "fb3914043c0804c422f4f5110c62d721bc02f62632b08ee0f5df7855170546cf"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-4/probe-before.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-4/probe-before.json",
+   "bytes": 544,
+   "sha256": "389e2c38c81c671eed0aeeff6c71295fd8e84846d78da6ecff746d3db11f4722"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-4/proc.csv",
+   "bytes": 77078,
+   "sha256": "b4fe22f6c3ae7dcd2deb9d3fe1f42a31f1d954509dbdbc9cd7fe063bf3fe57ac"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-4/reconcile.jsonl",
+   "bytes": 138040,
+   "sha256": "e92a8a2a4cb66348e019a00ff4951df6b2e160b0e2d9f53399467a99c89673ad"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-4/run.log",
+   "bytes": 987,
+   "sha256": "b2c492f944a100f702b2ef417fa778342a5769d3eef00b7675edde3642c89cd4"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-4/steps.json",
+   "bytes": 456,
+   "sha256": "46239960da4e4e057222522b69ae51d730544695c4a8046165b34571595049b7"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-4/summary.json",
+   "bytes": 11928,
+   "sha256": "8387768873ea76348f865c9538afe46b62fd511de833522798c5e8bec2fde46e"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-5/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-5/catchup.jsonl",
+   "bytes": 357,
+   "sha256": "24177c282e73c09df5aea1048f9a09bab69dfc0a02f4b21e5ebb95386fe58485"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-5/collector.err",
+   "bytes": 55260,
+   "sha256": "772a19f449f15c04678571932955e1f388a664eb9959954bf3462f6fe0d55b38"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-5/collector.jsonl",
+   "bytes": 32863,
+   "sha256": "7a7299c84064150e1fdb2e67bc93c3f914dbef009eae70bb47c85cfdfcdec092"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-5/dstats.txt",
+   "bytes": 97825,
+   "sha256": "70bb192489036f01fdaf37d5e01e256393a8c35328ff1927dc854df1a09e2431"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-5/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-5/host.csv",
+   "bytes": 33662,
+   "sha256": "fa6f33be3abc8aa603d41edbc77ae81bdc0043870d319619725e5da594b49cd9"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-5/load.txt",
+   "bytes": 17,
+   "sha256": "15b294dfe04a98c998d6c1f1ae2b95795c9d6b21533717914e4b40957529caa5"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-5/lp.csv",
+   "bytes": 287451,
+   "sha256": "9c6e5409b55db0170fd8a897a5133bb9c44aa892c861092a336aadb80d123a42"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-5/preflight.json",
+   "bytes": 9449,
+   "sha256": "499baae2ec3b23a71512a1944f54f6fd4a3d6405a2f0f79f9d4827df05d33974"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-5/probe-after.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-5/probe-after.json",
+   "bytes": 537,
+   "sha256": "ca133174bf9f201e9f9b55fd1c91d94415e4a97c3104713fb3003c2a8a9231df"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-5/probe-before.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-5/probe-before.json",
+   "bytes": 542,
+   "sha256": "4edef5151165a351468eed1c5084d6cdd15b5e7e91c71c2246d061336ec6b5d8"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-5/proc.csv",
+   "bytes": 69719,
+   "sha256": "e538883ebd3a08a0fc8b83836a37f3a4215d80041a6e7baa92785f423eff16e0"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-5/reconcile.jsonl",
+   "bytes": 138846,
+   "sha256": "891f367e7f7faa51107810a601cc02a8fc54bfd3ff3b1a7023c7937efa3a18c6"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-5/run.log",
+   "bytes": 987,
+   "sha256": "83ec8d3ffb265b74ce6c32e2e176bf66dd1df8492f330bb5561defdb2f4a2c9a"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-5/steps.json",
+   "bytes": 456,
+   "sha256": "3d6316211eb2cf43b47fa877e3a9cf8cae9a0c3e2b38835a400efff0f69611d8"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-5/summary.json",
+   "bytes": 11920,
+   "sha256": "c0a584d4f825741b7d8ab2b4e567ef5d788961b460d3996eaec3b7e080832f2d"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-6/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-6/catchup.jsonl",
+   "bytes": 357,
+   "sha256": "51702147e91153d5023fd71196b24048e3b76b1e916abd8d2eb083aebf585a40"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-6/collector.err",
+   "bytes": 55238,
+   "sha256": "2af75f90801608f3f197a7cc514dff45e09b423c40e600dee58cb164dd557449"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-6/collector.jsonl",
+   "bytes": 31309,
+   "sha256": "c65ab5387564eedbeb5a136c2da4182deecfde48b94d07c2ce4a964f5de21a4c"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-6/dstats.txt",
+   "bytes": 87210,
+   "sha256": "f4d0a812d658fc2dd35f4a61c4565ac402ff2e6a96fc7d70fc4c2dc04fbb4772"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-6/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-6/host.csv",
+   "bytes": 29863,
+   "sha256": "b00a344af3bced4c4826e9e99c5a8f1d4407f8771b21bff8ec87554f8fbdb99c"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-6/lp.csv",
+   "bytes": 244032,
+   "sha256": "3e382df1646e4f3f540a978d96335d28c5ec561eeb9c7e5165bbcb5052b1f5f3"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-6/preflight.json",
+   "bytes": 9437,
+   "sha256": "6b7f08f56d527b97c85d8a5f48eaa2f524c86f8e260658c0616a09e8dc5e408c"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-6/probe-after.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-6/probe-after.json",
+   "bytes": 537,
+   "sha256": "36a2e40994c7950f686232a4116602e28fdebc295993e966cdd0919591a88151"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-6/probe-before.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-6/probe-before.json",
+   "bytes": 536,
+   "sha256": "95da8e2fe12af3e305fac4d6726fc4792dfb593aaf94c4354ec1055f26659a7f"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-6/proc.csv",
+   "bytes": 55722,
+   "sha256": "d8dfef5e0e9fb9c121cb3f3d42cefb202bc77b28bea74cca4859bf4749ecb768"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-6/reconcile.jsonl",
+   "bytes": 137247,
+   "sha256": "789de58b656c5e0903a174a8a35e19a06650a86fde7cf18c5037f6641a012e32"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-6/run.log",
+   "bytes": 987,
+   "sha256": "daf578a9d257f7d796bd55cdadfd854de218fba91607abc12eff298fa4b3a5bb"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-6/steps.json",
+   "bytes": 456,
+   "sha256": "6555e7b49f26fd50d8028602322da442c2601b1db9367a640e7f406f42a89c98"
+  },
+  {
+   "path": "runs/oracle-calrep-diag-prE2-6/summary.json",
+   "bytes": 11618,
+   "sha256": "277d6f44a8051ca6b5fd870c970eaf739b86a0a6608eb8cc09036a02a0004bf6"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-1/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-1/catchup.jsonl",
+   "bytes": 357,
+   "sha256": "1076b610a2b537f0c8c1070e3db6550d2913edb4c933a4decbc45ee8d44dde25"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-1/collector.err",
+   "bytes": 55403,
+   "sha256": "bfe07d136ddab24ecf83ff88ba8b62108fa3ff08b1f83f4563c4c07836b2f709"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-1/collector.jsonl",
+   "bytes": 31973,
+   "sha256": "aa8292603c344e74b225c4a277838956f76e444d840af4be6f9dd1612b263eb2"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-1/dstats.txt",
+   "bytes": 92579,
+   "sha256": "adb82c2adc77c218a0b458a2ce1983469c5bed00d09051e1c549e3abbe067fd7"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-1/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-1/host.csv",
+   "bytes": 31812,
+   "sha256": "bc5a63a47af3e5195df195c9487b109588285b74d6bb4af51a6010421d240453"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-1/preflight.json",
+   "bytes": 9442,
+   "sha256": "5d6c68c6d43ae52ce88c33be3983977547a27b74354d23c33112a625d45754e1"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-1/reconcile.jsonl",
+   "bytes": 138130,
+   "sha256": "bf8674bb7d4fdc0ab525481a7cc30ec1e2a104a0e5600dcc0850837661081668"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-1/run.log",
+   "bytes": 987,
+   "sha256": "1d660b73fc32ec09c5b38a3baa8a3e875043894bb592d110e4df0f1d67322513"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-1/steps.json",
+   "bytes": 456,
+   "sha256": "46bcf1d2d6dfa609eb7334934b8a8654cd267ecce4cef56a20c1a3aa26064270"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-1/summary.json",
+   "bytes": 11909,
+   "sha256": "23b4e7c040f3258cbb83f110d5c6290cd879a26802c859f6283cf8aedcc1177d"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-2/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-2/catchup.jsonl",
+   "bytes": 357,
+   "sha256": "c14c55a32b8293a0867d13de8ce5ca0802d4da800debac1c80ad53f54af1317f"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-2/collector.err",
+   "bytes": 55027,
+   "sha256": "1c43a5e1e26a610504601ffbc3132e3a1208570596b7eb268effb7e312ff5e8e"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-2/collector.jsonl",
+   "bytes": 31522,
+   "sha256": "d2e6e31be203ad5f6f3908d2098428890d955145b79861f5b22ec1a63766df82"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-2/dstats.txt",
+   "bytes": 88389,
+   "sha256": "5b255b6dec2e7e467d980be5eaa417506c5b6238501c5946313478e64eb6a18f"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-2/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-2/host.csv",
+   "bytes": 30183,
+   "sha256": "05a1f28cc15f9bcda890ce48070881248cc688916bd7741fd74f4c3d60fa88b0"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-2/preflight.json",
+   "bytes": 9450,
+   "sha256": "7d7fd7a0cbeacda480b3594b81f8b12f5a297f600c5fd8390d006927fda4f1fe"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-2/reconcile.jsonl",
+   "bytes": 137690,
+   "sha256": "dcd08504eb9f2d9022c8ad82323193d86a76fa5ee1cadad635e4a24dd2bd53a3"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-2/run.log",
+   "bytes": 987,
+   "sha256": "9fea0c9d1974b1f6c9b30cd02ec7f65cd59c5ad89e2435ddd1697c4de4f2928d"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-2/steps.json",
+   "bytes": 456,
+   "sha256": "ad78254b0294fed68d667f609a3d01020cdd850c53ad8fd3386467d1c05a3c2d"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-2/summary.json",
+   "bytes": 11903,
+   "sha256": "23fe1a708fe24bf88e1a9e99709c4d4466fa60ddbb104362853ae423f0ca1ffb"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-3/bin.sha",
+   "bytes": 99,
+   "sha256": "f26aa6988463faaadf4cf197e6455ea2186ff18abb79ba39bb1858bf30f40a3c"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-3/catchup.jsonl",
+   "bytes": 357,
+   "sha256": "212636f6b57da9064e510cdf15823c1f9e4ff161faa0177d1528f9876234c13d"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-3/collector.err",
+   "bytes": 55420,
+   "sha256": "c58302f34ca8042aeaec58b50b75a387c35eb31e4b48ed4a27de631c635a78d2"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-3/collector.jsonl",
+   "bytes": 32304,
+   "sha256": "30f77c6db881d4b655cc72e3dc076b4cc49fcaaf76abeb47e577a315573bfe12"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-3/dstats.txt",
+   "bytes": 93751,
+   "sha256": "f4a5d4032344205d217fa790f5c2d0b0746493740ace2d47c30776257376b53b"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-3/exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-3/host.csv",
+   "bytes": 32282,
+   "sha256": "0eb1beb22fc09f7977fe632d6e7cc63a5e7520defd38a2c0b5584c8971ce8623"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-3/preflight.json",
+   "bytes": 9441,
+   "sha256": "b8dd2294dad66a431bc9c99b34d5a5396aeca1dc79d79bbdea7d716526040e89"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-3/reconcile.jsonl",
+   "bytes": 139041,
+   "sha256": "0bb923514580089a36a2434523c8cf1efd3688d31a3def20f6927d76e1bb67b1"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-3/run.log",
+   "bytes": 987,
+   "sha256": "6ee4a128afef4031f39a7c5a334c9d25642ebb7f8255e7774fb4858dbfee862b"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-3/steps.json",
+   "bytes": 456,
+   "sha256": "b25587514b43342b2f9c87b83510329791667e54c77ce65065d691288aa7a66c"
+  },
+  {
+   "path": "runs/oracle-calrep-prE2-3/summary.json",
+   "bytes": 11610,
+   "sha256": "a473f945d7cb19933c7f98623dc0425837d3d40af4864f8b8d49a088049ec988"
+  },
+  {
+   "path": "scripts/analyze.py",
+   "bytes": 11744,
+   "sha256": "d40a7e7ee18d1c34189841621e37fe453c33d52ddb3fb690471de9171b53f21f"
+  },
+  {
+   "path": "scripts/bundle.py",
+   "bytes": 6505,
+   "sha256": "a0ebebf0a076ffa385ee4457f8c6f47b0ad05867a231f55f679c7faf3138142c"
+  },
+  {
+   "path": "scripts/probe.py",
+   "bytes": 3140,
+   "sha256": "5383304d9f6abb5eeeb20d97d5df40702579be06deb1596cc01b57b8935c659a"
+  },
+  {
+   "path": "scripts/run-diag.sh",
+   "bytes": 3195,
+   "sha256": "4acbe19b43f8014001c55eaf3c3450f4b8e047b7d3a60d8f2133efd96b3c0dfb"
+  },
+  {
+   "path": "scripts/run-repeat.sh",
+   "bytes": 1747,
+   "sha256": "dad99a0966172f8159b91f52574ba675863942f33acb6ca6a9c9afebfc7ca58f"
+  }
+ ]
+}

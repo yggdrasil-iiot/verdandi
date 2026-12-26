@@ -1,0 +1,4 @@
+PREFLIGHT_FAILED (the run was not started):
+  verdandi-prot-oracle consumer positions: check failed: RuntimeError: verdandi-cdc-sink/verdandivs_oracle: ERROR:  relation "sink_cursor" does not exist
+LINE 1: ...os, 'hex'), 1, 16))::bit(64)::bigint, resume FROM sink_curso...
+                                                             ^

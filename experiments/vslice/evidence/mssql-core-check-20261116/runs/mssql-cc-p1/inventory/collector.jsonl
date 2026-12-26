@@ -1,0 +1,41 @@
+{"ssl_mode":"disabled","truststore":"","type":"source_tls","utc":1794799740346000000}
+{"running":"1","type":"agent_status","utc":1794799741151000000}
+{"holder":"intake-vs_inventory","reason":"initial sync","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794799741557000000}
+{"reason":"CONTROLLER_STARTING","governor_mode":"DEGRADED","type":"snapshot_permit_denied","utc":1794799741776000000}
+{"rate":20000.0,"reason":"GRANTED","governor_mode":"NORMAL","after":"CONTROLLER_STARTING","type":"snapshot_permit_granted","utc":1794799746795000000}
+{"rows":93663,"rate":20000.0,"rows_per_s":18725,"type":"snapshot_progress","utc":1794799753217000000}
+{"rows":193740,"rate":20000.0,"rows_per_s":20014,"type":"snapshot_progress","utc":1794799758217000000}
+{"rows":293673,"rate":20000.0,"rows_per_s":19981,"type":"snapshot_progress","utc":1794799763219000000}
+{"rows":388838,"rate":20000.0,"rows_per_s":19013,"type":"snapshot_progress","utc":1794799768224000000}
+{"rows":488656,"rate":20000.0,"rows_per_s":19955,"type":"snapshot_progress","utc":1794799773227000000}
+{"rows":588641,"rate":20000.0,"rows_per_s":19996,"type":"snapshot_progress","utc":1794799778227000000}
+{"rows":688727,"rate":20000.0,"rows_per_s":20002,"type":"snapshot_progress","utc":1794799783231000000}
+{"rows":788830,"rate":20000.0,"rows_per_s":20003,"type":"snapshot_progress","utc":1794799788235000000}
+{"rows":888902,"rate":20000.0,"rows_per_s":19999,"type":"snapshot_progress","utc":1794799793239000000}
+{"rows":988922,"rate":20000.0,"rows_per_s":19998,"type":"snapshot_progress","utc":1794799798241000000}
+{"lsn":"000000fb:00013430:0003","offset":"{event_serial_no=1, command_id=null, commit_lsn=000000fb:00013430:0003, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=true}","type":"snapshot_point","utc":1794799801544000000}
+{"state":"INITIAL_SNAPSHOT","point":"000000fb000134300003","rows":1053213,"tombstoned":0,"reason":"initial sync","type":"resync","utc":1794799827704000000}
+{"holder":"intake-vs_inventory","type":"snapshot_permit_released","utc":1794799827704000000}
+{"slot":"vs_inventory","start":"000000fb:00013430:0003","type":"capture_started","utc":1794799827714000000}
+{"proven":"000000fb:00013de0:0003","type":"heartbeat_lsn","utc":1794799827778000000}
+{"proven":"000000fb:00014ca0:0005","type":"heartbeat_lsn","utc":1794799838349000000}
+{"proven":"000000fb:00016738:0004","type":"heartbeat_lsn","utc":1794799849085000000}
+{"proven":"000000fb:00018170:0005","type":"heartbeat_lsn","utc":1794799859188000000}
+{"proven":"000000fb:00018a30:0007","type":"heartbeat_lsn","utc":1794799872794000000}
+{"proven":"000000fb:00018a30:0007","type":"heartbeat_lsn","utc":1794799883488000000}
+{"proven":"000000fb:00018a30:0007","type":"heartbeat_lsn","utc":1794799894164000000}
+{"proven":"000000fb:00018a30:0007","type":"heartbeat_lsn","utc":1794799904859000000}
+{"proven":"000000fb:00018a30:0007","type":"heartbeat_lsn","utc":1794799915755000000}
+{"proven":"000000fb:00018a30:0007","type":"heartbeat_lsn","utc":1794799926413000000}
+{"proven":"000000fb:00018a30:0007","type":"heartbeat_lsn","utc":1794799937182000000}
+{"proven":"000000fb:00018a30:0007","type":"heartbeat_lsn","utc":1794799947944000000}
+{"proven":"000000fb:00018a30:0007","type":"heartbeat_lsn","utc":1794799958596000000}
+{"proven":"000000fb:00018a30:0007","type":"heartbeat_lsn","utc":1794799969261000000}
+{"proven":"000000fb:00018a30:0007","type":"heartbeat_lsn","utc":1794799979908000000}
+{"proven":"000000fb:00018a30:0007","type":"heartbeat_lsn","utc":1794799990520000000}
+{"proven":"000000fb:00018a30:0007","type":"heartbeat_lsn","utc":1794800000904000000}
+{"proven":"000000fb:00018a30:0007","type":"heartbeat_lsn","utc":1794800011754000000}
+{"proven":"000000fb:00018a30:0007","type":"heartbeat_lsn","utc":1794800022570000000}
+{"proven":"000000fb:00018a30:0007","type":"heartbeat_lsn","utc":1794800033450000000}
+{"proven":"000000fb:00018a30:0007","type":"heartbeat_lsn","utc":1794800043982000000}
+{"proven":"000000fb:00018a30:0007","type":"heartbeat_lsn","utc":1794800054765000000}

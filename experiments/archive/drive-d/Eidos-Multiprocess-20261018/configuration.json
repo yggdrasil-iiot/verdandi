@@ -1,0 +1,62 @@
+{
+  "utc": 1792335751.373171,
+  "platform": "Windows-11-10.0.26200-SP0",
+  "logical_cpu": 18,
+  "physical_cpu": 14,
+  "ram_bytes": 33885192192,
+  "main_run": "D:\\Eidos-Multiprocess-20261018\\20261018-233930",
+  "source_docker": [
+    {
+      "name": "eidos-mp-a-20261018",
+      "image": "postgres:16",
+      "cpus": 1.0,
+      "memory_bytes": 805306368,
+      "cpuset": "0",
+      "mounts": [
+        {
+          "type": "volume",
+          "name": "7285901abfb865ea8126a4a3ee8687dc1575083078a9bdddd467273ed123b040",
+          "destination": "/var/lib/postgresql/data"
+        }
+      ]
+    },
+    {
+      "name": "eidos-mp-b-20261018",
+      "image": "postgres:16",
+      "cpus": 1.0,
+      "memory_bytes": 805306368,
+      "cpuset": "1",
+      "mounts": [
+        {
+          "type": "volume",
+          "name": "dd2d312b109d7e50d80d626158a41921d3a935c11cf3d60d0e5d485e4cf0dfec",
+          "destination": "/var/lib/postgresql/data"
+        }
+      ]
+    }
+  ],
+  "go": "go version go1.26.4 windows/amd64",
+  "python": "3.13.5",
+  "frozen_limits": {
+    "linux/db-a": {
+      "hard": 23.7958090000393,
+      "warn": 15.09127999957127,
+      "scheduled": 28.28997988934134
+    },
+    "linux/db-b": {
+      "hard": 24.032138000511623,
+      "warn": 15.255724999908125,
+      "scheduled": 26.265078090436873
+    },
+    "windows/db-a": {
+      "hard": 26.79980000073556,
+      "warn": 17.669299998990027,
+      "scheduled": 43.398200578740216
+    },
+    "windows/db-b": {
+      "hard": 25.63610000004701,
+      "warn": 17.4965000001539,
+      "scheduled": 39.63990099771763
+    }
+  }
+}

@@ -1,0 +1,21 @@
+
+Name                         CPU WorkingSet64
+----                         --- ------------
+dllhost             18730.796875     10399744
+com.docker.backend   17277.96875    159195136
+claude               5140.640625    154132480
+explorer               3254.1875    310288384
+claude               3050.171875    759422976
+wsl                   2967.96875     12304384
+GoogleDriveFS        1762.796875     88510464
+claude                 785.84375    281964544
+ipf_helper            676.296875     12046336
+claude                 582.21875    321486848
+claude                512.359375    252194816
+sihost                428.046875     56442880
+MaximAudioService64   416.984375     15753216
+Docker Desktop        242.609375     93028352
+LGDisplayExtension    210.296875     39165952
+
+
+

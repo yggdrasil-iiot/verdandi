@@ -1,0 +1,39 @@
+{
+ "rehearsal": false,
+ "plan": "docs/PROTECTION-TEST-PLAN-DBZ-PG-20261028.md",
+ "utc": "2026-10-28T19:01:02Z",
+ "commit": "ab9a280c8655f5ac0d8b9d9aa1d63b828ddb8365",
+ "worktree_clean": false,
+ "worktree_status": [
+  "M src/schema_check.go"
+ ],
+ "schedule": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\dbz-main\\schedule.json",
+ "schedule_seed": 20261028,
+ "schedule_sha256": "4be60cc5fab95fea7503ca0c0864a5a7a125170f93b76b706bf2006b0de83e4b",
+ "poll_interval_ms": 100,
+ "shakedown": {
+  "default": {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\dbz-main\\shakedown-polldefault-2",
+   "valid": true,
+   "lag_p50_ms": 634.765,
+   "lag_p99_ms": 1040.523,
+   "write_p50_ms": 4.118,
+   "host_ok": true
+  },
+  "fallback": {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\dbz-main\\shakedown-poll100-0",
+   "valid": true,
+   "lag_p50_ms": 118.806,
+   "lag_p99_ms": 208.694,
+   "write_p50_ms": 3.997,
+   "host_ok": true
+  }
+ },
+ "jdk_image": "sha256:8c5fe0d46c89ffdfe5f507da6e5bf10b604a5a953c53e1607716d77ca3326815",
+ "bin_sha256": {
+  "eidos-cdc": "9a635a44877ffff019009290db725edc9d463b879b315f110c353355536faea6",
+  "eidos-cdc.exe": "5872fb6688f9aa4e36d38ab16368b229608c028b66db928ea6807159ee6475f8",
+  "eidos-load": "123ed4f0409b91a7629d31ae35982e7019f5a51e43f875f50d79eb7393c3ccd1"
+ },
+ "dbz_runtime_sha256": "2ae70d8963fcbeb7bc5d08d393114831e644b1e100efa481c30bffd82cc7a075"
+}

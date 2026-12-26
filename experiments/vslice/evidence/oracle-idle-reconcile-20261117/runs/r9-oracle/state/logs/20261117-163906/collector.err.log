@@ -1,0 +1,123 @@
+[main] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = <rehearsal9>\oracle\state\dbz-state\offsets-verdandi_pilot9_oracle.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING' to 'INITIALIZING'
+[pool-3-thread-1] WARN io.debezium.connector.oracle.OracleConnectorConfig - When using 'log.mining.read.only', the LogMiner tablespace requires write access for the Oracle background LogMiner process; however, the connector itself will not perform any write operations against the database.
+[pool-3-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.oracle.OracleSourceInfoStructMaker
+[pool-3-thread-1] INFO io.debezium.connector.oracle.jdbc.OracleConnectionFactoryProvider - Using STANDARD connection factory - Streams from Primary
+[pool-3-thread-1] INFO io.debezium.connector.oracle.jdbc.StandardOracleConnectionFactory - Primary connection is read-only.
+[pool-3-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component OracleConnector, id = verdandi named = connection-validation
+[pool-3-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-oracleconnector-verdandi-connection-validation
+[debezium-oracleconnector-verdandi-connection-validation] ERROR io.debezium.connector.oracle.OracleConnector - Failed testing primary connection for {snapshot.locking.mode=none, connector.class=io.debezium.connector.oracle.OracleConnector, bootstrap.servers=localhost:9092, schema.include.list=VERDANDIMES, driver.javax.net.ssl.trustStorePassword=<lab-fixture>, include.schema.changes=false, poll.interval.ms=100, record.processing.threads=, errors.retry.delay.initial.ms=300, snapshot.fetch.size=1000, key.converter=org.apache.kafka.connect.json.JsonConverter, database.user=c##verdandi_capture, database.dbname=FREE, offset.storage=org.apache.kafka.connect.storage.FileOffsetBackingStore, heartbeat.interval.ms=1000, log.mining.read.only=true, driver.javax.net.ssl.trustStore=<rehearsal9>\oracle\oracle-truststore.p12, column.include.list=\QVERDANDIMES\E\.\QDEFECT\E\.\QDEFECT_ID\E,\QVERDANDIMES\E\.\QDEFECT\E\.\QLOT_ID\E,\QVERDANDIMES\E\.\QDEFECT\E\.\QSTATION\E,\QVERDANDIMES\E\.\QDEFECT\E\.\QCODE\E,\QVERDANDIMES\E\.\QDEFECT\E\.\QQTY\E,\QVERDANDIMES\E\.\QINSPECTION\E\.\QINSP_ID\E,\QVERDANDIMES\E\.\QINSPECTION\E\.\QLOT_ID\E,\QVERDANDIMES\E\.\QINSPECTION\E\.\QSTATION\E,\QVERDANDIMES\E\.\QINSPECTION\E\.\QMEASURED_AT\E,\QVERDANDIMES\E\.\QINSPECTION\E\.\QVALUE\E,\QVERDANDIMES\E\.\QINSPECTION\E\.\QRESULT\E,\QVERDANDIMES\E\.\QLOT\E\.\QLOT_ID\E,\QVERDANDIMES\E\.\QLOT\E\.\QPRODUCT\E,\QVERDANDIMES\E\.\QLOT\E\.\QLINE\E,\QVERDANDIMES\E\.\QLOT\E\.\QSTARTED_AT\E,\QVERDANDIMES\E\.\QLOT\E\.\QSTATE\E,\QVERDANDIMES\E\.\QMES_AUDIT\E\..*, internal.task.management.timeout.ms=40000, errors.max.retries=-1, database.password=********, name=verdandi-intake-verdandi_pilot9_oracle, max.batch.size=500, snapshot.mode=initial, max.queue.size=2000, record.processing.shutdown.timeout.ms=1000, log.mining.strategy=hybrid, schema.history.internal.store.only.captured.tables.ddl=true, provide.transaction.metadata=true, record.processing.order=ORDERED, schema.history.internal.file.filename=<rehearsal9>\oracle\state\dbz-state\schema-verdandi_pilot9_oracle.dat, tombstones.on.delete=false, topic.prefix=verdandi, offset.storage.file.filename=<rehearsal9>\oracle\state\dbz-state\offsets-verdandi_pilot9_oracle.dat, value.converter=org.apache.kafka.connect.json.JsonConverter, driver.javax.net.ssl.trustStoreType=PKCS12, snapshot.include.collection.list=\QFREEPDB1\E\.\QVERDANDIMES\E\.\QLOT\E,\QFREEPDB1\E\.\QVERDANDIMES\E\.\QINSPECTION\E,\QFREEPDB1\E\.\QVERDANDIMES\E\.\QDEFECT\E, database.pdb.name=FREEPDB1, database.connection.adapter=logminer, database.url=jdbc:oracle:thin:@(DESCRIPTION=(ADDRESS=(PROTOCOL=TCPS)(HOST=127.0.0.1)(PORT=58241))(CONNECT_DATA=(SERVICE_NAME=FREE))(SECURITY=(SSL_SERVER_DN_MATCH=TRUE))), offset.flush.timeout.ms=5000, errors.retry.delay.max.ms=10000, database.port=58241, offset.flush.interval.ms=1000, schema.history.internal=io.debezium.storage.file.history.FileSchemaHistory, record.processing.with.serial.consumer=false, database.hostname=127.0.0.1, log.mining.query.filter.mode=in, table.include.list=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT,VERDANDIMES.MES_AUDIT}
+org.apache.kafka.connect.errors.RetriableException: Failed to resolve Oracle database version
+	at io.debezium.connector.oracle.OracleConnection.resolveOracleDatabaseVersion(OracleConnection.java:223)
+	at io.debezium.connector.oracle.OracleConnection.getOracleVersion(OracleConnection.java:213)
+	at io.debezium.connector.oracle.jdbc.OracleConnectionFactory.validateConnection(OracleConnectionFactory.java:55)
+	at io.debezium.connector.oracle.jdbc.OracleConnectionFactory.validateConnections(OracleConnectionFactory.java:50)
+	at io.debezium.connector.oracle.OracleConnector.lambda$validateConnection$1(OracleConnector.java:91)
+	at io.debezium.util.Threads.lambda$runWithTimeout$2(Threads.java:363)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at io.debezium.util.Threads$3.lambda$newThread$0(Threads.java:316)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: java.sql.SQLException: ORA-17965: ȣ��Ʈ �̸� "127.0.0.1"��(��) ���� �������� CN "localhost" �Ǵ� SAN "null"��(��) ��ġ���� �ʽ��ϴ�. (CONNECTION_ID=t/6MISjoR/6/oTX7XZ16KQ==)
+https://docs.oracle.com/error-help/db/ora-17965/
+	at oracle.jdbc.driver.T4CConnection.handleLogonNetException(T4CConnection.java:2004)
+	at oracle.jdbc.driver.T4CConnection.logon(T4CConnection.java:1226)
+	at oracle.jdbc.driver.PhysicalConnection.connect(PhysicalConnection.java:1211)
+	at oracle.jdbc.driver.T4CDriverExtension.getConnection(T4CDriverExtension.java:106)
+	at oracle.jdbc.driver.OracleDriver.connect(OracleDriver.java:909)
+	at oracle.jdbc.driver.OracleDriver.connect(OracleDriver.java:707)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:613)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:160)
+	at io.debezium.jdbc.JdbcConnection.lambda$patternBasedFactory$0(JdbcConnection.java:200)
+	at io.debezium.jdbc.JdbcConnection$ConnectionFactoryDecorator.connect(JdbcConnection.java:138)
+	at io.debezium.jdbc.JdbcConnection.establishConnection(JdbcConnection.java:942)
+	at io.debezium.jdbc.JdbcConnection.connection(JdbcConnection.java:926)
+	at io.debezium.connector.oracle.OracleConnection.connection(OracleConnection.java:147)
+	at io.debezium.connector.oracle.jdbc.OracleConnectionFactory$ReadOnlyConnectionDecorator.connection(OracleConnectionFactory.java:82)
+	at io.debezium.jdbc.JdbcConnection.connection(JdbcConnection.java:920)
+	at io.debezium.connector.oracle.OracleConnection.resolveOracleDatabaseVersion(OracleConnection.java:220)
+	... 11 more
+Caused by: oracle.net.ns.NetException: ORA-17965: ȣ��Ʈ �̸� "127.0.0.1"��(��) ���� �������� CN "localhost" �Ǵ� SAN "null"��(��) ��ġ���� �ʽ��ϴ�. (CONNECTION_ID=t/6MISjoR/6/oTX7XZ16KQ==)
+https://docs.oracle.com/error-help/db/ora-17965/
+	at oracle.net.nt.DNVerifier.verifyHostOrServiceName(DNVerifier.java:181)
+	at oracle.net.nt.DNVerifier.verifyServerCertificate(DNVerifier.java:114)
+	at oracle.net.nt.DNVerifier.verify(DNVerifier.java:72)
+	at oracle.net.nt.SSLSocketChannel.verifyDN(SSLSocketChannel.java:972)
+	at oracle.net.nt.SSLSocketChannel.doSSLHandshake(SSLSocketChannel.java:548)
+	at oracle.net.nt.SSLSocketChannel.write(SSLSocketChannel.java:198)
+	at oracle.net.ns.NIOPacket.writeToSocketChannel(NIOPacket.java:377)
+	at oracle.net.ns.NIOConnectPacket.writeToSocketChannel(NIOConnectPacket.java:296)
+	at oracle.net.ns.NSProtocolNIO.negotiateConnection(NSProtocolNIO.java:213)
+	at oracle.net.ns.NSProtocol.connect(NSProtocol.java:365)
+	at oracle.jdbc.driver.T4CConnection.connectNetworkSessionProtocol(T4CConnection.java:3908)
+	at oracle.jdbc.driver.T4CConnection.logon(T4CConnection.java:1108)
+	... 25 more
+[pool-3-thread-1] ERROR io.debezium.embedded.async.AsyncEmbeddedEngine - Engine has failed with 
+io.debezium.DebeziumException: Connector configuration is not valid. Unable to connect (primary): Failed to resolve Oracle database version
+	at io.debezium.util.KafkaConnectUtil.validateAndGetConnectorConfig(KafkaConnectUtil.java:59)
+	at io.debezium.embedded.async.AsyncEmbeddedEngine.initializeConnector(AsyncEmbeddedEngine.java:365)
+	at io.debezium.embedded.async.AsyncEmbeddedEngine.run(AsyncEmbeddedEngine.java:201)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'INITIALIZING' to 'STOPPING'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine is stopped.
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'STOPPING' to 'STOPPED'

@@ -1,0 +1,3172 @@
+{
+ "mode": "registered",
+ "schedule_sha256": "d671284bba6dbe0e68ee70d8c9ecece79d85fc0e2ab5090603c2a8c8821527b1",
+ "schedule_frozen": true,
+ "sessions": [
+  {
+   "file": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/session0.json",
+   "kind": "scheduled",
+   "invalid_share": 0.030303030303030304,
+   "invalid": false,
+   "runner_said_invalid": false,
+   "closed": true
+  },
+  {
+   "file": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/session1.json",
+   "kind": "scheduled",
+   "invalid_share": 0.0,
+   "invalid": false,
+   "runner_said_invalid": false,
+   "closed": true
+  }
+ ],
+ "unit_status": {
+  "B00": "completed",
+  "B01": "completed",
+  "B02": "completed",
+  "B03": "completed",
+  "B04": "completed",
+  "B05": "completed",
+  "B06": "completed",
+  "B07": "completed",
+  "B08": "completed",
+  "B09": "completed",
+  "B10": "completed",
+  "B11": "completed"
+ },
+ "rejected_attempts": [],
+ "unreadable_blocks": [],
+ "units_analysed": 12,
+ "confirmatory": {
+  "comparison": "C2DR-C1",
+  "rate": 400,
+  "units": [
+   "B00",
+   "B01",
+   "B02",
+   "B03",
+   "B04",
+   "B05",
+   "B06",
+   "B07",
+   "B08",
+   "B09",
+   "B10",
+   "B11"
+  ],
+  "n": 12,
+  "write_p50_ms": {
+   "n": 12,
+   "hl": 0.11624999999999996,
+   "ci95": [
+    0.06399999999999917,
+    0.3189999999999995
+   ],
+   "delta": 0.406,
+   "verdict": "NON_INFERIOR"
+  },
+  "write_p99_ms": {
+   "n": 12,
+   "hl": 2.480500000000001,
+   "ci95": [
+    0.2829999999999995,
+    4.598000000000001
+   ],
+   "delta": 6.33,
+   "verdict": "NON_INFERIOR"
+  },
+  "err_pp": {
+   "n": 12,
+   "hl": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "allowance": 0.001,
+   "verdict": "PASS",
+   "straddles": false
+  },
+  "late250_pp": {
+   "n": 12,
+   "hl": -0.009194379024425787,
+   "ci95": [
+    -0.025324066433183086,
+    0.006610648280156841
+   ],
+   "allowance": 0.05,
+   "verdict": "PASS",
+   "straddles": false
+  },
+  "stall": {
+   "n": 12,
+   "p": 1.0,
+   "verdict": "PASS"
+  },
+  "axis1": "PROTECTED",
+  "resource_fail_blocks": []
+ },
+ "descriptive": [
+  {
+   "comparison": "C2DR-C2D",
+   "rate": 400,
+   "units": [
+    "B00",
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B06",
+    "B07",
+    "B08",
+    "B09",
+    "B10",
+    "B11"
+   ],
+   "n": 12,
+   "write_p50_ms": {
+    "n": 12,
+    "hl": 0.027499999999999858,
+    "ci95": [
+     -0.0940000000000003,
+     0.18549999999999978
+    ],
+    "delta": 0.406
+   },
+   "write_p99_ms": {
+    "n": 12,
+    "hl": 1.9162499999999998,
+    "ci95": [
+     0.1974999999999998,
+     4.4345
+    ],
+    "delta": 6.33
+   },
+   "err_pp": {
+    "n": 12,
+    "hl": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "allowance": 0.001
+   },
+   "late250_pp": {
+    "n": 12,
+    "hl": 0.001740131729425028,
+    "ci95": [
+     -0.026438195228361046,
+     0.022250344185011612
+    ],
+    "allowance": 0.05
+   },
+   "stall": {
+    "n": 12,
+    "p": 1.0
+   }
+  },
+  {
+   "comparison": "C2D-C1",
+   "rate": 400,
+   "units": [
+    "B00",
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B06",
+    "B07",
+    "B08",
+    "B09",
+    "B10",
+    "B11"
+   ],
+   "n": 12,
+   "write_p50_ms": {
+    "n": 12,
+    "hl": 0.1137499999999998,
+    "ci95": [
+     0.04150000000000009,
+     0.19599999999999973
+    ],
+    "delta": 0.406
+   },
+   "write_p99_ms": {
+    "n": 12,
+    "hl": 0.06699999999999973,
+    "ci95": [
+     -1.157,
+     1.2229999999999999
+    ],
+    "delta": 6.33
+   },
+   "err_pp": {
+    "n": 12,
+    "hl": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "allowance": 0.001
+   },
+   "late250_pp": {
+    "n": 12,
+    "hl": -0.01126691164981469,
+    "ci95": [
+     -0.02468538130331372,
+     0.009355830295938512
+    ],
+    "allowance": 0.05
+   },
+   "stall": {
+    "n": 12,
+    "p": 1.0
+   }
+  }
+ ],
+ "rates_by_condition": {
+  "C2D": {
+   "blocks": 12,
+   "writes": 1727973,
+   "bad": 0,
+   "late250": 244,
+   "err_pct": 0.0,
+   "late250_pct": 0.014120591004604817
+  },
+  "C1": {
+   "blocks": 12,
+   "writes": 1727409,
+   "bad": 0,
+   "late250": 376,
+   "err_pct": 0.0,
+   "late250_pct": 0.02176670377426539
+  },
+  "C2DR": {
+   "blocks": 12,
+   "writes": 1728020,
+   "bad": 0,
+   "late250": 212,
+   "err_pct": 0.0,
+   "late250_pct": 0.012268376523419867
+  }
+ },
+ "axis2": {
+  "status": "PASS",
+  "failed_blocks": [],
+  "entry_and_treatment_errors": [],
+  "lost_units": [],
+  "ledger": [
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B00-s0-try0/0-C2D",
+    "unit": "B00",
+    "attempt": "s0-try0",
+    "condition": "C2D",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B00-s0-try0/0-C2D",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B00-s0-try0/1-C1",
+     "retained_bytes": 82920384,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 117440512,
+     "disk_free_bytes_min": 46237204480,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 119.723,
+    "lag_p99_ms": 207.062,
+    "warmup_s": 240,
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B00-s0-try0/2-C2DR",
+    "unit": "B00",
+    "attempt": "s0-try0",
+    "condition": "C2DR",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B00-s0-try0/2-C2DR",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B00-s0-try0/1-C1",
+     "retained_bytes": 87247664,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": -16777216,
+     "disk_free_bytes_min": 46236004352,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 128.046,
+    "lag_p99_ms": 215.501,
+    "warmup_s": 240,
+    "unmatched_reported_only": null,
+    "reconciler": {
+     "ok": true,
+     "alive_at_stop": true,
+     "chunks_in_window": 1798,
+     "rows_in_window": 1796000,
+     "passes_complete_in_window": 1,
+     "passes_ending_in_window": 2,
+     "max_pass_s_ending_in_window": 334.1,
+     "passes_ok": true,
+     "retries": 0,
+     "stalls": 0,
+     "read_ms_p50": 7,
+     "read_ms_max": 48,
+     "statement_check": {
+      "statements": 15187,
+      "kinds": {
+       "select": 7594,
+       "begin_ro": 2531,
+       "set_local_timeout": 2531,
+       "end": 2531
+      },
+      "sessions": 1,
+      "table_reads_outside_ro": 0,
+      "other_sample": [],
+      "ok": true
+     }
+    }
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B01-s0-try0/0-C2DR",
+    "unit": "B01",
+    "attempt": "s0-try0",
+    "condition": "C2DR",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B01-s0-try0/0-C2DR",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B01-s0-try0/2-C1",
+     "retained_bytes": 93715368,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 134217728,
+     "disk_free_bytes_min": 46236635136,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 131.647,
+    "lag_p99_ms": 223.281,
+    "warmup_s": 240,
+    "unmatched_reported_only": null,
+    "reconciler": {
+     "ok": true,
+     "alive_at_stop": true,
+     "chunks_in_window": 1798,
+     "rows_in_window": 1796000,
+     "passes_complete_in_window": 1,
+     "passes_ending_in_window": 2,
+     "max_pass_s_ending_in_window": 334.1,
+     "passes_ok": true,
+     "retries": 0,
+     "stalls": 0,
+     "read_ms_p50": 8,
+     "read_ms_max": 48,
+     "statement_check": {
+      "statements": 15193,
+      "kinds": {
+       "select": 7597,
+       "begin_ro": 2532,
+       "set_local_timeout": 2532,
+       "end": 2532
+      },
+      "sessions": 1,
+      "table_reads_outside_ro": 0,
+      "other_sample": [],
+      "ok": true
+     }
+    }
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B01-s0-try0/1-C2D",
+    "unit": "B01",
+    "attempt": "s0-try0",
+    "condition": "C2D",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B01-s0-try0/1-C2D",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B01-s0-try0/2-C1",
+     "retained_bytes": 137361928,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 134217728,
+     "disk_free_bytes_min": 46230167552,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 129.454,
+    "lag_p99_ms": 225.379,
+    "warmup_s": 240,
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B02-s0-try0/0-C2DR",
+    "unit": "B02",
+    "attempt": "s0-try0",
+    "condition": "C2DR",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B02-s0-try0/0-C2DR",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B02-s0-try0/1-C1",
+     "retained_bytes": 111646744,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": -100663296,
+     "disk_free_bytes_min": 46262419456,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 129.693,
+    "lag_p99_ms": 218.782,
+    "warmup_s": 240,
+    "unmatched_reported_only": null,
+    "reconciler": {
+     "ok": true,
+     "alive_at_stop": true,
+     "chunks_in_window": 1797,
+     "rows_in_window": 1795000,
+     "passes_complete_in_window": 1,
+     "passes_ending_in_window": 2,
+     "max_pass_s_ending_in_window": 334.1,
+     "passes_ok": true,
+     "retries": 0,
+     "stalls": 0,
+     "read_ms_p50": 8,
+     "read_ms_max": 32,
+     "statement_check": {
+      "statements": 15193,
+      "kinds": {
+       "select": 7597,
+       "begin_ro": 2532,
+       "set_local_timeout": 2532,
+       "end": 2532
+      },
+      "sessions": 1,
+      "table_reads_outside_ro": 0,
+      "other_sample": [],
+      "ok": true
+     }
+    }
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B02-s0-try0/2-C2D",
+    "unit": "B02",
+    "attempt": "s0-try0",
+    "condition": "C2D",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B02-s0-try0/2-C2D",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B02-s0-try0/1-C1",
+     "retained_bytes": 99021024,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": -117440512,
+     "disk_free_bytes_min": 46259695616,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 125.385,
+    "lag_p99_ms": 216.218,
+    "warmup_s": 240,
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B03-s0-try0/1-C2DR",
+    "unit": "B03",
+    "attempt": "s0-try0",
+    "condition": "C2DR",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B03-s0-try0/1-C2DR",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B03-s0-try0/0-C1",
+     "retained_bytes": 88502408,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 45291294720,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 128.572,
+    "lag_p99_ms": 222.021,
+    "warmup_s": 240,
+    "unmatched_reported_only": null,
+    "reconciler": {
+     "ok": true,
+     "alive_at_stop": true,
+     "chunks_in_window": 1798,
+     "rows_in_window": 1796000,
+     "passes_complete_in_window": 1,
+     "passes_ending_in_window": 2,
+     "max_pass_s_ending_in_window": 334.0,
+     "passes_ok": true,
+     "retries": 0,
+     "stalls": 0,
+     "read_ms_p50": 8,
+     "read_ms_max": 39,
+     "statement_check": {
+      "statements": 15193,
+      "kinds": {
+       "select": 7597,
+       "begin_ro": 2532,
+       "set_local_timeout": 2532,
+       "end": 2532
+      },
+      "sessions": 1,
+      "table_reads_outside_ro": 0,
+      "other_sample": [],
+      "ok": true
+     }
+    }
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B03-s0-try0/2-C2D",
+    "unit": "B03",
+    "attempt": "s0-try0",
+    "condition": "C2D",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B03-s0-try0/2-C2D",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B03-s0-try0/0-C1",
+     "retained_bytes": 77891752,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 134217728,
+     "disk_free_bytes_min": 46257258496,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 128.828,
+    "lag_p99_ms": 223.516,
+    "warmup_s": 240,
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B04-s0-try0/1-C2DR",
+    "unit": "B04",
+    "attempt": "s0-try0",
+    "condition": "C2DR",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B04-s0-try0/1-C2DR",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B04-s0-try0/0-C1",
+     "retained_bytes": 90715456,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": -16777216,
+     "disk_free_bytes_min": 46267699200,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 124.818,
+    "lag_p99_ms": 211.672,
+    "warmup_s": 240,
+    "unmatched_reported_only": null,
+    "reconciler": {
+     "ok": true,
+     "alive_at_stop": true,
+     "chunks_in_window": 1797,
+     "rows_in_window": 1795000,
+     "passes_complete_in_window": 1,
+     "passes_ending_in_window": 2,
+     "max_pass_s_ending_in_window": 334.1,
+     "passes_ok": true,
+     "retries": 0,
+     "stalls": 0,
+     "read_ms_p50": 7,
+     "read_ms_max": 20,
+     "statement_check": {
+      "statements": 15199,
+      "kinds": {
+       "select": 7600,
+       "begin_ro": 2533,
+       "set_local_timeout": 2533,
+       "end": 2533
+      },
+      "sessions": 1,
+      "table_reads_outside_ro": 0,
+      "other_sample": [],
+      "ok": true
+     }
+    }
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B04-s0-try0/2-C2D",
+    "unit": "B04",
+    "attempt": "s0-try0",
+    "condition": "C2D",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B04-s0-try0/2-C2D",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B04-s0-try0/0-C1",
+     "retained_bytes": 110357320,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 83886080,
+     "disk_free_bytes_min": 46268284928,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 120.371,
+    "lag_p99_ms": 210.295,
+    "warmup_s": 240,
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B05-s0-try0/1-C2D",
+    "unit": "B05",
+    "attempt": "s0-try0",
+    "condition": "C2D",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B05-s0-try0/1-C2D",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B05-s0-try0/0-C1",
+     "retained_bytes": 84253168,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 46267064320,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 118.598,
+    "lag_p99_ms": 209.687,
+    "warmup_s": 240,
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B05-s0-try0/2-C2DR",
+    "unit": "B05",
+    "attempt": "s0-try0",
+    "condition": "C2DR",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B05-s0-try0/2-C2DR",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B05-s0-try0/0-C1",
+     "retained_bytes": 145648064,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 46265733120,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 117.787,
+    "lag_p99_ms": 207.262,
+    "warmup_s": 240,
+    "unmatched_reported_only": null,
+    "reconciler": {
+     "ok": true,
+     "alive_at_stop": true,
+     "chunks_in_window": 1798,
+     "rows_in_window": 1796000,
+     "passes_complete_in_window": 1,
+     "passes_ending_in_window": 2,
+     "max_pass_s_ending_in_window": 334.1,
+     "passes_ok": true,
+     "retries": 0,
+     "stalls": 0,
+     "read_ms_p50": 6,
+     "read_ms_max": 16,
+     "statement_check": {
+      "statements": 15193,
+      "kinds": {
+       "select": 7597,
+       "begin_ro": 2532,
+       "set_local_timeout": 2532,
+       "end": 2532
+      },
+      "sessions": 1,
+      "table_reads_outside_ro": 0,
+      "other_sample": [],
+      "ok": true
+     }
+    }
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B06-s0-try0/0-C2DR",
+    "unit": "B06",
+    "attempt": "s0-try0",
+    "condition": "C2DR",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B06-s0-try0/0-C2DR",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B06-s0-try0/1-C1",
+     "retained_bytes": 94951344,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": -117440512,
+     "disk_free_bytes_min": 46269722624,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 122.267,
+    "lag_p99_ms": 209.394,
+    "warmup_s": 240,
+    "unmatched_reported_only": null,
+    "reconciler": {
+     "ok": true,
+     "alive_at_stop": true,
+     "chunks_in_window": 1797,
+     "rows_in_window": 1795000,
+     "passes_complete_in_window": 1,
+     "passes_ending_in_window": 2,
+     "max_pass_s_ending_in_window": 334.1,
+     "passes_ok": true,
+     "retries": 0,
+     "stalls": 0,
+     "read_ms_p50": 6,
+     "read_ms_max": 21,
+     "statement_check": {
+      "statements": 15193,
+      "kinds": {
+       "select": 7597,
+       "begin_ro": 2532,
+       "set_local_timeout": 2532,
+       "end": 2532
+      },
+      "sessions": 1,
+      "table_reads_outside_ro": 0,
+      "other_sample": [],
+      "ok": true
+     }
+    }
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B06-s0-try0/2-C2D",
+    "unit": "B06",
+    "attempt": "s0-try0",
+    "condition": "C2D",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B06-s0-try0/2-C2D",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B06-s0-try0/1-C1",
+     "retained_bytes": 135534160,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": -117440512,
+     "disk_free_bytes_min": 46273720320,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 119.371,
+    "lag_p99_ms": 207.073,
+    "warmup_s": 240,
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B07-s0-try0/0-C2D",
+    "unit": "B07",
+    "attempt": "s0-try0",
+    "condition": "C2D",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B07-s0-try0/0-C2D",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B07-s0-try0/2-C1",
+     "retained_bytes": 139003200,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": -67108864,
+     "disk_free_bytes_min": 46255853568,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 120.318,
+    "lag_p99_ms": 209.708,
+    "warmup_s": 240,
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B07-s0-try0/1-C2DR",
+    "unit": "B07",
+    "attempt": "s0-try0",
+    "condition": "C2DR",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B07-s0-try0/1-C2DR",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B07-s0-try0/2-C1",
+     "retained_bytes": 71399504,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": -83886080,
+     "disk_free_bytes_min": 46254039040,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 122.706,
+    "lag_p99_ms": 212.009,
+    "warmup_s": 240,
+    "unmatched_reported_only": null,
+    "reconciler": {
+     "ok": true,
+     "alive_at_stop": true,
+     "chunks_in_window": 1798,
+     "rows_in_window": 1796000,
+     "passes_complete_in_window": 1,
+     "passes_ending_in_window": 2,
+     "max_pass_s_ending_in_window": 334.1,
+     "passes_ok": true,
+     "retries": 0,
+     "stalls": 0,
+     "read_ms_p50": 7,
+     "read_ms_max": 21,
+     "statement_check": {
+      "statements": 15193,
+      "kinds": {
+       "select": 7597,
+       "begin_ro": 2532,
+       "set_local_timeout": 2532,
+       "end": 2532
+      },
+      "sessions": 1,
+      "table_reads_outside_ro": 0,
+      "other_sample": [],
+      "ok": true
+     }
+    }
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B08-s0-try0/1-C2D",
+    "unit": "B08",
+    "attempt": "s0-try0",
+    "condition": "C2D",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B08-s0-try0/1-C2D",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B08-s0-try0/0-C1",
+     "retained_bytes": 96814264,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": -16777216,
+     "disk_free_bytes_min": 46249877504,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 117.797,
+    "lag_p99_ms": 205.945,
+    "warmup_s": 240,
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B08-s0-try0/2-C2DR",
+    "unit": "B08",
+    "attempt": "s0-try0",
+    "condition": "C2DR",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B08-s0-try0/2-C2DR",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B08-s0-try0/0-C1",
+     "retained_bytes": 139427328,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 16777216,
+     "disk_free_bytes_min": 46249021440,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 121.01,
+    "lag_p99_ms": 211.653,
+    "warmup_s": 240,
+    "unmatched_reported_only": null,
+    "reconciler": {
+     "ok": true,
+     "alive_at_stop": true,
+     "chunks_in_window": 1798,
+     "rows_in_window": 1796000,
+     "passes_complete_in_window": 1,
+     "passes_ending_in_window": 2,
+     "max_pass_s_ending_in_window": 334.1,
+     "passes_ok": true,
+     "retries": 0,
+     "stalls": 0,
+     "read_ms_p50": 7,
+     "read_ms_max": 27,
+     "statement_check": {
+      "statements": 15193,
+      "kinds": {
+       "select": 7597,
+       "begin_ro": 2532,
+       "set_local_timeout": 2532,
+       "end": 2532
+      },
+      "sessions": 1,
+      "table_reads_outside_ro": 0,
+      "other_sample": [],
+      "ok": true
+     }
+    }
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try0/0-C2DR",
+    "unit": "B09",
+    "attempt": "s0-try0",
+    "condition": "C2DR",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try0/0-C2DR",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try0/2-C1",
+     "retained_bytes": 114446144,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 134217728,
+     "disk_free_bytes_min": 46247579648,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 125.326,
+    "lag_p99_ms": 211.774,
+    "warmup_s": 240,
+    "unmatched_reported_only": null,
+    "reconciler": {
+     "ok": true,
+     "alive_at_stop": true,
+     "chunks_in_window": 1798,
+     "rows_in_window": 1796000,
+     "passes_complete_in_window": 1,
+     "passes_ending_in_window": 2,
+     "max_pass_s_ending_in_window": 334.1,
+     "passes_ok": true,
+     "retries": 0,
+     "stalls": 0,
+     "read_ms_p50": 7,
+     "read_ms_max": 23,
+     "statement_check": {
+      "statements": 15193,
+      "kinds": {
+       "select": 7597,
+       "begin_ro": 2532,
+       "set_local_timeout": 2532,
+       "end": 2532
+      },
+      "sessions": 1,
+      "table_reads_outside_ro": 0,
+      "other_sample": [],
+      "ok": true
+     }
+    }
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try0/1-C2D",
+    "unit": "B09",
+    "attempt": "s0-try0",
+    "condition": "C2D",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try0/1-C2D",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try0/2-C1",
+     "retained_bytes": 112455680,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 50331648,
+     "disk_free_bytes_min": 46247075840,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 118.634,
+    "lag_p99_ms": 207.705,
+    "warmup_s": 240,
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try1/0-C2DR",
+    "unit": "B09",
+    "attempt": "s0-try1",
+    "condition": "C2DR",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try1/0-C2DR",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try1/2-C1",
+     "retained_bytes": 103034880,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 42805207040,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 124.588,
+    "lag_p99_ms": 211.96,
+    "warmup_s": 240,
+    "unmatched_reported_only": null,
+    "reconciler": {
+     "ok": true,
+     "alive_at_stop": true,
+     "chunks_in_window": 1797,
+     "rows_in_window": 1795000,
+     "passes_complete_in_window": 1,
+     "passes_ending_in_window": 2,
+     "max_pass_s_ending_in_window": 334.1,
+     "passes_ok": true,
+     "retries": 0,
+     "stalls": 0,
+     "read_ms_p50": 7,
+     "read_ms_max": 19,
+     "statement_check": {
+      "statements": 15187,
+      "kinds": {
+       "select": 7594,
+       "begin_ro": 2531,
+       "set_local_timeout": 2531,
+       "end": 2531
+      },
+      "sessions": 1,
+      "table_reads_outside_ro": 0,
+      "other_sample": [],
+      "ok": true
+     }
+    }
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try1/1-C2D",
+    "unit": "B09",
+    "attempt": "s0-try1",
+    "condition": "C2D",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try1/1-C2D",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try1/2-C1",
+     "retained_bytes": 77083928,
+     "primary_waldir_bytes": 805306368,
+     "standby_waldir_rise_bytes": 33554432,
+     "disk_free_bytes_min": 42805579776,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 117.114,
+    "lag_p99_ms": 205.957,
+    "warmup_s": 240,
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B10-s1-try0/0-C2D",
+    "unit": "B10",
+    "attempt": "s1-try0",
+    "condition": "C2D",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B10-s1-try0/0-C2D",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B10-s1-try0/1-C1",
+     "retained_bytes": 84355008,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": -16777216,
+     "disk_free_bytes_min": 42802176000,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 120.514,
+    "lag_p99_ms": 207.25,
+    "warmup_s": 240,
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B10-s1-try0/2-C2DR",
+    "unit": "B10",
+    "attempt": "s1-try0",
+    "condition": "C2DR",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B10-s1-try0/2-C2DR",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B10-s1-try0/1-C1",
+     "retained_bytes": 91531192,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": -16777216,
+     "disk_free_bytes_min": 42802536448,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 121.155,
+    "lag_p99_ms": 209.404,
+    "warmup_s": 240,
+    "unmatched_reported_only": null,
+    "reconciler": {
+     "ok": true,
+     "alive_at_stop": true,
+     "chunks_in_window": 1798,
+     "rows_in_window": 1796000,
+     "passes_complete_in_window": 1,
+     "passes_ending_in_window": 2,
+     "max_pass_s_ending_in_window": 334.0,
+     "passes_ok": true,
+     "retries": 0,
+     "stalls": 0,
+     "read_ms_p50": 7,
+     "read_ms_max": 18,
+     "statement_check": {
+      "statements": 15193,
+      "kinds": {
+       "select": 7597,
+       "begin_ro": 2532,
+       "set_local_timeout": 2532,
+       "end": 2532
+      },
+      "sessions": 1,
+      "table_reads_outside_ro": 0,
+      "other_sample": [],
+      "ok": true
+     }
+    }
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B11-s1-try0/0-C2D",
+    "unit": "B11",
+    "attempt": "s1-try0",
+    "condition": "C2D",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B11-s1-try0/0-C2D",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B11-s1-try0/2-C1",
+     "retained_bytes": 81650848,
+     "primary_waldir_bytes": 805306368,
+     "standby_waldir_rise_bytes": -50331648,
+     "disk_free_bytes_min": 42800676864,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 122.66,
+    "lag_p99_ms": 210.008,
+    "warmup_s": 240,
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B11-s1-try0/1-C2DR",
+    "unit": "B11",
+    "attempt": "s1-try0",
+    "condition": "C2DR",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B11-s1-try0/1-C2DR",
+     "reference": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B11-s1-try0/2-C1",
+     "retained_bytes": 141874240,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": -117440512,
+     "disk_free_bytes_min": 42030624768,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "lag_p50_ms": 119.191,
+    "lag_p99_ms": 207.501,
+    "warmup_s": 240,
+    "unmatched_reported_only": null,
+    "reconciler": {
+     "ok": true,
+     "alive_at_stop": true,
+     "chunks_in_window": 1798,
+     "rows_in_window": 1796000,
+     "passes_complete_in_window": 1,
+     "passes_ending_in_window": 2,
+     "max_pass_s_ending_in_window": 334.0,
+     "passes_ok": true,
+     "retries": 0,
+     "stalls": 0,
+     "read_ms_p50": 7,
+     "read_ms_max": 24,
+     "statement_check": {
+      "statements": 15193,
+      "kinds": {
+       "select": 7597,
+       "begin_ro": 2532,
+       "set_local_timeout": 2532,
+       "end": 2532
+      },
+      "sessions": 1,
+      "table_reads_outside_ro": 0,
+      "other_sample": [],
+      "ok": true
+     }
+    }
+   }
+  ]
+ },
+ "reconciler": [
+  {
+   "ok": true,
+   "alive_at_stop": true,
+   "chunks_in_window": 1798,
+   "rows_in_window": 1796000,
+   "passes_complete_in_window": 1,
+   "passes_ending_in_window": 2,
+   "max_pass_s_ending_in_window": 334.1,
+   "passes_ok": true,
+   "retries": 0,
+   "stalls": 0,
+   "read_ms_p50": 7,
+   "read_ms_max": 48,
+   "statement_check": {
+    "statements": 15187,
+    "kinds": {
+     "select": 7594,
+     "begin_ro": 2531,
+     "set_local_timeout": 2531,
+     "end": 2531
+    },
+    "sessions": 1,
+    "table_reads_outside_ro": 0,
+    "other_sample": [],
+    "ok": true
+   },
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B00-s0-try0/2-C2DR",
+   "selected": true
+  },
+  {
+   "ok": true,
+   "alive_at_stop": true,
+   "chunks_in_window": 1798,
+   "rows_in_window": 1796000,
+   "passes_complete_in_window": 1,
+   "passes_ending_in_window": 2,
+   "max_pass_s_ending_in_window": 334.1,
+   "passes_ok": true,
+   "retries": 0,
+   "stalls": 0,
+   "read_ms_p50": 8,
+   "read_ms_max": 48,
+   "statement_check": {
+    "statements": 15193,
+    "kinds": {
+     "select": 7597,
+     "begin_ro": 2532,
+     "set_local_timeout": 2532,
+     "end": 2532
+    },
+    "sessions": 1,
+    "table_reads_outside_ro": 0,
+    "other_sample": [],
+    "ok": true
+   },
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B01-s0-try0/0-C2DR",
+   "selected": true
+  },
+  {
+   "ok": true,
+   "alive_at_stop": true,
+   "chunks_in_window": 1797,
+   "rows_in_window": 1795000,
+   "passes_complete_in_window": 1,
+   "passes_ending_in_window": 2,
+   "max_pass_s_ending_in_window": 334.1,
+   "passes_ok": true,
+   "retries": 0,
+   "stalls": 0,
+   "read_ms_p50": 8,
+   "read_ms_max": 32,
+   "statement_check": {
+    "statements": 15193,
+    "kinds": {
+     "select": 7597,
+     "begin_ro": 2532,
+     "set_local_timeout": 2532,
+     "end": 2532
+    },
+    "sessions": 1,
+    "table_reads_outside_ro": 0,
+    "other_sample": [],
+    "ok": true
+   },
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B02-s0-try0/0-C2DR",
+   "selected": true
+  },
+  {
+   "ok": true,
+   "alive_at_stop": true,
+   "chunks_in_window": 1798,
+   "rows_in_window": 1796000,
+   "passes_complete_in_window": 1,
+   "passes_ending_in_window": 2,
+   "max_pass_s_ending_in_window": 334.0,
+   "passes_ok": true,
+   "retries": 0,
+   "stalls": 0,
+   "read_ms_p50": 8,
+   "read_ms_max": 39,
+   "statement_check": {
+    "statements": 15193,
+    "kinds": {
+     "select": 7597,
+     "begin_ro": 2532,
+     "set_local_timeout": 2532,
+     "end": 2532
+    },
+    "sessions": 1,
+    "table_reads_outside_ro": 0,
+    "other_sample": [],
+    "ok": true
+   },
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B03-s0-try0/1-C2DR",
+   "selected": true
+  },
+  {
+   "ok": true,
+   "alive_at_stop": true,
+   "chunks_in_window": 1797,
+   "rows_in_window": 1795000,
+   "passes_complete_in_window": 1,
+   "passes_ending_in_window": 2,
+   "max_pass_s_ending_in_window": 334.1,
+   "passes_ok": true,
+   "retries": 0,
+   "stalls": 0,
+   "read_ms_p50": 7,
+   "read_ms_max": 20,
+   "statement_check": {
+    "statements": 15199,
+    "kinds": {
+     "select": 7600,
+     "begin_ro": 2533,
+     "set_local_timeout": 2533,
+     "end": 2533
+    },
+    "sessions": 1,
+    "table_reads_outside_ro": 0,
+    "other_sample": [],
+    "ok": true
+   },
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B04-s0-try0/1-C2DR",
+   "selected": true
+  },
+  {
+   "ok": true,
+   "alive_at_stop": true,
+   "chunks_in_window": 1798,
+   "rows_in_window": 1796000,
+   "passes_complete_in_window": 1,
+   "passes_ending_in_window": 2,
+   "max_pass_s_ending_in_window": 334.1,
+   "passes_ok": true,
+   "retries": 0,
+   "stalls": 0,
+   "read_ms_p50": 6,
+   "read_ms_max": 16,
+   "statement_check": {
+    "statements": 15193,
+    "kinds": {
+     "select": 7597,
+     "begin_ro": 2532,
+     "set_local_timeout": 2532,
+     "end": 2532
+    },
+    "sessions": 1,
+    "table_reads_outside_ro": 0,
+    "other_sample": [],
+    "ok": true
+   },
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B05-s0-try0/2-C2DR",
+   "selected": true
+  },
+  {
+   "ok": true,
+   "alive_at_stop": true,
+   "chunks_in_window": 1797,
+   "rows_in_window": 1795000,
+   "passes_complete_in_window": 1,
+   "passes_ending_in_window": 2,
+   "max_pass_s_ending_in_window": 334.1,
+   "passes_ok": true,
+   "retries": 0,
+   "stalls": 0,
+   "read_ms_p50": 6,
+   "read_ms_max": 21,
+   "statement_check": {
+    "statements": 15193,
+    "kinds": {
+     "select": 7597,
+     "begin_ro": 2532,
+     "set_local_timeout": 2532,
+     "end": 2532
+    },
+    "sessions": 1,
+    "table_reads_outside_ro": 0,
+    "other_sample": [],
+    "ok": true
+   },
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B06-s0-try0/0-C2DR",
+   "selected": true
+  },
+  {
+   "ok": true,
+   "alive_at_stop": true,
+   "chunks_in_window": 1798,
+   "rows_in_window": 1796000,
+   "passes_complete_in_window": 1,
+   "passes_ending_in_window": 2,
+   "max_pass_s_ending_in_window": 334.1,
+   "passes_ok": true,
+   "retries": 0,
+   "stalls": 0,
+   "read_ms_p50": 7,
+   "read_ms_max": 21,
+   "statement_check": {
+    "statements": 15193,
+    "kinds": {
+     "select": 7597,
+     "begin_ro": 2532,
+     "set_local_timeout": 2532,
+     "end": 2532
+    },
+    "sessions": 1,
+    "table_reads_outside_ro": 0,
+    "other_sample": [],
+    "ok": true
+   },
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B07-s0-try0/1-C2DR",
+   "selected": true
+  },
+  {
+   "ok": true,
+   "alive_at_stop": true,
+   "chunks_in_window": 1798,
+   "rows_in_window": 1796000,
+   "passes_complete_in_window": 1,
+   "passes_ending_in_window": 2,
+   "max_pass_s_ending_in_window": 334.1,
+   "passes_ok": true,
+   "retries": 0,
+   "stalls": 0,
+   "read_ms_p50": 7,
+   "read_ms_max": 27,
+   "statement_check": {
+    "statements": 15193,
+    "kinds": {
+     "select": 7597,
+     "begin_ro": 2532,
+     "set_local_timeout": 2532,
+     "end": 2532
+    },
+    "sessions": 1,
+    "table_reads_outside_ro": 0,
+    "other_sample": [],
+    "ok": true
+   },
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B08-s0-try0/2-C2DR",
+   "selected": true
+  },
+  {
+   "ok": true,
+   "alive_at_stop": true,
+   "chunks_in_window": 1798,
+   "rows_in_window": 1796000,
+   "passes_complete_in_window": 1,
+   "passes_ending_in_window": 2,
+   "max_pass_s_ending_in_window": 334.1,
+   "passes_ok": true,
+   "retries": 0,
+   "stalls": 0,
+   "read_ms_p50": 7,
+   "read_ms_max": 23,
+   "statement_check": {
+    "statements": 15193,
+    "kinds": {
+     "select": 7597,
+     "begin_ro": 2532,
+     "set_local_timeout": 2532,
+     "end": 2532
+    },
+    "sessions": 1,
+    "table_reads_outside_ro": 0,
+    "other_sample": [],
+    "ok": true
+   },
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try0/0-C2DR",
+   "selected": false
+  },
+  {
+   "ok": true,
+   "alive_at_stop": true,
+   "chunks_in_window": 1797,
+   "rows_in_window": 1795000,
+   "passes_complete_in_window": 1,
+   "passes_ending_in_window": 2,
+   "max_pass_s_ending_in_window": 334.1,
+   "passes_ok": true,
+   "retries": 0,
+   "stalls": 0,
+   "read_ms_p50": 7,
+   "read_ms_max": 19,
+   "statement_check": {
+    "statements": 15187,
+    "kinds": {
+     "select": 7594,
+     "begin_ro": 2531,
+     "set_local_timeout": 2531,
+     "end": 2531
+    },
+    "sessions": 1,
+    "table_reads_outside_ro": 0,
+    "other_sample": [],
+    "ok": true
+   },
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try1/0-C2DR",
+   "selected": true
+  },
+  {
+   "ok": true,
+   "alive_at_stop": true,
+   "chunks_in_window": 1798,
+   "rows_in_window": 1796000,
+   "passes_complete_in_window": 1,
+   "passes_ending_in_window": 2,
+   "max_pass_s_ending_in_window": 334.0,
+   "passes_ok": true,
+   "retries": 0,
+   "stalls": 0,
+   "read_ms_p50": 7,
+   "read_ms_max": 18,
+   "statement_check": {
+    "statements": 15193,
+    "kinds": {
+     "select": 7597,
+     "begin_ro": 2532,
+     "set_local_timeout": 2532,
+     "end": 2532
+    },
+    "sessions": 1,
+    "table_reads_outside_ro": 0,
+    "other_sample": [],
+    "ok": true
+   },
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B10-s1-try0/2-C2DR",
+   "selected": true
+  },
+  {
+   "ok": true,
+   "alive_at_stop": true,
+   "chunks_in_window": 1798,
+   "rows_in_window": 1796000,
+   "passes_complete_in_window": 1,
+   "passes_ending_in_window": 2,
+   "max_pass_s_ending_in_window": 334.0,
+   "passes_ok": true,
+   "retries": 0,
+   "stalls": 0,
+   "read_ms_p50": 7,
+   "read_ms_max": 24,
+   "statement_check": {
+    "statements": 15193,
+    "kinds": {
+     "select": 7597,
+     "begin_ro": 2532,
+     "set_local_timeout": 2532,
+     "end": 2532
+    },
+    "sessions": 1,
+    "table_reads_outside_ro": 0,
+    "other_sample": [],
+    "ok": true
+   },
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B11-s1-try0/1-C2DR",
+   "selected": true
+  }
+ ],
+ "plan": "docs/PROTECTION-TEST-PLAN-RECONCILE-B-PG-20261112.md",
+ "plan_id": "B",
+ "chunk_aligned": {
+  "C2DR": {
+   "duty": {
+    "n": 12,
+    "median": 0.021,
+    "min": 0.0197,
+    "max": 0.0239
+   },
+   "chunks": {
+    "n": 12,
+    "median": 1798,
+    "min": 1797,
+    "max": 1798
+   },
+   "during.n": {
+    "n": 12,
+    "median": 3085,
+    "min": 2815,
+    "max": 3537
+   },
+   "during.p50_ms": {
+    "n": 12,
+    "median": 4.6,
+    "min": 4.348,
+    "max": 5.385
+   },
+   "during.p99_ms": {
+    "n": 12,
+    "median": 19.523,
+    "min": 12.756,
+    "max": 39.407
+   },
+   "outside.n": {
+    "n": 12,
+    "median": 140945,
+    "min": 140334,
+    "max": 141441
+   },
+   "outside.p50_ms": {
+    "n": 12,
+    "median": 4.328,
+    "min": 4.101,
+    "max": 4.954
+   },
+   "outside.p99_ms": {
+    "n": 12,
+    "median": 14.746,
+    "min": 11.579,
+    "max": 22.886
+   },
+   "top1pct_share_during": {
+    "n": 12,
+    "median": 0.032,
+    "min": 0.022,
+    "max": 0.044
+   }
+  },
+  "paired": {
+   "C2DR during-chunk p50 - C1 p50": {
+    "n": 12,
+    "hl": 0.434,
+    "ci95": [
+     0.292,
+     0.627
+    ],
+    "min": 0.186,
+    "max": 1.028
+   },
+   "C2DR during-chunk p99 - C1 p99": {
+    "n": 12,
+    "hl": 7.223,
+    "ci95": [
+     3.495,
+     14.614
+    ],
+    "min": -1.291,
+    "max": 28.115
+   },
+   "C2DR outside-chunk p50 - C1 p50": {
+    "n": 12,
+    "hl": 0.111,
+    "ci95": [
+     0.059,
+     0.312
+    ],
+    "min": -0.143,
+    "max": 0.597
+   },
+   "C2DR outside-chunk p99 - C1 p99": {
+    "n": 12,
+    "hl": 2.211,
+    "ci95": [
+     0.166,
+     4.317
+    ],
+    "min": -2.468,
+    "max": 8.609
+   }
+  },
+  "per_unit": {
+   "B00": {
+    "C1": {
+     "writes": 143817,
+     "p50_ms": 4.247,
+     "p99_ms": 11.292,
+     "p999_ms": 129.116,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B00-s0-try0/1-C1"
+    },
+    "C2DR": {
+     "writes": 143818,
+     "p50_ms": 4.333,
+     "p99_ms": 18.699,
+     "p999_ms": 171.86,
+     "chunks": 1798,
+     "duty": 0.0229,
+     "during": {
+      "n": 3280,
+      "p50_ms": 4.6,
+      "p99_ms": 39.407
+     },
+     "after_200ms": {
+      "n": 86288,
+      "p50_ms": 4.34,
+      "p99_ms": 17.844
+     },
+     "other": {
+      "n": 54250,
+      "p50_ms": 4.305,
+      "p99_ms": 18.715
+     },
+     "outside": {
+      "n": 140538,
+      "p50_ms": 4.328,
+      "p99_ms": 18.192
+     },
+     "top1pct_share_during": 0.038,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B00-s0-try0/2-C2DR"
+    }
+   },
+   "B01": {
+    "C2DR": {
+     "writes": 144049,
+     "p50_ms": 4.445,
+     "p99_ms": 18.156,
+     "p999_ms": 162.685,
+     "chunks": 1798,
+     "duty": 0.0238,
+     "during": {
+      "n": 3505,
+      "p50_ms": 4.865,
+      "p99_ms": 19.523
+     },
+     "after_200ms": {
+      "n": 86240,
+      "p50_ms": 4.452,
+      "p99_ms": 19.436
+     },
+     "other": {
+      "n": 54304,
+      "p50_ms": 4.416,
+      "p99_ms": 16.41
+     },
+     "outside": {
+      "n": 140544,
+      "p50_ms": 4.437,
+      "p99_ms": 18.087
+     },
+     "top1pct_share_during": 0.027,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B01-s0-try0/0-C2DR"
+    },
+    "C1": {
+     "writes": 143991,
+     "p50_ms": 4.303,
+     "p99_ms": 14.029,
+     "p999_ms": 144.359,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B01-s0-try0/2-C1"
+    }
+   },
+   "B02": {
+    "C2DR": {
+     "writes": 143871,
+     "p50_ms": 4.47,
+     "p99_ms": 18.757,
+     "p999_ms": 161.532,
+     "chunks": 1798,
+     "duty": 0.0239,
+     "during": {
+      "n": 3537,
+      "p50_ms": 4.792,
+      "p99_ms": 28.371
+     },
+     "after_200ms": {
+      "n": 85990,
+      "p50_ms": 4.475,
+      "p99_ms": 18.959
+     },
+     "other": {
+      "n": 54344,
+      "p50_ms": 4.442,
+      "p99_ms": 17.896
+     },
+     "outside": {
+      "n": 140334,
+      "p50_ms": 4.463,
+      "p99_ms": 18.427
+     },
+     "top1pct_share_during": 0.032,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B02-s0-try0/0-C2DR"
+    },
+    "C1": {
+     "writes": 144101,
+     "p50_ms": 4.606,
+     "p99_ms": 15.09,
+     "p999_ms": 157.107,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B02-s0-try0/1-C1"
+    }
+   },
+   "B03": {
+    "C1": {
+     "writes": 144211,
+     "p50_ms": 4.357,
+     "p99_ms": 14.277,
+     "p999_ms": 145.875,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B03-s0-try0/0-C1"
+    },
+    "C2DR": {
+     "writes": 143955,
+     "p50_ms": 4.963,
+     "p99_ms": 22.904,
+     "p999_ms": 189.625,
+     "chunks": 1798,
+     "duty": 0.0238,
+     "during": {
+      "n": 3481,
+      "p50_ms": 5.385,
+      "p99_ms": 24.695
+     },
+     "after_200ms": {
+      "n": 86526,
+      "p50_ms": 4.968,
+      "p99_ms": 23.095
+     },
+     "other": {
+      "n": 53948,
+      "p50_ms": 4.929,
+      "p99_ms": 22.186
+     },
+     "outside": {
+      "n": 140474,
+      "p50_ms": 4.954,
+      "p99_ms": 22.886
+     },
+     "top1pct_share_during": 0.026,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B03-s0-try0/1-C2DR"
+    }
+   },
+   "B04": {
+    "C1": {
+     "writes": 144116,
+     "p50_ms": 4.058,
+     "p99_ms": 14.047,
+     "p999_ms": 116.711,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B04-s0-try0/0-C1"
+    },
+    "C2DR": {
+     "writes": 143993,
+     "p50_ms": 4.403,
+     "p99_ms": 11.643,
+     "p999_ms": 124.311,
+     "chunks": 1797,
+     "duty": 0.0207,
+     "during": {
+      "n": 3098,
+      "p50_ms": 4.684,
+      "p99_ms": 12.756
+     },
+     "after_200ms": {
+      "n": 86265,
+      "p50_ms": 4.41,
+      "p99_ms": 11.506
+     },
+     "other": {
+      "n": 54630,
+      "p50_ms": 4.38,
+      "p99_ms": 11.878
+     },
+     "outside": {
+      "n": 140895,
+      "p50_ms": 4.398,
+      "p99_ms": 11.579
+     },
+     "top1pct_share_during": 0.027,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B04-s0-try0/1-C2DR"
+    }
+   },
+   "B05": {
+    "C1": {
+     "writes": 143570,
+     "p50_ms": 4.159,
+     "p99_ms": 11.863,
+     "p999_ms": 109.736,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B05-s0-try0/0-C1"
+    },
+    "C2DR": {
+     "writes": 144023,
+     "p50_ms": 4.3,
+     "p99_ms": 13.652,
+     "p999_ms": 114.791,
+     "chunks": 1798,
+     "duty": 0.0197,
+     "during": {
+      "n": 2891,
+      "p50_ms": 4.558,
+      "p99_ms": 17.362
+     },
+     "after_200ms": {
+      "n": 86027,
+      "p50_ms": 4.299,
+      "p99_ms": 13.821
+     },
+     "other": {
+      "n": 55105,
+      "p50_ms": 4.288,
+      "p99_ms": 13.242
+     },
+     "outside": {
+      "n": 141132,
+      "p50_ms": 4.295,
+      "p99_ms": 13.597
+     },
+     "top1pct_share_during": 0.024,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B05-s0-try0/2-C2DR"
+    }
+   },
+   "B06": {
+    "C2DR": {
+     "writes": 143813,
+     "p50_ms": 4.157,
+     "p99_ms": 11.879,
+     "p999_ms": 113.098,
+     "chunks": 1798,
+     "duty": 0.0199,
+     "during": {
+      "n": 2815,
+      "p50_ms": 4.546,
+      "p99_ms": 14.215
+     },
+     "after_200ms": {
+      "n": 86062,
+      "p50_ms": 4.159,
+      "p99_ms": 11.998
+     },
+     "other": {
+      "n": 54936,
+      "p50_ms": 4.14,
+      "p99_ms": 11.296
+     },
+     "outside": {
+      "n": 140998,
+      "p50_ms": 4.152,
+      "p99_ms": 11.709
+     },
+     "top1pct_share_during": 0.035,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B06-s0-try0/0-C2DR"
+    },
+    "C1": {
+     "writes": 144138,
+     "p50_ms": 4.058,
+     "p99_ms": 13.102,
+     "p999_ms": 114.437,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B06-s0-try0/1-C1"
+    }
+   },
+   "B07": {
+    "C2DR": {
+     "writes": 143964,
+     "p50_ms": 4.145,
+     "p99_ms": 12.78,
+     "p999_ms": 141.267,
+     "chunks": 1798,
+     "duty": 0.0211,
+     "during": {
+      "n": 3019,
+      "p50_ms": 4.348,
+      "p99_ms": 20.968
+     },
+     "after_200ms": {
+      "n": 86385,
+      "p50_ms": 4.151,
+      "p99_ms": 11.978
+     },
+     "other": {
+      "n": 54560,
+      "p50_ms": 4.127,
+      "p99_ms": 13.814
+     },
+     "outside": {
+      "n": 140945,
+      "p50_ms": 4.141,
+      "p99_ms": 12.546
+     },
+     "top1pct_share_during": 0.038,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B07-s0-try0/1-C2DR"
+    },
+    "C1": {
+     "writes": 143996,
+     "p50_ms": 4.113,
+     "p99_ms": 13.29,
+     "p999_ms": 108.715,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B07-s0-try0/2-C1"
+    }
+   },
+   "B08": {
+    "C1": {
+     "writes": 143255,
+     "p50_ms": 4.024,
+     "p99_ms": 10.837,
+     "p999_ms": 102.626,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B08-s0-try0/0-C1"
+    },
+    "C2DR": {
+     "writes": 143892,
+     "p50_ms": 4.106,
+     "p99_ms": 14.778,
+     "p999_ms": 146.035,
+     "chunks": 1798,
+     "duty": 0.021,
+     "during": {
+      "n": 3085,
+      "p50_ms": 4.369,
+      "p99_ms": 14.919
+     },
+     "after_200ms": {
+      "n": 86214,
+      "p50_ms": 4.113,
+      "p99_ms": 15.045
+     },
+     "other": {
+      "n": 54593,
+      "p50_ms": 4.081,
+      "p99_ms": 14.538
+     },
+     "outside": {
+      "n": 140807,
+      "p50_ms": 4.101,
+      "p99_ms": 14.746
+     },
+     "top1pct_share_during": 0.022,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B08-s0-try0/2-C2DR"
+    }
+   },
+   "B09": {
+    "C2DR": {
+     "writes": 144011,
+     "p50_ms": 4.185,
+     "p99_ms": 12.865,
+     "p999_ms": 144.466,
+     "chunks": 1797,
+     "duty": 0.0207,
+     "during": {
+      "n": 2902,
+      "p50_ms": 4.477,
+      "p99_ms": 33.195
+     },
+     "after_200ms": {
+      "n": 86478,
+      "p50_ms": 4.183,
+      "p99_ms": 12.795
+     },
+     "other": {
+      "n": 54631,
+      "p50_ms": 4.175,
+      "p99_ms": 12.174
+     },
+     "outside": {
+      "n": 141109,
+      "p50_ms": 4.18,
+      "p99_ms": 12.52
+     },
+     "top1pct_share_during": 0.044,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try1/0-C2DR"
+    },
+    "C1": {
+     "writes": 144117,
+     "p50_ms": 4.089,
+     "p99_ms": 12.843,
+     "p999_ms": 109.46,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try1/2-C1"
+    }
+   },
+   "B10": {
+    "C1": {
+     "writes": 143772,
+     "p50_ms": 4.153,
+     "p99_ms": 13.575,
+     "p999_ms": 122.277,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B10-s1-try0/1-C1"
+    },
+    "C2DR": {
+     "writes": 144433,
+     "p50_ms": 4.231,
+     "p99_ms": 14.827,
+     "p999_ms": 141.768,
+     "chunks": 1798,
+     "duty": 0.0206,
+     "during": {
+      "n": 2992,
+      "p50_ms": 4.349,
+      "p99_ms": 19.452
+     },
+     "after_200ms": {
+      "n": 86511,
+      "p50_ms": 4.256,
+      "p99_ms": 14.552
+     },
+     "other": {
+      "n": 54930,
+      "p50_ms": 4.189,
+      "p99_ms": 14.819
+     },
+     "outside": {
+      "n": 141441,
+      "p50_ms": 4.228,
+      "p99_ms": 14.651
+     },
+     "top1pct_share_during": 0.035,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B10-s1-try0/2-C2DR"
+    }
+   },
+   "B11": {
+    "C2DR": {
+     "writes": 144198,
+     "p50_ms": 4.502,
+     "p99_ms": 16.05,
+     "p999_ms": 137.483,
+     "chunks": 1798,
+     "duty": 0.0208,
+     "during": {
+      "n": 2990,
+      "p50_ms": 4.874,
+      "p99_ms": 17.353
+     },
+     "after_200ms": {
+      "n": 86446,
+      "p50_ms": 4.5,
+      "p99_ms": 15.87
+     },
+     "other": {
+      "n": 54762,
+      "p50_ms": 4.484,
+      "p99_ms": 16.208
+     },
+     "outside": {
+      "n": 141208,
+      "p50_ms": 4.494,
+      "p99_ms": 16.016
+     },
+     "top1pct_share_during": 0.024,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B11-s1-try0/1-C2DR"
+    },
+    "C1": {
+     "writes": 144325,
+     "p50_ms": 4.107,
+     "p99_ms": 12.686,
+     "p999_ms": 102.01,
+     "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B11-s1-try0/2-C1"
+    }
+   }
+  }
+ },
+ "resource_failed_blocks_any_attempt": {
+  "C2D": [],
+  "C2DR": []
+ },
+ "capture_reconciliation": [
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B00-s0-try0/0-C2D",
+   "condition": "C2D",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 201666,
+   "acked_tokens": 201666,
+   "sink_tokens": 201666,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.1,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B00-s0-try0/2-C2DR",
+   "condition": "C2DR",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 202581,
+   "acked_tokens": 202581,
+   "sink_tokens": 202581,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.2,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B01-s0-try0/0-C2DR",
+   "condition": "C2DR",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 202616,
+   "acked_tokens": 202616,
+   "sink_tokens": 202616,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.1,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B01-s0-try0/1-C2D",
+   "condition": "C2D",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 201759,
+   "acked_tokens": 201759,
+   "sink_tokens": 201759,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.0,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B02-s0-try0/0-C2DR",
+   "condition": "C2DR",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 202504,
+   "acked_tokens": 202504,
+   "sink_tokens": 202504,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.1,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B02-s0-try0/2-C2D",
+   "condition": "C2D",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 202154,
+   "acked_tokens": 202154,
+   "sink_tokens": 202154,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.1,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B03-s0-try0/1-C2DR",
+   "condition": "C2DR",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 202759,
+   "acked_tokens": 202759,
+   "sink_tokens": 202759,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.0,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B03-s0-try0/2-C2D",
+   "condition": "C2D",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 201322,
+   "acked_tokens": 201322,
+   "sink_tokens": 201322,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.1,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B04-s0-try0/1-C2DR",
+   "condition": "C2DR",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 202826,
+   "acked_tokens": 202826,
+   "sink_tokens": 202826,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.1,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B04-s0-try0/2-C2D",
+   "condition": "C2D",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 202461,
+   "acked_tokens": 202461,
+   "sink_tokens": 202461,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.1,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B05-s0-try0/1-C2D",
+   "condition": "C2D",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 202262,
+   "acked_tokens": 202262,
+   "sink_tokens": 202262,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.0,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B05-s0-try0/2-C2DR",
+   "condition": "C2DR",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 202593,
+   "acked_tokens": 202593,
+   "sink_tokens": 202593,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.1,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B06-s0-try0/0-C2DR",
+   "condition": "C2DR",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 202613,
+   "acked_tokens": 202613,
+   "sink_tokens": 202613,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.1,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B06-s0-try0/2-C2D",
+   "condition": "C2D",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 201908,
+   "acked_tokens": 201908,
+   "sink_tokens": 201908,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.1,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B07-s0-try0/0-C2D",
+   "condition": "C2D",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 202037,
+   "acked_tokens": 202037,
+   "sink_tokens": 202037,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.1,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B07-s0-try0/1-C2DR",
+   "condition": "C2DR",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 202633,
+   "acked_tokens": 202633,
+   "sink_tokens": 202633,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.1,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B08-s0-try0/1-C2D",
+   "condition": "C2D",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 202035,
+   "acked_tokens": 202035,
+   "sink_tokens": 202035,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.1,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B08-s0-try0/2-C2DR",
+   "condition": "C2DR",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 202310,
+   "acked_tokens": 202310,
+   "sink_tokens": 202310,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.1,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try0/0-C2DR",
+   "condition": "C2DR",
+   "selected": false,
+   "block_valid": true,
+   "source_tokens": 202566,
+   "acked_tokens": 202566,
+   "sink_tokens": 202566,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.1,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try0/1-C2D",
+   "condition": "C2D",
+   "selected": false,
+   "block_valid": true,
+   "source_tokens": 201670,
+   "acked_tokens": 201670,
+   "sink_tokens": 201670,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.0,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try1/0-C2DR",
+   "condition": "C2DR",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 202515,
+   "acked_tokens": 202515,
+   "sink_tokens": 202515,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.1,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try1/1-C2D",
+   "condition": "C2D",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 201685,
+   "acked_tokens": 201685,
+   "sink_tokens": 201685,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.1,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B10-s1-try0/0-C2D",
+   "condition": "C2D",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 201779,
+   "acked_tokens": 201779,
+   "sink_tokens": 201779,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.1,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B10-s1-try0/2-C2DR",
+   "condition": "C2DR",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 202915,
+   "acked_tokens": 202915,
+   "sink_tokens": 202915,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.1,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B11-s1-try0/0-C2D",
+   "condition": "C2D",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 202372,
+   "acked_tokens": 202372,
+   "sink_tokens": 202372,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.2,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B11-s1-try0/1-C2DR",
+   "condition": "C2DR",
+   "selected": true,
+   "block_valid": true,
+   "source_tokens": 202775,
+   "acked_tokens": 202775,
+   "sink_tokens": 202775,
+   "unmatched": 0,
+   "observed_s_after_drain": 1.1,
+   "straddle_s": 0.0,
+   "error": null
+  }
+ ],
+ "reset_covariates": {
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B00-s0-try0/0-C2D": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 999902,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B00-s0-try0/1-C1": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 999633,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B00-s0-try0/2-C2DR": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000282,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B01-s0-try0/0-C2DR": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000188,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B01-s0-try0/1-C2D": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000303,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B01-s0-try0/2-C1": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 999175,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B02-s0-try0/0-C2DR": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 999894,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B02-s0-try0/1-C1": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 999908,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B02-s0-try0/2-C2D": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000632,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B03-s0-try0/0-C1": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 999903,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B03-s0-try0/1-C2DR": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 999892,
+   "n_dead_tup": 754,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B03-s0-try0/2-C2D": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000147,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B04-s0-try0/0-C1": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 999466,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B04-s0-try0/1-C2DR": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 999431,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B04-s0-try0/2-C2D": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 999329,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B05-s0-try0/0-C1": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 999622,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B05-s0-try0/1-C2D": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000748,
+   "n_dead_tup": 1233,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B05-s0-try0/2-C2DR": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000003,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B06-s0-try0/0-C2DR": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000164,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B06-s0-try0/1-C1": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000326,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B06-s0-try0/2-C2D": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000490,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B07-s0-try0/0-C2D": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 999729,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B07-s0-try0/1-C2DR": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 999850,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B07-s0-try0/2-C1": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000508,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B08-s0-try0/0-C1": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000368,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B08-s0-try0/1-C2D": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 999553,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B08-s0-try0/2-C2DR": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000739,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try0/0-C2DR": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000033,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try0/1-C2D": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 999189,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try0/2-C1": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000308,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try1/0-C2DR": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000355,
+   "n_dead_tup": 478,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try1/1-C2D": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 999907,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B09-s0-try1/2-C1": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000766,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B10-s1-try0/0-C2D": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000434,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B10-s1-try0/1-C1": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000513,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B10-s1-try0/2-C2DR": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 999608,
+   "n_dead_tup": 1491,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B11-s1-try0/0-C2D": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 999722,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B11-s1-try0/1-C2DR": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 999364,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-b\\run/B11-s1-try0/2-C1": {
+   "heap_bytes": 313442304,
+   "index_bytes": 44941312,
+   "n_live_tup": 1001407,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  }
+ },
+ "overall": "PROTECTED"
+}

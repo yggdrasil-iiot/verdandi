@@ -1,0 +1,85 @@
+{
+  "views": {
+    "public.lot": {
+      "name": "lot",
+      "columns": [
+        "lot_id VARCHAR",
+        "product VARCHAR",
+        "line VARCHAR",
+        "started_at VARCHAR",
+        "state VARCHAR"
+      ]
+    },
+    "public.inspection": {
+      "name": "inspection",
+      "columns": [
+        "insp_id BIGINT",
+        "lot_id VARCHAR",
+        "station VARCHAR",
+        "measured_at VARCHAR",
+        "value DOUBLE",
+        "result VARCHAR"
+      ]
+    },
+    "public.defect": {
+      "name": "defect",
+      "columns": [
+        "defect_id BIGINT",
+        "lot_id VARCHAR",
+        "station VARCHAR",
+        "code VARCHAR",
+        "qty INTEGER"
+      ]
+    }
+  },
+  "consumers": [
+    {
+      "name": "yield",
+      "tables": [
+        "public.inspection",
+        "public.lot"
+      ],
+      "sql": "SELECT l.line, l.product, count(*) AS inspections, count(*) FILTER (WHERE i.result = 'PASS') AS passed FROM inspection i JOIN lot l USING (lot_id) GROUP BY l.line, l.product ORDER BY l.line, l.product"
+    },
+    {
+      "name": "defect_pareto",
+      "tables": [
+        "public.defect"
+      ],
+      "sql": "SELECT station, code, sum(qty) AS qty, count(*) AS records FROM defect GROUP BY station, code ORDER BY qty DESC, station, code"
+    },
+    {
+      "name": "lot_trace",
+      "tables": [
+        "public.lot",
+        "public.inspection",
+        "public.defect"
+      ],
+      "sql": "SELECT 'lot' AS kind, lot_id AS id, '' AS station, state AS detail FROM lot WHERE lot_id = 'L0000042' UNION ALL SELECT 'inspection', insp_id::VARCHAR, station, result FROM inspection WHERE lot_id = 'L0000042' UNION ALL SELECT 'defect', defect_id::VARCHAR, station, code || ':' || qty FROM defect WHERE lot_id = 'L0000042' ORDER BY kind, id"
+    }
+  ],
+  "extra_consumers": [
+    {
+      "name": "station_yield",
+      "tables": [
+        "public.inspection"
+      ],
+      "sql": "SELECT station, count(*) AS inspections, count(*) FILTER (WHERE result = 'PASS') AS passed FROM inspection GROUP BY station ORDER BY station"
+    },
+    {
+      "name": "lot_state_mix",
+      "tables": [
+        "public.lot"
+      ],
+      "sql": "SELECT line, state, count(*) AS lots FROM lot GROUP BY line, state ORDER BY line, state"
+    },
+    {
+      "name": "defect_by_product",
+      "tables": [
+        "public.defect",
+        "public.lot"
+      ],
+      "sql": "SELECT l.product, d.code, sum(d.qty) AS qty FROM defect d JOIN lot l USING (lot_id) GROUP BY l.product, d.code ORDER BY l.product, d.code"
+    }
+  ]
+}

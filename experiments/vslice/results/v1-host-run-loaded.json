@@ -1,0 +1,139 @@
+{
+ "source": "experiments/vslice/evidence/host-run-loaded-20261115",
+ "tolerance_pct_point": 0.5,
+ "quiet_band_pct": [
+  7.07,
+  8.33
+ ],
+ "quiet_reference": {
+  "run": "oracle-hostrun-prE2-1",
+  "R3": {
+   "seconds": 776.7,
+   "chunks": 401,
+   "read_s": 18.5,
+   "judge_s": 79.7,
+   "wait_s": 343.6
+  },
+  "quiet": true,
+  "means": {
+   "processor_time_pct": 7.97,
+   "processor_performance_pct": 283.98,
+   "other_processes_pct": 28.16
+  }
+ },
+ "runs": [
+  {
+   "run": "oracle-hostrun-load-prE2-1",
+   "load": "busy_processes=1",
+   "passed": true,
+   "R3": {
+    "seconds": 987.4,
+    "chunks": 401,
+    "read_s": 25.2,
+    "judge_s": 107.1,
+    "wait_s": 420.6
+   },
+   "window_s": 1607.0,
+   "harness_errors": [],
+   "quiet": false,
+   "summary_host_run": {
+    "start_utc": 1794729048121252600,
+    "end_utc": 1794730655079430200,
+    "n": 319,
+    "processor_time_pct_mean": 15.45,
+    "processor_time_pct_p90": 20.42,
+    "processor_performance_pct_mean": 236.36,
+    "other_processes_pct_mean": 158.14,
+    "quiet": false,
+    "quiet_basis": "provisional, Oracle R2+R3 only: run-wide % Processor Time mean <= 8.33, the top of the fast-group band 7.07-8.33 % of docs/CALIBRATED-R3-REPEAT-20261115.md §6, chosen after the results were seen; that band came from host.csv windows that also covered the preflight and host_after",
+    "errors": []
+   },
+   "series": {
+    "processor_time_pct": {
+     "harness": {
+      "n": 319,
+      "mean": 15.45,
+      "median": 14.38,
+      "p90": 20.42
+     },
+     "recomputed_from_samples": {
+      "n": 319,
+      "mean": 15.45,
+      "median": 14.38,
+      "p90": 20.42
+     },
+     "recomputed_equal": true,
+     "host_csv_run_window": {
+      "n": 320,
+      "mean": 15.44,
+      "median": 14.45,
+      "p90": 20.35
+     },
+     "host_csv_pr68_window": {
+      "n": 328,
+      "mean": 15.42,
+      "median": 14.44,
+      "p90": 20.37
+     },
+     "mean_diff_run_window": 0.01,
+     "mean_diff_pr68_window": 0.03
+    },
+    "processor_performance_pct": {
+     "harness": {
+      "n": 318,
+      "mean": 236.36,
+      "median": 240.21,
+      "p90": 278.73
+     },
+     "recomputed_from_samples": {
+      "n": 318,
+      "mean": 236.36,
+      "median": 240.21,
+      "p90": 278.73
+     },
+     "recomputed_equal": true,
+     "host_csv_run_window": {
+      "n": 319,
+      "mean": 236.62,
+      "median": 237.96,
+      "p90": 278.92
+     },
+     "host_csv_pr68_window": {
+      "n": 327,
+      "mean": 236.9,
+      "median": 238.77,
+      "p90": 280.41
+     },
+     "mean_diff_run_window": -0.26,
+     "mean_diff_pr68_window": -0.54
+    },
+    "other_processes_pct": {
+     "harness": {
+      "n": 319,
+      "mean": 158.14,
+      "median": 156.69,
+      "p90": 185.32
+     },
+     "recomputed_from_samples": {
+      "n": 319,
+      "mean": 158.14,
+      "median": 156.69,
+      "p90": 185.32
+     },
+     "recomputed_equal": true
+    }
+   },
+   "summary_matches_record": true,
+   "within_tolerance_run_window": true,
+   "quiet_under_pr68_window": false,
+   "delta_vs_quiet": {
+    "processor_time_pct": 7.48,
+    "processor_performance_pct": -47.62,
+    "other_processes_pct": 129.98,
+    "R3_seconds": 210.7
+   },
+   "logical_processors": 18,
+   "other_delta_as_host_points": 7.22
+  }
+ ]
+}

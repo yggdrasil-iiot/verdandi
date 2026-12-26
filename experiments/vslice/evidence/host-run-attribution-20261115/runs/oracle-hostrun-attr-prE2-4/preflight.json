@@ -1,0 +1,2232 @@
+{
+ "type": "preflight",
+ "utc": 1794748267446209000,
+ "limits": {
+  "statement_s": 60,
+  "cpu_pct": 50.0,
+  "samples": 3,
+  "fra_pct": 50.0,
+  "archive_keep_min": 60
+ },
+ "problems": [],
+ "containers": [
+  "verdandi-cdc-mssql",
+  "verdandi-cdc-mysql",
+  "verdandi-cdc-mysql-replica",
+  "verdandi-cdc-primary",
+  "verdandi-cdc-sink",
+  "verdandi-cdc-standby",
+  "verdandi-prot-oracle",
+  "verdandi-prot-oracle-tcps"
+ ],
+ "long_statements": {
+  "verdandi-cdc-primary": [],
+  "verdandi-cdc-standby": [],
+  "verdandi-cdc-sink": [],
+  "verdandi-cdc-mysql": [],
+  "verdandi-cdc-mysql-replica": [],
+  "verdandi-cdc-mssql": [],
+  "verdandi-prot-oracle": []
+ },
+ "container_cpu_pct": {
+  "verdandi-cdc-mssql": [
+   2.87,
+   2.94,
+   2.79
+  ],
+  "verdandi-cdc-sink": [
+   0.0,
+   0.0,
+   0.01
+  ],
+  "verdandi-prot-oracle": [
+   1.51,
+   1.57,
+   4.15
+  ],
+  "verdandi-cdc-mysql": [
+   0.4,
+   0.4,
+   0.39
+  ],
+  "verdandi-cdc-mysql-replica": [
+   0.43,
+   0.41,
+   0.39
+  ],
+  "verdandi-cdc-primary": [
+   0.0,
+   0.0,
+   0.01
+  ],
+  "verdandi-prot-oracle-tcps": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "verdandi-cdc-standby": [
+   0.0,
+   0.0,
+   0.01
+  ]
+ },
+ "oracle_fra": {
+  "before": {
+   "limit_mb": 8192.0,
+   "used_mb": 1587.7,
+   "reclaimable_mb": 0.0,
+   "files": 10
+  },
+  "other_sessions": [],
+  "consumer_positions": {
+   "positions": [
+    {
+     "container": "verdandi-cdc-sink",
+     "db": "verdandivs_oracle",
+     "slot": "vs_reconcile",
+     "commit_scn": 22938113,
+     "restart_scn": 23346388,
+     "scn": 22938113
+    }
+   ],
+   "absent": [
+    "verdandi-prot-sink: no container"
+   ]
+  },
+  "cleanup": {
+   "bound_scn": 22938113,
+   "through_sequence": 293,
+   "deleted": 4
+  },
+  "after": {
+   "limit_mb": 8192.0,
+   "used_mb": 893.1,
+   "reclaimable_mb": 0.0,
+   "files": 6
+  }
+ },
+ "host_before": {
+  "label": "before",
+  "utc": 1794748285492521200,
+  "errors": [],
+  "settings": {
+   "calibration_reps": 5,
+   "samples": 5
+  },
+  "power": {
+   "scheme": {
+    "guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+    "name": "균형 조정",
+    "raw": "전원 구성표 GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (균형 조정)",
+    "exit": 0
+   },
+   "overlay": {
+    "effective": "ded574b5-45a0-4f42-8737-46345c09c238",
+    "actual": "ded574b5-45a0-4f42-8737-46345c09c238"
+   },
+   "ac_line": "ac",
+   "battery_pct": 98,
+   "battery_flag": 1,
+   "battery_saver": false
+  },
+  "counters": {
+   "counters": [
+    "\\Processor Information(_Total)\\% Processor Performance",
+    "\\Processor Information(_Total)\\% Processor Time"
+   ],
+   "interval_s": 1,
+   "samples": [
+    {
+     "time": "11/15/2026 22:11:26.972",
+     "processor_performance_pct": 284.084,
+     "processor_time_pct": 1.829
+    },
+    {
+     "time": "11/15/2026 22:11:27.979",
+     "processor_performance_pct": 328.504,
+     "processor_time_pct": 7.331
+    },
+    {
+     "time": "11/15/2026 22:11:28.986",
+     "processor_performance_pct": 272.936,
+     "processor_time_pct": 4.481
+    },
+    {
+     "time": "11/15/2026 22:11:29.993",
+     "processor_performance_pct": 279.096,
+     "processor_time_pct": 4.048
+    },
+    {
+     "time": "11/15/2026 22:11:31.000",
+     "processor_performance_pct": 280.696,
+     "processor_time_pct": 2.766
+    }
+   ],
+   "processor_performance_pct_median": 280.696,
+   "processor_time_pct_median": 4.048
+  },
+  "lp_efficiency_class": {
+   "0": 1,
+   "1": 1,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0,
+   "10": 1,
+   "11": 1,
+   "12": 1,
+   "13": 1,
+   "14": 1,
+   "15": 1,
+   "16": 0,
+   "17": 0
+  },
+  "calibration": {
+   "version": 1,
+   "reps": 5,
+   "python": "3.13.5",
+   "utc_start": 1794748291003956200,
+   "kernels": {
+    "py_lcg": {
+     "work": 4000000,
+     "check": [
+      "2611398272"
+     ],
+     "check_ok": true,
+     "runs": [
+      {
+       "wall_ms": 482.12,
+       "cpu_ms": 468.75,
+       "lp": [
+        13,
+        12
+       ]
+      },
+      {
+       "wall_ms": 482.29,
+       "cpu_ms": 468.75,
+       "lp": [
+        12,
+        11
+       ]
+      },
+      {
+       "wall_ms": 489.9,
+       "cpu_ms": 468.75,
+       "lp": [
+        11,
+        11
+       ]
+      },
+      {
+       "wall_ms": 516.15,
+       "cpu_ms": 515.62,
+       "lp": [
+        11,
+        11
+       ]
+      },
+      {
+       "wall_ms": 494.06,
+       "cpu_ms": 453.12,
+       "lp": [
+        11,
+        13
+       ]
+      }
+     ],
+     "wall_ms_median": 489.9,
+     "wall_ms_min": 482.12,
+     "wall_ms_max": 516.15,
+     "cpu_ms_median": 468.75,
+     "cpu_ms_total": 2374.99,
+     "wall_ms_total": 2464.52,
+     "cpu_per_wall": 0.9637,
+     "spread_pct": 6.95
+    },
+    "sha256_1mib": {
+     "work": 1000,
+     "check": [
+      "55b86f60846f1615"
+     ],
+     "check_ok": true,
+     "runs": [
+      {
+       "wall_ms": 529.58,
+       "cpu_ms": 468.75,
+       "lp": [
+        13,
+        13
+       ]
+      },
+      {
+       "wall_ms": 521.88,
+       "cpu_ms": 468.75,
+       "lp": [
+        13,
+        12
+       ]
+      },
+      {
+       "wall_ms": 528.8,
+       "cpu_ms": 500.0,
+       "lp": [
+        12,
+        13
+       ]
+      },
+      {
+       "wall_ms": 527.09,
+       "cpu_ms": 484.38,
+       "lp": [
+        13,
+        13
+       ]
+      },
+      {
+       "wall_ms": 526.52,
+       "cpu_ms": 500.0,
+       "lp": [
+        13,
+        13
+       ]
+      }
+     ],
+     "wall_ms_median": 527.09,
+     "wall_ms_min": 521.88,
+     "wall_ms_max": 529.58,
+     "cpu_ms_median": 484.38,
+     "cpu_ms_total": 2421.88,
+     "wall_ms_total": 2633.87,
+     "cpu_per_wall": 0.9195,
+     "spread_pct": 1.46
+    }
+   },
+   "utc_end": 1794748296102884600
+  }
+ },
+ "passed": true,
+ "host_run": {
+  "start_utc": 1794748296102902300,
+  "end_utc": 1794749706504260300,
+  "interval_s": 5,
+  "counters": [
+   "\\Processor(_Total)\\% Processor Time",
+   "\\Processor Information(_Total)\\% Processor Performance",
+   "\\Process(*)\\% Processor Time",
+   "\\Process(*)\\ID Process"
+  ],
+  "errors": [],
+  "processor_time_pct": {
+   "n": 279,
+   "mean": 9.12,
+   "median": 8.21,
+   "p90": 13.76
+  },
+  "processor_performance_pct": {
+   "n": 279,
+   "mean": 284.07,
+   "median": 297.12,
+   "p90": 311.69
+  },
+  "other_processes_pct": {
+   "n": 279,
+   "mean": 54.63,
+   "median": 56.35,
+   "p90": 77.21
+  },
+  "samples_total": 280,
+  "quiet": false,
+  "quiet_basis": "provisional, Oracle R2+R3 only: run-wide % Processor Time mean <= 8.33, the top of the fast-group band 7.07-8.33 % of docs/CALIBRATED-R3-REPEAT-20261115.md §6, chosen after the results were seen; that band came from host.csv windows that also covered the preflight and host_after",
+  "samples": [
+   {
+    "t": 1794748301.701,
+    "processor_time_pct": null,
+    "processor_performance_pct": null,
+    "other_processes_pct": null
+   },
+   {
+    "t": 1794748306.741,
+    "processor_time_pct": 6.053,
+    "processor_performance_pct": 274.296,
+    "other_processes_pct": 76.795
+   },
+   {
+    "t": 1794748311.766,
+    "processor_time_pct": 6.56,
+    "processor_performance_pct": 299.033,
+    "other_processes_pct": 66.854
+   },
+   {
+    "t": 1794748316.784,
+    "processor_time_pct": 20.307,
+    "processor_performance_pct": 275.815,
+    "other_processes_pct": 64.778
+   },
+   {
+    "t": 1794748321.799,
+    "processor_time_pct": 12.559,
+    "processor_performance_pct": 227.336,
+    "other_processes_pct": 61.375
+   },
+   {
+    "t": 1794748326.814,
+    "processor_time_pct": 14.114,
+    "processor_performance_pct": 215.051,
+    "other_processes_pct": 71.035
+   },
+   {
+    "t": 1794748331.841,
+    "processor_time_pct": 10.478,
+    "processor_performance_pct": 324.147,
+    "other_processes_pct": 59.37
+   },
+   {
+    "t": 1794748336.868,
+    "processor_time_pct": 9.782,
+    "processor_performance_pct": 327.953,
+    "other_processes_pct": 58.43
+   },
+   {
+    "t": 1794748341.895,
+    "processor_time_pct": 10.9,
+    "processor_performance_pct": 308.039,
+    "other_processes_pct": 66.514
+   },
+   {
+    "t": 1794748346.911,
+    "processor_time_pct": 9.361,
+    "processor_performance_pct": 298.119,
+    "other_processes_pct": 51.091
+   },
+   {
+    "t": 1794748351.939,
+    "processor_time_pct": 8.813,
+    "processor_performance_pct": 305.606,
+    "other_processes_pct": 48.166
+   },
+   {
+    "t": 1794748356.954,
+    "processor_time_pct": 8.868,
+    "processor_performance_pct": 298.693,
+    "other_processes_pct": 53.9
+   },
+   {
+    "t": 1794748361.983,
+    "processor_time_pct": 7.984,
+    "processor_performance_pct": 302.468,
+    "other_processes_pct": 38.215
+   },
+   {
+    "t": 1794748367.025,
+    "processor_time_pct": 7.743,
+    "processor_performance_pct": 302.762,
+    "other_processes_pct": 33.467
+   },
+   {
+    "t": 1794748372.046,
+    "processor_time_pct": 7.72,
+    "processor_performance_pct": 297.862,
+    "other_processes_pct": 25.521
+   },
+   {
+    "t": 1794748377.067,
+    "processor_time_pct": 12.224,
+    "processor_performance_pct": 257.863,
+    "other_processes_pct": 36.099
+   },
+   {
+    "t": 1794748382.074,
+    "processor_time_pct": 10.127,
+    "processor_performance_pct": 261.232,
+    "other_processes_pct": 29.334
+   },
+   {
+    "t": 1794748387.081,
+    "processor_time_pct": 9.316,
+    "processor_performance_pct": 273.764,
+    "other_processes_pct": 19.347
+   },
+   {
+    "t": 1794748392.101,
+    "processor_time_pct": 9.855,
+    "processor_performance_pct": 274.926,
+    "other_processes_pct": 23.967
+   },
+   {
+    "t": 1794748397.111,
+    "processor_time_pct": 10.288,
+    "processor_performance_pct": 264.953,
+    "other_processes_pct": 37.111
+   },
+   {
+    "t": 1794748402.148,
+    "processor_time_pct": 9.595,
+    "processor_performance_pct": 270.357,
+    "other_processes_pct": 20.783
+   },
+   {
+    "t": 1794748407.313,
+    "processor_time_pct": 10.947,
+    "processor_performance_pct": 272.081,
+    "other_processes_pct": 71.693
+   },
+   {
+    "t": 1794748412.33,
+    "processor_time_pct": 8.423,
+    "processor_performance_pct": 288.263,
+    "other_processes_pct": 76.937
+   },
+   {
+    "t": 1794748417.38,
+    "processor_time_pct": 6.931,
+    "processor_performance_pct": 312.788,
+    "other_processes_pct": 60.327
+   },
+   {
+    "t": 1794748422.399,
+    "processor_time_pct": 7.132,
+    "processor_performance_pct": 308.934,
+    "other_processes_pct": 61.958
+   },
+   {
+    "t": 1794748427.439,
+    "processor_time_pct": 7.1,
+    "processor_performance_pct": 310.302,
+    "other_processes_pct": 60.452
+   },
+   {
+    "t": 1794748432.458,
+    "processor_time_pct": 6.856,
+    "processor_performance_pct": 307.175,
+    "other_processes_pct": 58.522
+   },
+   {
+    "t": 1794748437.516,
+    "processor_time_pct": 5.936,
+    "processor_performance_pct": 300.152,
+    "other_processes_pct": 69.196
+   },
+   {
+    "t": 1794748442.583,
+    "processor_time_pct": 6.866,
+    "processor_performance_pct": 301.774,
+    "other_processes_pct": 62.295
+   },
+   {
+    "t": 1794748447.59,
+    "processor_time_pct": 6.457,
+    "processor_performance_pct": 305.895,
+    "other_processes_pct": 65.529
+   },
+   {
+    "t": 1794748452.596,
+    "processor_time_pct": 9.704,
+    "processor_performance_pct": 338.898,
+    "other_processes_pct": 62.117
+   },
+   {
+    "t": 1794748457.605,
+    "processor_time_pct": 10.415,
+    "processor_performance_pct": 274.143,
+    "other_processes_pct": 61.456
+   },
+   {
+    "t": 1794748462.611,
+    "processor_time_pct": 9.909,
+    "processor_performance_pct": 257.697,
+    "other_processes_pct": 68.036
+   },
+   {
+    "t": 1794748467.625,
+    "processor_time_pct": 11.333,
+    "processor_performance_pct": 246.571,
+    "other_processes_pct": 67.941
+   },
+   {
+    "t": 1794748472.761,
+    "processor_time_pct": 18.64,
+    "processor_performance_pct": 173.369,
+    "other_processes_pct": 62.059
+   },
+   {
+    "t": 1794748477.773,
+    "processor_time_pct": 14.465,
+    "processor_performance_pct": 197.426,
+    "other_processes_pct": 48.942
+   },
+   {
+    "t": 1794748482.781,
+    "processor_time_pct": 10.341,
+    "processor_performance_pct": 265.422,
+    "other_processes_pct": 34.324
+   },
+   {
+    "t": 1794748487.797,
+    "processor_time_pct": 6.98,
+    "processor_performance_pct": 283.98,
+    "other_processes_pct": 32.397
+   },
+   {
+    "t": 1794748492.816,
+    "processor_time_pct": 7.291,
+    "processor_performance_pct": 299.783,
+    "other_processes_pct": 20.233
+   },
+   {
+    "t": 1794748497.869,
+    "processor_time_pct": 3.197,
+    "processor_performance_pct": 296.956,
+    "other_processes_pct": 18.247
+   },
+   {
+    "t": 1794748502.915,
+    "processor_time_pct": 7.406,
+    "processor_performance_pct": 303.097,
+    "other_processes_pct": 45.824
+   },
+   {
+    "t": 1794748507.941,
+    "processor_time_pct": 6.043,
+    "processor_performance_pct": 311.069,
+    "other_processes_pct": 18.342
+   },
+   {
+    "t": 1794748512.956,
+    "processor_time_pct": 5.878,
+    "processor_performance_pct": 315.385,
+    "other_processes_pct": 17.447
+   },
+   {
+    "t": 1794748517.973,
+    "processor_time_pct": 5.306,
+    "processor_performance_pct": 308.812,
+    "other_processes_pct": 19.62
+   },
+   {
+    "t": 1794748522.994,
+    "processor_time_pct": 7.715,
+    "processor_performance_pct": 305.401,
+    "other_processes_pct": 59.749
+   },
+   {
+    "t": 1794748528.006,
+    "processor_time_pct": 7.972,
+    "processor_performance_pct": 309.497,
+    "other_processes_pct": 71.71
+   },
+   {
+    "t": 1794748533.024,
+    "processor_time_pct": 8.933,
+    "processor_performance_pct": 311.622,
+    "other_processes_pct": 62.268
+   },
+   {
+    "t": 1794748538.044,
+    "processor_time_pct": 8.55,
+    "processor_performance_pct": 309.446,
+    "other_processes_pct": 66.616
+   },
+   {
+    "t": 1794748543.06,
+    "processor_time_pct": 10.138,
+    "processor_performance_pct": 312.503,
+    "other_processes_pct": 76.313
+   },
+   {
+    "t": 1794748548.067,
+    "processor_time_pct": 7.81,
+    "processor_performance_pct": 310.589,
+    "other_processes_pct": 54.305
+   },
+   {
+    "t": 1794748553.072,
+    "processor_time_pct": 8.116,
+    "processor_performance_pct": 302.282,
+    "other_processes_pct": 63.06
+   },
+   {
+    "t": 1794748558.078,
+    "processor_time_pct": 7.54,
+    "processor_performance_pct": 303.948,
+    "other_processes_pct": 71.478
+   },
+   {
+    "t": 1794748563.093,
+    "processor_time_pct": 8.736,
+    "processor_performance_pct": 311.187,
+    "other_processes_pct": 62.619
+   },
+   {
+    "t": 1794748568.107,
+    "processor_time_pct": 9.04,
+    "processor_performance_pct": 312.062,
+    "other_processes_pct": 64.195
+   },
+   {
+    "t": 1794748573.127,
+    "processor_time_pct": 7.526,
+    "processor_performance_pct": 312.306,
+    "other_processes_pct": 56.346
+   },
+   {
+    "t": 1794748578.137,
+    "processor_time_pct": 6.534,
+    "processor_performance_pct": 311.491,
+    "other_processes_pct": 53.325
+   },
+   {
+    "t": 1794748583.152,
+    "processor_time_pct": 6.592,
+    "processor_performance_pct": 305.468,
+    "other_processes_pct": 42.065
+   },
+   {
+    "t": 1794748588.164,
+    "processor_time_pct": 6.895,
+    "processor_performance_pct": 314.682,
+    "other_processes_pct": 40.526
+   },
+   {
+    "t": 1794748593.186,
+    "processor_time_pct": 6.323,
+    "processor_performance_pct": 312.646,
+    "other_processes_pct": 28.933
+   },
+   {
+    "t": 1794748598.193,
+    "processor_time_pct": 7.649,
+    "processor_performance_pct": 310.615,
+    "other_processes_pct": 34.95
+   },
+   {
+    "t": 1794748603.212,
+    "processor_time_pct": 5.945,
+    "processor_performance_pct": 311.258,
+    "other_processes_pct": 18.991
+   },
+   {
+    "t": 1794748608.224,
+    "processor_time_pct": 5.075,
+    "processor_performance_pct": 308.684,
+    "other_processes_pct": 28.062
+   },
+   {
+    "t": 1794748613.243,
+    "processor_time_pct": 4.923,
+    "processor_performance_pct": 299.847,
+    "other_processes_pct": 18.988
+   },
+   {
+    "t": 1794748618.258,
+    "processor_time_pct": 6.187,
+    "processor_performance_pct": 314.994,
+    "other_processes_pct": 15.889
+   },
+   {
+    "t": 1794748623.275,
+    "processor_time_pct": 6.154,
+    "processor_performance_pct": 303.527,
+    "other_processes_pct": 20.247
+   },
+   {
+    "t": 1794748628.292,
+    "processor_time_pct": 5.853,
+    "processor_performance_pct": 303.896,
+    "other_processes_pct": 17.127
+   },
+   {
+    "t": 1794748633.303,
+    "processor_time_pct": 6.174,
+    "processor_performance_pct": 309.949,
+    "other_processes_pct": 26.194
+   },
+   {
+    "t": 1794748638.323,
+    "processor_time_pct": 8.504,
+    "processor_performance_pct": 298.102,
+    "other_processes_pct": 84.977
+   },
+   {
+    "t": 1794748643.343,
+    "processor_time_pct": 8.949,
+    "processor_performance_pct": 309.743,
+    "other_processes_pct": 68.159
+   },
+   {
+    "t": 1794748648.355,
+    "processor_time_pct": 11.369,
+    "processor_performance_pct": 278.807,
+    "other_processes_pct": 82.933
+   },
+   {
+    "t": 1794748653.377,
+    "processor_time_pct": 12.749,
+    "processor_performance_pct": 245.93,
+    "other_processes_pct": 106.091
+   },
+   {
+    "t": 1794748658.39,
+    "processor_time_pct": 9.149,
+    "processor_performance_pct": 292.14,
+    "other_processes_pct": 63.269
+   },
+   {
+    "t": 1794748663.399,
+    "processor_time_pct": 8.275,
+    "processor_performance_pct": 309.964,
+    "other_processes_pct": 63.646
+   },
+   {
+    "t": 1794748668.408,
+    "processor_time_pct": 6.687,
+    "processor_performance_pct": 306.585,
+    "other_processes_pct": 57.079
+   },
+   {
+    "t": 1794748673.43,
+    "processor_time_pct": 6.989,
+    "processor_performance_pct": 297.831,
+    "other_processes_pct": 56.937
+   },
+   {
+    "t": 1794748678.451,
+    "processor_time_pct": 8.98,
+    "processor_performance_pct": 311.405,
+    "other_processes_pct": 60.369
+   },
+   {
+    "t": 1794748683.47,
+    "processor_time_pct": 8.045,
+    "processor_performance_pct": 305.799,
+    "other_processes_pct": 63.817
+   },
+   {
+    "t": 1794748688.492,
+    "processor_time_pct": 7.749,
+    "processor_performance_pct": 302.412,
+    "other_processes_pct": 51.959
+   },
+   {
+    "t": 1794748693.505,
+    "processor_time_pct": 5.771,
+    "processor_performance_pct": 296.592,
+    "other_processes_pct": 43.33
+   },
+   {
+    "t": 1794748698.515,
+    "processor_time_pct": 8.051,
+    "processor_performance_pct": 296.369,
+    "other_processes_pct": 42.414
+   },
+   {
+    "t": 1794748703.529,
+    "processor_time_pct": 6.173,
+    "processor_performance_pct": 288.967,
+    "other_processes_pct": 31.472
+   },
+   {
+    "t": 1794748708.541,
+    "processor_time_pct": 7.116,
+    "processor_performance_pct": 309.044,
+    "other_processes_pct": 30.24
+   },
+   {
+    "t": 1794748713.548,
+    "processor_time_pct": 6.381,
+    "processor_performance_pct": 308.633,
+    "other_processes_pct": 21.845
+   },
+   {
+    "t": 1794748718.569,
+    "processor_time_pct": 6.165,
+    "processor_performance_pct": 303.276,
+    "other_processes_pct": 19.289
+   },
+   {
+    "t": 1794748723.593,
+    "processor_time_pct": 3.957,
+    "processor_performance_pct": 285.286,
+    "other_processes_pct": 19.599
+   },
+   {
+    "t": 1794748728.606,
+    "processor_time_pct": 6.916,
+    "processor_performance_pct": 309.963,
+    "other_processes_pct": 25.561
+   },
+   {
+    "t": 1794748733.621,
+    "processor_time_pct": 6.277,
+    "processor_performance_pct": 295.673,
+    "other_processes_pct": 20.87
+   },
+   {
+    "t": 1794748738.63,
+    "processor_time_pct": 6.387,
+    "processor_performance_pct": 311.803,
+    "other_processes_pct": 23.707
+   },
+   {
+    "t": 1794748743.649,
+    "processor_time_pct": 6.602,
+    "processor_performance_pct": 306.731,
+    "other_processes_pct": 18.995
+   },
+   {
+    "t": 1794748748.659,
+    "processor_time_pct": 6.974,
+    "processor_performance_pct": 303.095,
+    "other_processes_pct": 51.46
+   },
+   {
+    "t": 1794748753.668,
+    "processor_time_pct": 8.508,
+    "processor_performance_pct": 289.29,
+    "other_processes_pct": 80.159
+   },
+   {
+    "t": 1794748758.693,
+    "processor_time_pct": 6.253,
+    "processor_performance_pct": 303.752,
+    "other_processes_pct": 64.997
+   },
+   {
+    "t": 1794748763.706,
+    "processor_time_pct": 6.932,
+    "processor_performance_pct": 306.167,
+    "other_processes_pct": 58.906
+   },
+   {
+    "t": 1794748768.72,
+    "processor_time_pct": 6.62,
+    "processor_performance_pct": 305.325,
+    "other_processes_pct": 55.779
+   },
+   {
+    "t": 1794748773.736,
+    "processor_time_pct": 6.789,
+    "processor_performance_pct": 308.211,
+    "other_processes_pct": 61.056
+   },
+   {
+    "t": 1794748778.746,
+    "processor_time_pct": 7.302,
+    "processor_performance_pct": 306.591,
+    "other_processes_pct": 58.946
+   },
+   {
+    "t": 1794748783.761,
+    "processor_time_pct": 5.553,
+    "processor_performance_pct": 301.028,
+    "other_processes_pct": 47.665
+   },
+   {
+    "t": 1794748788.78,
+    "processor_time_pct": 6.116,
+    "processor_performance_pct": 301.972,
+    "other_processes_pct": 73.163
+   },
+   {
+    "t": 1794748793.795,
+    "processor_time_pct": 6.835,
+    "processor_performance_pct": 302.042,
+    "other_processes_pct": 57.02
+   },
+   {
+    "t": 1794748798.816,
+    "processor_time_pct": 5.617,
+    "processor_performance_pct": 300.794,
+    "other_processes_pct": 48.86
+   },
+   {
+    "t": 1794748803.836,
+    "processor_time_pct": 7.01,
+    "processor_performance_pct": 308.228,
+    "other_processes_pct": 51.665
+   },
+   {
+    "t": 1794748808.847,
+    "processor_time_pct": 4.467,
+    "processor_performance_pct": 302.66,
+    "other_processes_pct": 32.116
+   },
+   {
+    "t": 1794748813.853,
+    "processor_time_pct": 5.156,
+    "processor_performance_pct": 301.981,
+    "other_processes_pct": 32.152
+   },
+   {
+    "t": 1794748818.872,
+    "processor_time_pct": 4.521,
+    "processor_performance_pct": 309.13,
+    "other_processes_pct": 24.592
+   },
+   {
+    "t": 1794748823.879,
+    "processor_time_pct": 4.096,
+    "processor_performance_pct": 298.285,
+    "other_processes_pct": 24.964
+   },
+   {
+    "t": 1794748828.889,
+    "processor_time_pct": 3.346,
+    "processor_performance_pct": 292.971,
+    "other_processes_pct": 23.704
+   },
+   {
+    "t": 1794748833.902,
+    "processor_time_pct": 5.641,
+    "processor_performance_pct": 311.019,
+    "other_processes_pct": 28.988
+   },
+   {
+    "t": 1794748838.918,
+    "processor_time_pct": 12.629,
+    "processor_performance_pct": 283.14,
+    "other_processes_pct": 24.296
+   },
+   {
+    "t": 1794748843.938,
+    "processor_time_pct": 3.831,
+    "processor_performance_pct": 304.957,
+    "other_processes_pct": 10.893
+   },
+   {
+    "t": 1794748848.977,
+    "processor_time_pct": 15.916,
+    "processor_performance_pct": 207.982,
+    "other_processes_pct": 36.59
+   },
+   {
+    "t": 1794748853.991,
+    "processor_time_pct": 10.121,
+    "processor_performance_pct": 223.261,
+    "other_processes_pct": 23.374
+   },
+   {
+    "t": 1794748859.034,
+    "processor_time_pct": 7.954,
+    "processor_performance_pct": 287.102,
+    "other_processes_pct": 20.451
+   },
+   {
+    "t": 1794748864.064,
+    "processor_time_pct": 11.482,
+    "processor_performance_pct": 291.391,
+    "other_processes_pct": 76.715
+   },
+   {
+    "t": 1794748869.082,
+    "processor_time_pct": 10.661,
+    "processor_performance_pct": 291.217,
+    "other_processes_pct": 71.312
+   },
+   {
+    "t": 1794748874.103,
+    "processor_time_pct": 9.945,
+    "processor_performance_pct": 297.933,
+    "other_processes_pct": 56.948
+   },
+   {
+    "t": 1794748879.126,
+    "processor_time_pct": 9.424,
+    "processor_performance_pct": 294.857,
+    "other_processes_pct": 70.304
+   },
+   {
+    "t": 1794748884.152,
+    "processor_time_pct": 9.18,
+    "processor_performance_pct": 297.121,
+    "other_processes_pct": 66.522
+   },
+   {
+    "t": 1794748889.165,
+    "processor_time_pct": 8.967,
+    "processor_performance_pct": 298.133,
+    "other_processes_pct": 60.781
+   },
+   {
+    "t": 1794748894.183,
+    "processor_time_pct": 10.504,
+    "processor_performance_pct": 299.701,
+    "other_processes_pct": 60.102
+   },
+   {
+    "t": 1794748899.19,
+    "processor_time_pct": 8.229,
+    "processor_performance_pct": 296.866,
+    "other_processes_pct": 59.285
+   },
+   {
+    "t": 1794748904.207,
+    "processor_time_pct": 11.801,
+    "processor_performance_pct": 268.015,
+    "other_processes_pct": 65.409
+   },
+   {
+    "t": 1794748909.226,
+    "processor_time_pct": 11.408,
+    "processor_performance_pct": 268.406,
+    "other_processes_pct": 59.765
+   },
+   {
+    "t": 1794748914.247,
+    "processor_time_pct": 11.919,
+    "processor_performance_pct": 277.593,
+    "other_processes_pct": 62.248
+   },
+   {
+    "t": 1794748919.264,
+    "processor_time_pct": 11.321,
+    "processor_performance_pct": 274.856,
+    "other_processes_pct": 59.788
+   },
+   {
+    "t": 1794748924.274,
+    "processor_time_pct": 11.888,
+    "processor_performance_pct": 273.68,
+    "other_processes_pct": 64.252
+   },
+   {
+    "t": 1794748929.292,
+    "processor_time_pct": 15.546,
+    "processor_performance_pct": 227.364,
+    "other_processes_pct": 140.434
+   },
+   {
+    "t": 1794748934.313,
+    "processor_time_pct": 10.237,
+    "processor_performance_pct": 259.107,
+    "other_processes_pct": 42.634
+   },
+   {
+    "t": 1794748939.332,
+    "processor_time_pct": 10.42,
+    "processor_performance_pct": 274.692,
+    "other_processes_pct": 37.361
+   },
+   {
+    "t": 1794748944.348,
+    "processor_time_pct": 10.309,
+    "processor_performance_pct": 263.812,
+    "other_processes_pct": 47.035
+   },
+   {
+    "t": 1794748949.362,
+    "processor_time_pct": 5.728,
+    "processor_performance_pct": 301.865,
+    "other_processes_pct": 20.257
+   },
+   {
+    "t": 1794748954.383,
+    "processor_time_pct": 13.194,
+    "processor_performance_pct": 237.069,
+    "other_processes_pct": 28.313
+   },
+   {
+    "t": 1794748959.406,
+    "processor_time_pct": 7.171,
+    "processor_performance_pct": 237.83,
+    "other_processes_pct": 27.999
+   },
+   {
+    "t": 1794748964.421,
+    "processor_time_pct": 12.664,
+    "processor_performance_pct": 235.334,
+    "other_processes_pct": 27.728
+   },
+   {
+    "t": 1794748969.432,
+    "processor_time_pct": 11.182,
+    "processor_performance_pct": 200.323,
+    "other_processes_pct": 34.924
+   },
+   {
+    "t": 1794748974.45,
+    "processor_time_pct": 7.197,
+    "processor_performance_pct": 314.463,
+    "other_processes_pct": 35.19
+   },
+   {
+    "t": 1794748979.47,
+    "processor_time_pct": 16.016,
+    "processor_performance_pct": 231.404,
+    "other_processes_pct": 97.731
+   },
+   {
+    "t": 1794748984.492,
+    "processor_time_pct": 10.983,
+    "processor_performance_pct": 209.749,
+    "other_processes_pct": 77.471
+   },
+   {
+    "t": 1794748989.55,
+    "processor_time_pct": 7.699,
+    "processor_performance_pct": 320.859,
+    "other_processes_pct": 69.805
+   },
+   {
+    "t": 1794748994.56,
+    "processor_time_pct": 16.425,
+    "processor_performance_pct": 224.144,
+    "other_processes_pct": 91.078
+   },
+   {
+    "t": 1794748999.576,
+    "processor_time_pct": 15.969,
+    "processor_performance_pct": 188.336,
+    "other_processes_pct": 139.544
+   },
+   {
+    "t": 1794749004.591,
+    "processor_time_pct": 14.873,
+    "processor_performance_pct": 238.774,
+    "other_processes_pct": 138.647
+   },
+   {
+    "t": 1794749009.611,
+    "processor_time_pct": 17.172,
+    "processor_performance_pct": 185.769,
+    "other_processes_pct": 70.032
+   },
+   {
+    "t": 1794749014.63,
+    "processor_time_pct": 14.146,
+    "processor_performance_pct": 196.282,
+    "other_processes_pct": 64.442
+   },
+   {
+    "t": 1794749019.644,
+    "processor_time_pct": 8.525,
+    "processor_performance_pct": 301.489,
+    "other_processes_pct": 63.58
+   },
+   {
+    "t": 1794749024.656,
+    "processor_time_pct": 12.241,
+    "processor_performance_pct": 257.692,
+    "other_processes_pct": 57.051
+   },
+   {
+    "t": 1794749029.683,
+    "processor_time_pct": 10.493,
+    "processor_performance_pct": 289.02,
+    "other_processes_pct": 63.4
+   },
+   {
+    "t": 1794749034.701,
+    "processor_time_pct": 7.461,
+    "processor_performance_pct": 285.364,
+    "other_processes_pct": 55.742
+   },
+   {
+    "t": 1794749039.708,
+    "processor_time_pct": 9.606,
+    "processor_performance_pct": 282.189,
+    "other_processes_pct": 45.561
+   },
+   {
+    "t": 1794749044.724,
+    "processor_time_pct": 6.583,
+    "processor_performance_pct": 280.087,
+    "other_processes_pct": 48.906
+   },
+   {
+    "t": 1794749049.763,
+    "processor_time_pct": 13.756,
+    "processor_performance_pct": 275.804,
+    "other_processes_pct": 53.638
+   },
+   {
+    "t": 1794749054.815,
+    "processor_time_pct": 4.41,
+    "processor_performance_pct": 295.277,
+    "other_processes_pct": 22.269
+   },
+   {
+    "t": 1794749059.867,
+    "processor_time_pct": 7.065,
+    "processor_performance_pct": 312.442,
+    "other_processes_pct": 27.834
+   },
+   {
+    "t": 1794749064.903,
+    "processor_time_pct": 9.472,
+    "processor_performance_pct": 276.97,
+    "other_processes_pct": 46.229
+   },
+   {
+    "t": 1794749069.943,
+    "processor_time_pct": 2.738,
+    "processor_performance_pct": 290.575,
+    "other_processes_pct": 13.331
+   },
+   {
+    "t": 1794749074.957,
+    "processor_time_pct": 7.212,
+    "processor_performance_pct": 315.147,
+    "other_processes_pct": 23.374
+   },
+   {
+    "t": 1794749080.002,
+    "processor_time_pct": 4.334,
+    "processor_performance_pct": 306.38,
+    "other_processes_pct": 17.344
+   },
+   {
+    "t": 1794749085.028,
+    "processor_time_pct": 10.144,
+    "processor_performance_pct": 265.528,
+    "other_processes_pct": 39.168
+   },
+   {
+    "t": 1794749090.067,
+    "processor_time_pct": 8.39,
+    "processor_performance_pct": 312.072,
+    "other_processes_pct": 53.953
+   },
+   {
+    "t": 1794749095.074,
+    "processor_time_pct": 10.815,
+    "processor_performance_pct": 294.894,
+    "other_processes_pct": 79.268
+   },
+   {
+    "t": 1794749100.102,
+    "processor_time_pct": 9.229,
+    "processor_performance_pct": 280.095,
+    "other_processes_pct": 72.713
+   },
+   {
+    "t": 1794749105.113,
+    "processor_time_pct": 10.088,
+    "processor_performance_pct": 280.171,
+    "other_processes_pct": 58.936
+   },
+   {
+    "t": 1794749110.129,
+    "processor_time_pct": 10.405,
+    "processor_performance_pct": 297.932,
+    "other_processes_pct": 72.583
+   },
+   {
+    "t": 1794749115.138,
+    "processor_time_pct": 8.492,
+    "processor_performance_pct": 298.289,
+    "other_processes_pct": 56.465
+   },
+   {
+    "t": 1794749120.157,
+    "processor_time_pct": 7.859,
+    "processor_performance_pct": 301.523,
+    "other_processes_pct": 51.985
+   },
+   {
+    "t": 1794749125.164,
+    "processor_time_pct": 7.251,
+    "processor_performance_pct": 303.712,
+    "other_processes_pct": 68.652
+   },
+   {
+    "t": 1794749130.174,
+    "processor_time_pct": 8.646,
+    "processor_performance_pct": 288.746,
+    "other_processes_pct": 56.143
+   },
+   {
+    "t": 1794749135.185,
+    "processor_time_pct": 8.185,
+    "processor_performance_pct": 318.544,
+    "other_processes_pct": 49.883
+   },
+   {
+    "t": 1794749140.205,
+    "processor_time_pct": 8.907,
+    "processor_performance_pct": 295.586,
+    "other_processes_pct": 55.725
+   },
+   {
+    "t": 1794749145.226,
+    "processor_time_pct": 7.91,
+    "processor_performance_pct": 316.648,
+    "other_processes_pct": 38.585
+   },
+   {
+    "t": 1794749150.24,
+    "processor_time_pct": 6.446,
+    "processor_performance_pct": 307.772,
+    "other_processes_pct": 37.394
+   },
+   {
+    "t": 1794749155.27,
+    "processor_time_pct": 9.357,
+    "processor_performance_pct": 262.04,
+    "other_processes_pct": 53.433
+   },
+   {
+    "t": 1794749160.284,
+    "processor_time_pct": 7.366,
+    "processor_performance_pct": 277.325,
+    "other_processes_pct": 35.523
+   },
+   {
+    "t": 1794749165.302,
+    "processor_time_pct": 7.081,
+    "processor_performance_pct": 295.531,
+    "other_processes_pct": 24.289
+   },
+   {
+    "t": 1794749170.327,
+    "processor_time_pct": 7.342,
+    "processor_performance_pct": 298.763,
+    "other_processes_pct": 24.253
+   },
+   {
+    "t": 1794749175.348,
+    "processor_time_pct": 6.37,
+    "processor_performance_pct": 313.849,
+    "other_processes_pct": 21.16
+   },
+   {
+    "t": 1794749180.37,
+    "processor_time_pct": 6.29,
+    "processor_performance_pct": 307.609,
+    "other_processes_pct": 22.715
+   },
+   {
+    "t": 1794749185.377,
+    "processor_time_pct": 6.966,
+    "processor_performance_pct": 276.06,
+    "other_processes_pct": 26.21
+   },
+   {
+    "t": 1794749190.399,
+    "processor_time_pct": 8.014,
+    "processor_performance_pct": 282.197,
+    "other_processes_pct": 31.739
+   },
+   {
+    "t": 1794749195.41,
+    "processor_time_pct": 7.236,
+    "processor_performance_pct": 289.424,
+    "other_processes_pct": 20.891
+   },
+   {
+    "t": 1794749200.427,
+    "processor_time_pct": 8.648,
+    "processor_performance_pct": 294.11,
+    "other_processes_pct": 24.914
+   },
+   {
+    "t": 1794749205.444,
+    "processor_time_pct": 9.722,
+    "processor_performance_pct": 300.687,
+    "other_processes_pct": 73.496
+   },
+   {
+    "t": 1794749210.466,
+    "processor_time_pct": 6.935,
+    "processor_performance_pct": 302.134,
+    "other_processes_pct": 63.783
+   },
+   {
+    "t": 1794749215.479,
+    "processor_time_pct": 8.252,
+    "processor_performance_pct": 308.952,
+    "other_processes_pct": 60.784
+   },
+   {
+    "t": 1794749220.485,
+    "processor_time_pct": 11.109,
+    "processor_performance_pct": 303.714,
+    "other_processes_pct": 80.829
+   },
+   {
+    "t": 1794749225.5,
+    "processor_time_pct": 9.817,
+    "processor_performance_pct": 292.328,
+    "other_processes_pct": 57.953
+   },
+   {
+    "t": 1794749230.509,
+    "processor_time_pct": 9.808,
+    "processor_performance_pct": 297.439,
+    "other_processes_pct": 62.705
+   },
+   {
+    "t": 1794749235.527,
+    "processor_time_pct": 7.448,
+    "processor_performance_pct": 307.012,
+    "other_processes_pct": 55.427
+   },
+   {
+    "t": 1794749240.564,
+    "processor_time_pct": 7.345,
+    "processor_performance_pct": 292.86,
+    "other_processes_pct": 53.969
+   },
+   {
+    "t": 1794749245.598,
+    "processor_time_pct": 10.945,
+    "processor_performance_pct": 291.009,
+    "other_processes_pct": 79.466
+   },
+   {
+    "t": 1794749250.625,
+    "processor_time_pct": 9.748,
+    "processor_performance_pct": 295.176,
+    "other_processes_pct": 59.363
+   },
+   {
+    "t": 1794749255.653,
+    "processor_time_pct": 8.66,
+    "processor_performance_pct": 295.784,
+    "other_processes_pct": 62.47
+   },
+   {
+    "t": 1794749260.66,
+    "processor_time_pct": 15.748,
+    "processor_performance_pct": 194.493,
+    "other_processes_pct": 85.5
+   },
+   {
+    "t": 1794749265.679,
+    "processor_time_pct": 14.484,
+    "processor_performance_pct": 234.718,
+    "other_processes_pct": 75.641
+   },
+   {
+    "t": 1794749270.693,
+    "processor_time_pct": 13.359,
+    "processor_performance_pct": 227.069,
+    "other_processes_pct": 59.515
+   },
+   {
+    "t": 1794749275.709,
+    "processor_time_pct": 13.542,
+    "processor_performance_pct": 229.406,
+    "other_processes_pct": 54.211
+   },
+   {
+    "t": 1794749280.731,
+    "processor_time_pct": 12.968,
+    "processor_performance_pct": 230.45,
+    "other_processes_pct": 126.321
+   },
+   {
+    "t": 1794749285.749,
+    "processor_time_pct": 13.807,
+    "processor_performance_pct": 213.493,
+    "other_processes_pct": 162.216
+   },
+   {
+    "t": 1794749290.77,
+    "processor_time_pct": 14.284,
+    "processor_performance_pct": 195.961,
+    "other_processes_pct": 148.127
+   },
+   {
+    "t": 1794749295.79,
+    "processor_time_pct": 14.127,
+    "processor_performance_pct": 233.066,
+    "other_processes_pct": 152.518
+   },
+   {
+    "t": 1794749300.802,
+    "processor_time_pct": 13.317,
+    "processor_performance_pct": 226.19,
+    "other_processes_pct": 139.352
+   },
+   {
+    "t": 1794749305.81,
+    "processor_time_pct": 11.994,
+    "processor_performance_pct": 230.12,
+    "other_processes_pct": 129.174
+   },
+   {
+    "t": 1794749310.819,
+    "processor_time_pct": 5.457,
+    "processor_performance_pct": 288.861,
+    "other_processes_pct": 29.325
+   },
+   {
+    "t": 1794749315.836,
+    "processor_time_pct": 6.801,
+    "processor_performance_pct": 307.146,
+    "other_processes_pct": 33.321
+   },
+   {
+    "t": 1794749320.843,
+    "processor_time_pct": 8.247,
+    "processor_performance_pct": 306.015,
+    "other_processes_pct": 77.085
+   },
+   {
+    "t": 1794749325.858,
+    "processor_time_pct": 7.433,
+    "processor_performance_pct": 304.158,
+    "other_processes_pct": 66.05
+   },
+   {
+    "t": 1794749330.87,
+    "processor_time_pct": 6.216,
+    "processor_performance_pct": 296.038,
+    "other_processes_pct": 63.597
+   },
+   {
+    "t": 1794749335.88,
+    "processor_time_pct": 7.261,
+    "processor_performance_pct": 303.481,
+    "other_processes_pct": 54.895
+   },
+   {
+    "t": 1794749340.898,
+    "processor_time_pct": 8.096,
+    "processor_performance_pct": 309.603,
+    "other_processes_pct": 75.647
+   },
+   {
+    "t": 1794749345.907,
+    "processor_time_pct": 6.724,
+    "processor_performance_pct": 301.136,
+    "other_processes_pct": 61.144
+   },
+   {
+    "t": 1794749350.93,
+    "processor_time_pct": 6.776,
+    "processor_performance_pct": 301.489,
+    "other_processes_pct": 60.663
+   },
+   {
+    "t": 1794749355.958,
+    "processor_time_pct": 9.788,
+    "processor_performance_pct": 312.366,
+    "other_processes_pct": 75.519
+   },
+   {
+    "t": 1794749360.992,
+    "processor_time_pct": 8.405,
+    "processor_performance_pct": 308.782,
+    "other_processes_pct": 49.039
+   },
+   {
+    "t": 1794749366.0,
+    "processor_time_pct": 5.84,
+    "processor_performance_pct": 287.587,
+    "other_processes_pct": 42.747
+   },
+   {
+    "t": 1794749371.044,
+    "processor_time_pct": 9.18,
+    "processor_performance_pct": 312.011,
+    "other_processes_pct": 46.46
+   },
+   {
+    "t": 1794749376.076,
+    "processor_time_pct": 6.916,
+    "processor_performance_pct": 298.007,
+    "other_processes_pct": 38.814
+   },
+   {
+    "t": 1794749381.096,
+    "processor_time_pct": 6.053,
+    "processor_performance_pct": 280.225,
+    "other_processes_pct": 43.887
+   },
+   {
+    "t": 1794749386.117,
+    "processor_time_pct": 8.212,
+    "processor_performance_pct": 312.666,
+    "other_processes_pct": 38.901
+   },
+   {
+    "t": 1794749391.13,
+    "processor_time_pct": 4.417,
+    "processor_performance_pct": 295.749,
+    "other_processes_pct": 33.35
+   },
+   {
+    "t": 1794749396.154,
+    "processor_time_pct": 9.208,
+    "processor_performance_pct": 306.572,
+    "other_processes_pct": 42.303
+   },
+   {
+    "t": 1794749401.18,
+    "processor_time_pct": 8.186,
+    "processor_performance_pct": 289.121,
+    "other_processes_pct": 34.508
+   },
+   {
+    "t": 1794749406.186,
+    "processor_time_pct": 4.286,
+    "processor_performance_pct": 286.827,
+    "other_processes_pct": 30.581
+   },
+   {
+    "t": 1794749411.208,
+    "processor_time_pct": 8.109,
+    "processor_performance_pct": 311.69,
+    "other_processes_pct": 23.34
+   },
+   {
+    "t": 1794749416.226,
+    "processor_time_pct": 7.511,
+    "processor_performance_pct": 283.844,
+    "other_processes_pct": 17.747
+   },
+   {
+    "t": 1794749421.235,
+    "processor_time_pct": 6.473,
+    "processor_performance_pct": 291.69,
+    "other_processes_pct": 19.028
+   },
+   {
+    "t": 1794749426.245,
+    "processor_time_pct": 6.237,
+    "processor_performance_pct": 288.415,
+    "other_processes_pct": 17.155
+   },
+   {
+    "t": 1794749431.263,
+    "processor_time_pct": 9.057,
+    "processor_performance_pct": 291.703,
+    "other_processes_pct": 60.709
+   },
+   {
+    "t": 1794749436.282,
+    "processor_time_pct": 10.145,
+    "processor_performance_pct": 298.722,
+    "other_processes_pct": 73.164
+   },
+   {
+    "t": 1794749441.303,
+    "processor_time_pct": 9.767,
+    "processor_performance_pct": 292.176,
+    "other_processes_pct": 69.711
+   },
+   {
+    "t": 1794749446.318,
+    "processor_time_pct": 8.967,
+    "processor_performance_pct": 313.217,
+    "other_processes_pct": 62.627
+   },
+   {
+    "t": 1794749451.34,
+    "processor_time_pct": 9.365,
+    "processor_performance_pct": 307.866,
+    "other_processes_pct": 67.51
+   },
+   {
+    "t": 1794749456.351,
+    "processor_time_pct": 7.83,
+    "processor_performance_pct": 298.822,
+    "other_processes_pct": 52.391
+   },
+   {
+    "t": 1794749461.36,
+    "processor_time_pct": 8.299,
+    "processor_performance_pct": 281.992,
+    "other_processes_pct": 66.125
+   },
+   {
+    "t": 1794749466.389,
+    "processor_time_pct": 9.309,
+    "processor_performance_pct": 313.538,
+    "other_processes_pct": 70.219
+   },
+   {
+    "t": 1794749471.42,
+    "processor_time_pct": 10.029,
+    "processor_performance_pct": 296.175,
+    "other_processes_pct": 66.146
+   },
+   {
+    "t": 1794749476.43,
+    "processor_time_pct": 5.382,
+    "processor_performance_pct": 292.962,
+    "other_processes_pct": 59.266
+   },
+   {
+    "t": 1794749481.449,
+    "processor_time_pct": 9.148,
+    "processor_performance_pct": 312.597,
+    "other_processes_pct": 65.376
+   },
+   {
+    "t": 1794749486.462,
+    "processor_time_pct": 8.297,
+    "processor_performance_pct": 310.901,
+    "other_processes_pct": 50.492
+   },
+   {
+    "t": 1794749491.47,
+    "processor_time_pct": 7.729,
+    "processor_performance_pct": 300.932,
+    "other_processes_pct": 40.867
+   },
+   {
+    "t": 1794749496.481,
+    "processor_time_pct": 7.781,
+    "processor_performance_pct": 292.139,
+    "other_processes_pct": 61.734
+   },
+   {
+    "t": 1794749501.499,
+    "processor_time_pct": 6.848,
+    "processor_performance_pct": 279.067,
+    "other_processes_pct": 36.437
+   },
+   {
+    "t": 1794749506.518,
+    "processor_time_pct": 6.827,
+    "processor_performance_pct": 294.606,
+    "other_processes_pct": 25.217
+   },
+   {
+    "t": 1794749511.53,
+    "processor_time_pct": 7.873,
+    "processor_performance_pct": 299.731,
+    "other_processes_pct": 33.982
+   },
+   {
+    "t": 1794749516.55,
+    "processor_time_pct": 6.765,
+    "processor_performance_pct": 312.235,
+    "other_processes_pct": 22.094
+   },
+   {
+    "t": 1794749521.562,
+    "processor_time_pct": 6.143,
+    "processor_performance_pct": 309.242,
+    "other_processes_pct": 23.698
+   },
+   {
+    "t": 1794749526.575,
+    "processor_time_pct": 7.041,
+    "processor_performance_pct": 290.844,
+    "other_processes_pct": 37.71
+   },
+   {
+    "t": 1794749531.589,
+    "processor_time_pct": 7.313,
+    "processor_performance_pct": 274.719,
+    "other_processes_pct": 25.868
+   },
+   {
+    "t": 1794749536.606,
+    "processor_time_pct": 7.313,
+    "processor_performance_pct": 296.946,
+    "other_processes_pct": 20.866
+   },
+   {
+    "t": 1794749541.619,
+    "processor_time_pct": 8.647,
+    "processor_performance_pct": 301.487,
+    "other_processes_pct": 29.92
+   },
+   {
+    "t": 1794749546.64,
+    "processor_time_pct": 12.017,
+    "processor_performance_pct": 283.405,
+    "other_processes_pct": 79.045
+   },
+   {
+    "t": 1794749551.659,
+    "processor_time_pct": 9.224,
+    "processor_performance_pct": 299.246,
+    "other_processes_pct": 66.629
+   },
+   {
+    "t": 1794749556.674,
+    "processor_time_pct": 7.892,
+    "processor_performance_pct": 300.399,
+    "other_processes_pct": 62.305
+   },
+   {
+    "t": 1794749561.696,
+    "processor_time_pct": 9.204,
+    "processor_performance_pct": 289.619,
+    "other_processes_pct": 73.425
+   },
+   {
+    "t": 1794749566.71,
+    "processor_time_pct": 9.334,
+    "processor_performance_pct": 299.57,
+    "other_processes_pct": 62.637
+   },
+   {
+    "t": 1794749571.735,
+    "processor_time_pct": 10.071,
+    "processor_performance_pct": 296.013,
+    "other_processes_pct": 66.553
+   },
+   {
+    "t": 1794749576.75,
+    "processor_time_pct": 7.876,
+    "processor_performance_pct": 310.379,
+    "other_processes_pct": 60.124
+   },
+   {
+    "t": 1794749581.755,
+    "processor_time_pct": 9.452,
+    "processor_performance_pct": 297.94,
+    "other_processes_pct": 67.742
+   },
+   {
+    "t": 1794749586.767,
+    "processor_time_pct": 6.847,
+    "processor_performance_pct": 276.879,
+    "other_processes_pct": 65.474
+   },
+   {
+    "t": 1794749591.786,
+    "processor_time_pct": 9.627,
+    "processor_performance_pct": 308.74,
+    "other_processes_pct": 61.021
+   },
+   {
+    "t": 1794749596.794,
+    "processor_time_pct": 9.817,
+    "processor_performance_pct": 289.521,
+    "other_processes_pct": 58.655
+   },
+   {
+    "t": 1794749601.804,
+    "processor_time_pct": 9.241,
+    "processor_performance_pct": 284.74,
+    "other_processes_pct": 51.773
+   },
+   {
+    "t": 1794749606.829,
+    "processor_time_pct": 7.967,
+    "processor_performance_pct": 300.015,
+    "other_processes_pct": 35.445
+   },
+   {
+    "t": 1794749611.85,
+    "processor_time_pct": 6.702,
+    "processor_performance_pct": 303.435,
+    "other_processes_pct": 32.99
+   },
+   {
+    "t": 1794749616.865,
+    "processor_time_pct": 6.268,
+    "processor_performance_pct": 293.589,
+    "other_processes_pct": 28.66
+   },
+   {
+    "t": 1794749621.882,
+    "processor_time_pct": 7.037,
+    "processor_performance_pct": 288.64,
+    "other_processes_pct": 28.346
+   },
+   {
+    "t": 1794749626.896,
+    "processor_time_pct": 7.317,
+    "processor_performance_pct": 315.571,
+    "other_processes_pct": 21.189
+   },
+   {
+    "t": 1794749631.906,
+    "processor_time_pct": 8.179,
+    "processor_performance_pct": 292.457,
+    "other_processes_pct": 27.442
+   },
+   {
+    "t": 1794749636.92,
+    "processor_time_pct": 7.907,
+    "processor_performance_pct": 276.811,
+    "other_processes_pct": 49.231
+   },
+   {
+    "t": 1794749641.941,
+    "processor_time_pct": 18.88,
+    "processor_performance_pct": 181.591,
+    "other_processes_pct": 63.81
+   },
+   {
+    "t": 1794749646.958,
+    "processor_time_pct": 21.108,
+    "processor_performance_pct": 146.993,
+    "other_processes_pct": 57.923
+   },
+   {
+    "t": 1794749651.973,
+    "processor_time_pct": 25.498,
+    "processor_performance_pct": 139.048,
+    "other_processes_pct": 63.859
+   },
+   {
+    "t": 1794749656.985,
+    "processor_time_pct": 28.327,
+    "processor_performance_pct": 126.414,
+    "other_processes_pct": 282.223
+   },
+   {
+    "t": 1794749662.007,
+    "processor_time_pct": 18.711,
+    "processor_performance_pct": 196.481,
+    "other_processes_pct": 105.47
+   },
+   {
+    "t": 1794749667.023,
+    "processor_time_pct": 14.45,
+    "processor_performance_pct": 257.421,
+    "other_processes_pct": 77.867
+   },
+   {
+    "t": 1794749672.043,
+    "processor_time_pct": 13.836,
+    "processor_performance_pct": 257.685,
+    "other_processes_pct": 75.945
+   },
+   {
+    "t": 1794749677.062,
+    "processor_time_pct": 13.367,
+    "processor_performance_pct": 259.207,
+    "other_processes_pct": 77.207
+   },
+   {
+    "t": 1794749682.076,
+    "processor_time_pct": 14.57,
+    "processor_performance_pct": 247.622,
+    "other_processes_pct": 107.524
+   },
+   {
+    "t": 1794749687.093,
+    "processor_time_pct": 20.57,
+    "processor_performance_pct": 161.004,
+    "other_processes_pct": 165.677
+   },
+   {
+    "t": 1794749692.108,
+    "processor_time_pct": 18.322,
+    "processor_performance_pct": 197.896,
+    "other_processes_pct": 109.666
+   },
+   {
+    "t": 1794749697.125,
+    "processor_time_pct": 27.665,
+    "processor_performance_pct": 135.766,
+    "other_processes_pct": 93.758
+   },
+   {
+    "t": 1794749702.145,
+    "processor_time_pct": 7.918,
+    "processor_performance_pct": 210.862,
+    "other_processes_pct": 73.756
+   }
+  ]
+ },
+ "host_after": {
+  "label": "after",
+  "utc": 1794749706573822300,
+  "errors": [],
+  "settings": {
+   "calibration_reps": 5,
+   "samples": 5
+  },
+  "power": {
+   "scheme": {
+    "guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+    "name": "균형 조정",
+    "raw": "전원 구성표 GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (균형 조정)",
+    "exit": 0
+   },
+   "overlay": {
+    "effective": "ded574b5-45a0-4f42-8737-46345c09c238",
+    "actual": "ded574b5-45a0-4f42-8737-46345c09c238"
+   },
+   "ac_line": "ac",
+   "battery_pct": 98,
+   "battery_flag": 1,
+   "battery_saver": false
+  },
+  "counters": {
+   "counters": [
+    "\\Processor Information(_Total)\\% Processor Performance",
+    "\\Processor Information(_Total)\\% Processor Time"
+   ],
+   "interval_s": 1,
+   "samples": [
+    {
+     "time": "11/15/2026 22:35:08.097",
+     "processor_performance_pct": 233.019,
+     "processor_time_pct": 4.342
+    },
+    {
+     "time": "11/15/2026 22:35:09.103",
+     "processor_performance_pct": 297.444,
+     "processor_time_pct": 4.101
+    },
+    {
+     "time": "11/15/2026 22:35:10.114",
+     "processor_performance_pct": 266.301,
+     "processor_time_pct": 3.534
+    },
+    {
+     "time": "11/15/2026 22:35:11.117",
+     "processor_performance_pct": 218.396,
+     "processor_time_pct": 1.542
+    },
+    {
+     "time": "11/15/2026 22:35:12.117",
+     "processor_performance_pct": 276.062,
+     "processor_time_pct": 2.78
+    }
+   ],
+   "processor_performance_pct_median": 266.301,
+   "processor_time_pct_median": 3.534
+  },
+  "lp_efficiency_class": {
+   "0": 1,
+   "1": 1,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0,
+   "10": 1,
+   "11": 1,
+   "12": 1,
+   "13": 1,
+   "14": 1,
+   "15": 1,
+   "16": 0,
+   "17": 0
+  },
+  "calibration": {
+   "version": 1,
+   "reps": 5,
+   "python": "3.13.5",
+   "utc_start": 1794749712121477600,
+   "kernels": {
+    "py_lcg": {
+     "work": 4000000,
+     "check": [
+      "2611398272"
+     ],
+     "check_ok": true,
+     "runs": [
+      {
+       "wall_ms": 449.12,
+       "cpu_ms": 453.12,
+       "lp": [
+        10,
+        12
+       ]
+      },
+      {
+       "wall_ms": 459.8,
+       "cpu_ms": 453.12,
+       "lp": [
+        12,
+        15
+       ]
+      },
+      {
+       "wall_ms": 475.6,
+       "cpu_ms": 484.38,
+       "lp": [
+        15,
+        15
+       ]
+      },
+      {
+       "wall_ms": 477.45,
+       "cpu_ms": 453.12,
+       "lp": [
+        15,
+        12
+       ]
+      },
+      {
+       "wall_ms": 468.0,
+       "cpu_ms": 468.75,
+       "lp": [
+        12,
+        12
+       ]
+      }
+     ],
+     "wall_ms_median": 468.0,
+     "wall_ms_min": 449.12,
+     "wall_ms_max": 477.45,
+     "cpu_ms_median": 453.12,
+     "cpu_ms_total": 2312.49,
+     "wall_ms_total": 2329.97,
+     "cpu_per_wall": 0.9925,
+     "spread_pct": 6.05
+    },
+    "sha256_1mib": {
+     "work": 1000,
+     "check": [
+      "55b86f60846f1615"
+     ],
+     "check_ok": true,
+     "runs": [
+      {
+       "wall_ms": 517.46,
+       "cpu_ms": 531.25,
+       "lp": [
+        12,
+        12
+       ]
+      },
+      {
+       "wall_ms": 518.15,
+       "cpu_ms": 515.62,
+       "lp": [
+        12,
+        11
+       ]
+      },
+      {
+       "wall_ms": 519.63,
+       "cpu_ms": 515.62,
+       "lp": [
+        11,
+        11
+       ]
+      },
+      {
+       "wall_ms": 520.29,
+       "cpu_ms": 515.62,
+       "lp": [
+        11,
+        15
+       ]
+      },
+      {
+       "wall_ms": 530.97,
+       "cpu_ms": 531.25,
+       "lp": [
+        15,
+        11
+       ]
+      }
+     ],
+     "wall_ms_median": 519.63,
+     "wall_ms_min": 517.46,
+     "wall_ms_max": 530.97,
+     "cpu_ms_median": 515.62,
+     "cpu_ms_total": 2609.36,
+     "wall_ms_total": 2606.5,
+     "cpu_per_wall": 1.0011,
+     "spread_pct": 2.6
+    }
+   },
+   "utc_end": 1794749717058472800
+  }
+ }
+}

@@ -1,0 +1,143 @@
+{
+  "revision": "deployment-v2",
+  "date": "2026-10-19",
+  "status": "design; not implemented/qualified",
+  "supersedes": "architecture-operating-addendum.html execution/resource chapters",
+  "common_components": [
+    "admission",
+    "scheduler",
+    "governor",
+    "metadata-commit"
+  ],
+  "executors": [
+    "local-windows",
+    "local-linux",
+    "kubernetes"
+  ],
+  "admission_outcomes": [
+    "ADMITTED",
+    "QUEUED",
+    "REJECTED"
+  ],
+  "admission_reasons": [
+    "TASK_TOO_LARGE",
+    "RESOURCE_EXHAUSTED",
+    "SOURCE_UNHEALTHY",
+    "STORE_PRESSURE",
+    "QUEUE_FULL",
+    "METRICS_STALE",
+    "CAPABILITY_UNSUPPORTED",
+    "INPUT_UNAVAILABLE"
+  ],
+  "resources": [
+    "cpu_millicores",
+    "memory_hard_bytes",
+    "spill_bytes",
+    "read_bytes_per_sec",
+    "write_bytes_per_sec",
+    "network_bytes_per_sec",
+    "source_queries_per_sec",
+    "source_connections",
+    "startup_slots",
+    "worker_slots"
+  ],
+  "sections": [
+    {
+      "id": "decision",
+      "title": "1. 결정과 적용 범위"
+    },
+    {
+      "id": "boundaries",
+      "title": "2. 공통 정책과 실행 계층의 경계"
+    },
+    {
+      "id": "admission",
+      "title": "3. 과부하 수용 거부: 공통 Admission 계약"
+    },
+    {
+      "id": "capacity",
+      "title": "4. 용량 수치·최적 운전 구간·빨간불과 로그"
+    },
+    {
+      "id": "contracts",
+      "title": "5. Executor·작업·permit 계약"
+    },
+    {
+      "id": "governor",
+      "title": "6. Governor: 실행 전 거부와 실행 후 보호"
+    },
+    {
+      "id": "local",
+      "title": "7. Local Executor: 단일 머신"
+    },
+    {
+      "id": "kube",
+      "title": "8. Kubernetes Executor: 클러스터"
+    },
+    {
+      "id": "objects",
+      "title": "9. 불변 원본·중간 결과 공유와 실제 전송 비용"
+    },
+    {
+      "id": "durability",
+      "title": "10. 영속 저장·커서·게시 순서"
+    },
+    {
+      "id": "recovery",
+      "title": "11. 장애 복구의 소유권과 fencing"
+    },
+    {
+      "id": "maintenance",
+      "title": "12. Backfill·Compaction과 저장 공간 보호"
+    },
+    {
+      "id": "changes",
+      "title": "13. 현재 Go 프로토타입 변경 목록"
+    },
+    {
+      "id": "acceptance",
+      "title": "14. 통과 기준과 검증 상태"
+    },
+    {
+      "id": "references",
+      "title": "15. 근거와 문서 변경 이력"
+    }
+  ],
+  "default_on_overload": "REJECTED",
+  "queue": "explicit opt-in, bounded count/bytes/TTL",
+  "capacity_fields": [
+    "recommended",
+    "qualified",
+    "estimated",
+    "available_now",
+    "hard_envelope",
+    "requested",
+    "admitted",
+    "rejected",
+    "queued",
+    "bottleneck",
+    "profile_id",
+    "evidence_id"
+  ],
+  "capacity_status": [
+    "NORMAL",
+    "NEAR_LIMIT",
+    "UNVERIFIED",
+    "OVER_CAPACITY",
+    "PROTECTION"
+  ],
+  "current_test_profile_qualified": false,
+  "implementation": {
+    "revision": "control-prototype-final",
+    "date": "2026-10-19",
+    "status": "experimental; stable operating capacity unqualified",
+    "components": [
+      "Go admission/governor",
+      "Windows Local Executor",
+      "status/API/audit",
+      "legacy actor shared credits"
+    ],
+    "qualified_maximum": null,
+    "report": "D:/Eidos-Reference-Archive/labs/Eidos-Control-20261019/report.html"
+  }
+}

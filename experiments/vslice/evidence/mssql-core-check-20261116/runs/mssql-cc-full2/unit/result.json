@@ -1,0 +1,26 @@
+{
+ "runs": [
+  {
+   "cmd": "go test ./internal/control/ -run SourcePermit -count=1",
+   "cwd": "src",
+   "exit": 0,
+   "out": "ok  \tverdandifanout/internal/control\t1.142s\n"
+  },
+  {
+   "cmd": "go test . -run Permit|Paced|Gate -count=1",
+   "cwd": "src\\cdc",
+   "exit": 0,
+   "out": "ok  \tverdandicdc\t0.461s\n"
+  },
+  {
+   "cmd": "go test . -run Freshness|SourcePosition|PositionCmp|MSSQL -count=1",
+   "cwd": "src",
+   "exit": 0,
+   "out": "ok  \tverdandifanout\t0.505s\n"
+  }
+ ],
+ "checks": {
+  "go_test": true
+ },
+ "pass": true
+}

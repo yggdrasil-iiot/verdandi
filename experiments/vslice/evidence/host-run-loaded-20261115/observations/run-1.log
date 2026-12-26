@@ -1,0 +1,3 @@
+start 1 2026-11-15T07:50:15Z H=1 typeperf=18760
+end 1 2026-11-15T08:17:47Z exit=0
+after end: D:/vs/measure.lock absent, D:/vs/hostrun-load.run absent, no typeperf.exe process left (Get-CimInstance Win32_Process)

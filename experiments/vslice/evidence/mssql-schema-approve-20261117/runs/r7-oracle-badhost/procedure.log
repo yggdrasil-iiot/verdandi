@@ -1,0 +1,16 @@
+## 2026-11-17T05:56:08Z verdandi.ps1 approve
+{"approver":"pilot","engine":"oracle","fences_lifted":0,"fingerprint":"eda03a24ae407550fd676374e1667eabd78edeab4a6bd5040029eafa0a2f6eb9","head":"25532260","source":"127.0.0.1:58240/FREEPDB1","tables":["VERDANDIMES.DEFECT","VERDANDIMES.INSPECTION","VERDANDIMES.LOT"],"type":"schema_approved","unapproved_readable":1,"utc":1794894970097486500,"version":1}
+ok    approval recorded in <rehearsal7>\b\oracle\state\catalog.sqlite
+## exit 0 after 1.7 s
+## 2026-11-17T05:56:10Z verdandi.ps1 start
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58202 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal7>\b\oracle\state
+ok    controller PID 3556
+FAIL  collector stopped before capture_started; see <rehearsal7>\b\oracle\state\logs\collector.out.log and <rehearsal7>\b\oracle\state\logs\collector.err.log
+start failed: stopping the components this start launched
+ok    controller PID 3556 stopped
+## exit 1 after 5.1 s

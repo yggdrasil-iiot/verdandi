@@ -1,0 +1,10 @@
+# run-loaded.sh cleanup trap test, 2026-11-15 (after review round 1)
+# copy of scripts/run-loaded.sh with: the lock, stop file and run directory in a scratch directory (<scratch>), the
+# harness line replaced by `sleep 20`, `cd` to <scratch>; started as `sh t.sh 9 1`, then `kill -TERM` to the script's
+# own MSYS PID (ps -ef) while sleep ran.
+08:29:57Z start 9 H=1 typeperf=5564 (busy python and typeperf running, <scratch>/lock and <scratch>/stop present)
+08:30:00Z TERM sent to the script
+08:30:18Z script ended (trap ran after the foreground sleep returned); no "end" line (exit 130 path)
+after: <scratch>/lock absent, <scratch>/stop absent, 0 python.exe / typeperf.exe processes with <scratch> in the command line
+# an earlier try sent TERM to `$!` of `sh t.sh &` from bash: in MSYS that signal did not reach the script, which ran
+# to its normal end (cleanup ran inline); that try is not counted as a trap test.

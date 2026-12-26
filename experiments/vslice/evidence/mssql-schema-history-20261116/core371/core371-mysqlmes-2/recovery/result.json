@@ -1,0 +1,48 @@
+{
+ "checks": {
+  "C1_no_table_reads_by_verdandi": true,
+  "C1_no_new_connections": true,
+  "C1_one_replication_connection": true,
+  "C1_same_sources_for_1_3_6": true,
+  "C1_consumers_ok": true,
+  "C2_offline_consumer_succeeded": true,
+  "C2_newer_refused": true,
+  "C2_older_snapshot_refused": true,
+  "C3_sink_equal_after_kills": true,
+  "C3_one_snapshot_only": true,
+  "C3_no_table_reads_after_initial_sync": true,
+  "C3_worker_kill_published_once": true,
+  "C3_controller_kill_published_once": true,
+  "reconciliation": true,
+  "C3_each_task_published_once": true
+ },
+ "statements_by_app": {
+  "1": {
+   "-|verdandi_monitor|-": 80
+  },
+  "3": {
+   "-|verdandi_monitor|-": 80
+  },
+  "6": {
+   "-|verdandi_monitor|-": 80
+  }
+ },
+ "table_reads": {
+  "1": 0,
+  "3": 0,
+  "6": 0
+ },
+ "new_connections": {
+  "1": 0,
+  "3": 0,
+  "6": 0
+ },
+ "walsenders": {
+  "1": 1,
+  "3": 1,
+  "6": 1
+ },
+ "stale_retries": [],
+ "publications": 13,
+ "pass": true
+}

@@ -1,0 +1,201 @@
+kind	kit_file	component	license_id	declared	license_files_in_jar	examples
+jar	collector/lib/activation-1.1.1.jar	javax.activation:activation:1.1.1	CDDL-1.0	COMMON DEVELOPMENT AND DISTRIBUTION LICENSE (CDDL) Version 1.0	1	META-INF/LICENSE.txt
+jar	collector/lib/antlr4-runtime-4.10.1.jar	org.antlr:antlr4-runtime:4.10.1	BSD-3-Clause	The BSD License	0	
+jar	collector/lib/aopalliance-repackaged-3.0.6.jar	org.glassfish.hk2.external:aopalliance-repackaged:3.0.6	EPL-2.0 / GPL-2.0-with-classpath-exception	EPL 2.0; GPL2 w/ CPE	2	META-INF/LICENSE.md META-INF/NOTICE.md
+jar	collector/lib/cache-api-1.1.0.jar	javax.cache:cache-api:1.1.0	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/caffeine-3.2.4.jar	com.github.ben-manes.caffeine:caffeine:3.2.4	Apache-2.0	Apache License, Version 2.0	1	META-INF/LICENSE
+jar	collector/lib/checker-qual-3.55.1.jar	org.checkerframework:checker-qual:3.55.1	MIT	The MIT License	1	META-INF/LICENSE.txt
+jar	collector/lib/classgraph-4.8.179.jar	io.github.classgraph:classgraph:4.8.179	MIT	The MIT License (MIT)	1	LICENSE-ClassGraph.txt
+jar	collector/lib/connect-api-4.3.1.jar	org.apache.kafka:connect-api:4.3.1	Apache-2.0	The Apache License, Version 2.0	2	LICENSE NOTICE
+jar	collector/lib/connect-file-4.3.1.jar	org.apache.kafka:connect-file:4.3.1	Apache-2.0	The Apache License, Version 2.0	2	LICENSE NOTICE
+jar	collector/lib/connect-json-4.3.1.jar	org.apache.kafka:connect-json:4.3.1	Apache-2.0	The Apache License, Version 2.0	2	LICENSE NOTICE
+jar	collector/lib/connect-runtime-4.3.1.jar	org.apache.kafka:connect-runtime:4.3.1	Apache-2.0	The Apache License, Version 2.0	2	LICENSE NOTICE
+jar	collector/lib/connect-transforms-4.3.1.jar	org.apache.kafka:connect-transforms:4.3.1	Apache-2.0	The Apache License, Version 2.0	2	LICENSE NOTICE
+jar	collector/lib/debezium-api-3.7.1.Final.jar	io.debezium:debezium-api:3.7.1.Final	Apache-2.0	Apache Software License 2.0	0	
+jar	collector/lib/debezium-config-3.7.1.Final.jar	io.debezium:debezium-config:3.7.1.Final	Apache-2.0	Apache Software License 2.0	0	
+jar	collector/lib/debezium-connect-plugins-3.7.1.Final.jar	io.debezium:debezium-connect-plugins:3.7.1.Final	Apache-2.0	Apache Software License 2.0	0	
+jar	collector/lib/debezium-connector-binlog-3.7.1.Final.jar	io.debezium:debezium-connector-binlog:3.7.1.Final	Apache-2.0	Apache Software License 2.0	0	
+jar	collector/lib/debezium-connector-common-3.7.1.Final.jar	io.debezium:debezium-connector-common:3.7.1.Final	Apache-2.0	Apache Software License 2.0	0	
+jar	collector/lib/debezium-connector-mysql-3.7.1.Final.jar	io.debezium:debezium-connector-mysql:3.7.1.Final	Apache-2.0	Apache Software License 2.0	0	
+jar	collector/lib/debezium-connector-oracle-3.7.1.Final.jar	io.debezium:debezium-connector-oracle:3.7.1.Final	Apache-2.0	Apache Software License 2.0	0	
+jar	collector/lib/debezium-connector-postgres-3.7.1.Final.jar	io.debezium:debezium-connector-postgres:3.7.1.Final	Apache-2.0	Apache Software License 2.0	0	
+jar	collector/lib/debezium-connector-sqlserver-3.7.1.Final.jar	io.debezium:debezium-connector-sqlserver:3.7.1.Final	Apache-2.0	Apache Software License 2.0	0	
+jar	collector/lib/debezium-ddl-parser-3.7.1.Final.jar	io.debezium:debezium-ddl-parser:3.7.1.Final	Apache-2.0	Apache Software License 2.0	0	
+jar	collector/lib/debezium-embedded-3.7.1.Final.jar	io.debezium:debezium-embedded:3.7.1.Final	Apache-2.0	Apache Software License 2.0	0	
+jar	collector/lib/debezium-kafka-adapters-3.7.1.Final.jar	io.debezium:debezium-kafka-adapters:3.7.1.Final	Apache-2.0	Apache Software License 2.0	0	
+jar	collector/lib/debezium-openlineage-api-3.7.1.Final.jar	io.debezium:debezium-openlineage-api:3.7.1.Final	Apache-2.0	Apache Software License 2.0	0	
+jar	collector/lib/debezium-storage-api-3.7.1.Final.jar	io.debezium:debezium-storage-api:3.7.1.Final	Apache-2.0	Apache Software License 2.0	0	
+jar	collector/lib/debezium-storage-file-3.7.1.Final.jar	io.debezium:debezium-storage-file:3.7.1.Final	Apache-2.0	Apache Software License 2.0	0	
+jar	collector/lib/debezium-storage-kafka-3.7.1.Final.jar	io.debezium:debezium-storage-kafka:3.7.1.Final	Apache-2.0	Apache Software License 2.0	0	
+jar	collector/lib/debezium-util-3.7.1.Final.jar	io.debezium:debezium-util:3.7.1.Final	Apache-2.0	Apache Software License 2.0	0	
+jar	collector/lib/ehcache-3.11.1.jar	org.ehcache:ehcache:3.11.1	Apache-2.0	The Apache Software License, Version 2.0	0	
+jar	collector/lib/error_prone_annotations-2.18.0.jar	com.google.errorprone:error_prone_annotations:2.18.0	Apache-2.0	Apache 2.0	0	
+jar	collector/lib/failureaccess-1.0.1.jar	com.google.guava:failureaccess:1.0.1	Apache-2.0	The Apache Software License, Version 2.0	0	
+jar	collector/lib/FastInfoset-1.2.15.jar	com.sun.xml.fastinfoset:FastInfoset:1.2.15	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/gson-2.8.9.jar	com.google.code.gson:gson:2.8.9	Apache-2.0	Apache-2.0	0	
+jar	collector/lib/guava-32.0.1-jre.jar	com.google.guava:guava:32.0.1-jre	Apache-2.0	Apache License, Version 2.0	1	META-INF/LICENSE
+jar	collector/lib/hk2-api-3.0.6.jar	org.glassfish.hk2:hk2-api:3.0.6	EPL-2.0 / GPL-2.0-with-classpath-exception	EPL 2.0; GPL2 w/ CPE	2	META-INF/LICENSE.md META-INF/NOTICE.md
+jar	collector/lib/hk2-locator-3.0.6.jar	org.glassfish.hk2:hk2-locator:3.0.6	EPL-2.0 / GPL-2.0-with-classpath-exception	EPL 2.0; GPL2 w/ CPE	2	META-INF/LICENSE.md META-INF/NOTICE.md
+jar	collector/lib/hk2-utils-3.0.6.jar	org.glassfish.hk2:hk2-utils:3.0.6	EPL-2.0 / GPL-2.0-with-classpath-exception	EPL 2.0; GPL2 w/ CPE	2	META-INF/LICENSE.md META-INF/NOTICE.md
+jar	collector/lib/infinispan-api-16.2.2.jar	org.infinispan:infinispan-api:16.2.2	Apache-2.0	Apache License 2.0	1	META-INF/licenses.xml
+jar	collector/lib/infinispan-client-hotrod-16.2.2.jar	org.infinispan:infinispan-client-hotrod:16.2.2	Apache-2.0	Apache License 2.0	1	META-INF/licenses.xml
+jar	collector/lib/infinispan-commons-16.2.2.jar	org.infinispan:infinispan-commons:16.2.2	Apache-2.0	Apache License 2.0	1	META-INF/licenses.xml
+jar	collector/lib/infinispan-core-16.2.2.jar	org.infinispan:infinispan-core:16.2.2	Apache-2.0	Apache License 2.0	1	META-INF/licenses.xml
+jar	collector/lib/infinispan-counter-api-16.2.2.jar	org.infinispan:infinispan-counter-api:16.2.2	Apache-2.0	Apache License 2.0	1	META-INF/licenses.xml
+jar	collector/lib/istack-commons-runtime-3.0.7.jar	com.sun.istack:istack-commons-runtime:3.0.7	CDDL-1.1 / GPL-2.0-with-classpath-exception	CDDL 1.1; GPL2 w/ CPE	0	
+jar	collector/lib/j2objc-annotations-2.8.jar	com.google.j2objc:j2objc-annotations:2.8	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/jackson-annotations-2.21.jar	com.fasterxml.jackson.core:jackson-annotations:2.21	Apache-2.0	The Apache Software License, Version 2.0	2	META-INF/LICENSE META-INF/NOTICE
+jar	collector/lib/jackson-core-2.21.2.jar	com.fasterxml.jackson.core:jackson-core:2.21.2	Apache-2.0	The Apache Software License, Version 2.0	3	META-INF/LICENSE META-INF/NOTICE META-INF/thirdparty-LICENSE
+jar	collector/lib/jackson-databind-2.21.2.jar	com.fasterxml.jackson.core:jackson-databind:2.21.2	Apache-2.0	The Apache Software License, Version 2.0	2	META-INF/LICENSE META-INF/NOTICE
+jar	collector/lib/jackson-datatype-jdk8-2.21.2.jar	com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.21.2	Apache-2.0	The Apache Software License, Version 2.0	2	META-INF/LICENSE META-INF/NOTICE
+jar	collector/lib/jackson-datatype-jsr310-2.21.2.jar	com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.21.2	Apache-2.0	The Apache Software License, Version 2.0	2	META-INF/LICENSE META-INF/NOTICE
+jar	collector/lib/jackson-jakarta-rs-base-2.21.2.jar	com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-base:2.21.2	Apache-2.0	The Apache Software License, Version 2.0	1	META-INF/LICENSE
+jar	collector/lib/jackson-jakarta-rs-json-provider-2.21.2.jar	com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-json-provider:2.21.2	Apache-2.0	The Apache Software License, Version 2.0	2	META-INF/LICENSE META-INF/NOTICE
+jar	collector/lib/jackson-module-blackbird-2.21.2.jar	com.fasterxml.jackson.module:jackson-module-blackbird:2.21.2	Apache-2.0	The Apache Software License, Version 2.0	2	META-INF/LICENSE META-INF/NOTICE
+jar	collector/lib/jackson-module-jakarta-xmlbind-annotations-2.21.2.jar	com.fasterxml.jackson.module:jackson-module-jakarta-xmlbind-annotations:2.21.2	Apache-2.0	The Apache Software License, Version 2.0	0	
+jar	collector/lib/jakarta.activation-2.0.1.jar	com.sun.activation:jakarta.activation:2.0.1	BSD-3-Clause (EDL-1.0)	EDL 1.0	2	META-INF/LICENSE.md META-INF/NOTICE.md
+jar	collector/lib/jakarta.activation-api-2.1.0.jar	jakarta.activation:jakarta.activation-api:2.1.0	BSD-3-Clause (EDL-1.0)	EDL 1.0	2	META-INF/LICENSE.md META-INF/NOTICE.md
+jar	collector/lib/jakarta.annotation-api-2.1.1.jar	jakarta.annotation:jakarta.annotation-api:2.1.1	EPL-2.0 / GPL-2.0-with-classpath-exception	EPL 2.0; GPL2 w/ CPE	2	META-INF/LICENSE.md META-INF/NOTICE.md
+jar	collector/lib/jakarta.inject-api-2.0.1.jar	jakarta.inject:jakarta.inject-api:2.0.1	Apache-2.0	The Apache Software License, Version 2.0	2	META-INF/LICENSE.txt META-INF/NOTICE.md
+jar	collector/lib/jakarta.servlet-api-6.0.0.jar	jakarta.servlet:jakarta.servlet-api:6.0.0	EPL-2.0 / GPL-2.0-with-classpath-exception	EPL 2.0; GPL2 w/ CPE	0	
+jar	collector/lib/jakarta.transaction-api-2.0.1.jar	jakarta.transaction:jakarta.transaction-api:2.0.1	EPL-2.0 / GPL-2.0-with-classpath-exception	EPL 2.0; GPL2 w/ CPE	2	META-INF/LICENSE.md META-INF/NOTICE.md
+jar	collector/lib/jakarta.validation-api-3.0.2.jar	jakarta.validation:jakarta.validation-api:3.0.2	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/jakarta.ws.rs-api-3.1.0.jar	jakarta.ws.rs:jakarta.ws.rs-api:3.1.0	EPL-2.0 / GPL-2.0-with-classpath-exception	EPL-2.0; GPL-2.0-with-classpath-exception	2	META-INF/LICENSE.md META-INF/NOTICE.md
+jar	collector/lib/jakarta.xml.bind-api-3.0.1.jar	jakarta.xml.bind:jakarta.xml.bind-api:3.0.1	BSD-3-Clause (EDL-1.0)	Eclipse Distribution License - v 1.0	2	META-INF/LICENSE.md META-INF/NOTICE.md
+jar	collector/lib/javassist-3.30.2-GA.jar	org.javassist:javassist:3.30.2-GA	Apache-2.0 / LGPL-2.1 / MPL-1.1	MPL 1.1; LGPL 2.1; Apache License 2.0	0	
+jar	collector/lib/javax.activation-api-1.2.0.jar	javax.activation:javax.activation-api:1.2.0	CDDL-1.1 OR GPL-2.0-with-classpath-exception	CDDL/GPLv2+CE	1	META-INF/LICENSE.txt
+jar	collector/lib/jaxb-api-2.3.1.jar	javax.xml.bind:jaxb-api:2.3.1	CDDL-1.1 / GPL-2.0-with-classpath-exception	CDDL 1.1; GPL2 w/ CPE	1	META-INF/LICENSE.txt
+jar	collector/lib/jaxb-runtime-2.3.1.jar	org.glassfish.jaxb:jaxb-runtime:2.3.1	CDDL-1.1 OR GPL-2.0-with-classpath-exception	CDDL+GPL License	0	
+jar	collector/lib/jboss-logging-3.6.3.Final.jar	org.jboss.logging:jboss-logging:3.6.3.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/jboss-threads-3.9.2.jar	org.jboss.threads:jboss-threads:3.9.2	Apache-2.0	Apache License 2.0	1	META-INF/LICENSE.txt
+jar	collector/lib/jctools-core-4.0.5.jar	org.jctools:jctools-core:4.0.5	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/jersey-client-3.1.10.jar	org.glassfish.jersey.core:jersey-client:3.1.10	Apache-2.0 / BSD-2-Clause / BSD-3-Clause / BSD-3-Clause (EDL-1.0) / CC0-1.0 / EPL-2.0 / GPL-2.0-with-classpath-exception / LicenseRef-W3C-Document-19990405 / MIT	EPL 2.0; GPL2 w/ CPE; EDL 1.0; BSD 2-Clause; Apache License, 2.0; Public Domain; Modified BSD; jQuery license; MIT license; W3C license	2	META-INF/LICENSE.md META-INF/NOTICE.md
+jar	collector/lib/jersey-common-3.1.10.jar	org.glassfish.jersey.core:jersey-common:3.1.10	Apache-2.0 / CC0-1.0 / EPL-2.0 / GPL-2.0-with-classpath-exception	EPL 2.0; The GNU General Public License (GPL), Version 2, With Classpath Exception; Apache License, 2.0; Public Domain	3	META-INF/LICENSE.md META-INF/NOTICE.markdown META-INF/NOTICE.md
+jar	collector/lib/jersey-container-servlet-3.1.10.jar	org.glassfish.jersey.containers:jersey-container-servlet:3.1.10	Apache-2.0 / BSD-2-Clause / BSD-3-Clause / BSD-3-Clause (EDL-1.0) / CC0-1.0 / EPL-2.0 / GPL-2.0-with-classpath-exception / LicenseRef-W3C-Document-19990405 / MIT	EPL 2.0; GPL2 w/ CPE; EDL 1.0; BSD 2-Clause; Apache License, 2.0; Public Domain; Modified BSD; jQuery license; MIT license; W3C license	2	META-INF/LICENSE.md META-INF/NOTICE.md
+jar	collector/lib/jersey-container-servlet-core-3.1.10.jar	org.glassfish.jersey.containers:jersey-container-servlet-core:3.1.10	Apache-2.0 / BSD-2-Clause / BSD-3-Clause / BSD-3-Clause (EDL-1.0) / CC0-1.0 / EPL-2.0 / GPL-2.0-with-classpath-exception / LicenseRef-W3C-Document-19990405 / MIT	EPL 2.0; GPL2 w/ CPE; EDL 1.0; BSD 2-Clause; Apache License, 2.0; Public Domain; Modified BSD; jQuery license; MIT license; W3C license	2	META-INF/LICENSE.md META-INF/NOTICE.md
+jar	collector/lib/jersey-hk2-3.1.10.jar	org.glassfish.jersey.inject:jersey-hk2:3.1.10	Apache-2.0 / BSD-2-Clause / BSD-3-Clause / BSD-3-Clause (EDL-1.0) / CC0-1.0 / EPL-2.0 / GPL-2.0-with-classpath-exception / LicenseRef-W3C-Document-19990405 / MIT	EPL 2.0; GPL2 w/ CPE; EDL 1.0; BSD 2-Clause; Apache License, 2.0; Public Domain; Modified BSD; jQuery license; MIT license; W3C license	2	META-INF/LICENSE.md META-INF/NOTICE.md
+jar	collector/lib/jersey-server-3.1.10.jar	org.glassfish.jersey.core:jersey-server:3.1.10	Apache-2.0 / BSD-3-Clause / EPL-2.0 / GPL-2.0-with-classpath-exception	EPL 2.0; The GNU General Public License (GPL), Version 2, With Classpath Exception; Apache License, 2.0; Modified BSD	3	META-INF/LICENSE.md META-INF/NOTICE.markdown META-INF/NOTICE.md
+jar	collector/lib/jetty-alpn-client-12.0.34.jar	org.eclipse.jetty:jetty-alpn-client:12.0.34	Apache-2.0 / EPL-2.0	EPL-2.0; Apache-2.0	0	
+jar	collector/lib/jetty-client-12.0.34.jar	org.eclipse.jetty:jetty-client:12.0.34	Apache-2.0 / EPL-2.0	EPL-2.0; Apache-2.0	0	
+jar	collector/lib/jetty-ee10-servlet-12.0.34.jar	org.eclipse.jetty.ee10:jetty-ee10-servlet:12.0.34	Apache-2.0 / EPL-2.0	EPL-2.0; Apache-2.0	0	
+jar	collector/lib/jetty-ee10-servlets-12.0.34.jar	org.eclipse.jetty.ee10:jetty-ee10-servlets:12.0.34	Apache-2.0 / EPL-2.0	EPL-2.0; Apache-2.0	0	
+jar	collector/lib/jetty-http-12.0.34.jar	org.eclipse.jetty:jetty-http:12.0.34	Apache-2.0 / EPL-2.0	EPL-2.0; Apache-2.0	0	
+jar	collector/lib/jetty-io-12.0.34.jar	org.eclipse.jetty:jetty-io:12.0.34	Apache-2.0 / EPL-2.0	EPL-2.0; Apache-2.0	0	
+jar	collector/lib/jetty-security-12.0.34.jar	org.eclipse.jetty:jetty-security:12.0.34	Apache-2.0 / EPL-2.0	EPL-2.0; Apache-2.0	0	
+jar	collector/lib/jetty-server-12.0.34.jar	org.eclipse.jetty:jetty-server:12.0.34	Apache-2.0 / EPL-2.0	EPL-2.0; Apache-2.0	0	
+jar	collector/lib/jetty-session-12.0.34.jar	org.eclipse.jetty:jetty-session:12.0.34	Apache-2.0 / EPL-2.0	EPL-2.0; Apache-2.0	0	
+jar	collector/lib/jetty-util-12.0.34.jar	org.eclipse.jetty:jetty-util:12.0.34	Apache-2.0 / EPL-2.0	EPL-2.0; Apache-2.0	0	
+jar	collector/lib/jgroups-5.5.5.Final.jar	org.jgroups:jgroups:5.5.5.Final	Apache-2.0	Apache License 2.0	1	LICENSE
+jar	collector/lib/jose4j-0.9.6.jar	org.bitbucket.b_c:jose4j:0.9.6	Apache-2.0	The Apache Software License, Version 2.0	0	
+jar	collector/lib/jspecify-1.0.0.jar	org.jspecify:jspecify:1.0.0	Apache-2.0	The Apache License, Version 2.0	0	
+jar	collector/lib/jsr305-3.0.2.jar	com.google.code.findbugs:jsr305:3.0.2	Apache-2.0	The Apache Software License, Version 2.0	0	
+jar	collector/lib/kafka-clients-4.3.1.jar	org.apache.kafka:kafka-clients:4.3.1	Apache-2.0	The Apache License, Version 2.0	2	LICENSE NOTICE
+jar	collector/lib/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar	com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava	Apache-2.0	The Apache Software License, Version 2.0	0	
+jar	collector/lib/lz4-java-1.10.2.jar	at.yawk.lz4:lz4-java:1.10.2	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/maven-artifact-3.9.15.jar	org.apache.maven:maven-artifact:3.9.15	Apache-2.0	Apache-2.0	2	META-INF/LICENSE META-INF/NOTICE
+jar	collector/lib/mssql-jdbc-12.4.2.jre8.jar	com.microsoft.sqlserver:mssql-jdbc:12.4.2	MIT	MIT License	0	
+jar	collector/lib/mutiny-2.9.5.jar	io.smallrye.reactive:mutiny:2.9.5	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/mysql-binlog-connector-java-0.41.5.jar	io.debezium:mysql-binlog-connector-java:0.41.5	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/mysql-connector-j-26.10.0.jar	com.mysql:mysql-connector-j:26.10.0	GPL-2.0-only WITH Universal-FOSS-exception-1.0	The GNU General Public License, v2 with Universal FOSS Exception, v1.0	2	LICENSE com/mysql/cj/LicenseConfiguration.class
+jar	collector/lib/netty-buffer-4.1.135.Final.jar	io.netty:netty-buffer:4.1.135.Final	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/netty-codec-4.1.135.Final.jar	io.netty:netty-codec:4.1.135.Final	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/netty-codec-dns-4.1.135.Final.jar	io.netty:netty-codec-dns:4.1.135.Final	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/netty-common-4.1.135.Final.jar	io.netty:netty-common:4.1.135.Final	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/netty-handler-4.1.135.Final.jar	io.netty:netty-handler:4.1.135.Final	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/netty-resolver-4.1.135.Final.jar	io.netty:netty-resolver:4.1.135.Final	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/netty-resolver-dns-4.1.135.Final.jar	io.netty:netty-resolver-dns:4.1.135.Final	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/netty-transport-4.1.135.Final.jar	io.netty:netty-transport:4.1.135.Final	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/netty-transport-classes-epoll-4.1.135.Final.jar	io.netty:netty-transport-classes-epoll:4.1.135.Final	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/netty-transport-native-epoll-4.1.135.Final-linux-aarch_64.jar	io.netty:netty-transport-native-epoll:4.1.135.Final	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/netty-transport-native-epoll-4.1.135.Final-linux-x86_64.jar	io.netty:netty-transport-native-epoll:4.1.135.Final	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/netty-transport-native-unix-common-4.1.135.Final.jar	io.netty:netty-transport-native-unix-common:4.1.135.Final	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/ojdbc11-23.26.1.0.0.jar	com.oracle.database.jdbc:ojdbc11:23.26.1.0.0	Oracle-FUTC	Oracle Free Use Terms and Conditions (FUTC)	1	META-INF/license.txt
+jar	collector/lib/orai18n-23.26.1.0.0.jar	com.oracle.database.nls:orai18n:23.26.1.0.0	Oracle-FUTC	Oracle Free Use Terms and Conditions (FUTC)	1	META-INF/license.txt
+jar	collector/lib/osgi-resource-locator-1.0.3.jar	org.glassfish.hk2:osgi-resource-locator:1.0.3	EPL-2.0 / GPL-2.0-with-classpath-exception	EPL 2.0; GPL2 w/ CPE	0	
+jar	collector/lib/plexus-utils-3.6.1.jar	org.codehaus.plexus:plexus-utils:3.6.1	Apache-2.0	Apache-2.0	2	META-INF/LICENSE META-INF/NOTICE
+jar	collector/lib/postgresql-42.7.13.jar	org.postgresql:postgresql:42.7.13	BSD-2-Clause	BSD-2-Clause	1	META-INF/LICENSE
+jar	collector/lib/protobuf-java-3.25.5.jar	com.google.protobuf:protobuf-java:3.25.5	BSD-3-Clause	BSD-3-Clause	0	
+jar	collector/lib/protobuf-java-util-3.25.5.jar	com.google.protobuf:protobuf-java-util:3.25.5	BSD-3-Clause	BSD-3-Clause	0	
+jar	collector/lib/protostream-6.0.9.jar	org.infinispan.protostream:protostream:6.0.9	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/protostream-types-6.0.9.jar	org.infinispan.protostream:protostream-types:6.0.9	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/reactive-streams-1.0.4.jar	org.reactivestreams:reactive-streams:1.0.4	MIT-0	MIT-0	0	
+jar	collector/lib/rxjava-3.1.12.jar	io.reactivex.rxjava3:rxjava:3.1.12	Apache-2.0	The Apache Software License, Version 2.0	1	META-INF/LICENSE
+jar	collector/lib/sketches-java-0.8.2.jar	com.datadoghq:sketches-java:0.8.2	Apache-2.0	The Apache License, Version 2.0	0	
+jar	collector/lib/slf4j-api-2.0.17.jar	org.slf4j:slf4j-api:2.0.17	MIT	MIT	1	META-INF/LICENSE.txt
+jar	collector/lib/slf4j-simple-2.0.17.jar	org.slf4j:slf4j-simple:2.0.17	MIT	MIT	1	META-INF/LICENSE.txt
+jar	collector/lib/smallrye-common-annotation-2.14.0.jar	io.smallrye.common:smallrye-common-annotation:2.14.0	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/smallrye-common-constraint-2.14.0.jar	io.smallrye.common:smallrye-common-constraint:2.14.0	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/smallrye-common-cpu-2.14.0.jar	io.smallrye.common:smallrye-common-cpu:2.14.0	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/smallrye-common-expression-2.4.0.jar	io.smallrye.common:smallrye-common-expression:2.4.0	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/smallrye-common-function-2.14.0.jar	io.smallrye.common:smallrye-common-function:2.14.0	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/smallrye-common-net-2.4.0.jar	io.smallrye.common:smallrye-common-net:2.4.0	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/smallrye-common-os-2.4.0.jar	io.smallrye.common:smallrye-common-os:2.4.0	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/smallrye-common-ref-2.4.0.jar	io.smallrye.common:smallrye-common-ref:2.4.0	Apache-2.0	Apache License, Version 2.0	0	
+jar	collector/lib/snappy-java-1.1.10.7.jar	org.xerial.snappy:snappy-java:1.1.10.7	Apache-2.0	Apache-2.0	0	
+jar	collector/lib/stax-ex-1.8.jar	org.jvnet.staxex:stax-ex:1.8	CDDL-1.1 OR GPL-2.0-with-classpath-exception	Dual license consisting of the CDDL v1.1 and GPL v2	0	
+jar	collector/lib/swagger-annotations-2.2.39.jar	io.swagger.core.v3:swagger-annotations:2.2.39	Apache-2.0	Apache License 2.0	2	META-INF/LICENSE META-INF/NOTICE
+jar	collector/lib/txw2-2.3.1.jar	org.glassfish.jaxb:txw2:2.3.1	CDDL-1.1 OR GPL-2.0-with-classpath-exception	CDDL+GPL License	0	
+jar	collector/lib/wildfly-common-2.0.1.jar	org.wildfly.common:wildfly-common:2.0.1	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-asn1-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-asn1:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-auth-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-auth:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-auth-server-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-auth-server:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-base-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-base:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-credential-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-credential:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-http-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-http:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-keystore-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-keystore:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-mechanism-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-mechanism:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-mechanism-digest-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-mechanism-digest:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-mechanism-gssapi-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-mechanism-gssapi:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-mechanism-oauth2-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-mechanism-oauth2:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-mechanism-scram-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-mechanism-scram:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-password-impl-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-password-impl:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-permission-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-permission:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-provider-util-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-provider-util:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-sasl-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-sasl:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-sasl-digest-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-sasl-digest:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-sasl-external-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-sasl-external:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-sasl-gs2-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-sasl-gs2:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-sasl-gssapi-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-sasl-gssapi:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-sasl-oauth2-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-sasl-oauth2:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-sasl-plain-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-sasl-plain:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-sasl-scram-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-sasl-scram:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-security-manager-action-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-security-manager-action:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-ssl-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-ssl:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-util-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-util:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-x500-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-x500:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-x500-cert-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-x500-cert:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/wildfly-elytron-x500-cert-util-2.9.2.Final.jar	org.wildfly.security:wildfly-elytron-x500-cert-util:2.9.2.Final	Apache-2.0	Apache License 2.0	0	
+jar	collector/lib/xdb-23.26.1.0.0.jar	com.oracle.database.xml:xdb:23.26.1.0.0	Oracle-FUTC	Oracle Free Use Terms and Conditions (FUTC)	1	META-INF/license.txt
+jar	collector/lib/xmlparserv2-23.26.1.0.0.jar	com.oracle.database.xml:xmlparserv2:23.26.1.0.0	Oracle-FUTC	Oracle Free Use Terms and Conditions (FUTC)	1	META-INF/license.txt
+jar	collector/lib/zstd-jni-1.5.0-2.jar	com.github.luben:zstd-jni:1.5.0-2	BSD-2-Clause	BSD 2-Clause License	0	
+go	bin/verdandi-cdc.exe,bin/verdandi-fanout.exe	filippo.io/edwards25519@v1.2.0	BSD (see text)	Copyright (c) 2009 The Go Authors. All rights reserved.	0	LICENSE
+go	bin/verdandi-cdc.exe	github.com/coreos/go-semver@v0.3.1	Apache-2.0	Apache License | CoreOS Project	0	LICENSE NOTICE
+go	bin/verdandi-cdc.exe	github.com/go-mysql-org/go-mysql@v1.16.0	MIT	The MIT License (MIT)	0	LICENSE
+go	bin/verdandi-cdc.exe,bin/verdandi-fanout.exe	github.com/go-sql-driver/mysql@v1.10.1	MPL-2.0	Mozilla Public License Version 2.0	0	LICENSE
+go	bin/verdandi-cdc.exe	github.com/goccy/go-json@v0.10.6	MIT	MIT License	0	LICENSE
+go	bin/verdandi-cdc.exe,bin/verdandi-fanout.exe	github.com/golang-sql/civil@v0.0.0-20220223132316-b832511892a9	Apache-2.0	Apache License	0	LICENSE
+go	bin/verdandi-cdc.exe,bin/verdandi-fanout.exe	github.com/golang-sql/sqlexp@v0.1.0	BSD (see text)	Copyright (c) 2017 The Go Authors. All rights reserved.	0	LICENSE
+go	bin/verdandi-cdc.exe,bin/verdandi-fanout.exe	github.com/google/uuid@v1.6.0	BSD (see text)	Copyright (c) 2009,2014 Google Inc. All rights reserved.	0	LICENSE
+go	bin/verdandi-cdc.exe	github.com/jackc/pgio@v1.0.0	MIT	Copyright (c) 2019 Jack Christensen	0	LICENSE
+go	bin/verdandi-cdc.exe	github.com/jackc/pglogrepl@v0.0.0-20261003132456-662581bb6bb6	MIT	Copyright (c) 2019 Jack Christensen	0	LICENSE
+go	bin/verdandi-cdc.exe,bin/verdandi-fanout.exe	github.com/jackc/pgpassfile@v1.0.0	MIT	Copyright (c) 2019 Jack Christensen	0	LICENSE
+go	bin/verdandi-cdc.exe,bin/verdandi-fanout.exe	github.com/jackc/pgservicefile@v0.0.0-20240606120523-5a60cdf6a761	MIT	Copyright (c) 2020 Jack Christensen	0	LICENSE
+go	bin/verdandi-fanout.exe	github.com/jackc/pgx/v5@v5.7.6	MIT	Copyright (c) 2013-2021 Jack Christensen	0	LICENSE
+go	bin/verdandi-cdc.exe	github.com/jackc/pgx/v5@v5.9.1	MIT	Copyright (c) 2013-2021 Jack Christensen	0	LICENSE
+go	bin/verdandi-cdc.exe	github.com/jackc/puddle/v2@v2.2.2	MIT	Copyright (c) 2018 Jack Christensen	0	LICENSE
+go	bin/verdandi-cdc.exe	github.com/klauspost/compress@v1.18.6	BSD (see text)	Copyright (c) 2012 The Go Authors. All rights reserved.	0	LICENSE
+go	bin/verdandi-cdc.exe,bin/verdandi-fanout.exe	github.com/microsoft/go-mssqldb@v1.11.2	BSD (see text)	Copyright (c) 2012 The Go Authors. All rights reserved.	0	LICENSE.txt
+go	bin/verdandi-cdc.exe	github.com/pingcap/errors@v0.11.5-0.20260310054046-9c8b3586e4b2	BSD (see text)	Copyright (c) 2015, Dave Cheney <dave@cheney.net>	0	LICENSE
+go	bin/verdandi-cdc.exe	github.com/pingcap/log@v1.1.1-0.20260227082333-572e590d08f1	Apache-2.0	Apache License	0	LICENSE
+go	bin/verdandi-cdc.exe	github.com/pingcap/tidb/pkg/parser@v0.0.0-20260504140133-511dba1dbe17	Apache-2.0	Apache License	0	LICENSE
+go	bin/verdandi-cdc.exe,bin/verdandi-fanout.exe	github.com/shopspring/decimal@v1.4.0	MIT	The MIT License (MIT)	0	LICENSE
+go	bin/verdandi-cdc.exe,bin/verdandi-fanout.exe	github.com/sijms/go-ora/v2@v2.9.0	MIT	MIT License	0	LICENSE
+go	bin/verdandi-cdc.exe	go.uber.org/atomic@v1.11.0	MIT	Copyright (c) 2016 Uber Technologies, Inc.	0	LICENSE.txt
+go	bin/verdandi-cdc.exe	go.uber.org/multierr@v1.11.0	MIT	Copyright (c) 2017-2021 Uber Technologies, Inc.	0	LICENSE.txt
+go	bin/verdandi-cdc.exe	go.uber.org/zap@v1.28.0	MIT	Copyright (c) 2016-2024 Uber Technologies, Inc.	0	LICENSE
+go	bin/verdandi-cdc.exe,bin/verdandi-fanout.exe	golang.org/x/crypto@v0.55.0	BSD (see text)	Copyright 2009 The Go Authors.	0	LICENSE
+go	bin/verdandi-cdc.exe	golang.org/x/sync@v0.22.0	BSD (see text)	Copyright 2009 The Go Authors.	0	LICENSE
+go	bin/verdandi-cdc.exe,bin/verdandi-fanout.exe	golang.org/x/text@v0.41.0	BSD (see text)	Copyright 2009 The Go Authors.	0	LICENSE
+go	bin/verdandi-cdc.exe	gopkg.in/natefinch/lumberjack.v2@v2.2.1	MIT	The MIT License (MIT)	0	LICENSE
+native	bin/duckdb.exe	DuckDB v1.5.6 (Variegata) 069cc9f9b5	MIT	upstream LICENSE (Stichting DuckDB Foundation)	0	
+native	bin/sqlite3.dll	SQLite 3.53.1	Public-Domain	sqlite.org/copyright	0	

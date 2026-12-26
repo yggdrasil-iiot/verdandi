@@ -1,0 +1,168 @@
+{
+ "bundle": "experiments/vslice/evidence/harness-config-live-20261116",
+ "note": "code paths are relative to the repository root",
+ "files": [
+  {
+   "path": "observations/collect-first.txt",
+   "bytes": 2307,
+   "sha256": "619b2712e08fa65eb8461f267d1e8f24b723be3e7b7e2374343efbb609af4c0d"
+  },
+  {
+   "path": "observations/collect.txt",
+   "bytes": 2298,
+   "sha256": "abb380931ab7736ad0da5beed1a8358db79baf28a77a425dc6df8ce5483cc5db"
+  },
+  {
+   "path": "observations/first-run-catalogs.txt",
+   "bytes": 620,
+   "sha256": "56e208670ea414fdbf563cc6177deeef69993521a40210d0137b4fe9157bb67e"
+  },
+  {
+   "path": "observations/m2-config-equiv.txt",
+   "bytes": 3713,
+   "sha256": "e8f88dac75b4716b9278d832957f9cc0f5cc8905ed8925151cad34e74f472f49"
+  },
+  {
+   "path": "observations/procedure-first.log",
+   "bytes": 479,
+   "sha256": "7f5d3ce95e164b6b561b539de05bde8dc41a0eadd8fddc7cf96b32efffca743d"
+  },
+  {
+   "path": "observations/procedure.log",
+   "bytes": 925,
+   "sha256": "827456489e75394c7725c32d11daf8fe733d3be939ac49f864b6a6844dfcd9f3"
+  },
+  {
+   "path": "observations/test-preflight.txt",
+   "bytes": 4604,
+   "sha256": "64a6d7068aff24eee248e8822f50ba20b6df2b58f921225a6137f638fb1b1068"
+  },
+  {
+   "path": "README.md",
+   "bytes": 7071,
+   "sha256": "4d693c849728063cb34bf1d3c5b6913a51d201890a0f4a3f0a4c342984318659"
+  },
+  {
+   "path": "runs/v1_resync_approval_mysql/intake-base.properties",
+   "bytes": 637,
+   "sha256": "a9012ac01720c5c83a3852939eb7baffdbbb2aeb7373ae5b91b626bf5c4db1d5"
+  },
+  {
+   "path": "runs/v1_resync_approval_mysql/intake.properties",
+   "bytes": 1141,
+   "sha256": "1c77697ba08ff4644f283ba1687d2c91079f806a6f877cd2205aaba5c856ed02"
+  },
+  {
+   "path": "runs/v1_resync_approval_mysql/stdout.txt",
+   "bytes": 1194,
+   "sha256": "0b6f91e0346940f240ee45e8938cb001d70fd2cb3616f7aa6bced39ae02d2ec3"
+  },
+  {
+   "path": "runs/v1_resync_approval_mysql/v1-resync-approval-mysql.json",
+   "bytes": 11415,
+   "sha256": "b4ccd4739d365b275c357efc1f74cf6f263fb66fe54eb12afde0020d68343108"
+  },
+  {
+   "path": "runs/v1_supervise_oracle/intake-base.properties",
+   "bytes": 1066,
+   "sha256": "4677dfc85ab2416318c0d7fb78ff32a4291f9d6e4f1f79ef3e9c9b364a46ee77"
+  },
+  {
+   "path": "runs/v1_supervise_oracle/intake.properties",
+   "bytes": 1570,
+   "sha256": "c1cb5130b51d61f6bac66c7b5e65f919da248ba387b67441e29c56a3f3fd9412"
+  },
+  {
+   "path": "runs/v1_supervise_oracle/stdout.txt",
+   "bytes": 721,
+   "sha256": "e1a62b41f1cf44d673bb7c477b546a18fb5d11966748c66d0060e3d28fc2e499"
+  },
+  {
+   "path": "runs/v1_supervise_oracle/v1-supervise-oracle.json",
+   "bytes": 6446,
+   "sha256": "059f84dff5c1ba008fe1fc08018c121901b17f6a8ca7daa9c88e9efc8e1922df"
+  },
+  {
+   "path": "runs-first/v1_resync_approval_mysql/intake-base.properties",
+   "bytes": 637,
+   "sha256": "a9012ac01720c5c83a3852939eb7baffdbbb2aeb7373ae5b91b626bf5c4db1d5"
+  },
+  {
+   "path": "runs-first/v1_resync_approval_mysql/intake.properties",
+   "bytes": 1141,
+   "sha256": "1c77697ba08ff4644f283ba1687d2c91079f806a6f877cd2205aaba5c856ed02"
+  },
+  {
+   "path": "runs-first/v1_resync_approval_mysql/stdout.txt",
+   "bytes": 1194,
+   "sha256": "e44919950ff0d6b3fc33b743f356c8ebe71b6e11695dc73b5fc3093cf8b79a33"
+  },
+  {
+   "path": "runs-first/v1_supervise_oracle/intake-base.properties",
+   "bytes": 1066,
+   "sha256": "4677dfc85ab2416318c0d7fb78ff32a4291f9d6e4f1f79ef3e9c9b364a46ee77"
+  },
+  {
+   "path": "runs-first/v1_supervise_oracle/intake.properties",
+   "bytes": 1570,
+   "sha256": "c1cb5130b51d61f6bac66c7b5e65f919da248ba387b67441e29c56a3f3fd9412"
+  },
+  {
+   "path": "runs-first/v1_supervise_oracle/stdout.txt",
+   "bytes": 727,
+   "sha256": "af23b0d5f7b992e737c8e21792bfceed551b5db4085b6dc8a762cc762394cf6d"
+  },
+  {
+   "path": "scripts/collect.py",
+   "bytes": 5296,
+   "sha256": "9f5a6b135e648185012daddd5be34cdbe216c7dddb5511e37a0af8cb0a8edc53"
+  },
+  {
+   "path": "scripts/first-run-catalogs.py",
+   "bytes": 1158,
+   "sha256": "0873288ca8b8ca0cf9fe5e787760ff1da6885d1333805521a16fb71c08c56a60"
+  },
+  {
+   "path": "scripts/m2-config-equiv.py",
+   "bytes": 3850,
+   "sha256": "6bb3839b753545e5de320bfe0707cbf10d85b1ef8f43e659fd9308016a66a730"
+  },
+  {
+   "path": "scripts/manifest.py",
+   "bytes": 1763,
+   "sha256": "902fabb5de52b1bc1e43a82c37b7544ff7a1debed6f521aefc09035a51c1f77b"
+  },
+  {
+   "path": "scripts/run-live.sh",
+   "bytes": 2221,
+   "sha256": "db72bf5ed3cc70bf40d10180c54c6514c03f233ca4955755ac3724862ab83ffb"
+  }
+ ],
+ "code": [
+  {
+   "path": "experiments/vslice/preflight.py",
+   "bytes": 54914,
+   "sha256": "2288da00f2eb2301c61d6195a2d65ae1043564e3d4a88eaa86ec80940a51deff"
+  },
+  {
+   "path": "experiments/vslice/test_preflight.py",
+   "bytes": 46995,
+   "sha256": "3318c12c224b0d0c98e921c4940e3d0be2d990e04bef95758a2f47090fa770d7"
+  },
+  {
+   "path": "experiments/vslice/m2_oracle_tls.py",
+   "bytes": 7302,
+   "sha256": "c820dd85f2b4a43a2da8e624f2018e2a8ad195c738482553ba9e1813f15cc9d1"
+  },
+  {
+   "path": "experiments/vslice/v1_supervise_oracle.py",
+   "bytes": 9447,
+   "sha256": "059046a75c817afa9716117b697c35b539625c1f617be394429a998cd415b6bb"
+  },
+  {
+   "path": "experiments/vslice/v1_resync_approval_mysql.py",
+   "bytes": 15847,
+   "sha256": "cfd396a9af45d3dc04f7d8a4c5dd5e2b66e877d986b1d4f758d189d509d420ba"
+  }
+ ]
+}

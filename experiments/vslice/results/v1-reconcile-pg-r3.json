@@ -1,0 +1,273 @@
+{
+ "node": "primary",
+ "chunk": "5000",
+ "steps": "R2,R3",
+ "status_ms": null,
+ "initial_sync_s": 146.1,
+ "R2": {
+  "seconds": 355.1,
+  "partial": {
+   "seconds": 32.3,
+   "cut_without": {
+    "coverage": "INITIAL_SNAPSHOT",
+    "id": "00000004f09c6fa0-36b56f6d",
+    "manifest": "D:\\Eidos-Reference-Archive\\working\\runtime\\vslice\\pg-reconcile-r3-1\\store\\snapshots\\00000004f09c6fa0-36b56f6d\\manifest.json",
+    "manifest_sha": "93ae1ff617625377290e1ccce3830577c54e88abb779356705fbbd886228bf25",
+    "objects": {
+     "public.defect": {
+      "bytes": 5013061,
+      "rows": 181299,
+      "sha": "32f7235beea3edb338f1c84bd29957af9fc4255f6f1e1a5aa5de25edafc21fc1"
+     },
+     "public.lot": {
+      "bytes": 12436997,
+      "rows": 233066,
+      "sha": "701586db2c3476ded96a945a2b0ca87100736287165107da60a7ad07c85174d4"
+     }
+    },
+    "position": "00000004f09c6fa0",
+    "sink_txns": 0,
+    "source_lsn": "4/F09C6FA0",
+    "type": "cut",
+    "utc": 1794604449563627500,
+    "exit": 0,
+    "seconds": 5.38
+   },
+   "cut_with": {
+    "reason": "reconcile_diverged",
+    "slot": "vs_reconcile",
+    "tables": [
+     "public.inspection"
+    ],
+    "type": "cut_refused",
+    "utc": 1794604449818577400,
+    "exit": 3,
+    "seconds": 0.25
+   }
+  },
+  "diverged": [
+   {
+    "keys": 3,
+    "l1": "4/F09C7000",
+    "pass": 1,
+    "sample": [
+     "sink_state:1",
+     "sink_state:2",
+     "sink_state:3"
+    ],
+    "snapshot": "1936549:1936549:",
+    "table": "public.inspection",
+    "type": "reconcile_diverged",
+    "utc": 1794604443333274700
+   },
+   {
+    "keys": 3,
+    "l1": "4/F09D31C0",
+    "pass": 1,
+    "sample": [
+     "sink_state:L0000001",
+     "sink_state:L0000002",
+     "sink_state:L0000003"
+    ],
+    "snapshot": "1936552:1936552:",
+    "table": "public.lot",
+    "type": "reconcile_diverged",
+    "utc": 1794604742646947700
+   },
+   {
+    "keys": 3,
+    "l1": "4/F09D9158",
+    "pass": 2,
+    "sample": [
+     "differ:2",
+     "differ:3",
+     "differ:7"
+    ],
+    "snapshot": "1936552:1936552:",
+    "table": "public.defect",
+    "type": "reconcile_diverged",
+    "utc": 1794604766574131900
+   }
+  ],
+  "kinds": [
+   "public.defect:differ:3",
+   "public.inspection:sink_state:3",
+   "public.lot:sink_state:3"
+  ],
+  "coverage": "INITIAL_SNAPSHOT",
+  "cut": {
+   "reason": "reconcile_diverged",
+   "slot": "vs_reconcile",
+   "tables": [
+    "public.lot",
+    "public.inspection",
+    "public.defect"
+   ],
+   "type": "cut_refused",
+   "utc": 1794604767010495800,
+   "exit": 3,
+   "seconds": 0.16
+  },
+  "states": [
+   "public.defect:DIVERGED:3",
+   "public.inspection:DIVERGED:3",
+   "public.lot:DIVERGED:3"
+  ]
+ },
+ "R3": {
+  "seconds": 1450.1,
+  "request": "{\"seq\":1,\"slot\":\"vs_reconcile\",\"tables\":\"public.defect,public.inspection,public.lot\",\"type\":\"resync_request\",\"utc\":1794604767635480900}",
+  "restart": [
+   {
+    "seq": 1,
+    "tables": "public.defect,public.inspection,public.lot",
+    "type": "resync_restart",
+    "utc": 1794604769644000000
+   }
+  ],
+  "applied": [
+   {
+    "version": 1,
+    "snapshot": true,
+    "tables": "public.lot,public.inspection,public.defect",
+    "rows": 1799355,
+    "point": "00000004f09c6fa0",
+    "consistent": "00000004f09d91c0",
+    "type": "approval_applied",
+    "utc": 1794604973921000000
+   }
+  ],
+  "released": [
+   {
+    "pass": 2,
+    "table": "public.lot",
+    "type": "reconcile_released",
+    "utc": 1794605587848252500
+   },
+   {
+    "pass": 3,
+    "table": "public.defect",
+    "type": "reconcile_released",
+    "utc": 1794605605210335900
+   },
+   {
+    "pass": 3,
+    "table": "public.inspection",
+    "type": "reconcile_released",
+    "utc": 1794606217391865700
+   }
+  ],
+  "times": {
+   "chunks": 672,
+   "via": {
+    "quiet": 672
+   },
+   "read_ms": {
+    "median": 29,
+    "max": 46,
+    "sum": 19171
+   },
+   "wait_ms": {
+    "median": 0,
+    "max": 1007,
+    "sum": 1130
+   },
+   "judge_ms": {
+    "median": 262,
+    "max": 2136,
+    "sum": 196560
+   },
+   "behind": {
+    "median": 74504,
+    "max": 74504,
+    "sum": 50049216
+   }
+  },
+  "pending_requests": "0",
+  "diverged_after": [
+   {
+    "keys": 3,
+    "l1": "4/F09D9158",
+    "pass": 2,
+    "sample": [
+     "sink_state:1",
+     "sink_state:2",
+     "sink_state:3"
+    ],
+    "snapshot": "1936552:1936552:",
+    "table": "public.inspection",
+    "type": "reconcile_diverged",
+    "utc": 1794604782145211700
+   }
+  ],
+  "verify": {
+   "audit_txns": 0,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "pgmes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 3598710,
+   "sink_live_rows": 1799355,
+   "sink_txns": 0,
+   "source_rows": 1799355,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794606305246493800
+  },
+  "catch_up_s": 87.7,
+  "cut": {
+   "coverage": "APPROVAL_RESYNCED",
+   "id": "00000004f09c6fa0-7dd93100",
+   "manifest": "D:\\Eidos-Reference-Archive\\working\\runtime\\vslice\\pg-reconcile-r3-1\\store\\snapshots\\00000004f09c6fa0-7dd93100\\manifest.json",
+   "manifest_sha": "498a5e3bf9e76ee16d0ea6ece6ee7e52664b0b9a0f12cbc3e7c4893e340e3ca2",
+   "objects": {
+    "public.defect": {
+     "bytes": 5013061,
+     "rows": 181299,
+     "sha": "5cd2a6afcd238aec63671b7855c26d292544729112b041628cb07c2d2207a13b"
+    },
+    "public.inspection": {
+     "bytes": 85297573,
+     "rows": 1384990,
+     "sha": "3997eef923841e5c681e5d5a13c1498445f133690edb89a4c152826525cd9976"
+    },
+    "public.lot": {
+     "bytes": 12436997,
+     "rows": 233066,
+     "sha": "701586db2c3476ded96a945a2b0ca87100736287165107da60a7ad07c85174d4"
+    }
+   },
+   "position": "00000004f09c6fa0",
+   "sink_txns": 0,
+   "source_lsn": "4/F09C6FA0",
+   "type": "cut",
+   "utc": 1794606333551839300,
+   "exit": 0,
+   "seconds": 27.99
+  }
+ },
+ "reconciler_statements": 6819,
+ "reconciler_writes": [],
+ "gaps": "0",
+ "checks": {
+  "no_reconciler_writes": true,
+  "R2_three_tables": true,
+  "R2_three_keys_each": true,
+  "R2_other_tables_served": true,
+  "R2_partial_refused": true,
+  "R2_cut_refused": true,
+  "R3_released": true,
+  "R3_sink_equals_source": true,
+  "R3_cut_served": true
+ },
+ "passed": true,
+ "permit_audit": {
+  "SOURCE_PERMIT_GRANTED:reconciler-vs_reconcile:": 6
+ },
+ "run": "pg-reconcile-r3-1"
+}

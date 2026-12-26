@@ -1,0 +1,128 @@
+{
+    "cumulative_cardinality": 1711479,
+    "attach_load_storage_latency": 0.0,
+    "attach_replay_wal_latency": 0.0,
+    "blocked_thread_time": 0.0,
+    "checkpoint_latency": 0.0,
+    "cumulative_rows_scanned": 1747486,
+    "commit_local_storage_latency": 0.0,
+    "cpu_time": 0.15703659999999992,
+    "extra_info": {},
+    "latency": 0.2359157,
+    "query_name": " COPY (SELECT station, count(*) AS inspections, count(*) FILTER (WHERE result = 'PASS') AS passed FROM inspection GROUP BY station ORDER BY station) TO '<runs>/core371-mysqlmes-2/recovery/control/executions/bc8638b37185529aa7c1c9de5b43d3645dd9cfca29009646d73e6f049f80dd3f/attempt-1-epoch-2/output.part.csv' (FORMAT CSV, HEADER false);",
+    "result_set_size": 8,
+    "rows_returned": 1,
+    "system_peak_buffer_memory": 7028736,
+    "system_peak_temp_dir_size": 0,
+    "total_bytes_read": 52424603,
+    "total_bytes_written": 0,
+    "total_memory_allocated": 53420032,
+    "waiting_to_attach_latency": 0.0,
+    "wal_replay_entry_count": 0,
+    "write_to_wal_latency": 0.0,
+    "children": [
+        {
+            "cumulative_cardinality": 1711479,
+            "cumulative_rows_scanned": 1747486,
+            "cpu_time": 0.15703309999999993,
+            "extra_info": {},
+            "operator_cardinality": 1,
+            "operator_name": "COPY_TO_FILE",
+            "operator_rows_scanned": 0,
+            "operator_timing": 0.000009800000000000001,
+            "operator_type": "COPY_TO_FILE",
+            "result_set_size": 8,
+            "system_peak_buffer_memory": 0,
+            "system_peak_temp_dir_size": 0,
+            "children": [
+                {
+                    "cumulative_cardinality": 1711478,
+                    "cumulative_rows_scanned": 1747486,
+                    "cpu_time": 0.15702329999999992,
+                    "extra_info": {
+                        "Order By": "memory.main.inspection.station ASC"
+                    },
+                    "operator_cardinality": 6,
+                    "operator_name": "ORDER_BY",
+                    "operator_rows_scanned": 0,
+                    "operator_timing": 0.0000808,
+                    "operator_type": "ORDER_BY",
+                    "result_set_size": 192,
+                    "system_peak_buffer_memory": 0,
+                    "system_peak_temp_dir_size": 0,
+                    "children": [
+                        {
+                            "cumulative_cardinality": 1711472,
+                            "cumulative_rows_scanned": 1747486,
+                            "cpu_time": 0.15694249999999993,
+                            "extra_info": {
+                                "Groups": "#0",
+                                "Aggregates": [
+                                    "count_star()",
+                                    "count_star() FILTER (WHERE #0) Filter: #0"
+                                ],
+                                "Estimated Cardinality": "1104621"
+                            },
+                            "operator_cardinality": 6,
+                            "operator_name": "HASH_GROUP_BY",
+                            "operator_rows_scanned": 0,
+                            "operator_timing": 0.01613349999999998,
+                            "operator_type": "HASH_GROUP_BY",
+                            "result_set_size": 192,
+                            "system_peak_buffer_memory": 0,
+                            "system_peak_temp_dir_size": 0,
+                            "children": [
+                                {
+                                    "cumulative_cardinality": 1711466,
+                                    "cumulative_rows_scanned": 1747486,
+                                    "cpu_time": 0.14080899999999996,
+                                    "extra_info": {
+                                        "Projections": [
+                                            "station",
+                                            "(result = 'PASS')"
+                                        ],
+                                        "Estimated Cardinality": "1747486"
+                                    },
+                                    "operator_cardinality": 855733,
+                                    "operator_name": "PROJECTION",
+                                    "operator_rows_scanned": 0,
+                                    "operator_timing": 0.0013505999999999972,
+                                    "operator_type": "PROJECTION",
+                                    "result_set_size": 14547461,
+                                    "system_peak_buffer_memory": 0,
+                                    "system_peak_temp_dir_size": 0,
+                                    "children": [
+                                        {
+                                            "cumulative_cardinality": 855733,
+                                            "cumulative_rows_scanned": 1747486,
+                                            "cpu_time": 0.13945839999999995,
+                                            "extra_info": {
+                                                "Function": "READ_CSV",
+                                                "Projections": [
+                                                    "station",
+                                                    "result"
+                                                ],
+                                                "Estimated Cardinality": "1747486",
+                                                "Total Files Read": "1",
+                                                "Filename(s)": "<runs>/core371-mysqlmes-2/recovery/store/snapshots/000000000007fa8e-e0582312/verdandimes.inspection.csv"
+                                            },
+                                            "operator_cardinality": 855733,
+                                            "operator_name": "READ_CSV",
+                                            "operator_rows_scanned": 1747486,
+                                            "operator_timing": 0.13945839999999995,
+                                            "operator_type": "TABLE_SCAN",
+                                            "result_set_size": 27383456,
+                                            "system_peak_buffer_memory": 0,
+                                            "system_peak_temp_dir_size": 0,
+                                            "children": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

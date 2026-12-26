@@ -1,0 +1,10 @@
+2026-11-16T00:09:14Z lock taken
+2026-11-16T00:09:14Z code: f5b4646 dirty=0
+2026-11-16T00:09:14Z SqlServerMain.java sha256=8714a91279b608d5
+2026-11-16T00:09:14Z SqlServerMain.class sha256=ef4c2ab157a6d712
+2026-11-16T00:09:14Z harness sha256=96726fd7d33fa8d3
+2026-11-16T00:09:14Z bin verdandi-fanout.exe sha256=01c4e229a4b5881d
+2026-11-16T00:09:14Z bin verdandi-cdc.exe sha256=68d01bc9052337d2
+2026-11-16T00:09:14Z start before args: --trials 6
+2026-11-16T00:20:34Z end before exit=0
+2026-11-16T00:20:34Z lock released exit=0

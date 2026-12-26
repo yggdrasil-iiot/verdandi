@@ -1,0 +1,5 @@
+start 2 2026-11-15T11:52:37Z H=0
+end 2 2026-11-15T12:16:16Z exit=0
+after end: D:/vs/measure.lock absent, 0 typeperf.exe processes (Get-CimInstance Win32_Process)
+session activity during run 2: waiting only (no tool calls or output) from launch until the completion notification
+run 1, for comparison: this session wrote scripts/bundle.py and scripts/analyze.py during the idle segment and the first part of the run segment

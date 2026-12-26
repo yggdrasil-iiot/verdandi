@@ -1,0 +1,4 @@
+## schema-approve <new catalog> @<capture dsn file> - pilot dbo.lot,dbo.inspection,dbo.defect
+{"approver":"pilot","engine":"sqlserver","fences_lifted":0,"fingerprint":"dfc37b2177f24a62e00fa0bd867dada3924bb030ac0b14b8acfccd4280944e2a","head":"0x00000117000029880003","source":"127.0.0.1:58130/verdandimes","tables":["dbo.defect","dbo.inspection","dbo.lot"],"type":"schema_approved","unapproved_readable":1,"utc":1794895872350222200,"version":1}
+exit 0
+kit version 1 fingerprint: dfc37b2177f24a62e00fa0bd867dada3924bb030ac0b14b8acfccd4280944e2a

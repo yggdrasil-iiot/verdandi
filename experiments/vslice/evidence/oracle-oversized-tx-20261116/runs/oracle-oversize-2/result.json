@@ -1,0 +1,94 @@
+{
+ "budget": 20000,
+ "heap": [
+  "-Xmx256m"
+ ],
+ "job_mib": 768,
+ "big_heap": "-Xmx4g",
+ "big_job_mib": 5120,
+ "S1": {
+  "approve_exit": 0,
+  "initial_sync_s": 98.0,
+  "source": "lot=131835 inspection=879767 defect=106131 mes_audit=270592"
+ },
+ "S2": {
+  "update_s": 4.0,
+  "cursor_before": "",
+  "supervise_exit": 78,
+  "seconds": 24.0,
+  "job_started": 0,
+  "job_exit": [
+   {
+    "exit": 78,
+    "memory_mib": 768,
+    "peak_job_mib": 482.15625,
+    "type": "collector_job_exit",
+    "utc": 1794821789683275700
+   }
+  ],
+  "out_of_memory": [
+   {
+    "where": "engine",
+    "max_heap_mib": 256,
+    "error": "java.lang.OutOfMemoryError: Java heap space java.lang.OutOfMemoryError: Java heap space",
+    "type": "collector_out_of_memory",
+    "utc": 1794821789330000000
+   }
+  ],
+  "supervise_stopped": [
+   {
+    "exit": 78,
+    "memory_mib": 768,
+    "peak_job_mib": 482.15625,
+    "reason": "out_of_memory",
+    "remedy": "raise the collector's Java heap (-Xmx) within its memory limit, or split the source transaction",
+    "type": "collector_supervise_stopped",
+    "utc": 1794821789683275700
+   }
+  ],
+  "restart_backoff": [],
+  "engine_stopped": [
+   "java.lang.OutOfMemoryError: Java heap space java.lang.OutOfMemoryError: Java heap space"
+  ],
+  "cursor_after": "",
+  "gaps": "0"
+ },
+ "S3": {
+  "seconds": 229.2,
+  "verify": {
+   "audit_txns": 0,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "oraclemes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 1997500,
+   "sink_live_rows": 1117733,
+   "sink_txns": 1,
+   "source_rows": 1117733,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794822019483950200
+  },
+  "catch_up_s": 229.0,
+  "error": null,
+  "gaps": "0",
+  "job_exit": [],
+  "out_of_memory": [],
+  "supervise_running": true
+ },
+ "checks": {
+  "S1_initial_sync": true,
+  "S2_job_exit_78": true,
+  "S2_out_of_memory_event": true,
+  "S2_supervise_stopped_out_of_memory": true,
+  "S2_not_started_again": true,
+  "S2_sink_kept_no_gap": true,
+  "S3_remedy_sink_equals_source": true
+ },
+ "pass": true
+}

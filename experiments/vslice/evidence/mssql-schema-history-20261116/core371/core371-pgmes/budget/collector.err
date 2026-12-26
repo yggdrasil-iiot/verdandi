@@ -1,0 +1,905 @@
+[main] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = <runs>\core371-pgmes\budget\dbz-state\offsets-vs_budget.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING' to 'INITIALIZING'
+[pool-3-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.postgresql.PostgresSourceInfoStructMaker
+[pool-3-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorConfig - Using LSN flush mode 'connector': Debezium will flush LSN on event processing. The pgjdbc driver keepalive flush is DISABLED; consider using heartbeat.action.query to prevent WAL growth on low-activity databases.
+[pool-3-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorConfig - Using offset mismatch strategy 'no_validation': Connector will not validate slot position and will attempt to stream from the stored offset. Slot recreation is not detected.
+[pool-3-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component PostgresConnector, id = verdandi named = connection-validation
+[pool-3-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-postgresconnector-verdandi-connection-validation
+[debezium-postgresconnector-verdandi-connection-validation] INFO io.debezium.connector.postgresql.PostgresConnector - Successfully tested connection for jdbc:postgresql://127.0.0.1:58110/verdandimes with user 'verdandi_capture'
+[debezium-postgresconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[debezium-postgresconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Found offset store provider 'file' for 'org.apache.kafka.connect.storage.FileOffsetBackingStore'
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = value
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = <runs>\core371-pgmes\budget\dbz-state\offsets-vs_budget.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-3-thread-1] INFO org.apache.kafka.connect.storage.FileOffsetBackingStore - Starting FileOffsetBackingStore with file <runs>\core371-pgmes\budget\dbz-state\offsets-vs_budget.dat
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Offset store 'org.apache.kafka.connect.storage.FileOffsetBackingStore' successfully started
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'INITIALIZING' to 'CREATING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING_TASKS' to 'STARTING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Waiting max. for 600000 ms for individual source tasks to start.
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.postgresql.PostgresSourceInfoStructMaker
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorConfig - Using LSN flush mode 'connector': Debezium will flush LSN on event processing. The pgjdbc driver keepalive flush is DISABLED; consider using heartbeat.action.query to prevent WAL growth on low-activity databases.
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorConfig - Using offset mismatch strategy 'no_validation': Connector will not validate slot position and will attempt to stream from the stored offset. Slot recreation is not detected.
+[pool-1-thread-1] INFO io.debezium.openlineage.emitter.NoOpLineageEmitter - You are using a no-op lineage emitter. If you want to emit open lineage event, please set 'openlineage.integration.enabled=true'
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Starting PostgresConnectorTask with configuration:
+   snapshot.locking.mode = none
+   connector.class = io.debezium.connector.postgresql.PostgresConnector
+   max.queue.size = 2000
+   slot.name = vs_budget
+   record.processing.shutdown.timeout.ms = 1000
+   publication.name = verdandi_mes_pub
+   bootstrap.servers = localhost:9092
+   provide.transaction.metadata = true
+   record.processing.order = ORDERED
+   tombstones.on.delete = false
+   topic.prefix = verdandi
+   offset.storage.file.filename = <runs>\core371-pgmes\budget\dbz-state\offsets-vs_budget.dat
+   poll.interval.ms = 100
+   record.processing.threads = 
+   errors.retry.delay.initial.ms = 300
+   value.converter = org.apache.kafka.connect.json.JsonConverter
+   snapshot.fetch.size = 1000
+   key.converter = org.apache.kafka.connect.json.JsonConverter
+   publication.autocreate.mode = disabled
+   snapshot.include.collection.list = public.lot,public.inspection,public.defect
+   database.dbname = verdandimes
+   database.user = verdandi_capture
+   offset.storage = org.apache.kafka.connect.storage.FileOffsetBackingStore
+   slot.drop.on.stop = false
+   offset.flush.timeout.ms = 5000
+   errors.retry.delay.max.ms = 10000
+   heartbeat.interval.ms = 1000
+   plugin.name = pgoutput
+   database.port = 58110
+   offset.flush.interval.ms = 1000
+   internal.task.management.timeout.ms = 600000
+   record.processing.with.serial.consumer = false
+   errors.max.retries = -1
+   database.hostname = 127.0.0.1
+   database.password = ********
+   name = verdandi-intake-vs_budget
+   table.include.list = public.lot,public.inspection,public.defect,public.mes_audit
+   max.batch.size = 500
+   snapshot.mode = initial
+
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.postgresql.PostgresSourceInfoStructMaker
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorConfig - Using LSN flush mode 'connector': Debezium will flush LSN on event processing. The pgjdbc driver keepalive flush is DISABLED; consider using heartbeat.action.query to prevent WAL growth on low-activity databases.
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorConfig - Using offset mismatch strategy 'no_validation': Connector will not validate slot position and will attempt to stream from the stored offset. Slot recreation is not detected.
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.SchemaTopicNamingStrategy
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[pool-1-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[pool-1-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - No previous offsets found
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorTask - Guardrail validation skipped
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Connector started with no previous offset for partition 'PostgresPartition [sourcePartition={server=verdandi}]'
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorTask - user 'verdandi_capture' connected to database 'verdandimes' on PostgreSQL 16.15 (Debian 16.15-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit with roles:
+	role 'pg_read_all_stats' [superuser: false, replication: false, inherit: true, create role: false, create db: false, can log in: false]
+	role 'verdandi_capture' [superuser: false, replication: true, inherit: true, create role: false, create db: false, can log in: true]
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.connection.PostgresConnection - Obtained valid replication slot ReplicationSlot [active=false, latestFlushedLsn=null, catalogXmin=null]
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.connection.PostgresReplicationConnection - Initializing PgOutput logical decoder publication
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.connection.PostgresReplicationConnection - Creating replication slot with command CREATE_REPLICATION_SLOT "vs_budget"  LOGICAL pgoutput 
+[pool-1-thread-1] INFO io.debezium.connector.base.QueueProviderServiceProvider - Using QueueProvider io.debezium.connector.base.DefaultQueueProvider
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component PostgresConnector, id = verdandi named = SignalProcessor
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.SchemaTopicNamingStrategy
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component PostgresConnector, id = verdandi named = change-event-source-coordinator
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component PostgresConnector, id = verdandi named = blocking-snapshot
+[pool-1-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-postgresconnector-verdandi-change-event-source-coordinator
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - All tasks have started successfully.
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'STARTING_TASKS' to 'POLLING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Using io.debezium.embedded.async.ParallelSmtAndConvertBatchProcessor processor
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Metrics registered
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Context created
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSnapshotChangeEventSource - According to the connector configuration data will be snapshotted
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 1 - Preparing
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSnapshotChangeEventSource - Setting isolation level
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSnapshotChangeEventSource - Opening transaction with statement SET TRANSACTION ISOLATION LEVEL REPEATABLE READ; 
+SET TRANSACTION SNAPSHOT '00000004-0000003B-1';
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 2 - Determining captured tables
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table public.defect to the list of capture schema tables
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table public.mes_audit to the list of capture schema tables
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table public.inspection to the list of capture schema tables
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table public.lot to the list of capture schema tables
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Created connection pool with 1 threads
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 3 - Locking captured tables [public.lot, public.inspection, public.defect]
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 4 - Determining snapshot offset
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresOffsetContext - Creating initial offset context
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresOffsetContext - Read xlogStart at 'LSN{4/F09EB7E8}' from transaction '1936558'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSnapshotChangeEventSource - Read xlogStart at 'LSN{4/F09EB7E8}' from transaction '1936558'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 5 - Reading structure of captured tables
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSnapshotChangeEventSource - Reading structure of schema 'public' of catalog 'verdandimes'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 6 - Persisting schema history
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 7 - Snapshotting data
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'public.lot' using select statement: 'SELECT "lot_id", "product", "line", "started_at", "state" FROM "public"."lot"'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'public.inspection' using select statement: 'SELECT "insp_id", "lot_id", "station", "measured_at", "value", "result" FROM "public"."inspection"'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'public.defect' using select statement: 'SELECT "defect_id", "lot_id", "station", "code", "qty" FROM "public"."defect"'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Creating snapshot worker pool with 1 worker thread(s)
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'public.lot' (1 of 3 tables)
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Found previous partition offset PostgresPartition [sourcePartition={server=verdandi}]: {last_snapshot_record=false, lsn=21216802792, txId=1936558, ts_usec=1794837892188750, snapshot=INITIAL, snapshot_completed=false}
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 217684 records sent during previous 00:00:05.008, last recorded offset of {server=verdandi} partition is {last_snapshot_record=false, lsn=21216802792, txId=1936558, ts_usec=1794837892188750, snapshot=INITIAL, snapshot_completed=false}
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 233066 records for table 'public.lot' (1 of 3 tables); total duration '00:00:04.835'
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'public.inspection' (2 of 3 tables)
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 543000 records sent during previous 00:00:10.012, last recorded offset of {server=verdandi} partition is {last_snapshot_record=false, lsn=21216802792, txId=1936558, ts_usec=1794837892188750, snapshot=INITIAL, snapshot_completed=false}
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 541121 records for table 'public.inspection' after 00:00:10.028
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 1056121 records for table 'public.inspection' after 00:00:20.035
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 1384990 records for table 'public.inspection' (2 of 3 tables); total duration '00:00:26.673'
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'public.defect' (3 of 3 tables)
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 1024000 records sent during previous 00:00:19.985, last recorded offset of {server=verdandi} partition is {last_snapshot_record=false, lsn=21216802792, txId=1936558, ts_usec=1794837892188750, snapshot=INITIAL, snapshot_completed=false}
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 181299 records for table 'public.defect' (3 of 3 tables); total duration '00:00:03.326'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.source.AbstractSnapshotChangeEventSource - Snapshot - Final stage
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.source.AbstractSnapshotChangeEventSource - Snapshot completed
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Snapshot ended with SnapshotResult [status=COMPLETED, offset=PostgresOffsetContext [sourceInfoSchema=Schema{io.debezium.connector.postgresql.Source:STRUCT}, sourceInfo=source_info[server='verdandi'db='verdandimes', lsn=LSN{4/F09EB7E8}, txId=1936558, timestamp=2026-11-16T14:04:52.188750Z, snapshot=FALSE, schema=public, table=defect], lastSnapshotRecord=true, lastCompletelyProcessedLsn=null, lastCommitLsn=null, streamingStoppingLsn=null, transactionContext=TransactionContext [currentTransactionId=null, perTableEventCount={}, totalEventCount=0], incrementalSnapshotContext=IncrementalSnapshotContext [windowOpened=false, chunkEndPosition=null, dataCollectionsToSnapshot=[], lastEventKeySent=null, maximumKey=null]]]
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Requested thread factory for component PostgresStreamingChangeEventSource, id = verdandi named = lsn-flush
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.monitor.DefaultOffsetActivityMonitorService - Offset activity monitoring is disabled.
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Connected metrics set to 'true'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSchema - REPLICA IDENTITY for 'public.mes_audit' is 'DEFAULT'; UPDATE and DELETE events will contain previous values only for PK columns
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSchema - REPLICA IDENTITY for 'public.defect' is 'DEFAULT'; UPDATE and DELETE events will contain previous values only for PK columns
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSchema - REPLICA IDENTITY for 'public.inspection' is 'DEFAULT'; UPDATE and DELETE events will contain previous values only for PK columns
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSchema - REPLICA IDENTITY for 'public.lot' is 'DEFAULT'; UPDATE and DELETE events will contain previous values only for PK columns
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.signal.SignalProcessor - SignalProcessor started. Scheduling it every 5000ms
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-postgresconnector-verdandi-SignalProcessor
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Starting streaming
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresStreamingChangeEventSource - Retrieved latest position from stored offset 'LSN{4/F09EB7E8}'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.connection.WalPositionLocator - Looking for WAL restart position for last commit LSN 'null' and last change LSN 'LSN{4/F09EB7E8}', events processed at LSN '0'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.connection.PostgresReplicationConnection - Initializing PgOutput logical decoder publication
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.connection.PostgresConnection - Obtained valid replication slot ReplicationSlot [active=false, latestFlushedLsn=LSN{4/F09EB7E8}, catalogXmin=1936558]
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.connection.PostgresReplicationConnection - Starting replication stream from LSN LSN{4/F09EB7E8} with automaticFlush=false (mode=CONNECTOR)
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Requested thread factory for component PostgresConnector, id = verdandi named = keep-alive
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-postgresconnector-verdandi-keep-alive
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresStreamingChangeEventSource - Processing messages
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 14742 records sent during previous 00:01:10.388, last recorded offset of {server=verdandi} partition is {lsn=21216802792, txId=1936558, ts_usec=1794837892188750}
+[main] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = <runs>\core371-pgmes\budget\dbz-state\offsets-vs_budget.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING' to 'INITIALIZING'
+[pool-3-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.postgresql.PostgresSourceInfoStructMaker
+[pool-3-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorConfig - Using LSN flush mode 'connector': Debezium will flush LSN on event processing. The pgjdbc driver keepalive flush is DISABLED; consider using heartbeat.action.query to prevent WAL growth on low-activity databases.
+[pool-3-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorConfig - Using offset mismatch strategy 'no_validation': Connector will not validate slot position and will attempt to stream from the stored offset. Slot recreation is not detected.
+[pool-3-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component PostgresConnector, id = verdandi named = connection-validation
+[pool-3-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-postgresconnector-verdandi-connection-validation
+[debezium-postgresconnector-verdandi-connection-validation] INFO io.debezium.connector.postgresql.PostgresConnector - Successfully tested connection for jdbc:postgresql://127.0.0.1:58110/verdandimes with user 'verdandi_capture'
+[debezium-postgresconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[debezium-postgresconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Found offset store provider 'file' for 'org.apache.kafka.connect.storage.FileOffsetBackingStore'
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = value
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = <runs>\core371-pgmes\budget\dbz-state\offsets-vs_budget.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-3-thread-1] INFO org.apache.kafka.connect.storage.FileOffsetBackingStore - Starting FileOffsetBackingStore with file <runs>\core371-pgmes\budget\dbz-state\offsets-vs_budget.dat
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Offset store 'org.apache.kafka.connect.storage.FileOffsetBackingStore' successfully started
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'INITIALIZING' to 'CREATING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING_TASKS' to 'STARTING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Waiting max. for 600000 ms for individual source tasks to start.
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.postgresql.PostgresSourceInfoStructMaker
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorConfig - Using LSN flush mode 'connector': Debezium will flush LSN on event processing. The pgjdbc driver keepalive flush is DISABLED; consider using heartbeat.action.query to prevent WAL growth on low-activity databases.
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorConfig - Using offset mismatch strategy 'no_validation': Connector will not validate slot position and will attempt to stream from the stored offset. Slot recreation is not detected.
+[pool-1-thread-1] INFO io.debezium.openlineage.emitter.NoOpLineageEmitter - You are using a no-op lineage emitter. If you want to emit open lineage event, please set 'openlineage.integration.enabled=true'
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Starting PostgresConnectorTask with configuration:
+   snapshot.locking.mode = none
+   connector.class = io.debezium.connector.postgresql.PostgresConnector
+   max.queue.size = 2000
+   slot.name = vs_budget
+   record.processing.shutdown.timeout.ms = 1000
+   publication.name = verdandi_mes_pub
+   bootstrap.servers = localhost:9092
+   provide.transaction.metadata = true
+   record.processing.order = ORDERED
+   tombstones.on.delete = false
+   topic.prefix = verdandi
+   offset.storage.file.filename = <runs>\core371-pgmes\budget\dbz-state\offsets-vs_budget.dat
+   poll.interval.ms = 100
+   record.processing.threads = 
+   errors.retry.delay.initial.ms = 300
+   value.converter = org.apache.kafka.connect.json.JsonConverter
+   snapshot.fetch.size = 1000
+   key.converter = org.apache.kafka.connect.json.JsonConverter
+   publication.autocreate.mode = disabled
+   snapshot.include.collection.list = public.lot,public.inspection,public.defect
+   database.dbname = verdandimes
+   database.user = verdandi_capture
+   offset.storage = org.apache.kafka.connect.storage.FileOffsetBackingStore
+   slot.drop.on.stop = false
+   offset.flush.timeout.ms = 5000
+   errors.retry.delay.max.ms = 10000
+   heartbeat.interval.ms = 1000
+   plugin.name = pgoutput
+   database.port = 58110
+   offset.flush.interval.ms = 1000
+   internal.task.management.timeout.ms = 600000
+   record.processing.with.serial.consumer = false
+   errors.max.retries = -1
+   database.hostname = 127.0.0.1
+   database.password = ********
+   name = verdandi-intake-vs_budget
+   table.include.list = public.lot,public.inspection,public.defect,public.mes_audit
+   max.batch.size = 500
+   snapshot.mode = initial
+
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.postgresql.PostgresSourceInfoStructMaker
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorConfig - Using LSN flush mode 'connector': Debezium will flush LSN on event processing. The pgjdbc driver keepalive flush is DISABLED; consider using heartbeat.action.query to prevent WAL growth on low-activity databases.
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorConfig - Using offset mismatch strategy 'no_validation': Connector will not validate slot position and will attempt to stream from the stored offset. Slot recreation is not detected.
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.SchemaTopicNamingStrategy
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[pool-1-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[pool-1-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - No previous offsets found
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorTask - Guardrail validation skipped
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Connector started with no previous offset for partition 'PostgresPartition [sourcePartition={server=verdandi}]'
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorTask - user 'verdandi_capture' connected to database 'verdandimes' on PostgreSQL 16.15 (Debian 16.15-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit with roles:
+	role 'pg_read_all_stats' [superuser: false, replication: false, inherit: true, create role: false, create db: false, can log in: false]
+	role 'verdandi_capture' [superuser: false, replication: true, inherit: true, create role: false, create db: false, can log in: true]
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.connection.PostgresConnection - Obtained valid replication slot ReplicationSlot [active=false, latestFlushedLsn=null, catalogXmin=null]
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.connection.PostgresReplicationConnection - Initializing PgOutput logical decoder publication
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.connection.PostgresReplicationConnection - Creating replication slot with command CREATE_REPLICATION_SLOT "vs_budget"  LOGICAL pgoutput 
+[pool-1-thread-1] INFO io.debezium.connector.base.QueueProviderServiceProvider - Using QueueProvider io.debezium.connector.base.DefaultQueueProvider
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component PostgresConnector, id = verdandi named = SignalProcessor
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.SchemaTopicNamingStrategy
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component PostgresConnector, id = verdandi named = change-event-source-coordinator
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component PostgresConnector, id = verdandi named = blocking-snapshot
+[pool-1-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-postgresconnector-verdandi-change-event-source-coordinator
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - All tasks have started successfully.
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'STARTING_TASKS' to 'POLLING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Using io.debezium.embedded.async.ParallelSmtAndConvertBatchProcessor processor
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Metrics registered
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Context created
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSnapshotChangeEventSource - According to the connector configuration data will be snapshotted
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 1 - Preparing
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSnapshotChangeEventSource - Setting isolation level
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSnapshotChangeEventSource - Opening transaction with statement SET TRANSACTION ISOLATION LEVEL REPEATABLE READ; 
+SET TRANSACTION SNAPSHOT '00000004-00000042-1';
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 2 - Determining captured tables
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table public.defect to the list of capture schema tables
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table public.mes_audit to the list of capture schema tables
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table public.inspection to the list of capture schema tables
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table public.lot to the list of capture schema tables
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Created connection pool with 1 threads
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 3 - Locking captured tables [public.lot, public.inspection, public.defect]
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 4 - Determining snapshot offset
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresOffsetContext - Creating initial offset context
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresOffsetContext - Read xlogStart at 'LSN{4/F09EB880}' from transaction '1936559'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSnapshotChangeEventSource - Read xlogStart at 'LSN{4/F09EB880}' from transaction '1936559'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 5 - Reading structure of captured tables
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSnapshotChangeEventSource - Reading structure of schema 'public' of catalog 'verdandimes'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 6 - Persisting schema history
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 7 - Snapshotting data
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'public.lot' using select statement: 'SELECT "lot_id", "product", "line", "started_at", "state" FROM "public"."lot"'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'public.inspection' using select statement: 'SELECT "insp_id", "lot_id", "station", "measured_at", "value", "result" FROM "public"."inspection"'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'public.defect' using select statement: 'SELECT "defect_id", "lot_id", "station", "code", "qty" FROM "public"."defect"'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Creating snapshot worker pool with 1 worker thread(s)
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'public.lot' (1 of 3 tables)
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Found previous partition offset PostgresPartition [sourcePartition={server=verdandi}]: {last_snapshot_record=false, lsn=21216802944, txId=1936559, ts_usec=1794838004402182, snapshot=INITIAL, snapshot_completed=false}
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 45743 records sent during previous 00:00:05.033, last recorded offset of {server=verdandi} partition is {last_snapshot_record=false, lsn=21216802944, txId=1936559, ts_usec=1794838004402182, snapshot=INITIAL, snapshot_completed=false}
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 101746 records for table 'public.lot' after 00:00:10.047
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 100000 records sent during previous 00:00:10.001, last recorded offset of {server=verdandi} partition is {last_snapshot_record=false, lsn=21216802944, txId=1936559, ts_usec=1794838004402182, snapshot=INITIAL, snapshot_completed=false}
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 201867 records for table 'public.lot' after 00:00:20.048
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 233066 records for table 'public.lot' (1 of 3 tables); total duration '00:00:23.147'
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'public.inspection' (2 of 3 tables)
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 99180 records for table 'public.inspection' after 00:00:10.017
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 199000 records sent during previous 00:00:19.97, last recorded offset of {server=verdandi} partition is {last_snapshot_record=false, lsn=21216802944, txId=1936559, ts_usec=1794838004402182, snapshot=INITIAL, snapshot_completed=false}
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 199180 records for table 'public.inspection' after 00:00:20.029
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 299680 records for table 'public.inspection' after 00:00:30.067
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 399680 records for table 'public.inspection' after 00:00:40.069
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 499680 records for table 'public.inspection' after 00:00:50.078
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 400000 records sent during previous 00:00:40.006, last recorded offset of {server=verdandi} partition is {last_snapshot_record=false, lsn=21216802944, txId=1936559, ts_usec=1794838004402182, snapshot=INITIAL, snapshot_completed=false}
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 600001 records for table 'public.inspection' after 00:01:00.08
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 699680 records for table 'public.inspection' after 00:01:10.1
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 799680 records for table 'public.inspection' after 00:01:20.103
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 899680 records for table 'public.inspection' after 00:01:30.104
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 999680 records for table 'public.inspection' after 00:01:40.111
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 1099705 records for table 'public.inspection' after 00:01:50.112
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 1200001 records for table 'public.inspection' after 00:02:00.114
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 1300180 records for table 'public.inspection' after 00:02:10.162
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 800000 records sent during previous 00:01:20.04, last recorded offset of {server=verdandi} partition is {last_snapshot_record=false, lsn=21216802944, txId=1936559, ts_usec=1794838004402182, snapshot=INITIAL, snapshot_completed=false}
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 1384990 records for table 'public.inspection' (2 of 3 tables); total duration '00:02:18.61'
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'public.defect' (3 of 3 tables)
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 100190 records for table 'public.defect' after 00:00:10.046
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 181299 records for table 'public.defect' (3 of 3 tables); total duration '00:00:18.152'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.source.AbstractSnapshotChangeEventSource - Snapshot - Final stage
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.source.AbstractSnapshotChangeEventSource - Snapshot completed
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Snapshot ended with SnapshotResult [status=COMPLETED, offset=PostgresOffsetContext [sourceInfoSchema=Schema{io.debezium.connector.postgresql.Source:STRUCT}, sourceInfo=source_info[server='verdandi'db='verdandimes', lsn=LSN{4/F09EB880}, txId=1936559, timestamp=2026-11-16T14:06:44.402182Z, snapshot=FALSE, schema=public, table=defect], lastSnapshotRecord=true, lastCompletelyProcessedLsn=null, lastCommitLsn=null, streamingStoppingLsn=null, transactionContext=TransactionContext [currentTransactionId=null, perTableEventCount={}, totalEventCount=0], incrementalSnapshotContext=IncrementalSnapshotContext [windowOpened=false, chunkEndPosition=null, dataCollectionsToSnapshot=[], lastEventKeySent=null, maximumKey=null]]]
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Requested thread factory for component PostgresStreamingChangeEventSource, id = verdandi named = lsn-flush
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.monitor.DefaultOffsetActivityMonitorService - Offset activity monitoring is disabled.
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Connected metrics set to 'true'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSchema - REPLICA IDENTITY for 'public.mes_audit' is 'DEFAULT'; UPDATE and DELETE events will contain previous values only for PK columns
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSchema - REPLICA IDENTITY for 'public.defect' is 'DEFAULT'; UPDATE and DELETE events will contain previous values only for PK columns
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSchema - REPLICA IDENTITY for 'public.inspection' is 'DEFAULT'; UPDATE and DELETE events will contain previous values only for PK columns
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSchema - REPLICA IDENTITY for 'public.lot' is 'DEFAULT'; UPDATE and DELETE events will contain previous values only for PK columns
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.signal.SignalProcessor - SignalProcessor started. Scheduling it every 5000ms
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-postgresconnector-verdandi-SignalProcessor
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Starting streaming
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresStreamingChangeEventSource - Retrieved latest position from stored offset 'LSN{4/F09EB880}'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.connection.WalPositionLocator - Looking for WAL restart position for last commit LSN 'null' and last change LSN 'LSN{4/F09EB880}', events processed at LSN '0'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.connection.PostgresReplicationConnection - Initializing PgOutput logical decoder publication
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.connection.PostgresConnection - Obtained valid replication slot ReplicationSlot [active=false, latestFlushedLsn=LSN{4/F09EB880}, catalogXmin=1936559]
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.connection.PostgresReplicationConnection - Starting replication stream from LSN LSN{4/F09EB880} with automaticFlush=false (mode=CONNECTOR)
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Requested thread factory for component PostgresConnector, id = verdandi named = keep-alive
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-postgresconnector-verdandi-keep-alive
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresStreamingChangeEventSource - Processing messages
+[main] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = <runs>\core371-pgmes\budget\dbz-state\offsets-vs_budget.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING' to 'INITIALIZING'
+[pool-3-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.postgresql.PostgresSourceInfoStructMaker
+[pool-3-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorConfig - Using LSN flush mode 'connector': Debezium will flush LSN on event processing. The pgjdbc driver keepalive flush is DISABLED; consider using heartbeat.action.query to prevent WAL growth on low-activity databases.
+[pool-3-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorConfig - Using offset mismatch strategy 'no_validation': Connector will not validate slot position and will attempt to stream from the stored offset. Slot recreation is not detected.
+[pool-3-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component PostgresConnector, id = verdandi named = connection-validation
+[pool-3-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-postgresconnector-verdandi-connection-validation
+[debezium-postgresconnector-verdandi-connection-validation] INFO io.debezium.connector.postgresql.PostgresConnector - Successfully tested connection for jdbc:postgresql://127.0.0.1:58110/verdandimes with user 'verdandi_capture'
+[debezium-postgresconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[debezium-postgresconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Found offset store provider 'file' for 'org.apache.kafka.connect.storage.FileOffsetBackingStore'
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = value
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = <runs>\core371-pgmes\budget\dbz-state\offsets-vs_budget.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-3-thread-1] INFO org.apache.kafka.connect.storage.FileOffsetBackingStore - Starting FileOffsetBackingStore with file <runs>\core371-pgmes\budget\dbz-state\offsets-vs_budget.dat
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Offset store 'org.apache.kafka.connect.storage.FileOffsetBackingStore' successfully started
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'INITIALIZING' to 'CREATING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING_TASKS' to 'STARTING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Waiting max. for 600000 ms for individual source tasks to start.
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.postgresql.PostgresSourceInfoStructMaker
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorConfig - Using LSN flush mode 'connector': Debezium will flush LSN on event processing. The pgjdbc driver keepalive flush is DISABLED; consider using heartbeat.action.query to prevent WAL growth on low-activity databases.
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorConfig - Using offset mismatch strategy 'no_validation': Connector will not validate slot position and will attempt to stream from the stored offset. Slot recreation is not detected.
+[pool-1-thread-1] INFO io.debezium.openlineage.emitter.NoOpLineageEmitter - You are using a no-op lineage emitter. If you want to emit open lineage event, please set 'openlineage.integration.enabled=true'
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Starting PostgresConnectorTask with configuration:
+   snapshot.locking.mode = none
+   connector.class = io.debezium.connector.postgresql.PostgresConnector
+   max.queue.size = 2000
+   slot.name = vs_budget
+   record.processing.shutdown.timeout.ms = 1000
+   publication.name = verdandi_mes_pub
+   bootstrap.servers = localhost:9092
+   provide.transaction.metadata = true
+   record.processing.order = ORDERED
+   tombstones.on.delete = false
+   topic.prefix = verdandi
+   offset.storage.file.filename = <runs>\core371-pgmes\budget\dbz-state\offsets-vs_budget.dat
+   poll.interval.ms = 100
+   record.processing.threads = 
+   errors.retry.delay.initial.ms = 300
+   value.converter = org.apache.kafka.connect.json.JsonConverter
+   snapshot.fetch.size = 1000
+   key.converter = org.apache.kafka.connect.json.JsonConverter
+   publication.autocreate.mode = disabled
+   snapshot.include.collection.list = public.lot,public.inspection,public.defect
+   database.dbname = verdandimes
+   database.user = verdandi_capture
+   offset.storage = org.apache.kafka.connect.storage.FileOffsetBackingStore
+   slot.drop.on.stop = false
+   offset.flush.timeout.ms = 5000
+   errors.retry.delay.max.ms = 10000
+   heartbeat.interval.ms = 1000
+   plugin.name = pgoutput
+   database.port = 58110
+   offset.flush.interval.ms = 1000
+   internal.task.management.timeout.ms = 600000
+   record.processing.with.serial.consumer = false
+   errors.max.retries = -1
+   database.hostname = 127.0.0.1
+   database.password = ********
+   name = verdandi-intake-vs_budget
+   table.include.list = public.lot,public.inspection,public.defect,public.mes_audit
+   max.batch.size = 500
+   snapshot.mode = initial
+
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.postgresql.PostgresSourceInfoStructMaker
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorConfig - Using LSN flush mode 'connector': Debezium will flush LSN on event processing. The pgjdbc driver keepalive flush is DISABLED; consider using heartbeat.action.query to prevent WAL growth on low-activity databases.
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorConfig - Using offset mismatch strategy 'no_validation': Connector will not validate slot position and will attempt to stream from the stored offset. Slot recreation is not detected.
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.SchemaTopicNamingStrategy
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[pool-1-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[pool-1-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - No previous offsets found
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorTask - Guardrail validation skipped
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Connector started with no previous offset for partition 'PostgresPartition [sourcePartition={server=verdandi}]'
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.PostgresConnectorTask - user 'verdandi_capture' connected to database 'verdandimes' on PostgreSQL 16.15 (Debian 16.15-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit with roles:
+	role 'pg_read_all_stats' [superuser: false, replication: false, inherit: true, create role: false, create db: false, can log in: false]
+	role 'verdandi_capture' [superuser: false, replication: true, inherit: true, create role: false, create db: false, can log in: true]
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.connection.PostgresConnection - Obtained valid replication slot ReplicationSlot [active=false, latestFlushedLsn=null, catalogXmin=null]
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.connection.PostgresReplicationConnection - Initializing PgOutput logical decoder publication
+[pool-1-thread-1] INFO io.debezium.connector.postgresql.connection.PostgresReplicationConnection - Creating replication slot with command CREATE_REPLICATION_SLOT "vs_budget"  LOGICAL pgoutput 
+[pool-1-thread-1] INFO io.debezium.connector.base.QueueProviderServiceProvider - Using QueueProvider io.debezium.connector.base.DefaultQueueProvider
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component PostgresConnector, id = verdandi named = SignalProcessor
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.SchemaTopicNamingStrategy
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component PostgresConnector, id = verdandi named = change-event-source-coordinator
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component PostgresConnector, id = verdandi named = blocking-snapshot
+[pool-1-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-postgresconnector-verdandi-change-event-source-coordinator
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - All tasks have started successfully.
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'STARTING_TASKS' to 'POLLING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Using io.debezium.embedded.async.ParallelSmtAndConvertBatchProcessor processor
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Metrics registered
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Context created
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSnapshotChangeEventSource - According to the connector configuration data will be snapshotted
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 1 - Preparing
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSnapshotChangeEventSource - Setting isolation level
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSnapshotChangeEventSource - Opening transaction with statement SET TRANSACTION ISOLATION LEVEL REPEATABLE READ; 
+SET TRANSACTION SNAPSHOT '00000004-00000049-1';
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 2 - Determining captured tables
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table public.defect to the list of capture schema tables
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table public.mes_audit to the list of capture schema tables
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table public.inspection to the list of capture schema tables
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table public.lot to the list of capture schema tables
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Created connection pool with 1 threads
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 3 - Locking captured tables [public.lot, public.inspection, public.defect]
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 4 - Determining snapshot offset
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresOffsetContext - Creating initial offset context
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresOffsetContext - Read xlogStart at 'LSN{4/F09EBA00}' from transaction '1936560'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSnapshotChangeEventSource - Read xlogStart at 'LSN{4/F09EBA00}' from transaction '1936560'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 5 - Reading structure of captured tables
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSnapshotChangeEventSource - Reading structure of schema 'public' of catalog 'verdandimes'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 6 - Persisting schema history
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 7 - Snapshotting data
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'public.lot' using select statement: 'SELECT "lot_id", "product", "line", "started_at", "state" FROM "public"."lot"'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'public.inspection' using select statement: 'SELECT "insp_id", "lot_id", "station", "measured_at", "value", "result" FROM "public"."inspection"'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'public.defect' using select statement: 'SELECT "defect_id", "lot_id", "station", "code", "qty" FROM "public"."defect"'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Creating snapshot worker pool with 1 worker thread(s)
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'public.lot' (1 of 3 tables)
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Found previous partition offset PostgresPartition [sourcePartition={server=verdandi}]: {last_snapshot_record=false, lsn=21216803328, txId=1936560, ts_usec=1794838282973358, snapshot=INITIAL, snapshot_completed=false}
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 36881 records sent during previous 00:00:05.014, last recorded offset of {server=verdandi} partition is {last_snapshot_record=false, lsn=21216803328, txId=1936560, ts_usec=1794838282973358, snapshot=INITIAL, snapshot_completed=false}
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 81884 records for table 'public.lot' after 00:00:10.038
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 80000 records sent during previous 00:00:09.995, last recorded offset of {server=verdandi} partition is {last_snapshot_record=false, lsn=21216803328, txId=1936560, ts_usec=1794838282973358, snapshot=INITIAL, snapshot_completed=false}
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 161884 records for table 'public.lot' after 00:00:20.039
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 233066 records for table 'public.lot' (1 of 3 tables); total duration '00:00:28.918'
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'public.inspection' (2 of 3 tables)
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 160000 records sent during previous 00:00:19.999, last recorded offset of {server=verdandi} partition is {last_snapshot_record=false, lsn=21216803328, txId=1936560, ts_usec=1794838282973358, snapshot=INITIAL, snapshot_completed=false}
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 80318 records for table 'public.inspection' after 00:00:10.057
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 160818 records for table 'public.inspection' after 00:00:20.121
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 240818 records for table 'public.inspection' after 00:00:30.123
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 321001 records for table 'public.inspection' after 00:00:40.125
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 320000 records sent during previous 00:00:40.0, last recorded offset of {server=verdandi} partition is {last_snapshot_record=false, lsn=21216803328, txId=1936560, ts_usec=1794838282973358, snapshot=INITIAL, snapshot_completed=false}
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 401318 records for table 'public.inspection' after 00:00:50.182
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 481318 records for table 'public.inspection' after 00:01:00.183
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 561318 records for table 'public.inspection' after 00:01:10.184
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 641818 records for table 'public.inspection' after 00:01:20.245
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 721818 records for table 'public.inspection' after 00:01:30.247
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 801944 records for table 'public.inspection' after 00:01:40.248
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 882001 records for table 'public.inspection' after 00:01:50.25
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 961818 records for table 'public.inspection' after 00:02:00.259
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 640000 records sent during previous 00:01:20.019, last recorded offset of {server=verdandi} partition is {last_snapshot_record=false, lsn=21216803328, txId=1936560, ts_usec=1794838282973358, snapshot=INITIAL, snapshot_completed=false}
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 1041818 records for table 'public.inspection' after 00:02:10.26
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 1121818 records for table 'public.inspection' after 00:02:20.261
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 1202001 records for table 'public.inspection' after 00:02:30.263
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 1282001 records for table 'public.inspection' after 00:02:40.269
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 1362318 records for table 'public.inspection' after 00:02:50.321
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 1384990 records for table 'public.inspection' (2 of 3 tables); total duration '00:02:53.139'
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'public.defect' (3 of 3 tables)
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 80328 records for table 'public.defect' after 00:00:10.055
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 160328 records for table 'public.defect' after 00:00:20.059
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 181299 records for table 'public.defect' (3 of 3 tables); total duration '00:00:22.623'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.source.AbstractSnapshotChangeEventSource - Snapshot - Final stage
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.source.AbstractSnapshotChangeEventSource - Snapshot completed
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Snapshot ended with SnapshotResult [status=COMPLETED, offset=PostgresOffsetContext [sourceInfoSchema=Schema{io.debezium.connector.postgresql.Source:STRUCT}, sourceInfo=source_info[server='verdandi'db='verdandimes', lsn=LSN{4/F09EBA00}, txId=1936560, timestamp=2026-11-16T14:11:22.973358Z, snapshot=FALSE, schema=public, table=defect], lastSnapshotRecord=true, lastCompletelyProcessedLsn=null, lastCommitLsn=null, streamingStoppingLsn=null, transactionContext=TransactionContext [currentTransactionId=null, perTableEventCount={}, totalEventCount=0], incrementalSnapshotContext=IncrementalSnapshotContext [windowOpened=false, chunkEndPosition=null, dataCollectionsToSnapshot=[], lastEventKeySent=null, maximumKey=null]]]
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Requested thread factory for component PostgresStreamingChangeEventSource, id = verdandi named = lsn-flush
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.monitor.DefaultOffsetActivityMonitorService - Offset activity monitoring is disabled.
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Connected metrics set to 'true'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSchema - REPLICA IDENTITY for 'public.mes_audit' is 'DEFAULT'; UPDATE and DELETE events will contain previous values only for PK columns
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSchema - REPLICA IDENTITY for 'public.defect' is 'DEFAULT'; UPDATE and DELETE events will contain previous values only for PK columns
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSchema - REPLICA IDENTITY for 'public.inspection' is 'DEFAULT'; UPDATE and DELETE events will contain previous values only for PK columns
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresSchema - REPLICA IDENTITY for 'public.lot' is 'DEFAULT'; UPDATE and DELETE events will contain previous values only for PK columns
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.signal.SignalProcessor - SignalProcessor started. Scheduling it every 5000ms
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-postgresconnector-verdandi-SignalProcessor
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Starting streaming
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresStreamingChangeEventSource - Retrieved latest position from stored offset 'LSN{4/F09EBA00}'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.connection.WalPositionLocator - Looking for WAL restart position for last commit LSN 'null' and last change LSN 'LSN{4/F09EBA00}', events processed at LSN '0'
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.connection.PostgresReplicationConnection - Initializing PgOutput logical decoder publication
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.connection.PostgresConnection - Obtained valid replication slot ReplicationSlot [active=false, latestFlushedLsn=LSN{4/F09EBA00}, catalogXmin=1936560]
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.connection.PostgresReplicationConnection - Starting replication stream from LSN LSN{4/F09EBA00} with automaticFlush=false (mode=CONNECTOR)
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Requested thread factory for component PostgresConnector, id = verdandi named = keep-alive
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-postgresconnector-verdandi-keep-alive
+[debezium-postgresconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.postgresql.PostgresStreamingChangeEventSource - Processing messages

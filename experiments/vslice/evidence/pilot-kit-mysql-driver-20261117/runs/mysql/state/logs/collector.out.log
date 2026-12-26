@@ -1,0 +1,19 @@
+{"columns":16,"out":"<rehearsal10>\\mysql\\state\\run\\intake.properties","type":"schema_intake_config","utc":1794922752855312500,"version":1}
+{"approval_version":1,"memory_mib":768,"pid":5752,"type":"collector_job_started","utc":1794922752860533400}
+{"holder":"intake-verdandi_pilot_mysql","reason":"initial sync","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794922753798000000}
+{"reason":"CONTROLLER_STARTING","governor_mode":"PAUSED","type":"snapshot_permit_denied","utc":1794922753898000000}
+{"rate":20000.0,"reason":"GRANTED","governor_mode":"PAUSED","after":"CONTROLLER_STARTING","type":"snapshot_permit_granted","utc":1794922762966000000}
+{"rows":100001,"rate":20000.0,"rows_per_s":19979,"type":"snapshot_progress","utc":1794922769316000000}
+{"rows":187463,"rate":20000.0,"rows_per_s":17488,"type":"snapshot_progress","utc":1794922774318000000}
+{"rows":287463,"rate":20000.0,"rows_per_s":19997,"type":"snapshot_progress","utc":1794922779318000000}
+{"rows":387553,"rate":20000.0,"rows_per_s":20002,"type":"snapshot_progress","utc":1794922784322000000}
+{"rows":487549,"rate":20000.0,"rows_per_s":19997,"type":"snapshot_progress","utc":1794922789323000000}
+{"rows":587593,"rate":20000.0,"rows_per_s":20003,"type":"snapshot_progress","utc":1794922794325000000}
+{"rows":687709,"rate":20000.0,"rows_per_s":20001,"type":"snapshot_progress","utc":1794922799330000000}
+{"rows":787786,"rate":20000.0,"rows_per_s":20001,"type":"snapshot_progress","utc":1794922804334000000}
+{"rows":887865,"rate":20000.0,"rows_per_s":19999,"type":"snapshot_progress","utc":1794922809338000000}
+{"rows":987912,"rate":20000.0,"rows_per_s":20001,"type":"snapshot_progress","utc":1794922814340000000}
+{"rows":1087956,"rate":20000.0,"rows_per_s":19998,"type":"snapshot_progress","utc":1794922819342000000}
+{"state":"INITIAL_SNAPSHOT","point":"0000000000080081","rows":1091141,"tombstoned":0,"reason":"initial sync","type":"resync","utc":1794922853530000000}
+{"holder":"intake-verdandi_pilot_mysql","type":"snapshot_permit_released","utc":1794922853532000000}
+{"slot":"verdandi_pilot_mysql","start":"49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-524417","type":"capture_started","utc":1794922853536000000}

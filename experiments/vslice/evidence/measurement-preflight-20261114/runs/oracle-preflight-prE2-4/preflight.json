@@ -1,0 +1,94 @@
+{
+ "type": "preflight",
+ "utc": 1794669940001757800,
+ "limits": {
+  "statement_s": 60,
+  "cpu_pct": 50.0,
+  "samples": 3,
+  "fra_pct": 50.0,
+  "archive_keep_min": 60
+ },
+ "problems": [],
+ "containers": [
+  "verdandi-cdc-mssql",
+  "verdandi-cdc-mysql",
+  "verdandi-cdc-mysql-replica",
+  "verdandi-cdc-primary",
+  "verdandi-cdc-sink",
+  "verdandi-cdc-standby",
+  "verdandi-prot-oracle",
+  "verdandi-prot-oracle-tcps"
+ ],
+ "long_statements": {
+  "verdandi-cdc-primary": [],
+  "verdandi-cdc-standby": [],
+  "verdandi-cdc-sink": [],
+  "verdandi-cdc-mysql": [],
+  "verdandi-cdc-mysql-replica": [],
+  "verdandi-cdc-mssql": [],
+  "verdandi-prot-oracle": []
+ },
+ "container_cpu_pct": {
+  "verdandi-prot-oracle-tcps": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "verdandi-cdc-mysql-replica": [
+   0.41,
+   0.46,
+   0.47
+  ],
+  "verdandi-cdc-primary": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "verdandi-prot-oracle": [
+   1.04,
+   1.0,
+   1.14
+  ],
+  "verdandi-cdc-mssql": [
+   2.46,
+   3.35,
+   3.56
+  ],
+  "verdandi-cdc-standby": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "verdandi-cdc-mysql": [
+   0.38,
+   0.45,
+   0.5
+  ],
+  "verdandi-cdc-sink": [
+   0.14,
+   0.17,
+   0.16
+  ]
+ },
+ "oracle_fra": {
+  "before": {
+   "limit_mb": 8192.0,
+   "used_mb": 536.5,
+   "reclaimable_mb": 0.0,
+   "files": 4
+  },
+  "other_sessions": [],
+  "cleanup": {
+   "bound_scn": 14810968,
+   "through_sequence": 197,
+   "deleted": 1
+  },
+  "after": {
+   "limit_mb": 8192.0,
+   "used_mb": 363.6,
+   "reclaimable_mb": 0.0,
+   "files": 3
+  }
+ },
+ "passed": true
+}

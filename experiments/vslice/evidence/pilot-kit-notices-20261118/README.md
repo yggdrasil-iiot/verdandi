@@ -1,0 +1,9 @@
+# pilot-kit-notices-20261118
+
+- 대상: 제3자 고지가 생성된 상태로 커밋 `6ffd767`에서 빌드된 키트이다(대장 `I-34`, `docs/PILOT-KIT-THIRD-PARTY-20261117.md` 13절). [관측]
+- `observations/`: `offline-scan.txt`(내려받기 전 키트 `2fe3643`에 대한 스캔), `fetch.tsv`(URL, 크기, SHA-256이 기록된 내려받은 파일 목록), `check.txt`(키트 zip에 대한 12가지 점검), `builder-cases.txt`(3가지 생성기 사례), `package.log`(빌드 출력), 그리고 키트의 `THIRD-PARTY.txt`, `MANIFEST.json`, `collector/lib` 목록 사본을 포함한다. [관측]
+- `runs/pg/`: 리허설 11 — `procedure.log`(출력 및 종료 코드가 포함된 모든 실행 스크립트 명령), `pilot.json`, `secrets.redacted.json`(실험실 비밀번호를 `<lab-fixture>`로 대체), `sink-marker.txt`(표식 행 `R11NTC`의 싱크 행들), 그리고 `state/logs` 내의 구성 요소 로그를 담고 있다. 해당 명령들은 `scripts/cases.ps1`에 있으며, `scripts/step.ps1`이 리허설 구동기이다. [관측]
+- 표식 행은 실험실 컨테이너에서 `docker exec`를 통해 삽입되고 싱크에서 읽힌 후 삭제되었으며, 슬롯 `verdandi_notices`는 `stop` 이후 삭제되었고, 싱크 데이터베이스인 `verdandipilotnotices_pg`는 유지되었다. [관측]
+- `scripts/`: `scan.py`(오프라인 스캔), `fetch.py`(내려받기; `mssql-jdbc` 파일과 DuckDB `LICENSE`는 동일한 요청으로 나중에 가져옴), `components.py`(`pilot/third-party/components.json` 및 전문 작성), `check.py`, `builder_cases.py`, `collect.py`(로컬 경로를 `<work>`, `<dist>`, `<sources>`, `<prev-work>`, `<rehearsal10>`, `<try>`, `<repo>`, `<home>`으로 대체하여 출력을 이곳에 복사), `manifest.py`(`MANIFEST.json` 작성 및 확인)를 포함한다. [관측]
+- `runs/pg/cleanup.txt`는 표식 행을 삭제하고 슬롯을 삭제한 명령과 그 출력, 그리고 첫 번째 외부 검토 이후의 재확인을 담고 있다; `observations/builder-cases.txt` 또한 해당 검토 이후 추가된 사례 D(또 다른 DuckDB 고정)와 E(모듈 대체)를 담고 있으며, `observations/rebuild-3f920dd.txt`는 12개 점검을 거친 `3f920dd` 재빌드 내용을 담고 있다. [관측]
+- `scripts/components_case.py`와 `observations/components-case.txt`는 두 번째 외부 검토 이후 추가된 사례 F를 담고 있으며, 다른 DuckDB 고정값으로 데이터 파일을 재생성하면 쓰기 전에 종료 `1`로 중단된다. 두 번째 검토와 세 번째 검토의 결과는 NOT YET이다. 이 세 번째 검토에서는 커밋 `02967c4`가 새 글머리 기호를 제외한 `docs/PILOT-KIT-THIRD-PARTY-20261117.md`와 이 README를 비운 것을 발견했고, 다음 커밋이 `240088c`에서 둘 다 복원하고 새 글머리 기호를 다시 덧붙였다. 네 번째 검토의 결과는 MERGE OK이다. [관측]

@@ -1,0 +1,58 @@
+﻿## 2026-11-17T03:52:50Z secrets_file pg before
+<rehearsal4>\pg\secrets.json BUILTIN\Administrators:(I)(F)
+                                        NT AUTHORITY\SYSTEM:(I)(F)
+                                        NT AUTHORITY\Authenticated Users:(I)(M)
+                                        BUILTIN\Users:(I)(RX)
+
+Successfully processed 1 files; Failed processing 0 files
+## 2026-11-17T03:52:50Z secrets_file pg after icacls
+<rehearsal4>\pg\secrets.json <host>\<operator>:(F)
+
+Successfully processed 1 files; Failed processing 0 files
+## 2026-11-17T03:52:50Z secrets_file mysql before
+<rehearsal4>\mysql\secrets.json BUILTIN\Administrators:(I)(F)
+                                           NT AUTHORITY\SYSTEM:(I)(F)
+                                           NT AUTHORITY\Authenticated Users:(I)(M)
+                                           BUILTIN\Users:(I)(RX)
+
+Successfully processed 1 files; Failed processing 0 files
+## 2026-11-17T03:52:50Z secrets_file mysql after icacls
+<rehearsal4>\mysql\secrets.json <host>\<operator>:(F)
+
+Successfully processed 1 files; Failed processing 0 files
+## 2026-11-17T03:52:55Z after pg approve <rehearsal4>\pg\state\secrets-approve
+absent
+## 2026-11-17T03:52:56Z after mysql approve <rehearsal4>\mysql\state\secrets-approve
+absent
+## 2026-11-17T03:58:42Z pg running <rehearsal4>\pg\state\secrets
+<rehearsal4>\pg\state\secrets <host>\<operator>:(OI)(CI)(F)
+
+Successfully processed 1 files; Failed processing 0 files
+file capture-0.dsn 94 bytes
+file capture-1.dsn 73 bytes
+file monitor.dsn 73 bytes
+file reconcile.dsn 111 bytes
+file sink.dsn 68 bytes
+## 2026-11-17T03:58:42Z mysql running <rehearsal4>\mysql\state\secrets
+<rehearsal4>\mysql\state\secrets <host>\<operator>:(OI)(CI)(F)
+
+Successfully processed 1 files; Failed processing 0 files
+file capture-0.dsn 70 bytes
+file monitor.dsn 56 bytes
+file reconcile.dsn 69 bytes
+file sink.dsn 74 bytes
+## 2026-11-17T04:14:16Z mysql stopped <rehearsal4>\mysql\state\secrets
+absent
+## 2026-11-17T04:14:18Z pg stopped <rehearsal4>\pg\state\secrets
+absent
+## 2026-11-17T04:14:27Z pg restarted <rehearsal4>\pg\state\secrets
+<rehearsal4>\pg\state\secrets <host>\<operator>:(OI)(CI)(F)
+
+Successfully processed 1 files; Failed processing 0 files
+file capture-0.dsn 94 bytes
+file capture-1.dsn 73 bytes
+file monitor.dsn 73 bytes
+file reconcile.dsn 111 bytes
+file sink.dsn 68 bytes
+## 2026-11-17T04:14:28Z pg stopped again <rehearsal4>\pg\state\secrets
+absent

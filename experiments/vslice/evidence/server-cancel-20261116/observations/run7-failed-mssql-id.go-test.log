@@ -1,0 +1,9 @@
+=== RUN   TestCancelServerLive
+    reconcile_cancel_live_test.go:58: CANCEL_LIVE {"engine":"oracle","statement":"cpu","client":"cut","executing_at_action":true,"executing_after_ms":4,"session_gone_after_ms":-1,"ended_by_observer":false,"end_error":"","client_error":"ORA-01013: User requested cancel of current operation."}
+    reconcile_cancel_live_test.go:58: CANCEL_LIVE {"engine":"oracle","statement":"cpu","client":"kill","executing_at_action":true,"executing_after_ms":55,"session_gone_after_ms":2,"ended_by_observer":false,"end_error":"","client_error":"killed; exit status 1; child said: === RUN   TestCancelChild"}
+    reconcile_cancel_live_test.go:58: CANCEL_LIVE {"engine":"oracle","statement":"stream","client":"cut","executing_at_action":false,"executing_after_ms":4,"session_gone_after_ms":-1,"ended_by_observer":false,"end_error":"","client_error":"context canceled"}
+    reconcile_cancel_live_test.go:58: CANCEL_LIVE {"engine":"oracle","statement":"stream","client":"kill","executing_at_action":false,"executing_after_ms":1,"session_gone_after_ms":2,"ended_by_observer":false,"end_error":"","client_error":"kill: TerminateProcess: Access is denied.; exit status 2; child said: === RUN   TestCancelChild | CANCEL_CHILD_FIRST_ROW"}
+    reconcile_cancel_live_test.go:334: SELECT CONVERT(varchar(12), @@SPID) + ',' + CONVERT(varchar(36), connection_id) FROM sys.dm_exec_connections WHERE session_id = @@SPID mssql: VIEW SERVER PERFORMANCE STATE permission was denied on object 'server', database 'master'. (300)
+        mssql: The user does not have permission to perform this action. (297)
+--- FAIL: TestCancelServerLive (1.62s)
+FAIL

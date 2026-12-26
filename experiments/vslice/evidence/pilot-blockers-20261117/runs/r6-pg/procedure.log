@@ -1,0 +1,30 @@
+﻿## 2026-11-17T04:50:16Z verdandi.ps1 check
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58102 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal6>\pg\state
+## exit 0 after 1.7 s
+## 2026-11-17T04:50:18Z verdandi.ps1 approve
+{"approver":"pilot","engine":"postgres","fences_lifted":0,"fingerprint":"49c008964cc09bb7309fe125599f7c4164f85bdc8b67daa752a73ec1ebe01997","head":"5/D4D34F8","source":"127.0.0.1:58110/verdandimes","tables":["public.defect","public.inspection","public.lot"],"type":"schema_approved","unapproved_published":1,"utc":1794891019105370700,"version":1,"wal_head":"5/D4D34F8"}
+ok    approval recorded in <rehearsal6>\pg\state\catalog.sqlite
+## exit 0 after 0.8 s
+## 2026-11-17T04:50:19Z verdandi.ps1 start
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58102 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal6>\pg\state
+ok    controller PID 6244
+ok    collector PID 10988 (capture_started)
+ok    reconciler PID 15568
+ok    started; logs in <rehearsal6>\pg\state\logs
+## exit 0 after 164.2 s
+## 2026-11-17T04:53:03Z verdandi.ps1 stop
+ok    unrecorded verdandi-fanout.exe PID 6244 stopped
+ok    unrecorded verdandi-fanout.exe PID 10988 stopped
+ok    unrecorded java.exe PID 2056 stopped
+ok    unrecorded verdandi-cdc.exe PID 15568 stopped
+## exit 0 after 1.8 s

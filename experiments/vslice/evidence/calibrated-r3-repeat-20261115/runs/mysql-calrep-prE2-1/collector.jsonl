@@ -1,0 +1,33 @@
+{"holder":"intake-vs_reconcile_my","reason":"initial sync","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794704584888000000}
+{"rate":20000.0,"reason":"GRANTED","governor_mode":"NORMAL","after":"","type":"snapshot_permit_granted","utc":1794704585043000000}
+{"rows":89845,"rate":20000.0,"rows_per_s":17960,"type":"snapshot_progress","utc":1794704592986000000}
+{"rows":169362,"rate":20000.0,"rows_per_s":15903,"type":"snapshot_progress","utc":1794704597986000000}
+{"rows":269001,"rate":20000.0,"rows_per_s":19924,"type":"snapshot_progress","utc":1794704602987000000}
+{"rows":369133,"rate":20000.0,"rows_per_s":20026,"type":"snapshot_progress","utc":1794704607987000000}
+{"rows":469425,"rate":20000.0,"rows_per_s":20057,"type":"snapshot_progress","utc":1794704612987000000}
+{"rows":569510,"rate":20000.0,"rows_per_s":19997,"type":"snapshot_progress","utc":1794704617992000000}
+{"rows":669001,"rate":20000.0,"rows_per_s":19895,"type":"snapshot_progress","utc":1794704622993000000}
+{"rows":769573,"rate":20000.0,"rows_per_s":20112,"type":"snapshot_progress","utc":1794704627994000000}
+{"rows":869001,"rate":20000.0,"rows_per_s":19812,"type":"snapshot_progress","utc":1794704633012000000}
+{"rows":969001,"rate":20000.0,"rows_per_s":19991,"type":"snapshot_progress","utc":1794704638015000000}
+{"state":"INITIAL_SNAPSHOT","point":"0000000000073d23","rows":979791,"tombstoned":0,"reason":"initial sync","type":"resync","utc":1794704669712000000}
+{"holder":"intake-vs_reconcile_my","type":"snapshot_permit_released","utc":1794704669712000000}
+{"slot":"vs_reconcile_my","start":"49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-474403","type":"capture_started","utc":1794704669718000000}
+{"seq":1,"tables":"verdandimes.defect,verdandimes.inspection,verdandimes.lot","type":"resync_restart","utc":1794704838617000000}
+{"seq":1,"tables":"verdandimes.defect,verdandimes.inspection,verdandimes.lot","type":"resync_requested","utc":1794704841082000000}
+{"holder":"intake-vs_reconcile_my","reason":"operator resync","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794704841084000000}
+{"reason":"SOURCE_READ_BUSY","governor_mode":"NORMAL","type":"snapshot_permit_denied","utc":1794704841218000000}
+{"rate":20000.0,"reason":"GRANTED","governor_mode":"NORMAL","after":"SOURCE_READ_BUSY","type":"snapshot_permit_granted","utc":1794704842225000000}
+{"slot":"vs_reconcile_my","start":"49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-474403","type":"capture_started","utc":1794704842787000000}
+{"tables":"verdandimes.lot,verdandimes.inspection,verdandimes.defect","type":"resync_snapshot_signaled","utc":1794704847791000000}
+{"rows":98874,"rate":20000.0,"rows_per_s":19770,"type":"snapshot_progress","utc":1794704853790000000}
+{"rows":191505,"rate":20000.0,"rows_per_s":18517,"type":"snapshot_progress","utc":1794704858792000000}
+{"rows":291541,"rate":20000.0,"rows_per_s":20001,"type":"snapshot_progress","utc":1794704863794000000}
+{"rows":391603,"rate":20000.0,"rows_per_s":20001,"type":"snapshot_progress","utc":1794704868797000000}
+{"rows":491707,"rate":20000.0,"rows_per_s":20000,"type":"snapshot_progress","utc":1794704873802000000}
+{"rows":591764,"rate":20000.0,"rows_per_s":20001,"type":"snapshot_progress","utc":1794704878805000000}
+{"rows":691834,"rate":20000.0,"rows_per_s":20000,"type":"snapshot_progress","utc":1794704883808000000}
+{"rows":791912,"rate":20000.0,"rows_per_s":19999,"type":"snapshot_progress","utc":1794704888812000000}
+{"rows":891974,"rate":20000.0,"rows_per_s":20000,"type":"snapshot_progress","utc":1794704893815000000}
+{"version":1,"snapshot":true,"tables":"verdandimes.lot,verdandimes.inspection,verdandimes.defect","rows":979794,"point":"0000000000073d23","consistent":"0000000000073d23","type":"approval_applied","utc":1794704931254000000}
+{"holder":"intake-vs_reconcile_my","type":"snapshot_permit_released","utc":1794704931256000000}

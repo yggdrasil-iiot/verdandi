@@ -1,0 +1,32 @@
+# Kit rebuilt from 9bfd18f after the first external review of PR #97 (tools/package.ps1 output, last lines)
+THIRD-PARTY.txt: 166 jars, 29 Go modules, 2 native files; licenses/: 142 files
+kit: <dist>\verdandi-0.1.0-pilot.9bfd18f-windows-amd64.zip
+sha256: 63848f86cc6c6bc2b1478a6b3ff988293eacbc16d1d4666dc283d570fcbe3d58
+files: 340
+
+# scripts/check.py on the rebuilt kit
+ok    166 jars in collector/lib
+ok    no Linux-only netty-transport-native-epoll jar
+ok    no MySQL Connector/J
+ok    THIRD-PARTY.txt has one entry per jar (166)
+ok    THIRD-PARTY.txt has one entry per Go module (29)
+ok    entries for duckdb.exe and sqlite3.dll
+ok    142 texts referenced, all in the kit
+ok    142 files under licenses/, all referenced
+ok    licenses/* texts equal to pilot/third-party/texts/
+ok    licenses/jars/ files equal to the entries inside their jars
+ok    zstd-jni entry has the copyright line of its project
+ok    javassist entry refers to the MPL-1.1 text in the kit
+ok    MANIFEST.json lists every other file (340)
+ok    MANIFEST.json hashes match
+kit verdandi-0.1.0-pilot.9bfd18f-windows-amd64.zip sha256 63848f86cc6c6bc2b1478a6b3ff988293eacbc16d1d4666dc283d570fcbe3d58
+ALL OK
+exit 0
+
+# Kit 9bfd18f compared with kit 9ccf005 (files whose MANIFEST.json hash differs; docs/PILOT-KIT-GUIDE.md changed in 7543f82), then the THIRD-PARTY.txt diff
+different files: THIRD-PARTY.txt, docs/PILOT-KIT-GUIDE.md
+--- 9ccf005
++++ 9bfd18f
+@@ -1224 +1224 @@
+-  note: Copyright line from the LICENSE of its project (https://github.com/luben/zstd-jni/blob/v1.5.0-2/LICENSE). Its native libraries also contain the Zstandard library, whose own copyright notice is not included.
++  note: Copyright line from the LICENSE of its project (https://github.com/luben/zstd-jni/blob/v1.5.0-2/LICENSE). Its Windows native library defines the Zstandard functions itself (the Zstandard library is compiled in); the copyright notice of the Zstandard project is not included.

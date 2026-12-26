@@ -1,0 +1,523 @@
+{
+ "bundle": "experiments/vslice/evidence/pilot-kit-20261117",
+ "note": "code paths are relative to the repository root",
+ "files": [
+  {
+   "path": "observations/kit-MANIFEST.json",
+   "bytes": 50992,
+   "sha256": "90ac9aa31cf623756af3dcf144396998f00260ca59070c5b27476241ffc980c4"
+  },
+  {
+   "path": "observations/oracle-accounts-run.txt",
+   "bytes": 1520,
+   "sha256": "680f2c78ffb50e5c6cf454fb7107da8750f4db34a15113e44f421fa8b7150c6e"
+  },
+  {
+   "path": "observations/package.log",
+   "bytes": 164,
+   "sha256": "a1841c3f0a3e7c1806a24fe292efd6d6782d36affb643a963de59f8cd36b2200"
+  },
+  {
+   "path": "observations/r3-console.txt",
+   "bytes": 587,
+   "sha256": "1b861430dcdbc66d99fd24c0d1b35a5e6d62c922f858c22495e6bd84817a1970"
+  },
+  {
+   "path": "observations/r3-package.log",
+   "bytes": 164,
+   "sha256": "57d917ecb70c80edec7e646829ce4d7a9d85789c5cec050d9416f0f386c94c34"
+  },
+  {
+   "path": "observations/summary.txt",
+   "bytes": 2990,
+   "sha256": "3789b5bb880bfb5963f53a21f43f8b84d7fae579bddfc827306b7d954b54f45e"
+  },
+  {
+   "path": "README.md",
+   "bytes": 1274,
+   "sha256": "fa6b05fa150ff72731ce74a1b3db7855f073a5f6f8ce71b6f476529978de2f4b"
+  },
+  {
+   "path": "runs/mysql/inventory-running.txt",
+   "bytes": 167,
+   "sha256": "06f2756df92f36b7b872d0550897784f3823bb521de846b5122acb10ec1d8b58"
+  },
+  {
+   "path": "runs/mysql/inventory-stopped.txt",
+   "bytes": 89,
+   "sha256": "b3136e3a2d5bf3283639a4c43387cda729b0a4d80afe583532601208a1d4e0a1"
+  },
+  {
+   "path": "runs/mysql/pilot.json",
+   "bytes": 502,
+   "sha256": "b4e4c4aed8d7cdbcf1600d0e0cce963381cf1d96d02d79b9ef86efda7f9b5d1d"
+  },
+  {
+   "path": "runs/mysql/procedure.log",
+   "bytes": 2540,
+   "sha256": "875817825fc5ceb535b11ad9512514063634753065a8e2b7893a0c0a8346f7b4"
+  },
+  {
+   "path": "runs/mysql/secrets.redacted.json",
+   "bytes": 414,
+   "sha256": "ee778174fe0ecd7deb9fc922fc64f23c5488aa8dc0081e8d290b5d4473f33fe4"
+  },
+  {
+   "path": "runs/mysql/sink-1.txt",
+   "bytes": 97,
+   "sha256": "4ed9ad53db422a97d0d52a8f57bdc12dfea2186a85728e58fe22a2b4452499f4"
+  },
+  {
+   "path": "runs/mysql/sink-2.txt",
+   "bytes": 112,
+   "sha256": "8e92326d9dc65db01336d520f6b94ea515c1a003b567cf4e7ac6e076eee1ca19"
+  },
+  {
+   "path": "runs/mysql/state/control/admission.jsonl",
+   "bytes": 3880,
+   "sha256": "437265aee1e02bb76391ad0cc4bb55cef1b74a1ff27d7e9ffc1b78094a9eff10"
+  },
+  {
+   "path": "runs/mysql/state/control/controller-owner.json",
+   "bytes": 162,
+   "sha256": "8b501e2a7d03d80355f9950fb82f6d46d1ebef503d4342a1e0fc1e1b3de8caf1"
+  },
+  {
+   "path": "runs/mysql/state/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mysql/state/logs/20261117-114709/collector.err.log",
+   "bytes": 30400,
+   "sha256": "3b7be6fa8d5ff4265bb9aa6fd5800b7d23173f4f2b31a949db370f046bd9b2de"
+  },
+  {
+   "path": "runs/mysql/state/logs/20261117-114709/collector.out.log",
+   "bytes": 2182,
+   "sha256": "19199ef9c05fd9611b8ee73227a5d8518a0e9d8148378c0b8f7e4378b449a23e"
+  },
+  {
+   "path": "runs/mysql/state/logs/20261117-114709/controller.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mysql/state/logs/20261117-114709/controller.out.log",
+   "bytes": 736,
+   "sha256": "d33690b3a374df967f04acc1d4f82f1e430113a39b2e4038308b64abbf494852"
+  },
+  {
+   "path": "runs/mysql/state/logs/20261117-114709/reconciler.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mysql/state/logs/20261117-114709/reconciler.out.log",
+   "bytes": 4359,
+   "sha256": "4ec188d7f7dd87310e51383e0c76df5e069684c4bd8ba8f4dd84f85bee9745f9"
+  },
+  {
+   "path": "runs/mysql/state/logs/collector.err.log",
+   "bytes": 24046,
+   "sha256": "fdd9834997288a130e99650ce0df110ca106b5cc932dad3f82b9bb00b156651d"
+  },
+  {
+   "path": "runs/mysql/state/logs/collector.out.log",
+   "bytes": 496,
+   "sha256": "c318e07c39900a3e93a3dac150f0d526f583d1b39032d757042c11df30344a4a"
+  },
+  {
+   "path": "runs/mysql/state/logs/controller.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mysql/state/logs/controller.out.log",
+   "bytes": 736,
+   "sha256": "6ca88281eefe88a8900314520ac7899dc339651ed32e78e9c2b4d638032cde72"
+  },
+  {
+   "path": "runs/mysql/state/logs/reconciler.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mysql/state/logs/reconciler.out.log",
+   "bytes": 43516,
+   "sha256": "de5afcae825280c1331cb0a95b6bfe5cbecee8ca365691973bc4c898bea70e19"
+  },
+  {
+   "path": "runs/mysql/state/run/intake.properties",
+   "bytes": 1272,
+   "sha256": "be6e9836acec4594c9bb24c6a4a6f5e860db9bd52d69632ab50f4d3170064a9c"
+  },
+  {
+   "path": "runs/pg/inventory-running.txt",
+   "bytes": 324,
+   "sha256": "b6cc8f0d6936120ac4e642e8e105a4b5ff7c13768619d669dd81ff1e6de0912b"
+  },
+  {
+   "path": "runs/pg/inventory-stopped.txt",
+   "bytes": 125,
+   "sha256": "f0af0161f23b6887cc47475c6c1c843180bf6ae2098cb00ee5aa5db707de247e"
+  },
+  {
+   "path": "runs/pg/pilot.json",
+   "bytes": 522,
+   "sha256": "0041282b3cd64ed348046f515598d30b735e826217c16e789bfd9b196c06f9a0"
+  },
+  {
+   "path": "runs/pg/procedure.log",
+   "bytes": 3132,
+   "sha256": "7a9c722e6a060c7765d7e395fe75cafd96e7e62c56d0fbdf72aa01fb4b53b25e"
+  },
+  {
+   "path": "runs/pg/secrets.redacted.json",
+   "bytes": 593,
+   "sha256": "de4c0f44e5f8b0ec8bf67c87656c71d20fcb79d1b14e0bda3607c0f514a6477a"
+  },
+  {
+   "path": "runs/pg/sink-1.txt",
+   "bytes": 93,
+   "sha256": "d0f20db720ac2daf81f38ab237a684cd8c9f054b58cece0f62ebcb9bac36ff3c"
+  },
+  {
+   "path": "runs/pg/sink-2.txt",
+   "bytes": 108,
+   "sha256": "d5bb0b8b931d3894d867fe24192fc6a3f06198e1f34eaf18264b8addf4f6172c"
+  },
+  {
+   "path": "runs/pg/state/control/admission.jsonl",
+   "bytes": 6876,
+   "sha256": "297791afe4285790dc39bd50df5ac3d3e1c8381ed0035104dd7773a8c349e07f"
+  },
+  {
+   "path": "runs/pg/state/control/controller-owner.json",
+   "bytes": 159,
+   "sha256": "282b3bfe8890bfa9105cc6ca6d4922155484f8c9329d3606a32318f8cbf69d3f"
+  },
+  {
+   "path": "runs/pg/state/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/pg/state/logs/20261117-113836/collector.err.log",
+   "bytes": 30072,
+   "sha256": "40046db992e8a57851aa5dbc3dea7ca8b5dfca2d928d355bacaeb2ce037dda22"
+  },
+  {
+   "path": "runs/pg/state/logs/20261117-113836/collector.out.log",
+   "bytes": 3184,
+   "sha256": "9db244008a91a3dce76c2331db8eb66275a0643d6d5c686d905bdb2cb60f3c73"
+  },
+  {
+   "path": "runs/pg/state/logs/20261117-113836/controller.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/pg/state/logs/20261117-113836/controller.out.log",
+   "bytes": 838,
+   "sha256": "cfe170127a8c5680f54094c275e1aef9ac88d63741c4fa7e5610095ccc03ca55"
+  },
+  {
+   "path": "runs/pg/state/logs/20261117-113836/reconciler.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/pg/state/logs/20261117-113836/reconciler.out.log",
+   "bytes": 7243,
+   "sha256": "fe146c60642c9d6d2921f40050d390fd2d1b2b2a5bcbe216d89a7610ea141aeb"
+  },
+  {
+   "path": "runs/pg/state/logs/collector.err.log",
+   "bytes": 26453,
+   "sha256": "e96464108ad21e386f1f5803111f6031c45495b63dfb9d509d8fe0359eb55625"
+  },
+  {
+   "path": "runs/pg/state/logs/collector.out.log",
+   "bytes": 836,
+   "sha256": "2f5a756efc8393dea8d51531cc83e7266b90a92dd2b2dd19d65acb32cf23dd40"
+  },
+  {
+   "path": "runs/pg/state/logs/controller.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/pg/state/logs/controller.out.log",
+   "bytes": 838,
+   "sha256": "d6dbbdf4029ec20411344e0866317e0537a48a09ff986252aba303db546c200f"
+  },
+  {
+   "path": "runs/pg/state/logs/reconciler.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/pg/state/logs/reconciler.out.log",
+   "bytes": 69621,
+   "sha256": "d2f0b4c0c990ca6f0a912cb2e4cdca390bf24ce2a05df463589c30e6820d73c2"
+  },
+  {
+   "path": "runs/pg/state/run/intake.properties",
+   "bytes": 1163,
+   "sha256": "b52088eee0a299ce95d66a8e10d6ec8e07882b68350f00e12b88cb9704f41806"
+  },
+  {
+   "path": "runs/r3-pg/pilot.json",
+   "bytes": 524,
+   "sha256": "0d5f910e159058ddd95bd2329cee0536407fbe8156d2ea881a93e3d1c71ecebd"
+  },
+  {
+   "path": "runs/r3-pg/procedure.log",
+   "bytes": 2672,
+   "sha256": "acdffe155a7ae07d15a9df1d79acd409fcaf4f46b59c44d6f3d9d14816be92ac"
+  },
+  {
+   "path": "runs/r3-pg/secrets.redacted.json",
+   "bytes": 593,
+   "sha256": "bcfe07153db5cb69415065b0e32e89127a8c4efb87897b17c7dc31a24a57b437"
+  },
+  {
+   "path": "runs/r3-pg/state/control/admission.jsonl",
+   "bytes": 4598,
+   "sha256": "d50ce13c35b8604a69b71dd0e0710a5abeb83d15edb95e4baac4648172da765f"
+  },
+  {
+   "path": "runs/r3-pg/state/control/controller-owner.json",
+   "bytes": 160,
+   "sha256": "18d844c6dce0159547974600e9541bfaf949a5791686f618a8ae0cac04de9962"
+  },
+  {
+   "path": "runs/r3-pg/state/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r3-pg/state/logs/20261117-121523/collector.err.log",
+   "bytes": 29947,
+   "sha256": "01470cc34e5da791aaa09657daacf2cbe768231ad65aa014665f7ec1c320c34a"
+  },
+  {
+   "path": "runs/r3-pg/state/logs/20261117-121523/collector.out.log",
+   "bytes": 3020,
+   "sha256": "55520b9caf53f8fb5e93d126a6aa1efc3f2fca486f4eb084171015190c0fdb18"
+  },
+  {
+   "path": "runs/r3-pg/state/logs/20261117-121523/controller.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r3-pg/state/logs/20261117-121523/controller.out.log",
+   "bytes": 838,
+   "sha256": "f3a127a149f8ff89b48f2696de783d01ccea1612a544c819e76fbf17a716dc78"
+  },
+  {
+   "path": "runs/r3-pg/state/logs/20261117-121523/reconciler.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r3-pg/state/logs/20261117-121523/reconciler.out.log",
+   "bytes": 1068,
+   "sha256": "d2c3557d32121c7231304f043aab46ca96d504ce09bfc488b5cc5eb37d1dae54"
+  },
+  {
+   "path": "runs/r3-pg/state/logs/collector.err.log",
+   "bytes": 21500,
+   "sha256": "a5b200a574017e1bf9fb7159822ecc60c407ea8ee97ef0ddee95872d732f30b2"
+  },
+  {
+   "path": "runs/r3-pg/state/logs/collector.out.log",
+   "bytes": 345,
+   "sha256": "30091f8c981d305996d29bbc51813620346c2db3d555308624794a6bf0307c8b"
+  },
+  {
+   "path": "runs/r3-pg/state/logs/controller.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r3-pg/state/logs/controller.out.log",
+   "bytes": 838,
+   "sha256": "be57206b54ddaed28d06fe244a51857ccb2df6a3a38e2cbf00c88ea851720ee1"
+  },
+  {
+   "path": "runs/r3-pg/state/logs/reconciler.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r3-pg/state/logs/reconciler.out.log",
+   "bytes": 221,
+   "sha256": "87cc2e456c80fa617f1745615fa6f372eeb47ba3034228faa82a6ba4931c3dbd"
+  },
+  {
+   "path": "runs/r3-pg/state/run/intake.properties",
+   "bytes": 1163,
+   "sha256": "b52088eee0a299ce95d66a8e10d6ec8e07882b68350f00e12b88cb9704f41806"
+  },
+  {
+   "path": "runs/r3-pgfail/pilot.json",
+   "bytes": 574,
+   "sha256": "46150c0d63aa7f52751c84f44dd89c1ad42eb711755c2979f26161cdb755a402"
+  },
+  {
+   "path": "runs/r3-pgfail/procedure.log",
+   "bytes": 1240,
+   "sha256": "fcc39ca9cab8ffd6c04c9dd2319081d4f4c0fdb9be1bf8a338097d6de8d65a0e"
+  },
+  {
+   "path": "runs/r3-pgfail/secrets.redacted.json",
+   "bytes": 598,
+   "sha256": "e477da913f5aee33a27bf1dd737612fd479acb7985892ac0372b9450ca40c018"
+  },
+  {
+   "path": "runs/r3-pgfail/state/control/admission.jsonl",
+   "bytes": 784,
+   "sha256": "d0383d72f72b3987805c067adfddc2ab414e245b527f44b9f3bb8433fd2460f7"
+  },
+  {
+   "path": "runs/r3-pgfail/state/control/controller-owner.json",
+   "bytes": 164,
+   "sha256": "6f54de70017feb1e85fd9025687113a6b95948d837fd84ad51cd4f2e8750e7aa"
+  },
+  {
+   "path": "runs/r3-pgfail/state/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r3-pgfail/state/logs/collector.err.log",
+   "bytes": 990,
+   "sha256": "09195d9a74b98476cdf3efa6cac03df10c458b78aa576cf6508d83de75b6c223"
+  },
+  {
+   "path": "runs/r3-pgfail/state/logs/collector.out.log",
+   "bytes": 359,
+   "sha256": "5f612523407eb8ccd9702e78d8219ac11dd1d542b9398c18e5d7119b8fd812df"
+  },
+  {
+   "path": "runs/r3-pgfail/state/logs/controller.err.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/r3-pgfail/state/logs/controller.out.log",
+   "bytes": 848,
+   "sha256": "6ff2140e170c3abc7536ddba17aa26eba5e0b74e5a4fcd55775207dfbe3f07b9"
+  },
+  {
+   "path": "runs/r3-pgfail/state/run/intake.properties",
+   "bytes": 1163,
+   "sha256": "b52088eee0a299ce95d66a8e10d6ec8e07882b68350f00e12b88cb9704f41806"
+  },
+  {
+   "path": "scripts/manifest.py",
+   "bytes": 1827,
+   "sha256": "1824ec2ab94575810c9b12d61ec18bb39d046ce93d753fee9dfbda8e8a3fd8a3"
+  },
+  {
+   "path": "scripts/step.ps1",
+   "bytes": 1825,
+   "sha256": "6ec2647355b244c050e910bd3d89e25145589e0072f25d4a13c63029facd243f"
+  },
+  {
+   "path": "scripts/summary.py",
+   "bytes": 2082,
+   "sha256": "604c6af6d01880f9525eda9dcd0fda83897f87b255e6ff99e909fc213213783d"
+  }
+ ],
+ "code": [
+  {
+   "path": "tools/package.ps1",
+   "bytes": 7186,
+   "sha256": "449973c924de8b47622bc5b257b18e267769a5af188242ffb22b229072abbfc2"
+  },
+  {
+   "path": "tools/export_dba_sql.py",
+   "bytes": 6402,
+   "sha256": "a3d3d2df5db90a8b9dc22d65181b1279ed77a2abd20bbe1a2737bb5c6ecb3003"
+  },
+  {
+   "path": "pilot/verdandi.ps1",
+   "bytes": 17246,
+   "sha256": "c9f5283978d38d8d22807824506d17f664589e3a3a2a7ee04ebb690aaf461112"
+  },
+  {
+   "path": "pilot/config/intake-mysql.example.properties",
+   "bytes": 778,
+   "sha256": "b43dfcebb886bd8941b059d531e575e7fcaa67d3b86599179f84d0f5f84579c8"
+  },
+  {
+   "path": "pilot/config/intake-oracle.example.properties",
+   "bytes": 898,
+   "sha256": "7e35439d3cde98585c48c290dca4801348788448e039949951f75ead9be5ddc9"
+  },
+  {
+   "path": "pilot/config/intake-postgresql.example.properties",
+   "bytes": 749,
+   "sha256": "afc4984ac47696189936a0bdad814b614fb530244f90e8ec123d33064ff5f2a4"
+  },
+  {
+   "path": "pilot/config/intake-sqlserver.example.properties",
+   "bytes": 948,
+   "sha256": "21f97e247c59d415cc18dfa48fc53f1dcc2a692ac99b77fb50a500d2c278f556"
+  },
+  {
+   "path": "pilot/config/pilot.example.json",
+   "bytes": 816,
+   "sha256": "15c2c3cacae69f09919a5dc3ad84230a73372976dea8c24e3aefb36fbcff3ba3"
+  },
+  {
+   "path": "pilot/config/secrets.example.json",
+   "bytes": 672,
+   "sha256": "80abe82996982f9a157610b26c22e6c7405f69507af6b89f24757a0c3c2bdfb2"
+  },
+  {
+   "path": "pilot/sql/mysql/accounts.sql",
+   "bytes": 1990,
+   "sha256": "4155430b2dc95a4d11dbecc9bd5ed550b7884b4ad152157b1a7cadb0862d0022"
+  },
+  {
+   "path": "pilot/sql/oracle/accounts.sql",
+   "bytes": 7736,
+   "sha256": "32a69a5c2033fe762fd5ed18d4ca0f873ec00efa24d186ac28254b4d17d4a308"
+  },
+  {
+   "path": "pilot/sql/postgresql/accounts.sql",
+   "bytes": 2102,
+   "sha256": "e3c81c9ae2a824c6c63833ecd19b45e3a93dc1329917aa440bc812d3ac5ec4ee"
+  },
+  {
+   "path": "pilot/sql/postgresql/pg_hba.conf.txt",
+   "bytes": 946,
+   "sha256": "4fd5620c5fe04d773c0ba47f91208fc382ff574c451e23d99e62735ad92e1b68"
+  },
+  {
+   "path": "pilot/sql/sqlserver/accounts.sql",
+   "bytes": 4749,
+   "sha256": "59d634457149590b967b190a9e6262ed0f67ed44fcdc14803fa4a0ff8859762b"
+  },
+  {
+   "path": "docs/PILOT-KIT-GUIDE.md",
+   "bytes": 11168,
+   "sha256": "1d0604b45026958e0d8182c88d6bce3dac30d2a4fcd6614618b32de56c0aca17"
+  },
+  {
+   "path": "docs/PILOT-KIT-SETTINGS.md",
+   "bytes": 7681,
+   "sha256": "f6b024bc9161f5b6bec336b6abd0a4c4d1b561477982ddb65bb2928863e35bf2"
+  },
+  {
+   "path": "docs/PILOT-KIT-REHEARSAL-20261117.md",
+   "bytes": 7554,
+   "sha256": "3140154f2083078463443dad0ab57d40e662c9d768df608ffcac53ee8302c929"
+  }
+ ]
+}

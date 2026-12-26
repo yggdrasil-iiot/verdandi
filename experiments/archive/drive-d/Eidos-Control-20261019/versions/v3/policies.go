@@ -1,0 +1,239 @@
+package main
+
+import (
+	"bufio"
+	"eidosfanout/internal/local"
+	"encoding/json"
+	"fmt"
+	"net/http"
+	"os"
+	"os/exec"
+	"path/filepath"
+	"strconv"
+	"sync"
+	"syscall"
+	"time"
+)
+
+type memBudget struct {
+	mu        sync.Mutex
+	cond      *sync.Cond
+	used, max int
+}
+
+func newBudget(n int) *memBudget { b := &memBudget{max: n}; b.cond = sync.NewCond(&b.mu); return b }
+func (b *memBudget) acquire(n int) {
+	b.mu.Lock()
+	defer b.mu.Unlock()
+	for b.used+n > b.max {
+		b.cond.Wait()
+	}
+	b.used += n
+	event("reservation_total", map[string]any{"used_mib": b.used, "max_mib": b.max})
+}
+func (b *memBudget) release(n int) {
+	b.mu.Lock()
+	b.used -= n
+	b.cond.Broadcast()
+	event("reservation_total", map[string]any{"used_mib": b.used, "max_mib": b.max})
+	b.mu.Unlock()
+}
+
+var kernel = syscall.NewLazyDLL("kernel32.dll")
+var ntdll = syscall.NewLazyDLL("ntdll.dll")
+
+func closeJob(j uintptr) {
+	if j == 0 {
+		return
+	}
+	executionMu.Lock()
+	token := executionTokens[j]
+	delete(executionTokens, j)
+	executionMu.Unlock()
+	(local.Executor{}).Close(j)
+	if token != "" {
+		must(controlCall("/release", map[string]string{"id": token}, nil))
+	}
+	event("job_closed", map[string]any{"job": j})
+}
+
+func startJob(cmd *exec.Cmd, mem int) uintptr {
+	token := ""
+	if os.Getenv("EIDOS_CONTROL_URL") != "" {
+		token = reserveFor(cmd, mem)
+	}
+	j := (local.Executor{}).Start(cmd, mem, mem == 384)
+	executionMu.Lock()
+	executionTokens[j] = token
+	executionMu.Unlock()
+	event("job_limit", map[string]any{"pid": cmd.Process.Pid, "memory_mib": mem, "job": j, "suspended_assign": true, "reservation_id": token})
+	return j
+}
+
+var healthDiagMu sync.Mutex
+var healthReason string
+
+func healthDiag(reason string, age float64) {
+	healthDiagMu.Lock()
+	defer healthDiagMu.Unlock()
+	if healthReason != reason {
+		healthReason = reason
+		event("health_diagnostic", map[string]any{"pid": os.Getpid(), "role": "compute", "reason": reason, "lease_age_ms": age})
+	}
+}
+func currentHealth() string {
+	if os.Getenv("EIDOS_COMBO") != "1" {
+		return "NORMAL"
+	}
+	client := &http.Client{Timeout: 200 * time.Millisecond}
+	r, e := client.Get("http://127.0.0.1:58100/state")
+	if e != nil {
+		healthDiag("hub_http_error", -1)
+		return "PAUSED"
+	}
+	defer r.Body.Close()
+	var v struct {
+		Mode    string
+		Age     float64 `json:"lease_age_ms"`
+		Expired bool    `json:"lease_expired"`
+	}
+	if json.NewDecoder(r.Body).Decode(&v) != nil {
+		healthDiag("hub_decode_error", -1)
+		return "PAUSED"
+	}
+	if v.Mode != "NORMAL" && v.Mode != "DEGRADED" && v.Mode != "PAUSED" {
+		healthDiag("hub_contract_error", v.Age)
+		return "PAUSED"
+	}
+	reason := "policy_" + v.Mode
+	if v.Expired {
+		reason = "lease_expired"
+	}
+	healthDiag(reason, v.Age)
+	return v.Mode
+}
+func waitNormal() {
+	for currentHealth() != "NORMAL" {
+		time.Sleep(100 * time.Millisecond)
+	}
+}
+func monitorEngine(pid int, name string, stop, done chan struct{}) {
+	defer close(done)
+	if os.Getenv("EIDOS_COMBO") != "1" {
+		<-stop
+		return
+	}
+	h, _, _ := kernel.NewProc("OpenProcess").Call(0x800, 0, uintptr(pid))
+	if h == 0 {
+		<-stop
+		return
+	}
+	defer kernel.NewProc("CloseHandle").Call(h)
+	paused := false
+	ticker := time.NewTicker(100 * time.Millisecond)
+	defer ticker.Stop()
+	for {
+		select {
+		case <-stop:
+			if paused {
+				ntdll.NewProc("NtResumeProcess").Call(h)
+			}
+			return
+		case <-ticker.C:
+			pause := currentHealth() != "NORMAL"
+			if pause != paused {
+				op := "NtSuspendProcess"
+				if !pause {
+					op = "NtResumeProcess"
+				}
+				r, _, _ := ntdll.NewProc(op).Call(h)
+				if r == 0 {
+					paused = pause
+					event("engine_pause", map[string]any{"name": name, "pid": pid, "paused": paused})
+				}
+			}
+		}
+	}
+}
+func combo(root, raw, fault string) {
+	must(os.MkdirAll(root, 0755))
+	startController(root)
+	bg := filepath.Join(root, "background")
+	must(os.MkdirAll(bg, 0755))
+	os.Setenv("EIDOS_COMBO", "1")
+	os.Setenv("EIDOS_OUT", bg)
+	if os.Getenv("EIDOS_ROWS") == "" {
+		os.Setenv("EIDOS_ROWS", "60000")
+	}
+	if os.Getenv("EIDOS_COMPACTIONS") == "" {
+		os.Setenv("EIDOS_COMPACTIONS", "3")
+	}
+	input := filepath.Join(raw, "B.csv")
+	inputSHA, _ := digest(input)
+	os.Setenv("EIDOS_INPUT", input)
+	os.Setenv("EIDOS_INPUT_SHA", inputSHA)
+	cmd := exec.Command(filepath.Join(filepath.Dir(os.Args[0]), "eidos-bg.exe"), "4")
+	pipe, e := cmd.StdoutPipe()
+	must(e)
+	cmd.Stderr = os.Stderr
+	j := startJob(cmd, 384)
+	defer closeJob(j)
+	ready := make(chan struct{})
+	complete := make(chan struct{})
+	log, e := os.Create(filepath.Join(root, "background-events.jsonl"))
+	must(e)
+	defer log.Close()
+	go func() {
+		sc := bufio.NewScanner(pipe)
+		for sc.Scan() {
+			log.Write(append(append([]byte{}, sc.Bytes()...), byte('\n')))
+			var v map[string]any
+			must(json.Unmarshal(sc.Bytes(), &v))
+			k := v["type"].(string)
+			if k == "ready" {
+				close(ready)
+			}
+			if k == "done" {
+				close(complete)
+			}
+			event("pg_"+k, v)
+		}
+	}()
+	<-ready
+	rounds := 6
+	if x := os.Getenv("EIDOS_DAG_ROUNDS"); x != "" {
+		rounds, _ = strconv.Atoi(x)
+	}
+	if os.Getenv("EIDOS_NO_COMPUTE") == "1" {
+		rounds = 0
+	}
+	for i := 1; i <= rounds; i++ {
+		event("round", map[string]any{"index": i})
+		f := ""
+		if i == 1 {
+			f = fault
+		}
+		run(filepath.Join(root, fmt.Sprintf("round-%02d", i)), raw, "ref", f)
+	}
+	<-complete
+	event("done", map[string]any{"rounds": rounds, "background_done": true})
+	cmd.Process.Kill()
+	cmd.Wait()
+}
+
+var launchMu sync.Mutex
+var lastLaunch time.Time
+
+func paceLaunch() {
+	if os.Getenv("EIDOS_PACED") != "1" {
+		return
+	}
+	launchMu.Lock()
+	defer launchMu.Unlock()
+	if d := 750*time.Millisecond - time.Since(lastLaunch); d > 0 {
+		time.Sleep(d)
+	}
+	waitNormal()
+	lastLaunch = time.Now()
+	event("launch_credit", map[string]any{"spacing_ms": 750})
+}

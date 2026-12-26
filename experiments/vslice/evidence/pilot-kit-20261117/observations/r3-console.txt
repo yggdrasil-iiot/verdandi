@@ -1,0 +1,6 @@
+## Rehearsal 3 (kit from commit 1a260f8): process counts printed by the operator shell after each step, not part of procedure.log.
+## Get-Process verdandi-fanout, verdandi-cdc, java (count) and Test-Path <state_dir>\run\pids.json
+r3-pgfail start (exit 1, rollback)    processes: 0   pids.json present: False
+r3-pg stop with secrets.json renamed   processes: 0
+r3-pg second start, check, stop        processes: 0
+## Source after rehearsal 3 (pg_replication_slots on the lab primary): verdandi_pilot_fail never created; verdandi_pilot dropped afterwards; standby1 (the lab's own) remains.

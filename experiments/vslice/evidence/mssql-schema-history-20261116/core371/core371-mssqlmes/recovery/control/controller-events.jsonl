@@ -1,0 +1,158 @@
+{"cpu_flags": 5, "cpu_rate": 1000, "exclusive_owner": true, "job": 412, "job_name": "Local\\Verdandi-Controller-7942ed1f27f8022688c36b8cb62ca29fd7d8b837f5959aa81407da57765093c1", "memory_mib": 1024, "owner": "Go Local Executor", "previous_job_found": false, "previous_tree_fenced": true, "type": "local_root_limits", "utc": 1794836707007206600}
+{"slot": "vs_s5", "source_engine": "mssql", "type": "capture_metrics_started", "utc": 1794836707010103500}
+{"epoch": 1, "pending": 0, "previous_tree_fenced": true, "tasks": 0, "type": "controller_reconciled", "utc": 1794836707022983300}
+{"capacity": {"memory_mib": 768, "cpu_milli": 800, "spill_mib": 4096, "slots": 3}, "epoch": 1, "slots": 3, "type": "controller_ready", "url": "http://127.0.0.1:58102", "utc": 1794836707022983300}
+{"attempt": 1, "error": "", "id": "lot_trace-worker-kill", "state": "RUNNING", "type": "task_state", "utc": 1794836758537816000}
+{"attempt": 1, "id": "lot_trace-worker-kill", "spec_sha": "59d144447d08a02274c9cff80ed62cfdac34768912f1149d5f30621b9968475a", "type": "task_attempt_started", "utc": 1794836758768569200, "work_file": "<runs>\\core371-mssqlmes\\recovery\\control\\executions\\076efb3c29a32ed837246fffd52ffd4928f5aa4093407365a5db54c3718731d5\\attempt-1-epoch-1\\work.json", "worker_pid": 26436}
+{"attempt": 1, "error": "exit status 15", "id": "lot_trace-worker-kill", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794836758805321100, "worker_pid": 26436}
+{"attempt": 1, "id": "lot_trace-worker-kill", "type": "task_attempt_storage_cleaned", "utc": 1794836758805321100}
+{"attempt": 1, "error": "exit status 15", "id": "lot_trace-worker-kill", "state": "RETRY_WAIT", "type": "task_state", "utc": 1794836758808054000}
+{"attempt": 1, "id": "lot_trace-worker-kill", "next_attempt": 2, "type": "task_retry_scheduled", "utc": 1794836758808054000}
+{"attempt": 2, "error": "", "id": "lot_trace-worker-kill", "state": "RUNNING", "type": "task_state", "utc": 1794836759394634800}
+{"attempt": 2, "id": "lot_trace-worker-kill", "spec_sha": "59d144447d08a02274c9cff80ed62cfdac34768912f1149d5f30621b9968475a", "type": "task_attempt_started", "utc": 1794836759408809900, "work_file": "<runs>\\core371-mssqlmes\\recovery\\control\\executions\\076efb3c29a32ed837246fffd52ffd4928f5aa4093407365a5db54c3718731d5\\attempt-2-epoch-1\\work.json", "worker_pid": 20576}
+{"name": "lot_trace", "type": "inputs_ready", "utc": 1794836759510202400, "worker_pid": 20576}
+{"attempt": 2, "engine_pid": 22284, "name": "lot_trace", "type": "engine_started", "utc": 1794836759830844800, "worker_pid": 20576}
+{"lease_age_ms": 85, "pid": 20576, "reason": "policy_NORMAL", "role": "compute", "type": "health_diagnostic", "utc": 1794836759934681200}
+{"attempt": 2, "name": "lot_trace", "type": "staging_ready", "utc": 1794836760682883100, "worker_pid": 20576}
+{"bytes": 563, "name": "lot_trace", "sha": "243a175c557e9d79e481ec1d29d110621a8cb7590f4f400e747e5f004edb0d64", "type": "result", "utc": 1794836760685501600}
+{"attempt": 2, "error": "<nil>", "id": "lot_trace-worker-kill", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794836760689643300, "worker_pid": 20576}
+{"attempt": 2, "id": "lot_trace-worker-kill", "type": "task_attempt_storage_cleaned", "utc": 1794836760689643300}
+{"attempt": 2, "id": "lot_trace-worker-kill", "output": {"Path": "<runs>\\core371-mssqlmes\\recovery\\control\\lot_trace-worker-kill\\output.csv", "SHA": "243a175c557e9d79e481ec1d29d110621a8cb7590f4f400e747e5f004edb0d64", "Bytes": 563, "Rows": 21}, "type": "task_published", "utc": 1794836760779398400}
+{"id": "lot_trace-worker-kill", "type": "external_execution_finished", "utc": 1794836760779942600}
+{"attempt": 1, "error": "", "id": "yield-controller-kill", "state": "RUNNING", "type": "task_state", "utc": 1794836763039603800}
+{"attempt": 1, "id": "yield-controller-kill", "spec_sha": "47318f401712201b5d314324797cc9a0c7adc6a23b4168a2e8c44008186b6ec1", "type": "task_attempt_started", "utc": 1794836763053817700, "work_file": "<runs>\\core371-mssqlmes\\recovery\\control\\executions\\a216bfc25f95dbe466238cdd93c317e697ac6bcc1d7a609d0254bc0f1907c46b\\attempt-1-epoch-1\\work.json", "worker_pid": 19708}
+{"cpu_flags": 5, "cpu_rate": 1000, "exclusive_owner": true, "job": 424, "job_name": "Local\\Verdandi-Controller-7942ed1f27f8022688c36b8cb62ca29fd7d8b837f5959aa81407da57765093c1", "memory_mib": 1024, "owner": "Go Local Executor", "previous_job_found": false, "previous_tree_fenced": true, "type": "local_root_limits", "utc": 1794836763117362400}
+{"slot": "vs_s5", "source_engine": "mssql", "type": "capture_metrics_started", "utc": 1794836763132127000}
+{"attempt": 2, "epoch": 2, "id": "lot_trace-worker-kill", "type": "task_committed_reconciled", "utc": 1794836763149161500}
+{"epoch": 2, "pending": 1, "previous_tree_fenced": true, "tasks": 2, "type": "controller_reconciled", "utc": 1794836763234753200}
+{"capacity": {"memory_mib": 768, "cpu_milli": 800, "spill_mib": 4096, "slots": 3}, "epoch": 2, "slots": 3, "type": "controller_ready", "url": "http://127.0.0.1:58102", "utc": 1794836763234753200}
+{"attempt": 2, "error": "", "id": "yield-controller-kill", "state": "RUNNING", "type": "task_state", "utc": 1794836764109058300}
+{"attempt": 2, "id": "yield-controller-kill", "spec_sha": "47318f401712201b5d314324797cc9a0c7adc6a23b4168a2e8c44008186b6ec1", "type": "task_attempt_started", "utc": 1794836764314573200, "work_file": "<runs>\\core371-mssqlmes\\recovery\\control\\executions\\a216bfc25f95dbe466238cdd93c317e697ac6bcc1d7a609d0254bc0f1907c46b\\attempt-2-epoch-2\\work.json", "worker_pid": 26328}
+{"name": "yield", "type": "inputs_ready", "utc": 1794836764404656100, "worker_pid": 26328}
+{"attempt": 2, "engine_pid": 10196, "name": "yield", "type": "engine_started", "utc": 1794836764418735700, "worker_pid": 26328}
+{"lease_age_ms": 207, "pid": 26328, "reason": "policy_NORMAL", "role": "compute", "type": "health_diagnostic", "utc": 1794836764522051900}
+{"attempt": 2, "name": "yield", "type": "staging_ready", "utc": 1794836765097038000, "worker_pid": 26328}
+{"bytes": 288, "name": "yield", "sha": "05ccf1275b4256b9ba34ce89c3d58860dae23fcbecc149471a961c8c1f9264db", "type": "result", "utc": 1794836765099950200}
+{"attempt": 2, "error": "<nil>", "id": "yield-controller-kill", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794836765103206900, "worker_pid": 26328}
+{"attempt": 2, "id": "yield-controller-kill", "type": "task_attempt_storage_cleaned", "utc": 1794836765103742000}
+{"attempt": 2, "id": "yield-controller-kill", "output": {"Path": "<runs>\\core371-mssqlmes\\recovery\\control\\yield-controller-kill\\output.csv", "SHA": "05ccf1275b4256b9ba34ce89c3d58860dae23fcbecc149471a961c8c1f9264db", "Bytes": 288, "Rows": 12}, "type": "task_published", "utc": 1794836765177494400}
+{"id": "yield-controller-kill", "type": "external_execution_finished", "utc": 1794836765178575100}
+{"attempt": 1, "error": "", "id": "yield-m1", "state": "RUNNING", "type": "task_state", "utc": 1794837097014227800}
+{"attempt": 1, "id": "yield-m1", "spec_sha": "870e0e2fad2881785ed4ad60e885f4997fcf4a34f2d67c27218e19afa5b1f82b", "type": "task_attempt_started", "utc": 1794837097135688400, "work_file": "<runs>\\core371-mssqlmes\\recovery\\control\\executions\\df035bf2dd6c108c6127434168d30f0d2b19a52592f2e5869b13565b7efa9b6b\\attempt-1-epoch-2\\work.json", "worker_pid": 6476}
+{"name": "yield", "type": "inputs_ready", "utc": 1794837097198812500, "worker_pid": 6476}
+{"attempt": 1, "engine_pid": 5408, "name": "yield", "type": "engine_started", "utc": 1794837097281988600, "worker_pid": 6476}
+{"lease_age_ms": 8, "pid": 6476, "reason": "policy_NORMAL", "role": "compute", "type": "health_diagnostic", "utc": 1794837097384529100}
+{"attempt": 1, "name": "yield", "type": "staging_ready", "utc": 1794837097788976600, "worker_pid": 6476}
+{"bytes": 288, "name": "yield", "sha": "0be207ccb09d6831ec7e57e4a816ca76369b82030ab21443663aae444c4a8e73", "type": "result", "utc": 1794837097790543500}
+{"attempt": 1, "error": "<nil>", "id": "yield-m1", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794837097793510300, "worker_pid": 6476}
+{"attempt": 1, "id": "yield-m1", "type": "task_attempt_storage_cleaned", "utc": 1794837097793510300}
+{"attempt": 1, "id": "yield-m1", "output": {"Path": "<runs>\\core371-mssqlmes\\recovery\\control\\yield-m1\\output.csv", "SHA": "0be207ccb09d6831ec7e57e4a816ca76369b82030ab21443663aae444c4a8e73", "Bytes": 288, "Rows": 12}, "type": "task_published", "utc": 1794837097854155100}
+{"id": "yield-m1", "type": "external_execution_finished", "utc": 1794837097854671700}
+{"attempt": 1, "error": "", "id": "yield-m3", "state": "RUNNING", "type": "task_state", "utc": 1794837171868720700}
+{"attempt": 1, "id": "yield-m3", "spec_sha": "c03b7366dc8b65897c2aa1f37f2a1330e3b7a6043b156b9cb12beca0c9ddf014", "type": "task_attempt_started", "utc": 1794837171988215900, "work_file": "<runs>\\core371-mssqlmes\\recovery\\control\\executions\\087ce1def7bdb63feafa569106114e881e687d0c868edf25af2bd9c5e3e9d6bd\\attempt-1-epoch-2\\work.json", "worker_pid": 21316}
+{"name": "yield", "type": "inputs_ready", "utc": 1794837172053965500, "worker_pid": 21316}
+{"attempt": 1, "engine_pid": 11824, "name": "yield", "type": "engine_started", "utc": 1794837172128357200, "worker_pid": 21316}
+{"lease_age_ms": 208, "pid": 21316, "reason": "policy_NORMAL", "role": "compute", "type": "health_diagnostic", "utc": 1794837172231337500}
+{"attempt": 1, "name": "yield", "type": "staging_ready", "utc": 1794837172598233900, "worker_pid": 21316}
+{"bytes": 288, "name": "yield", "sha": "0be207ccb09d6831ec7e57e4a816ca76369b82030ab21443663aae444c4a8e73", "type": "result", "utc": 1794837172599286400}
+{"attempt": 1, "error": "<nil>", "id": "yield-m3", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794837172601868700, "worker_pid": 21316}
+{"attempt": 1, "id": "yield-m3", "type": "task_attempt_storage_cleaned", "utc": 1794837172601868700}
+{"attempt": 1, "id": "yield-m3", "output": {"Path": "<runs>\\core371-mssqlmes\\recovery\\control\\yield-m3\\output.csv", "SHA": "0be207ccb09d6831ec7e57e4a816ca76369b82030ab21443663aae444c4a8e73", "Bytes": 288, "Rows": 12}, "type": "task_published", "utc": 1794837172652818100}
+{"id": "yield-m3", "type": "external_execution_finished", "utc": 1794837172653341300}
+{"attempt": 1, "error": "", "id": "defect_pareto-m3", "state": "RUNNING", "type": "task_state", "utc": 1794837172877163400}
+{"attempt": 1, "id": "defect_pareto-m3", "spec_sha": "2d1f2e66efa6f1620415ebdedc0421cf25e76b55f59babf55334038a8c5f0272", "type": "task_attempt_started", "utc": 1794837172887343900, "work_file": "<runs>\\core371-mssqlmes\\recovery\\control\\executions\\12e3cbe216d9be639ca99c5cee85dbdec531a85b754fc1b6f76582c431a07678\\attempt-1-epoch-2\\work.json", "worker_pid": 25832}
+{"name": "defect_pareto", "type": "inputs_ready", "utc": 1794837172902232500, "worker_pid": 25832}
+{"attempt": 1, "engine_pid": 10396, "name": "defect_pareto", "type": "engine_started", "utc": 1794837172909688200, "worker_pid": 25832}
+{"lease_age_ms": 144, "pid": 25832, "reason": "policy_NORMAL", "role": "compute", "type": "health_diagnostic", "utc": 1794837173012547500}
+{"attempt": 1, "name": "defect_pareto", "type": "staging_ready", "utc": 1794837173013069800, "worker_pid": 25832}
+{"bytes": 976, "name": "defect_pareto", "sha": "6b996c37214eed3f0229a12b26e03b5a94bb5c4162e1942837825914554a274f", "type": "result", "utc": 1794837173014636500}
+{"attempt": 1, "error": "<nil>", "id": "defect_pareto-m3", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794837173017228400, "worker_pid": 25832}
+{"attempt": 1, "id": "defect_pareto-m3", "type": "task_attempt_storage_cleaned", "utc": 1794837173017228400}
+{"attempt": 1, "id": "defect_pareto-m3", "output": {"Path": "<runs>\\core371-mssqlmes\\recovery\\control\\defect_pareto-m3\\output.csv", "SHA": "6b996c37214eed3f0229a12b26e03b5a94bb5c4162e1942837825914554a274f", "Bytes": 976, "Rows": 49}, "type": "task_published", "utc": 1794837173022504200}
+{"id": "defect_pareto-m3", "type": "external_execution_finished", "utc": 1794837173023044200}
+{"attempt": 1, "error": "", "id": "lot_trace-m3", "state": "RUNNING", "type": "task_state", "utc": 1794837173956201900}
+{"attempt": 1, "id": "lot_trace-m3", "spec_sha": "90f0e4c4875466bccc531482b86095f861300e7779a12d8f38bc00a639346eb1", "type": "task_attempt_started", "utc": 1794837173965363500, "work_file": "<runs>\\core371-mssqlmes\\recovery\\control\\executions\\152543d3b774e1aea5135a8ab268ff44b3ae68cdb09e2afddce578f116919586\\attempt-1-epoch-2\\work.json", "worker_pid": 34096}
+{"name": "lot_trace", "type": "inputs_ready", "utc": 1794837174030248600, "worker_pid": 34096}
+{"attempt": 1, "engine_pid": 29796, "name": "lot_trace", "type": "engine_started", "utc": 1794837174039450900, "worker_pid": 34096}
+{"lease_age_ms": 15, "pid": 34096, "reason": "policy_NORMAL", "role": "compute", "type": "health_diagnostic", "utc": 1794837174142465400}
+{"attempt": 1, "name": "lot_trace", "type": "staging_ready", "utc": 1794837174575655000, "worker_pid": 34096}
+{"bytes": 563, "name": "lot_trace", "sha": "243a175c557e9d79e481ec1d29d110621a8cb7590f4f400e747e5f004edb0d64", "type": "result", "utc": 1794837174577215000}
+{"attempt": 1, "error": "<nil>", "id": "lot_trace-m3", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794837174580314800, "worker_pid": 34096}
+{"attempt": 1, "id": "lot_trace-m3", "type": "task_attempt_storage_cleaned", "utc": 1794837174580314800}
+{"attempt": 1, "id": "lot_trace-m3", "output": {"Path": "<runs>\\core371-mssqlmes\\recovery\\control\\lot_trace-m3\\output.csv", "SHA": "243a175c557e9d79e481ec1d29d110621a8cb7590f4f400e747e5f004edb0d64", "Bytes": 563, "Rows": 21}, "type": "task_published", "utc": 1794837174635258700}
+{"id": "lot_trace-m3", "type": "external_execution_finished", "utc": 1794837174635775100}
+{"attempt": 1, "error": "", "id": "yield-m6", "state": "RUNNING", "type": "task_state", "utc": 1794837246864881800}
+{"attempt": 1, "id": "yield-m6", "spec_sha": "e427d100f07879d19deaccaddf7e6357377f27c13e4c71bfe2e56040389aa37f", "type": "task_attempt_started", "utc": 1794837246985017400, "work_file": "<runs>\\core371-mssqlmes\\recovery\\control\\executions\\b0ad1927ad512455e6d49a097c98e85e2dd106412f85dafd6856050df4c9c98b\\attempt-1-epoch-2\\work.json", "worker_pid": 31620}
+{"name": "yield", "type": "inputs_ready", "utc": 1794837247055868800, "worker_pid": 31620}
+{"attempt": 1, "engine_pid": 12024, "name": "yield", "type": "engine_started", "utc": 1794837247131716200, "worker_pid": 31620}
+{"lease_age_ms": 66, "pid": 31620, "reason": "policy_NORMAL", "role": "compute", "type": "health_diagnostic", "utc": 1794837247234741800}
+{"attempt": 1, "name": "yield", "type": "staging_ready", "utc": 1794837247605464900, "worker_pid": 31620}
+{"bytes": 288, "name": "yield", "sha": "0be207ccb09d6831ec7e57e4a816ca76369b82030ab21443663aae444c4a8e73", "type": "result", "utc": 1794837247607057600}
+{"attempt": 1, "error": "<nil>", "id": "yield-m6", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794837247609848500, "worker_pid": 31620}
+{"attempt": 1, "id": "yield-m6", "type": "task_attempt_storage_cleaned", "utc": 1794837247609848500}
+{"attempt": 1, "id": "yield-m6", "output": {"Path": "<runs>\\core371-mssqlmes\\recovery\\control\\yield-m6\\output.csv", "SHA": "0be207ccb09d6831ec7e57e4a816ca76369b82030ab21443663aae444c4a8e73", "Bytes": 288, "Rows": 12}, "type": "task_published", "utc": 1794837247664090500}
+{"id": "yield-m6", "type": "external_execution_finished", "utc": 1794837247664603800}
+{"attempt": 1, "error": "", "id": "defect_pareto-m6", "state": "RUNNING", "type": "task_state", "utc": 1794837247904362700}
+{"attempt": 1, "id": "defect_pareto-m6", "spec_sha": "091e318e954671157ad7b194463f239a637c3b0e9642abdd5b7ee1d1ce3a30ba", "type": "task_attempt_started", "utc": 1794837247913176200, "work_file": "<runs>\\core371-mssqlmes\\recovery\\control\\executions\\15b19c20fd888de3552815fe05a0f3a441f60565f5725a6245469bcd4ba6161d\\attempt-1-epoch-2\\work.json", "worker_pid": 10872}
+{"name": "defect_pareto", "type": "inputs_ready", "utc": 1794837247927584500, "worker_pid": 10872}
+{"attempt": 1, "engine_pid": 30256, "name": "defect_pareto", "type": "engine_started", "utc": 1794837247934672600, "worker_pid": 10872}
+{"attempt": 1, "name": "defect_pareto", "type": "staging_ready", "utc": 1794837248035354900, "worker_pid": 10872}
+{"bytes": 976, "name": "defect_pareto", "sha": "6b996c37214eed3f0229a12b26e03b5a94bb5c4162e1942837825914554a274f", "type": "result", "utc": 1794837248038252600}
+{"attempt": 1, "error": "<nil>", "id": "defect_pareto-m6", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794837248041202300, "worker_pid": 10872}
+{"attempt": 1, "id": "defect_pareto-m6", "type": "task_attempt_storage_cleaned", "utc": 1794837248041202300}
+{"attempt": 1, "id": "defect_pareto-m6", "output": {"Path": "<runs>\\core371-mssqlmes\\recovery\\control\\defect_pareto-m6\\output.csv", "SHA": "6b996c37214eed3f0229a12b26e03b5a94bb5c4162e1942837825914554a274f", "Bytes": 976, "Rows": 49}, "type": "task_published", "utc": 1794837248046958400}
+{"id": "defect_pareto-m6", "type": "external_execution_finished", "utc": 1794837248046958400}
+{"attempt": 1, "error": "", "id": "lot_trace-m6", "state": "RUNNING", "type": "task_state", "utc": 1794837248991328300}
+{"attempt": 1, "id": "lot_trace-m6", "spec_sha": "9a8043eb2ab481d9472dbb48a480f9a49d384e86f1c9cc06f4ecbd703b06a8e5", "type": "task_attempt_started", "utc": 1794837249000869800, "work_file": "<runs>\\core371-mssqlmes\\recovery\\control\\executions\\3cd13ecf83331531573ed48fe7b53478788d8bb38b78cb4a8bca748f3664c314\\attempt-1-epoch-2\\work.json", "worker_pid": 12532}
+{"name": "lot_trace", "type": "inputs_ready", "utc": 1794837249063605900, "worker_pid": 12532}
+{"attempt": 1, "engine_pid": 34692, "name": "lot_trace", "type": "engine_started", "utc": 1794837249072576100, "worker_pid": 12532}
+{"lease_age_ms": 108, "pid": 12532, "reason": "policy_NORMAL", "role": "compute", "type": "health_diagnostic", "utc": 1794837249175440300}
+{"attempt": 1, "name": "lot_trace", "type": "staging_ready", "utc": 1794837249547723800, "worker_pid": 12532}
+{"bytes": 563, "name": "lot_trace", "sha": "243a175c557e9d79e481ec1d29d110621a8cb7590f4f400e747e5f004edb0d64", "type": "result", "utc": 1794837249549296100}
+{"attempt": 1, "error": "<nil>", "id": "lot_trace-m6", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794837249551377600, "worker_pid": 12532}
+{"attempt": 1, "id": "lot_trace-m6", "type": "task_attempt_storage_cleaned", "utc": 1794837249551900900}
+{"attempt": 1, "id": "lot_trace-m6", "output": {"Path": "<runs>\\core371-mssqlmes\\recovery\\control\\lot_trace-m6\\output.csv", "SHA": "243a175c557e9d79e481ec1d29d110621a8cb7590f4f400e747e5f004edb0d64", "Bytes": 563, "Rows": 21}, "type": "task_published", "utc": 1794837249605169500}
+{"id": "lot_trace-m6", "type": "external_execution_finished", "utc": 1794837249605692200}
+{"attempt": 1, "error": "", "id": "station_yield-m6", "state": "RUNNING", "type": "task_state", "utc": 1794837250022693300}
+{"attempt": 1, "id": "station_yield-m6", "spec_sha": "47557f93dafa2da13e95955ca7a49c824d3adc91d148aee0693c9de0ac40d19c", "type": "task_attempt_started", "utc": 1794837250031673800, "work_file": "<runs>\\core371-mssqlmes\\recovery\\control\\executions\\bc8638b37185529aa7c1c9de5b43d3645dd9cfca29009646d73e6f049f80dd3f\\attempt-1-epoch-2\\work.json", "worker_pid": 27208}
+{"name": "station_yield", "type": "inputs_ready", "utc": 1794837250086606000, "worker_pid": 27208}
+{"attempt": 1, "engine_pid": 18232, "name": "station_yield", "type": "engine_started", "utc": 1794837250095143900, "worker_pid": 27208}
+{"lease_age_ms": 57, "pid": 27208, "reason": "policy_NORMAL", "role": "compute", "type": "health_diagnostic", "utc": 1794837250197434800}
+{"attempt": 1, "name": "station_yield", "type": "staging_ready", "utc": 1794837250404883600, "worker_pid": 27208}
+{"bytes": 120, "name": "station_yield", "sha": "94c0d7fdfecae72d70558e378d600ef25e7378e4b58361158c2e1f53e6a77b57", "type": "result", "utc": 1794837250406624700}
+{"attempt": 1, "error": "<nil>", "id": "station_yield-m6", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794837250409473700, "worker_pid": 27208}
+{"attempt": 1, "id": "station_yield-m6", "type": "task_attempt_storage_cleaned", "utc": 1794837250409473700}
+{"attempt": 1, "id": "station_yield-m6", "output": {"Path": "<runs>\\core371-mssqlmes\\recovery\\control\\station_yield-m6\\output.csv", "SHA": "94c0d7fdfecae72d70558e378d600ef25e7378e4b58361158c2e1f53e6a77b57", "Bytes": 120, "Rows": 6}, "type": "task_published", "utc": 1794837250455255800}
+{"id": "station_yield-m6", "type": "external_execution_finished", "utc": 1794837250455786700}
+{"attempt": 1, "error": "", "id": "lot_state_mix-m6", "state": "RUNNING", "type": "task_state", "utc": 1794837251028320500}
+{"attempt": 1, "id": "lot_state_mix-m6", "spec_sha": "2f7a64570052f8e21cf4a89367778a50331807053199cb86a9ce7ea641767fc2", "type": "task_attempt_started", "utc": 1794837251036167700, "work_file": "<runs>\\core371-mssqlmes\\recovery\\control\\executions\\28a74a61eae783992e3a37e88f3b30b1da485b2c9be6b6e20315a8a02b8958af\\attempt-1-epoch-2\\work.json", "worker_pid": 12852}
+{"name": "lot_state_mix", "type": "inputs_ready", "utc": 1794837251055492300, "worker_pid": 12852}
+{"attempt": 1, "engine_pid": 10620, "name": "lot_state_mix", "type": "engine_started", "utc": 1794837251062867600, "worker_pid": 12852}
+{"lease_age_ms": 184, "pid": 12852, "reason": "policy_NORMAL", "role": "compute", "type": "health_diagnostic", "utc": 1794837251165102000}
+{"attempt": 1, "name": "lot_state_mix", "type": "staging_ready", "utc": 1794837251207747800, "worker_pid": 12852}
+{"bytes": 156, "name": "lot_state_mix", "sha": "a83bb6df85487ab4c68929f153cd94c64b96bb0b1271b42593066cca532f2e8e", "type": "result", "utc": 1794837251208790000}
+{"attempt": 1, "error": "<nil>", "id": "lot_state_mix-m6", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794837251211575400, "worker_pid": 12852}
+{"attempt": 1, "id": "lot_state_mix-m6", "type": "task_attempt_storage_cleaned", "utc": 1794837251211575400}
+{"attempt": 1, "id": "lot_state_mix-m6", "output": {"Path": "<runs>\\core371-mssqlmes\\recovery\\control\\lot_state_mix-m6\\output.csv", "SHA": "a83bb6df85487ab4c68929f153cd94c64b96bb0b1271b42593066cca532f2e8e", "Bytes": 156, "Rows": 9}, "type": "task_published", "utc": 1794837251219663500}
+{"id": "lot_state_mix-m6", "type": "external_execution_finished", "utc": 1794837251219663500}
+{"attempt": 1, "error": "", "id": "defect_by_product-m6", "state": "RUNNING", "type": "task_state", "utc": 1794837252071191100}
+{"attempt": 1, "id": "defect_by_product-m6", "spec_sha": "e1329a0c48e02897dde5603b7980c8a72ccfd3a48cb624945b3ca662bb89df47", "type": "task_attempt_started", "utc": 1794837252198125500, "work_file": "<runs>\\core371-mssqlmes\\recovery\\control\\executions\\431630ff32b8d94172ff35fbe28e29771c9bf2082c30066ac1c94d43f4dfca40\\attempt-1-epoch-2\\work.json", "worker_pid": 26096}
+{"name": "defect_by_product", "type": "inputs_ready", "utc": 1794837252219782600, "worker_pid": 26096}
+{"attempt": 1, "engine_pid": 21396, "name": "defect_by_product", "type": "engine_started", "utc": 1794837252293783500, "worker_pid": 26096}
+{"lease_age_ms": 154, "pid": 26096, "reason": "policy_NORMAL", "role": "compute", "type": "health_diagnostic", "utc": 1794837252396993100}
+{"attempt": 1, "name": "defect_by_product", "type": "staging_ready", "utc": 1794837252522243100, "worker_pid": 26096}
+{"bytes": 490, "name": "defect_by_product", "sha": "32caa034f16571d97f08213380c32130793625c06a90aed913f86083d6737cea", "type": "result", "utc": 1794837252523867200}
+{"attempt": 1, "error": "<nil>", "id": "defect_by_product-m6", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794837252527967400, "worker_pid": 26096}
+{"attempt": 1, "id": "defect_by_product-m6", "type": "task_attempt_storage_cleaned", "utc": 1794837252527967400}
+{"attempt": 1, "id": "defect_by_product-m6", "output": {"Path": "<runs>\\core371-mssqlmes\\recovery\\control\\defect_by_product-m6\\output.csv", "SHA": "32caa034f16571d97f08213380c32130793625c06a90aed913f86083d6737cea", "Bytes": 490, "Rows": 33}, "type": "task_published", "utc": 1794837252540666000}
+{"id": "defect_by_product-m6", "type": "external_execution_finished", "utc": 1794837252541714900}
+{"attempt": 1, "error": "", "id": "defect_pareto-offline", "state": "RUNNING", "type": "task_state", "utc": 1794837392909098100}
+{"attempt": 1, "id": "defect_pareto-offline", "spec_sha": "6d8369a28528c95cee285d38622dae2ebdf852d0fbc3e8b81248f89c6704e2b8", "type": "task_attempt_started", "utc": 1794837393039304600, "work_file": "<runs>\\core371-mssqlmes\\recovery\\control\\executions\\79c7f0d780a9155dcf7e499708a5c8123c042088f4b406d0f9fd7c589581417d\\attempt-1-epoch-2\\work.json", "worker_pid": 28356}
+{"name": "defect_pareto", "type": "inputs_ready", "utc": 1794837393054586100, "worker_pid": 28356}
+{"attempt": 1, "engine_pid": 8920, "name": "defect_pareto", "type": "engine_started", "utc": 1794837393131844600, "worker_pid": 28356}
+{"attempt": 1, "name": "defect_pareto", "type": "staging_ready", "utc": 1794837393225797600, "worker_pid": 28356}
+{"bytes": 976, "name": "defect_pareto", "sha": "6b996c37214eed3f0229a12b26e03b5a94bb5c4162e1942837825914554a274f", "type": "result", "utc": 1794837393227513600}
+{"attempt": 1, "error": "<nil>", "id": "defect_pareto-offline", "timed_out": false, "type": "task_attempt_cleaned", "utc": 1794837393230038400, "worker_pid": 28356}
+{"attempt": 1, "id": "defect_pareto-offline", "type": "task_attempt_storage_cleaned", "utc": 1794837393230038400}
+{"attempt": 1, "id": "defect_pareto-offline", "output": {"Path": "<runs>\\core371-mssqlmes\\recovery\\control\\defect_pareto-offline\\output.csv", "SHA": "6b996c37214eed3f0229a12b26e03b5a94bb5c4162e1942837825914554a274f", "Bytes": 976, "Rows": 49}, "type": "task_published", "utc": 1794837393234696200}
+{"id": "defect_pareto-offline", "type": "external_execution_finished", "utc": 1794837393235210900}

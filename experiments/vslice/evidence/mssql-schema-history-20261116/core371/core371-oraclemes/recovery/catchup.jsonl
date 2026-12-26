@@ -1,0 +1,1 @@
+{"audit_txns": 7501, "audit_txns_not_in_stream": 0, "differ": 0, "engine": "oraclemes", "extra": 0, "gap_resynced": 0, "gaps": 0, "history_mismatch": 0, "history_orphans": 0, "missing": 0, "raw_changes": 1157584, "sink_live_rows": 1153747, "sink_txns": 7501, "source_rows": 1153747, "state_equal": true, "type": "verify", "utc": 1794844219983979800, "t": 284.6}

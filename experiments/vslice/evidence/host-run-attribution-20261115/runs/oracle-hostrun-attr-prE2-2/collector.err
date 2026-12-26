@@ -1,0 +1,591 @@
+[main] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = D:\Eidos-Reference-Archive\working\runtime\vslice\oracle-hostrun-attr-prE2-2\dbz-state\offsets-vs_reconcile.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING' to 'INITIALIZING'
+[pool-3-thread-1] WARN io.debezium.connector.oracle.OracleConnectorConfig - When using 'log.mining.read.only', the LogMiner tablespace requires write access for the Oracle background LogMiner process; however, the connector itself will not perform any write operations against the database.
+[pool-3-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.oracle.OracleSourceInfoStructMaker
+[pool-3-thread-1] INFO io.debezium.connector.oracle.jdbc.OracleConnectionFactoryProvider - Using STANDARD connection factory - Streams from Primary
+[pool-3-thread-1] INFO io.debezium.connector.oracle.jdbc.StandardOracleConnectionFactory - Primary connection is read-only.
+[pool-3-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component OracleConnector, id = verdandi named = connection-validation
+[pool-3-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-oracleconnector-verdandi-connection-validation
+[debezium-oracleconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[debezium-oracleconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Found offset store provider 'file' for 'org.apache.kafka.connect.storage.FileOffsetBackingStore'
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = value
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = D:\Eidos-Reference-Archive\working\runtime\vslice\oracle-hostrun-attr-prE2-2\dbz-state\offsets-vs_reconcile.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-3-thread-1] INFO org.apache.kafka.connect.storage.FileOffsetBackingStore - Starting FileOffsetBackingStore with file D:\Eidos-Reference-Archive\working\runtime\vslice\oracle-hostrun-attr-prE2-2\dbz-state\offsets-vs_reconcile.dat
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Offset store 'org.apache.kafka.connect.storage.FileOffsetBackingStore' successfully started
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'INITIALIZING' to 'CREATING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING_TASKS' to 'STARTING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Waiting max. for 40000 ms for individual source tasks to start.
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.oracle.OracleSourceInfoStructMaker
+[pool-1-thread-1] INFO io.debezium.openlineage.emitter.NoOpLineageEmitter - You are using a no-op lineage emitter. If you want to emit open lineage event, please set 'openlineage.integration.enabled=true'
+[pool-1-thread-1] WARN io.debezium.connector.oracle.OracleConnectorConfig - When using 'log.mining.read.only', the LogMiner tablespace requires write access for the Oracle background LogMiner process; however, the connector itself will not perform any write operations against the database.
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Starting OracleConnectorTask with configuration:
+   snapshot.locking.mode = none
+   connector.class = io.debezium.connector.oracle.OracleConnector
+   schema.include.list = VERDANDIMES
+   bootstrap.servers = localhost:9092
+   driver.javax.net.ssl.trustStorePassword = verdandi-prot-only
+   include.schema.changes = false
+   poll.interval.ms = 100
+   record.processing.threads = 
+   errors.retry.delay.initial.ms = 300
+   snapshot.fetch.size = 1000
+   key.converter = org.apache.kafka.connect.json.JsonConverter
+   database.user = c##verdandi_capture
+   database.dbname = FREE
+   offset.storage = org.apache.kafka.connect.storage.FileOffsetBackingStore
+   heartbeat.interval.ms = 1000
+   log.mining.read.only = true
+   driver.javax.net.ssl.trustStore = <repo>\experiments\vslice\tls\oracle-truststore.p12
+   column.include.list = \QVERDANDIMES\E\.\QLOT\E\.\QLOT_ID\E,\QVERDANDIMES\E\.\QLOT\E\.\QPRODUCT\E,\QVERDANDIMES\E\.\QLOT\E\.\QLINE\E,\QVERDANDIMES\E\.\QLOT\E\.\QSTARTED_AT\E,\QVERDANDIMES\E\.\QLOT\E\.\QSTATE\E,\QVERDANDIMES\E\.\QINSPECTION\E\.\QINSP_ID\E,\QVERDANDIMES\E\.\QINSPECTION\E\.\QLOT_ID\E,\QVERDANDIMES\E\.\QINSPECTION\E\.\QSTATION\E,\QVERDANDIMES\E\.\QINSPECTION\E\.\QMEASURED_AT\E,\QVERDANDIMES\E\.\QINSPECTION\E\.\QVALUE\E,\QVERDANDIMES\E\.\QINSPECTION\E\.\QRESULT\E,\QVERDANDIMES\E\.\QDEFECT\E\.\QDEFECT_ID\E,\QVERDANDIMES\E\.\QDEFECT\E\.\QLOT_ID\E,\QVERDANDIMES\E\.\QDEFECT\E\.\QSTATION\E,\QVERDANDIMES\E\.\QDEFECT\E\.\QCODE\E,\QVERDANDIMES\E\.\QDEFECT\E\.\QQTY\E,\QVERDANDIMES\E\.\QMES_AUDIT\E\..*
+   internal.task.management.timeout.ms = 40000
+   errors.max.retries = -1
+   database.password = ********
+   name = verdandi-intake-vs_reconcile
+   max.batch.size = 500
+   snapshot.mode = initial
+   max.queue.size = 2000
+   record.processing.shutdown.timeout.ms = 1000
+   log.mining.strategy = hybrid
+   schema.history.internal.store.only.captured.tables.ddl = true
+   provide.transaction.metadata = true
+   record.processing.order = ORDERED
+   schema.history.internal.file.filename = D:\Eidos-Reference-Archive\working\runtime\vslice\oracle-hostrun-attr-prE2-2\dbz-state\schema-vs_reconcile.dat
+   tombstones.on.delete = false
+   topic.prefix = verdandi
+   offset.storage.file.filename = D:\Eidos-Reference-Archive\working\runtime\vslice\oracle-hostrun-attr-prE2-2\dbz-state\offsets-vs_reconcile.dat
+   value.converter = org.apache.kafka.connect.json.JsonConverter
+   driver.javax.net.ssl.trustStoreType = PKCS12
+   snapshot.include.collection.list = \QFREEPDB1\E\.\QVERDANDIMES\E\.\QLOT\E,\QFREEPDB1\E\.\QVERDANDIMES\E\.\QINSPECTION\E,\QFREEPDB1\E\.\QVERDANDIMES\E\.\QDEFECT\E
+   database.pdb.name = FREEPDB1
+   database.connection.adapter = logminer
+   database.url = jdbc:oracle:thin:@(DESCRIPTION=(ADDRESS=(PROTOCOL=TCPS)(HOST=localhost)(PORT=58241))(CONNECT_DATA=(SERVICE_NAME=FREE))(SECURITY=(SSL_SERVER_DN_MATCH=TRUE)))
+   offset.flush.timeout.ms = 5000
+   errors.retry.delay.max.ms = 10000
+   database.port = 58241
+   offset.flush.interval.ms = 1000
+   schema.history.internal = io.debezium.storage.file.history.FileSchemaHistory
+   record.processing.with.serial.consumer = false
+   database.hostname = localhost
+   log.mining.query.filter.mode = in
+   table.include.list = VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT,VERDANDIMES.MES_AUDIT
+
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.SchemaTopicNamingStrategy
+[pool-1-thread-1] INFO io.debezium.connector.oracle.jdbc.OracleConnectionFactoryProvider - Using STANDARD connection factory - Streams from Primary
+[pool-1-thread-1] INFO io.debezium.connector.oracle.jdbc.StandardOracleConnectionFactory - Primary connection is read-only.
+[pool-1-thread-1] INFO io.debezium.connector.oracle.OracleConnectorTask - Database Version: Oracle AI Database 26ai Free Release 23.26.3.0.0 - Develop, Learn, and Run for Free
+Version 23.26.3.0.0
+[pool-1-thread-1] INFO io.debezium.connector.oracle.OracleConnection - Oracle MAX_STRING_SIZE is STANDARD
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - No previous offsets found
+[pool-1-thread-1] INFO io.debezium.connector.oracle.ArchiveDestinationNameResolver - Attempting to locate valid archive destination at LOG_ARCHIVE_DEST_1
+[pool-1-thread-1] INFO io.debezium.connector.oracle.ArchiveDestinationNameResolver - Using archive destination name: LOG_ARCHIVE_DEST_1
+[pool-1-thread-1] INFO io.debezium.connector.oracle.OracleConnectorTask - Guardrail validation skipped
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Connector started with no previous offset for partition 'OraclePartition [sourcePartition={server=verdandi}]'
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Database schema history storage was found. Connector will use the pre-existing storage. Checking settings for the same.
+[pool-1-thread-1] INFO io.debezium.connector.base.QueueProviderServiceProvider - Using QueueProvider io.debezium.connector.base.DefaultQueueProvider
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component OracleConnector, id = verdandi named = SignalProcessor
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.SchemaTopicNamingStrategy
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component OracleConnector, id = verdandi named = change-event-source-coordinator
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component OracleConnector, id = verdandi named = blocking-snapshot
+[pool-1-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-oracleconnector-verdandi-change-event-source-coordinator
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - All tasks have started successfully.
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'STARTING_TASKS' to 'POLLING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Using io.debezium.embedded.async.ParallelSmtAndConvertBatchProcessor processor
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Metrics registered
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Context created
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - According to the connector configuration both schema and data will be snapshot.
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 1 - Preparing
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 2 - Determining captured tables
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table FREEPDB1.VERDANDIMES.LOT to the list of capture schema tables
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table FREEPDB1.VERDANDIMES.MES_AUDIT to the list of capture schema tables
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table FREEPDB1.VERDANDIMES.INSPECTION to the list of capture schema tables
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table FREEPDB1.VERDANDIMES.DEFECT to the list of capture schema tables
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Created connection pool with 1 threads
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 3 - Locking captured tables [FREEPDB1.VERDANDIMES.LOT, FREEPDB1.VERDANDIMES.INSPECTION, FREEPDB1.VERDANDIMES.DEFECT]
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.oracle.OracleSnapshotChangeEventSource - Schema locking was disabled in connector configuration
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 4 - Determining snapshot offset
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.oracle.logminer.AbstractLogMinerStreamingAdapter - 	No in-progress transactions will be captured.
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 5 - Reading structure of captured tables
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.oracle.OracleSnapshotChangeEventSource - Reading structure of tables [FREEPDB1.VERDANDIMES.DEFECT, FREEPDB1.VERDANDIMES.INSPECTION, FREEPDB1.VERDANDIMES.LOT, FREEPDB1.VERDANDIMES.MES_AUDIT]
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.oracle.OracleConnection - 	Registering 'FREEPDB1.VERDANDIMES.DEFECT' attributes: object_id=73397, data_object_id=73397
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.oracle.OracleConnection - 	Registering 'FREEPDB1.VERDANDIMES.INSPECTION' attributes: object_id=73395, data_object_id=73395
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.oracle.OracleConnection - 	Registering 'FREEPDB1.VERDANDIMES.LOT' attributes: object_id=73393, data_object_id=73393
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.oracle.OracleConnection - 	Registering 'FREEPDB1.VERDANDIMES.MES_AUDIT' attributes: object_id=73399, data_object_id=73399
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 6 - Persisting schema history
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Capturing structure of table FREEPDB1.VERDANDIMES.DEFECT
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.history.SchemaHistoryMetrics - Already applied 1 database changes
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Capturing structure of table FREEPDB1.VERDANDIMES.INSPECTION
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Capturing structure of table FREEPDB1.VERDANDIMES.LOT
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.history.SchemaHistoryMetrics - Already applied 3 database changes
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Capturing structure of table FREEPDB1.VERDANDIMES.MES_AUDIT
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 7 - Snapshotting data
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'FREEPDB1.VERDANDIMES.LOT' using select statement: 'SELECT "LOT_ID", "PRODUCT", "LINE", "STARTED_AT", "STATE" FROM "VERDANDIMES"."LOT" AS OF SCN 22574425'
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'FREEPDB1.VERDANDIMES.INSPECTION' using select statement: 'SELECT "INSP_ID", "LOT_ID", "STATION", "MEASURED_AT", "VALUE", "RESULT" FROM "VERDANDIMES"."INSPECTION" AS OF SCN 22574425'
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'FREEPDB1.VERDANDIMES.DEFECT' using select statement: 'SELECT "DEFECT_ID", "LOT_ID", "STATION", "CODE", "QTY" FROM "VERDANDIMES"."DEFECT" AS OF SCN 22574425'
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Creating snapshot worker pool with 1 worker thread(s)
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'FREEPDB1.VERDANDIMES.LOT' (1 of 3 tables)
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 5553 records sent during previous 00:00:05.025, last recorded offset of {server=verdandi} partition is {commit_scn=null, snapshot_scn=22574425, snapshot=INITIAL, snapshot_completed=false, scn=22574425}
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 131835 records for table 'FREEPDB1.VERDANDIMES.LOT' (1 of 3 tables); total duration '00:00:06.6'
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'FREEPDB1.VERDANDIMES.INSPECTION' (2 of 3 tables)
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 200000 records sent during previous 00:00:10.005, last recorded offset of {server=verdandi} partition is {commit_scn=null, snapshot_scn=22574425, snapshot=INITIAL, snapshot_completed=false, scn=22574425}
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 200221 records for table 'FREEPDB1.VERDANDIMES.INSPECTION' after 00:00:10.04
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 400221 records for table 'FREEPDB1.VERDANDIMES.INSPECTION' after 00:00:20.041
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 400000 records sent during previous 00:00:19.999, last recorded offset of {server=verdandi} partition is {commit_scn=null, snapshot_scn=22574425, snapshot=INITIAL, snapshot_completed=false, scn=22574425}
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 600221 records for table 'FREEPDB1.VERDANDIMES.INSPECTION' after 00:00:30.042
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 800721 records for table 'FREEPDB1.VERDANDIMES.INSPECTION' after 00:00:40.054
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 879767 records for table 'FREEPDB1.VERDANDIMES.INSPECTION' (2 of 3 tables); total duration '00:00:44.003'
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'FREEPDB1.VERDANDIMES.DEFECT' (3 of 3 tables)
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 106128 records for table 'FREEPDB1.VERDANDIMES.DEFECT' (3 of 3 tables); total duration '00:00:05.299'
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.source.AbstractSnapshotChangeEventSource - Snapshot - Final stage
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.source.AbstractSnapshotChangeEventSource - Snapshot completed
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Snapshot ended with SnapshotResult [status=COMPLETED, offset=OracleOffsetContext [scn=22574425, commit_scn=[], lcr_position=null]]
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.monitor.DefaultOffsetActivityMonitorService - Offset activity monitoring is disabled.
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.oracle.logminer.buffered.memory.MemoryCacheProvider - Using Java heap to buffer transactions
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Connected metrics set to 'true'
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] WARN io.debezium.connector.oracle.OracleChangeEventSourceFactory - Incremental snapshots are disabled because no 'signal.data.collection' is configured.
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.signal.SignalProcessor - SignalProcessor started. Scheduling it every 5000ms
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-oracleconnector-verdandi-SignalProcessor
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Starting streaming
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.oracle.logminer.AbstractLogMinerStreamingChangeEventSource - Redo Log Group Sizes:
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.oracle.logminer.AbstractLogMinerStreamingChangeEventSource - 	Group #101: 209715200 bytes
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.oracle.logminer.AbstractLogMinerStreamingChangeEventSource - 	Group #102: 209715200 bytes
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.oracle.logminer.AbstractLogMinerStreamingChangeEventSource - 	Group #103: 209715200 bytes
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.oracle.logminer.AbstractLogMinerStreamingChangeEventSource - 	Group #104: 209715200 bytes
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 512201 records sent during previous 00:01:00.791, last recorded offset of {server=verdandi} partition is {commit_scn=22583271:1:0f001900730e0000, snapshot_scn=22574425, scn=22583271}
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.history.SchemaHistoryMetrics - Already applied 5 database changes
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] WARN io.debezium.connector.oracle.logminer.AbstractLogMinerStreamingChangeEventSource - An unsupported operation detected for table 'FREEPDB1.VERDANDIMES.DEFECT' in transaction 0b001e00a50d0000 with SCN 22603450 on redo thread 1.
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 46 records sent during previous 00:01:00.203, last recorded offset of {server=verdandi} partition is {commit_scn=22605435:1:0f001900740e0000, snapshot_scn=22574425, scn=22605125}
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 132 records sent during previous 00:02:39.22, last recorded offset of {server=verdandi} partition is {commit_scn=22649145:1:04000800a80f0000, snapshot_scn=22574425, scn=22647825}
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.oracle.logminer.LogFileCollector - No logs available yet (attempt 1)...
+[main] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = D:\Eidos-Reference-Archive\working\runtime\vslice\oracle-hostrun-attr-prE2-2\dbz-state\offsets-vs_reconcile.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING' to 'INITIALIZING'
+[pool-3-thread-1] WARN io.debezium.connector.oracle.OracleConnectorConfig - When using 'log.mining.read.only', the LogMiner tablespace requires write access for the Oracle background LogMiner process; however, the connector itself will not perform any write operations against the database.
+[pool-3-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.oracle.OracleSourceInfoStructMaker
+[pool-3-thread-1] INFO io.debezium.connector.oracle.jdbc.OracleConnectionFactoryProvider - Using STANDARD connection factory - Streams from Primary
+[pool-3-thread-1] INFO io.debezium.connector.oracle.jdbc.StandardOracleConnectionFactory - Primary connection is read-only.
+[pool-3-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component OracleConnector, id = verdandi named = connection-validation
+[pool-3-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-oracleconnector-verdandi-connection-validation
+[debezium-oracleconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[debezium-oracleconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Found offset store provider 'file' for 'org.apache.kafka.connect.storage.FileOffsetBackingStore'
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = value
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-3-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = D:\Eidos-Reference-Archive\working\runtime\vslice\oracle-hostrun-attr-prE2-2\dbz-state\offsets-vs_reconcile.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-3-thread-1] INFO org.apache.kafka.connect.storage.FileOffsetBackingStore - Starting FileOffsetBackingStore with file D:\Eidos-Reference-Archive\working\runtime\vslice\oracle-hostrun-attr-prE2-2\dbz-state\offsets-vs_reconcile.dat
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Offset store 'org.apache.kafka.connect.storage.FileOffsetBackingStore' successfully started
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'INITIALIZING' to 'CREATING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING_TASKS' to 'STARTING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Waiting max. for 40000 ms for individual source tasks to start.
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.oracle.OracleSourceInfoStructMaker
+[pool-1-thread-1] INFO io.debezium.openlineage.emitter.NoOpLineageEmitter - You are using a no-op lineage emitter. If you want to emit open lineage event, please set 'openlineage.integration.enabled=true'
+[pool-1-thread-1] WARN io.debezium.connector.oracle.OracleConnectorConfig - When using 'log.mining.read.only', the LogMiner tablespace requires write access for the Oracle background LogMiner process; however, the connector itself will not perform any write operations against the database.
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Starting OracleConnectorTask with configuration:
+   snapshot.locking.mode = none
+   connector.class = io.debezium.connector.oracle.OracleConnector
+   schema.include.list = VERDANDIMES
+   bootstrap.servers = localhost:9092
+   signal.enabled.channels = in-process
+   driver.javax.net.ssl.trustStorePassword = verdandi-prot-only
+   include.schema.changes = false
+   poll.interval.ms = 100
+   record.processing.threads = 
+   errors.retry.delay.initial.ms = 300
+   snapshot.fetch.size = 1000
+   key.converter = org.apache.kafka.connect.json.JsonConverter
+   database.user = c##verdandi_capture
+   database.dbname = FREE
+   offset.storage = org.apache.kafka.connect.storage.FileOffsetBackingStore
+   heartbeat.interval.ms = 1000
+   log.mining.read.only = true
+   driver.javax.net.ssl.trustStore = <repo>\experiments\vslice\tls\oracle-truststore.p12
+   column.include.list = \QVERDANDIMES\E\.\QLOT\E\.\QLOT_ID\E,\QVERDANDIMES\E\.\QLOT\E\.\QPRODUCT\E,\QVERDANDIMES\E\.\QLOT\E\.\QLINE\E,\QVERDANDIMES\E\.\QLOT\E\.\QSTARTED_AT\E,\QVERDANDIMES\E\.\QLOT\E\.\QSTATE\E,\QVERDANDIMES\E\.\QINSPECTION\E\.\QINSP_ID\E,\QVERDANDIMES\E\.\QINSPECTION\E\.\QLOT_ID\E,\QVERDANDIMES\E\.\QINSPECTION\E\.\QSTATION\E,\QVERDANDIMES\E\.\QINSPECTION\E\.\QMEASURED_AT\E,\QVERDANDIMES\E\.\QINSPECTION\E\.\QVALUE\E,\QVERDANDIMES\E\.\QINSPECTION\E\.\QRESULT\E,\QVERDANDIMES\E\.\QDEFECT\E\.\QDEFECT_ID\E,\QVERDANDIMES\E\.\QDEFECT\E\.\QLOT_ID\E,\QVERDANDIMES\E\.\QDEFECT\E\.\QSTATION\E,\QVERDANDIMES\E\.\QDEFECT\E\.\QCODE\E,\QVERDANDIMES\E\.\QDEFECT\E\.\QQTY\E,\QVERDANDIMES\E\.\QMES_AUDIT\E\..*
+   internal.task.management.timeout.ms = 40000
+   errors.max.retries = -1
+   database.password = ********
+   name = verdandi-intake-vs_reconcile
+   max.batch.size = 500
+   snapshot.mode = no_data
+   max.queue.size = 2000
+   record.processing.shutdown.timeout.ms = 1000
+   log.mining.strategy = hybrid
+   schema.history.internal.store.only.captured.tables.ddl = true
+   provide.transaction.metadata = true
+   record.processing.order = ORDERED
+   schema.history.internal.file.filename = D:\Eidos-Reference-Archive\working\runtime\vslice\oracle-hostrun-attr-prE2-2\dbz-state\schema-vs_reconcile.dat
+   tombstones.on.delete = false
+   topic.prefix = verdandi
+   offset.storage.file.filename = D:\Eidos-Reference-Archive\working\runtime\vslice\oracle-hostrun-attr-prE2-2\dbz-state\offsets-vs_reconcile.dat
+   value.converter = org.apache.kafka.connect.json.JsonConverter
+   driver.javax.net.ssl.trustStoreType = PKCS12
+   snapshot.include.collection.list = \QFREEPDB1\E\.\QVERDANDIMES\E\.\QLOT\E,\QFREEPDB1\E\.\QVERDANDIMES\E\.\QINSPECTION\E,\QFREEPDB1\E\.\QVERDANDIMES\E\.\QDEFECT\E
+   database.pdb.name = FREEPDB1
+   database.connection.adapter = logminer
+   database.url = jdbc:oracle:thin:@(DESCRIPTION=(ADDRESS=(PROTOCOL=TCPS)(HOST=localhost)(PORT=58241))(CONNECT_DATA=(SERVICE_NAME=FREE))(SECURITY=(SSL_SERVER_DN_MATCH=TRUE)))
+   offset.flush.timeout.ms = 5000
+   errors.retry.delay.max.ms = 10000
+   database.port = 58241
+   offset.flush.interval.ms = 1000
+   schema.history.internal = io.debezium.storage.file.history.FileSchemaHistory
+   record.processing.with.serial.consumer = false
+   database.hostname = localhost
+   log.mining.query.filter.mode = in
+   table.include.list = VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT,VERDANDIMES.MES_AUDIT
+
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.SchemaTopicNamingStrategy
+[pool-1-thread-1] INFO io.debezium.connector.oracle.jdbc.OracleConnectionFactoryProvider - Using STANDARD connection factory - Streams from Primary
+[pool-1-thread-1] INFO io.debezium.connector.oracle.jdbc.StandardOracleConnectionFactory - Primary connection is read-only.
+[pool-1-thread-1] INFO io.debezium.connector.oracle.OracleConnectorTask - Database Version: Oracle AI Database 26ai Free Release 23.26.3.0.0 - Develop, Learn, and Run for Free
+Version 23.26.3.0.0
+[pool-1-thread-1] INFO io.debezium.connector.oracle.OracleConnection - Oracle MAX_STRING_SIZE is STANDARD
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Found previous partition offset OraclePartition [sourcePartition={server=verdandi}]: {commit_scn=22709050:1:0a000600ba0f0000, snapshot_scn=22574425, scn=22709050}
+[pool-1-thread-1] INFO io.debezium.connector.oracle.ArchiveDestinationNameResolver - Attempting to locate valid archive destination at LOG_ARCHIVE_DEST_1
+[pool-1-thread-1] INFO io.debezium.connector.oracle.ArchiveDestinationNameResolver - Using archive destination name: LOG_ARCHIVE_DEST_1
+[pool-1-thread-1] INFO io.debezium.connector.oracle.OracleConnectorTask - Guardrail validation skipped
+[pool-1-thread-1] INFO io.debezium.connector.base.QueueProviderServiceProvider - Using QueueProvider io.debezium.connector.base.DefaultQueueProvider
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component OracleConnector, id = verdandi named = SignalProcessor
+[pool-1-thread-1] INFO io.debezium.pipeline.signal.channels.process.InProcessSignalChannel - Reading signals from in-process channel
+[pool-1-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.SchemaTopicNamingStrategy
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component OracleConnector, id = verdandi named = change-event-source-coordinator
+[pool-1-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component OracleConnector, id = verdandi named = blocking-snapshot
+[pool-1-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-oracleconnector-verdandi-change-event-source-coordinator
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - All tasks have started successfully.
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'STARTING_TASKS' to 'POLLING_TASKS'
+[pool-3-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Using io.debezium.embedded.async.ParallelSmtAndConvertBatchProcessor processor
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Metrics registered
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Context created
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.history.SchemaHistoryMetrics - Started database schema history recovery
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.history.SchemaHistoryMetrics - Finished database schema history recovery of 6 change(s) in 14 ms
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - A previous offset indicating a completed snapshot has been found.
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Snapshot ended with SnapshotResult [status=SKIPPED, offset=OracleOffsetContext [scn=22709050, commit_scn=["22709050:1:0a000600ba0f0000"], lcr_position=null]]
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.monitor.DefaultOffsetActivityMonitorService - Offset activity monitoring is disabled.
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.oracle.logminer.buffered.memory.MemoryCacheProvider - Using Java heap to buffer transactions
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Connected metrics set to 'true'
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] WARN io.debezium.connector.oracle.OracleChangeEventSourceFactory - Incremental snapshots are disabled because no 'signal.data.collection' is configured.
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.signal.SignalProcessor - SignalProcessor started. Scheduling it every 5000ms
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-oracleconnector-verdandi-SignalProcessor
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Starting streaming
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.oracle.logminer.AbstractLogMinerStreamingChangeEventSource - Redo Log Group Sizes:
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.oracle.logminer.AbstractLogMinerStreamingChangeEventSource - 	Group #101: 209715200 bytes
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.oracle.logminer.AbstractLogMinerStreamingChangeEventSource - 	Group #102: 209715200 bytes
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.oracle.logminer.AbstractLogMinerStreamingChangeEventSource - 	Group #103: 209715200 bytes
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.oracle.logminer.AbstractLogMinerStreamingChangeEventSource - 	Group #104: 209715200 bytes
+[debezium-oracleconnector-verdandi-SignalProcessor] INFO io.debezium.pipeline.signal.actions.snapshotting.ExecuteSnapshot - Requested 'BLOCKING' snapshot of data collections '[FREEPDB1.VERDANDIMES.LOT, FREEPDB1.VERDANDIMES.INSPECTION, FREEPDB1.VERDANDIMES.DEFECT]' with additional conditions '[]' and surrogate key 'PK of table will be used'
+[debezium-oracleconnector-verdandi-SignalProcessor] INFO io.debezium.util.Threads - Creating thread debezium-oracleconnector-verdandi-blocking-snapshot
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 4 records sent during previous 00:00:05.7, last recorded offset of {server=verdandi} partition is {commit_scn=22710873:1:05000200aa100000, snapshot_scn=22574425, scn=22710873}
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.oracle.logminer.AbstractLogMinerStreamingChangeEventSource - Streaming will now pause
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Starting snapshot
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 1 - Preparing
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 2 - Determining captured tables
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Created connection pool with 1 threads
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 3 - Locking captured tables [FREEPDB1.VERDANDIMES.LOT, FREEPDB1.VERDANDIMES.INSPECTION, FREEPDB1.VERDANDIMES.DEFECT]
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.connector.oracle.OracleSnapshotChangeEventSource - Schema locking was disabled in connector configuration
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 4 - Determining snapshot offset (SKIPPED)
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 5 - Reading structure of captured tables
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.connector.oracle.OracleSnapshotChangeEventSource - Reading structure of tables [FREEPDB1.VERDANDIMES.LOT, FREEPDB1.VERDANDIMES.INSPECTION, FREEPDB1.VERDANDIMES.DEFECT]
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.connector.oracle.OracleConnection - 	Registering 'FREEPDB1.VERDANDIMES.DEFECT' attributes: object_id=73397, data_object_id=73397
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.connector.oracle.OracleConnection - 	Registering 'FREEPDB1.VERDANDIMES.INSPECTION' attributes: object_id=73395, data_object_id=73395
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.connector.oracle.OracleConnection - 	Registering 'FREEPDB1.VERDANDIMES.LOT' attributes: object_id=73393, data_object_id=73393
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 6 - Persisting schema history
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Capturing structure of table FREEPDB1.VERDANDIMES.LOT
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.relational.history.SchemaHistoryMetrics - Already applied 7 database changes
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Capturing structure of table FREEPDB1.VERDANDIMES.INSPECTION
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Capturing structure of table FREEPDB1.VERDANDIMES.DEFECT
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 7 - Snapshotting data
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'FREEPDB1.VERDANDIMES.LOT' using select statement: 'SELECT "LOT_ID", "PRODUCT", "LINE", "STARTED_AT", "STATE" FROM "VERDANDIMES"."LOT" AS OF SCN 22710873'
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'FREEPDB1.VERDANDIMES.INSPECTION' using select statement: 'SELECT "INSP_ID", "LOT_ID", "STATION", "MEASURED_AT", "VALUE", "RESULT" FROM "VERDANDIMES"."INSPECTION" AS OF SCN 22710873'
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'FREEPDB1.VERDANDIMES.DEFECT' using select statement: 'SELECT "DEFECT_ID", "LOT_ID", "STATION", "CODE", "QTY" FROM "VERDANDIMES"."DEFECT" AS OF SCN 22710873'
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Creating snapshot worker pool with 1 worker thread(s)
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'FREEPDB1.VERDANDIMES.LOT' (1 of 3 tables)
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 121120 records sent during previous 00:00:09.303, last recorded offset of {server=verdandi} partition is {commit_scn=22710873:1:05000200aa100000, snapshot_scn=22574425, snapshot=BLOCKING, snapshot_completed=false, scn=22710873}
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 131835 records for table 'FREEPDB1.VERDANDIMES.LOT' (1 of 3 tables); total duration '00:00:06.565'
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'FREEPDB1.VERDANDIMES.INSPECTION' (2 of 3 tables)
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 200288 records for table 'FREEPDB1.VERDANDIMES.INSPECTION' after 00:00:10.033
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 400000 records sent during previous 00:00:20.002, last recorded offset of {server=verdandi} partition is {commit_scn=22710873:1:05000200aa100000, snapshot_scn=22574425, snapshot=BLOCKING, snapshot_completed=false, scn=22710873}
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 400288 records for table 'FREEPDB1.VERDANDIMES.INSPECTION' after 00:00:20.034
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 600288 records for table 'FREEPDB1.VERDANDIMES.INSPECTION' after 00:00:30.038
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 800788 records for table 'FREEPDB1.VERDANDIMES.INSPECTION' after 00:00:40.05
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 879767 records for table 'FREEPDB1.VERDANDIMES.INSPECTION' (2 of 3 tables); total duration '00:00:43.986'
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'FREEPDB1.VERDANDIMES.DEFECT' (3 of 3 tables)
+[pool-4-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 106131 records for table 'FREEPDB1.VERDANDIMES.DEFECT' (3 of 3 tables); total duration '00:00:05.315'
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.pipeline.source.AbstractSnapshotChangeEventSource - Snapshot - Final stage
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.pipeline.source.AbstractSnapshotChangeEventSource - Snapshot completed
+[debezium-oracleconnector-verdandi-blocking-snapshot] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Snapshot ended with SnapshotResult [status=COMPLETED, offset=OracleOffsetContext [scn=22710873, commit_scn=["22710873:1:05000200aa100000"], lcr_position=null]]
+[debezium-oracleconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.oracle.logminer.AbstractLogMinerStreamingChangeEventSource - Streaming resumed
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 596644 records sent during previous 00:01:14.272, last recorded offset of {server=verdandi} partition is {commit_scn=22724559:1:0800060090100000, snapshot_scn=22574425, scn=22724559}
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 33 records sent during previous 00:00:45.862, last recorded offset of {server=verdandi} partition is {commit_scn=22740384:1:06000e008e110000, snapshot_scn=22574425, scn=22740379}
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 128 records sent during previous 00:02:40.894, last recorded offset of {server=verdandi} partition is {commit_scn=22783291:1:0d001400030d0000, snapshot_scn=22574425, scn=22782003}
+[pool-1-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 263 records sent during previous 00:05:19.711, last recorded offset of {server=verdandi} partition is {commit_scn=22872854:1:01000c00c90f0000, snapshot_scn=22574425, scn=22871203}

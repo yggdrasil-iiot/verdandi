@@ -1,0 +1,44 @@
+{
+  "candidates": {
+    "cdcmax": {
+      "missed_at_or_below_l0": 0,
+      "seen_above_l1": 1290115,
+      "max_visible_markers_above_l1": 1962,
+      "undecided": 97010,
+      "undecided_visible": 96935,
+      "max_undecided_per_statement": 1000,
+      "mean_undecided_per_statement": 31.558230318802863,
+      "statements_with_counted_prefix_above_l0": 0,
+      "violation_examples": [
+        "reader 0 t=0.1: id 1 lsn 0000003D00005B68001B \u003e L1 0000003D00005A80001A seen",
+        "reader 0 t=0.1: id 2 lsn 0000003D00005B900003 \u003e L1 0000003D00005A80001A seen",
+        "reader 0 t=0.1: id 3 lsn 0000003D00005BA80003 \u003e L1 0000003D00005A80001A seen",
+        "reader 0 t=0.1: id 4 lsn 0000003D00005BC00009 \u003e L1 0000003D00005A80001A seen",
+        "reader 0 t=0.1: id 5 lsn 0000003D00005BC0000A \u003e L1 0000003D00005A80001A seen",
+        "reader 0 t=0.1: id 6 lsn 0000003D00005BC0000C \u003e L1 0000003D00005A80001A seen",
+        "reader 0 t=0.1: id 7 lsn 0000003D00005BC00007 \u003e L1 0000003D00005A80001A seen",
+        "reader 0 t=0.1: id 8 lsn 0000003D00005BC0000F \u003e L1 0000003D00005A80001A seen"
+      ]
+    },
+    "logend": {
+      "missed_at_or_below_l0": 0,
+      "seen_above_l1": 0,
+      "max_visible_markers_above_l1": 0,
+      "undecided": 101880,
+      "undecided_visible": 95495,
+      "max_undecided_per_statement": 530,
+      "mean_undecided_per_statement": 33.14248536109304,
+      "statements_with_counted_prefix_above_l0": 0
+    }
+  },
+  "experiment": "S1",
+  "markers_committed": 56874,
+  "markers_issued": 56874,
+  "readers": 2,
+  "seconds": 60,
+  "settings": "read_committed_snapshot=0, snapshot_isolation=OFF, recovery=FULL",
+  "statements": 3074,
+  "version": "Microsoft SQL Server 2022 (RTM-CU27-GDR) (KB5126934) - 16.0.4305.5 (X64) \n\tOct  ",
+  "write_errors": 0,
+  "writers": 8
+}

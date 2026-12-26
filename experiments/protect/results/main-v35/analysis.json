@@ -1,0 +1,6216 @@
+{
+ "mode": "registered",
+ "schedule_sha256": "066108a425d29048043b20cac35453a32695cc4779b4582536705c943ae18ad5",
+ "schedule_frozen": true,
+ "scipy": "1.17.1",
+ "sessions": [
+  {
+   "file": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/session0.json",
+   "kind": "scheduled",
+   "invalid_share": 0.058823529411764705,
+   "invalid": false,
+   "runner_said_invalid": false,
+   "closed": true
+  },
+  {
+   "file": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/session1.json",
+   "kind": "scheduled",
+   "invalid_share": 0.05263157894736842,
+   "invalid": false,
+   "runner_said_invalid": false,
+   "closed": true
+  },
+  {
+   "file": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/session2.json",
+   "kind": "scheduled",
+   "invalid_share": 0.0,
+   "invalid": false,
+   "runner_said_invalid": false,
+   "closed": true
+  },
+  {
+   "file": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/session3.json",
+   "kind": "scheduled",
+   "invalid_share": 0.02857142857142857,
+   "invalid": false,
+   "runner_said_invalid": false,
+   "closed": true
+  },
+  {
+   "file": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/session4.json",
+   "kind": "scheduled",
+   "invalid_share": 0.0,
+   "invalid": false,
+   "runner_said_invalid": false,
+   "closed": true
+  },
+  {
+   "file": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/session5.json",
+   "kind": "scheduled",
+   "invalid_share": 0.04,
+   "invalid": false,
+   "runner_said_invalid": false,
+   "closed": true
+  }
+ ],
+ "unit_status": {
+  "S14": "completed",
+  "P06": "completed",
+  "P05": "completed",
+  "S08": "completed",
+  "S12": "completed",
+  "P13": "completed",
+  "A00": "completed",
+  "P15": "completed",
+  "S18": "completed",
+  "S17": "completed",
+  "P03": "completed",
+  "P14": "completed",
+  "S19": "completed",
+  "A01": "completed",
+  "S09": "completed",
+  "P12": "completed",
+  "P04": "completed",
+  "P00": "completed",
+  "P11": "completed",
+  "S15": "completed",
+  "A02": "completed",
+  "P08": "completed",
+  "S10": "completed",
+  "P10": "completed",
+  "P07": "completed",
+  "S05": "completed",
+  "S02": "completed",
+  "A03": "completed",
+  "S11": "completed",
+  "S03": "completed",
+  "S13": "completed",
+  "S06": "completed",
+  "S04": "completed",
+  "S16": "completed",
+  "A04": "completed",
+  "S07": "completed",
+  "P09": "completed",
+  "S00": "completed",
+  "S01": "completed",
+  "P01": "completed",
+  "P02": "completed",
+  "A05": "completed",
+  "E00": "completed",
+  "E01": "completed",
+  "E02": "completed",
+  "E03": "completed",
+  "E04": "completed",
+  "E05": "completed",
+  "E06": "completed",
+  "E07": "completed",
+  "E08": "completed",
+  "E09": "completed",
+  "p01": "completed",
+  "p02": "completed",
+  "s03": "completed",
+  "p05": "completed",
+  "s04": "completed",
+  "s02": "completed",
+  "p03": "completed",
+  "s00": "completed",
+  "s01": "completed",
+  "p00": "completed",
+  "p04": "completed",
+  "s05": "completed"
+ },
+ "rejected_attempts": [],
+ "unreadable_blocks": [],
+ "units_analysed": 64,
+ "unscheduled_restarts": [
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/A05-s3-try0/0-C1",
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S00-s3-try0/0-C2",
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S08-s0-try0/0-C3",
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S19-s1-try0/0-C1",
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s04-s5-try0/0-C1",
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s05-s5-try0/0-C3"
+ ],
+ "embedded_aa": {
+  "restart": {
+   "units": [
+    "A00",
+    "A02",
+    "A04"
+   ],
+   "orientation": [
+    1,
+    -1,
+    -1
+   ],
+   "write_p50_ms": {
+    "n": 3,
+    "hl": 0.10149999999999992,
+    "ci95": [
+     null,
+     null
+    ],
+    "bias_ok": true,
+    "width": null,
+    "width_flag": false
+   },
+   "write_p99_ms": {
+    "n": 3,
+    "hl": -1.3732499999999996,
+    "ci95": [
+     null,
+     null
+    ],
+    "bias_ok": true,
+    "width": null,
+    "width_flag": false
+   }
+  },
+  "set": {
+   "units": [
+    "A01",
+    "A03",
+    "A05"
+   ],
+   "orientation": [
+    -1,
+    1,
+    1
+   ],
+   "write_p50_ms": {
+    "n": 3,
+    "hl": 0.032999999999999696,
+    "ci95": [
+     null,
+     null
+    ],
+    "bias_ok": true,
+    "width": null,
+    "width_flag": false
+   },
+   "write_p99_ms": {
+    "n": 3,
+    "hl": -0.3419999999999992,
+    "ci95": [
+     null,
+     null
+    ],
+    "bias_ok": true,
+    "width": null,
+    "width_flag": false
+   }
+  },
+  "all": {
+   "units": [
+    "A00",
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05"
+   ],
+   "orientation": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "write_p50_ms": {
+    "n": 6,
+    "hl": 0.07999999999999963,
+    "ci95": [
+     -0.09100000000000019,
+     0.25099999999999945
+    ],
+    "bias_ok": true,
+    "width": 0.34199999999999964,
+    "width_flag": false
+   },
+   "write_p99_ms": {
+    "n": 6,
+    "hl": -0.9079999999999995,
+    "ci95": [
+     -2.667,
+     1.8260000000000005
+    ],
+    "bias_ok": true,
+    "width": 4.493,
+    "width_flag": false
+   }
+  },
+  "gate": "PASS"
+ },
+ "confirmatory": [
+  {
+   "comparison": "C1-C0",
+   "rate": 400,
+   "units": [
+    "P00",
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15"
+   ],
+   "n": 16,
+   "write_p50_ms": {
+    "n": 16,
+    "hl": -0.018500000000000183,
+    "ci95": [
+     -0.11850000000000005,
+     0.09549999999999992
+    ],
+    "delta": 0.406,
+    "verdict": "NON_INFERIOR"
+   },
+   "write_p99_ms": {
+    "n": 16,
+    "hl": 0.3859999999999997,
+    "ci95": [
+     -0.7309999999999999,
+     1.4044999999999996
+    ],
+    "delta": 6.33,
+    "verdict": "NON_INFERIOR"
+   },
+   "err_pp": {
+    "n": 16,
+    "hl": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "allowance": 0.001,
+    "verdict": "PASS",
+    "straddles": false
+   },
+   "late250_pp": {
+    "n": 16,
+    "hl": -0.0024389387628957295,
+    "ci95": [
+     -0.010416549200110363,
+     0.00558459361033242
+    ],
+    "allowance": 0.05,
+    "verdict": "PASS",
+    "straddles": false
+   },
+   "stall": {
+    "n": 16,
+    "p": 1.0,
+    "verdict": "PASS"
+   },
+   "axis1": "PROTECTED"
+  },
+  {
+   "comparison": "C2-C1",
+   "rate": 400,
+   "units": [
+    "S00",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19"
+   ],
+   "n": 20,
+   "write_p50_ms": {
+    "n": 20,
+    "hl": 0.2692500000000002,
+    "ci95": [
+     0.19449999999999967,
+     0.3280000000000003
+    ],
+    "delta": 0.406,
+    "verdict": "NON_INFERIOR"
+   },
+   "write_p99_ms": {
+    "n": 20,
+    "hl": 2.2627500000000005,
+    "ci95": [
+     1.1989999999999998,
+     3.1654999999999998
+    ],
+    "delta": 6.33,
+    "verdict": "NON_INFERIOR"
+   },
+   "err_pp": {
+    "n": 20,
+    "hl": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "allowance": 0.001,
+    "verdict": "PASS",
+    "straddles": false
+   },
+   "late250_pp": {
+    "n": 20,
+    "hl": -0.004853349154644604,
+    "ci95": [
+     -0.012160494548891575,
+     0.00310628894669988
+    ],
+    "allowance": 0.05,
+    "verdict": "PASS",
+    "straddles": false
+   },
+   "stall": {
+    "n": 20,
+    "p": 1.0,
+    "verdict": "PASS"
+   },
+   "resource_fail_blocks": [],
+   "axis1": "PROTECTED"
+  },
+  {
+   "comparison": "C3-C1",
+   "rate": 400,
+   "units": [
+    "S00",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19"
+   ],
+   "n": 20,
+   "write_p50_ms": {
+    "n": 20,
+    "hl": 0.29000000000000026,
+    "ci95": [
+     0.1915,
+     0.34999999999999964
+    ],
+    "delta": 0.406,
+    "verdict": "NON_INFERIOR"
+   },
+   "write_p99_ms": {
+    "n": 20,
+    "hl": 2.1084999999999994,
+    "ci95": [
+     1.3244999999999996,
+     3.219999999999999
+    ],
+    "delta": 6.33,
+    "verdict": "NON_INFERIOR"
+   },
+   "err_pp": {
+    "n": 20,
+    "hl": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "allowance": 0.001,
+    "verdict": "PASS",
+    "straddles": false
+   },
+   "late250_pp": {
+    "n": 20,
+    "hl": 0.010945890388444394,
+    "ci95": [
+     0.0003333288906281562,
+     0.02499560287660098
+    ],
+    "allowance": 0.05,
+    "verdict": "PASS",
+    "straddles": false
+   },
+   "stall": {
+    "n": 20,
+    "p": 1.0,
+    "verdict": "PASS"
+   },
+   "resource_fail_blocks": [],
+   "axis1": "PROTECTED"
+  }
+ ],
+ "exploratory": [
+  {
+   "comparison": "C3-C2",
+   "rate": 400,
+   "units": [
+    "S00",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19"
+   ],
+   "n": 20,
+   "write_p50_ms": {
+    "n": 20,
+    "hl": 0.018000000000000016,
+    "ci95": [
+     -0.04599999999999982,
+     0.06750000000000034
+    ],
+    "delta": 0.406
+   },
+   "write_p99_ms": {
+    "n": 20,
+    "hl": 0.27174999999999905,
+    "ci95": [
+     -1.016000000000001,
+     1.5565000000000007
+    ],
+    "delta": 6.33
+   },
+   "err_pp": {
+    "n": 20,
+    "hl": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "allowance": 0.001
+   },
+   "late250_pp": {
+    "n": 20,
+    "hl": 0.01596986117386805,
+    "ci95": [
+     0.005542093888358081,
+     0.029524936624623292
+    ],
+    "allowance": 0.05
+   },
+   "stall": {
+    "n": 20,
+    "p": 1.0
+   },
+   "resource_fail_blocks": []
+  },
+  {
+   "comparison": "C2s-C1",
+   "rate": 400,
+   "units": [
+    "S00",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19"
+   ],
+   "n": 20,
+   "write_p50_ms": {
+    "n": 20,
+    "hl": 0.22550000000000003,
+    "ci95": [
+     0.17499999999999982,
+     0.2959999999999998
+    ],
+    "delta": 0.406
+   },
+   "write_p99_ms": {
+    "n": 20,
+    "hl": 3.0702499999999993,
+    "ci95": [
+     1.9780000000000006,
+     4.038999999999998
+    ],
+    "delta": 6.33
+   },
+   "err_pp": {
+    "n": 20,
+    "hl": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "allowance": 0.001
+   },
+   "late250_pp": {
+    "n": 20,
+    "hl": 0.020631427704446113,
+    "ci95": [
+     0.009737001487229361,
+     0.036460142899932366
+    ],
+    "allowance": 0.05
+   },
+   "stall": {
+    "n": 20,
+    "p": 1.0
+   }
+  },
+  {
+   "comparison": "C2-C2s",
+   "rate": 400,
+   "units": [
+    "S00",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19"
+   ],
+   "n": 20,
+   "write_p50_ms": {
+    "n": 20,
+    "hl": 0.015750000000000153,
+    "ci95": [
+     -0.03550000000000031,
+     0.08300000000000018
+    ],
+    "delta": 0.406
+   },
+   "write_p99_ms": {
+    "n": 20,
+    "hl": -1.0452500000000007,
+    "ci95": [
+     -2.381500000000001,
+     0.2419999999999991
+    ],
+    "delta": 6.33
+   },
+   "err_pp": {
+    "n": 20,
+    "hl": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "allowance": 0.001
+   },
+   "late250_pp": {
+    "n": 20,
+    "hl": -0.02416636105672705,
+    "ci95": [
+     -0.036689626527292234,
+     -0.0159891569344735
+    ],
+    "allowance": 0.05
+   },
+   "stall": {
+    "n": 20,
+    "p": 1.0
+   },
+   "resource_fail_blocks": []
+  },
+  {
+   "comparison": "C1-C0",
+   "rate": 200,
+   "units": [
+    "p00",
+    "p01",
+    "p02",
+    "p03",
+    "p04",
+    "p05"
+   ],
+   "n": 6,
+   "write_p50_ms": {
+    "n": 6,
+    "hl": -0.08899999999999997,
+    "ci95": [
+     -0.21300000000000008,
+     0.04700000000000015
+    ],
+    "delta": 0.406
+   },
+   "write_p99_ms": {
+    "n": 6,
+    "hl": -0.35599999999999987,
+    "ci95": [
+     -1.2569999999999997,
+     0.734
+    ],
+    "delta": 6.33
+   },
+   "err_pp": {
+    "n": 6,
+    "hl": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "allowance": 0.001
+   },
+   "late250_pp": {
+    "n": 6,
+    "hl": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "allowance": 0.05
+   },
+   "stall": {
+    "n": 6,
+    "p": 1.0
+   }
+  },
+  {
+   "comparison": "C2-C1",
+   "rate": 200,
+   "units": [
+    "s00",
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05"
+   ],
+   "n": 6,
+   "write_p50_ms": {
+    "n": 6,
+    "hl": 0.0754999999999999,
+    "ci95": [
+     0.0040000000000000036,
+     0.20400000000000018
+    ],
+    "delta": 0.406
+   },
+   "write_p99_ms": {
+    "n": 6,
+    "hl": -0.3724999999999996,
+    "ci95": [
+     -1.2119999999999997,
+     0.4670000000000005
+    ],
+    "delta": 6.33
+   },
+   "err_pp": {
+    "n": 6,
+    "hl": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "allowance": 0.001
+   },
+   "late250_pp": {
+    "n": 6,
+    "hl": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "allowance": 0.05
+   },
+   "stall": {
+    "n": 6,
+    "p": 1.0
+   },
+   "resource_fail_blocks": []
+  },
+  {
+   "comparison": "C3-C1",
+   "rate": 200,
+   "units": [
+    "s00",
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05"
+   ],
+   "n": 6,
+   "write_p50_ms": {
+    "n": 6,
+    "hl": 0.14300000000000024,
+    "ci95": [
+     0.004999999999999893,
+     0.3979999999999997
+    ],
+    "delta": 0.406
+   },
+   "write_p99_ms": {
+    "n": 6,
+    "hl": 0.31900000000000084,
+    "ci95": [
+     -0.7859999999999996,
+     4.621
+    ],
+    "delta": 6.33
+   },
+   "err_pp": {
+    "n": 6,
+    "hl": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "allowance": 0.001
+   },
+   "late250_pp": {
+    "n": 6,
+    "hl": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "allowance": 0.05
+   },
+   "stall": {
+    "n": 6,
+    "p": 1.0
+   },
+   "resource_fail_blocks": []
+  }
+ ],
+ "rates_by_condition": {
+  "C1": {
+   "blocks": 48,
+   "writes": 6913951,
+   "bad": 0,
+   "late250": 1251,
+   "err_pct": 0.0,
+   "late250_pct": 0.01809385111349502
+  },
+  "C3": {
+   "blocks": 20,
+   "writes": 2880557,
+   "bad": 0,
+   "late250": 728,
+   "err_pct": 0.0,
+   "late250_pct": 0.025272889930662717
+  },
+  "C2": {
+   "blocks": 20,
+   "writes": 2878854,
+   "bad": 0,
+   "late250": 243,
+   "err_pct": 0.0,
+   "late250_pct": 0.008440858758380939
+  },
+  "C2s": {
+   "blocks": 20,
+   "writes": 2880183,
+   "bad": 0,
+   "late250": 1132,
+   "err_pct": 0.0,
+   "late250_pct": 0.0393030581737341
+  },
+  "C0": {
+   "blocks": 16,
+   "writes": 2304557,
+   "bad": 0,
+   "late250": 534,
+   "err_pct": 0.0,
+   "late250_pct": 0.023171481547212762
+  }
+ },
+ "total_effect_descriptive": {
+  "C2-C0_write_p50_ms_sum_of_hl": 0.25075000000000003,
+  "C2-C0_write_p99_ms_sum_of_hl": 2.64875,
+  "C3-C0_write_p50_ms_sum_of_hl": 0.2715000000000001,
+  "C3-C0_write_p99_ms_sum_of_hl": 2.494499999999999
+ },
+ "position_effects": {
+  "set_slot2_minus_slot1_p50": {
+   "hl": -0.015000000000000346,
+   "lo": -0.10899999999999999,
+   "hi": 0.11850000000000005,
+   "n": 20
+  },
+  "set_slot3_minus_slot1_p50": {
+   "hl": -0.007250000000000201,
+   "lo": -0.1535000000000002,
+   "hi": 0.14349999999999996,
+   "n": 20
+  },
+  "set_slot4_minus_slot1_p50": {
+   "hl": 0.06474999999999986,
+   "lo": -0.012500000000000622,
+   "hi": 0.13649999999999984,
+   "n": 20
+  },
+  "pair_second_minus_first_p50": {
+   "hl": 0.02725000000000022,
+   "lo": -0.08999999999999986,
+   "hi": 0.11850000000000005,
+   "n": 16
+  },
+  "c1_p50_median_after_c3": 4.297,
+  "c1_p50_median_before_c3": 4.2669999999999995
+ },
+ "axis2": {
+  "status": "PASS",
+  "failed_blocks": [],
+  "entry_and_treatment_errors": [],
+  "lost_set_units": [],
+  "ledger": [
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S14-s0-try0/1-C3",
+    "unit": "S14",
+    "attempt": "s0-try0",
+    "condition": "C3",
+    "block_valid": false,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": null,
+    "resources": {
+     "pass": true,
+     "unavailable": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S14-s0-try1/1-C3",
+    "unit": "S14",
+    "attempt": "s0-try1",
+    "condition": "C3",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S14-s0-try1/1-C3",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S14-s0-try1/0-C1",
+     "retained_bytes": 73566184,
+     "primary_waldir_bytes": 805306368,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 75545034752,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S14-s0-try1/2-C2",
+    "unit": "S14",
+    "attempt": "s0-try1",
+    "condition": "C2",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S14-s0-try1/2-C2",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S14-s0-try1/0-C1",
+     "retained_bytes": 133940088,
+     "primary_waldir_bytes": 805306368,
+     "standby_waldir_rise_bytes": 16777216,
+     "disk_free_bytes_min": 75536670720,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S08-s0-try0/0-C3",
+    "unit": "S08",
+    "attempt": "s0-try0",
+    "condition": "C3",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S08-s0-try0/0-C3",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S08-s0-try0/1-C1",
+     "retained_bytes": 68480424,
+     "primary_waldir_bytes": 788529152,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 75524399104,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S08-s0-try0/2-C2",
+    "unit": "S08",
+    "attempt": "s0-try0",
+    "condition": "C2",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S08-s0-try0/2-C2",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S08-s0-try0/1-C1",
+     "retained_bytes": 115662136,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 75529633792,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S12-s0-try0/0-C2",
+    "unit": "S12",
+    "attempt": "s0-try0",
+    "condition": "C2",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S12-s0-try0/0-C2",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S12-s0-try0/2-C1",
+     "retained_bytes": 114235776,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 75523440640,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S12-s0-try0/1-C3",
+    "unit": "S12",
+    "attempt": "s0-try0",
+    "condition": "C3",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S12-s0-try0/1-C3",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S12-s0-try0/2-C1",
+     "retained_bytes": 89882400,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 75289288704,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S18-s0-try0/1-C2",
+    "unit": "S18",
+    "attempt": "s0-try0",
+    "condition": "C2",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S18-s0-try0/1-C2",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S18-s0-try0/0-C1",
+     "retained_bytes": 102582544,
+     "primary_waldir_bytes": 805306368,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 75286495232,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S18-s0-try0/2-C3",
+    "unit": "S18",
+    "attempt": "s0-try0",
+    "condition": "C3",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S18-s0-try0/2-C3",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S18-s0-try0/0-C1",
+     "retained_bytes": 86976640,
+     "primary_waldir_bytes": 805306368,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 75285364736,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S17-s0-try0/1-C2",
+    "unit": "S17",
+    "attempt": "s0-try0",
+    "condition": "C2",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S17-s0-try0/1-C2",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S17-s0-try0/0-C1",
+     "retained_bytes": 84888456,
+     "primary_waldir_bytes": 805306368,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 75282534400,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S17-s0-try0/2-C3",
+    "unit": "S17",
+    "attempt": "s0-try0",
+    "condition": "C3",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S17-s0-try0/2-C3",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S17-s0-try0/0-C1",
+     "retained_bytes": 89471432,
+     "primary_waldir_bytes": 805306368,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 75283234816,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S19-s1-try0/1-C3",
+    "unit": "S19",
+    "attempt": "s1-try0",
+    "condition": "C3",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S19-s1-try0/1-C3",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S19-s1-try0/0-C1",
+     "retained_bytes": 124081744,
+     "primary_waldir_bytes": 805306368,
+     "standby_waldir_rise_bytes": -16777216,
+     "disk_free_bytes_min": 75053047808,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S19-s1-try0/2-C2",
+    "unit": "S19",
+    "attempt": "s1-try0",
+    "condition": "C2",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S19-s1-try0/2-C2",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S19-s1-try0/0-C1",
+     "retained_bytes": 137868264,
+     "primary_waldir_bytes": 805306368,
+     "standby_waldir_rise_bytes": -16777216,
+     "disk_free_bytes_min": 75052224512,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S09-s1-try0/0-C2",
+    "unit": "S09",
+    "attempt": "s1-try0",
+    "condition": "C2",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S09-s1-try0/0-C2",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S09-s1-try0/2-C1",
+     "retained_bytes": 90399280,
+     "primary_waldir_bytes": 805306368,
+     "standby_waldir_rise_bytes": -16777216,
+     "disk_free_bytes_min": 73745158144,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S09-s1-try0/1-C3",
+    "unit": "S09",
+    "attempt": "s1-try0",
+    "condition": "C3",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S09-s1-try0/1-C3",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S09-s1-try0/2-C1",
+     "retained_bytes": 97754608,
+     "primary_waldir_bytes": 805306368,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 78448738304,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S15-s1-try0/0-C3",
+    "unit": "S15",
+    "attempt": "s1-try0",
+    "condition": "C3",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S15-s1-try0/0-C3",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S15-s1-try0/1-C1",
+     "retained_bytes": 117257144,
+     "primary_waldir_bytes": 805306368,
+     "standby_waldir_rise_bytes": -16777216,
+     "disk_free_bytes_min": 75923423232,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S15-s1-try0/2-C2",
+    "unit": "S15",
+    "attempt": "s1-try0",
+    "condition": "C2",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S15-s1-try0/2-C2",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S15-s1-try0/1-C1",
+     "retained_bytes": 152538320,
+     "primary_waldir_bytes": 805306368,
+     "standby_waldir_rise_bytes": -16777216,
+     "disk_free_bytes_min": 75929952256,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try0/0-C2",
+    "unit": "S10",
+    "attempt": "s1-try0",
+    "condition": "C2",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try0/0-C2",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try0/1-C1",
+     "retained_bytes": 138305960,
+     "primary_waldir_bytes": 805306368,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 75938496512,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try0/2-C3",
+    "unit": "S10",
+    "attempt": "s1-try0",
+    "condition": "C3",
+    "block_valid": false,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": null,
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try0/2-C3",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try0/1-C1",
+     "retained_bytes": 138487072,
+     "primary_waldir_bytes": 805306368,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 75675910144,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": 0
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try1/0-C2",
+    "unit": "S10",
+    "attempt": "s1-try1",
+    "condition": "C2",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try1/0-C2",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try1/1-C1",
+     "retained_bytes": 91941840,
+     "primary_waldir_bytes": 805306368,
+     "standby_waldir_rise_bytes": -16777216,
+     "disk_free_bytes_min": 75730976768,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try1/2-C3",
+    "unit": "S10",
+    "attempt": "s1-try1",
+    "condition": "C3",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try1/2-C3",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try1/1-C1",
+     "retained_bytes": 139480384,
+     "primary_waldir_bytes": 805306368,
+     "standby_waldir_rise_bytes": -16777216,
+     "disk_free_bytes_min": 75725406208,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S05-s2-try0/0-C2",
+    "unit": "S05",
+    "attempt": "s2-try0",
+    "condition": "C2",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S05-s2-try0/0-C2",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S05-s2-try0/1-C1",
+     "retained_bytes": 140414168,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 75722215424,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S05-s2-try0/2-C3",
+    "unit": "S05",
+    "attempt": "s2-try0",
+    "condition": "C3",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S05-s2-try0/2-C3",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S05-s2-try0/1-C1",
+     "retained_bytes": 137579568,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 75721256960,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S02-s2-try0/0-C3",
+    "unit": "S02",
+    "attempt": "s2-try0",
+    "condition": "C3",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S02-s2-try0/0-C3",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S02-s2-try0/2-C1",
+     "retained_bytes": 85301832,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": -16777216,
+     "disk_free_bytes_min": 75720380416,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S02-s2-try0/1-C2",
+    "unit": "S02",
+    "attempt": "s2-try0",
+    "condition": "C2",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S02-s2-try0/1-C2",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S02-s2-try0/2-C1",
+     "retained_bytes": 64115000,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": -16777216,
+     "disk_free_bytes_min": 75483361280,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S11-s2-try0/1-C2",
+    "unit": "S11",
+    "attempt": "s2-try0",
+    "condition": "C2",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S11-s2-try0/1-C2",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S11-s2-try0/0-C1",
+     "retained_bytes": 126840224,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 16777216,
+     "disk_free_bytes_min": 75481223168,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S11-s2-try0/2-C3",
+    "unit": "S11",
+    "attempt": "s2-try0",
+    "condition": "C3",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S11-s2-try0/2-C3",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S11-s2-try0/0-C1",
+     "retained_bytes": 88804024,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 75480997888,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S03-s2-try0/0-C3",
+    "unit": "S03",
+    "attempt": "s2-try0",
+    "condition": "C3",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S03-s2-try0/0-C3",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S03-s2-try0/1-C1",
+     "retained_bytes": 91042600,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": -16777216,
+     "disk_free_bytes_min": 75491958784,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S03-s2-try0/2-C2",
+    "unit": "S03",
+    "attempt": "s2-try0",
+    "condition": "C2",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S03-s2-try0/2-C2",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S03-s2-try0/1-C1",
+     "retained_bytes": 81984984,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": -16777216,
+     "disk_free_bytes_min": 76324388864,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S13-s2-try0/1-C3",
+    "unit": "S13",
+    "attempt": "s2-try0",
+    "condition": "C3",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S13-s2-try0/1-C3",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S13-s2-try0/0-C1",
+     "retained_bytes": 96979040,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": -16777216,
+     "disk_free_bytes_min": 78627237888,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S13-s2-try0/2-C2",
+    "unit": "S13",
+    "attempt": "s2-try0",
+    "condition": "C2",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S13-s2-try0/2-C2",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S13-s2-try0/0-C1",
+     "retained_bytes": 138896360,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": -16777216,
+     "disk_free_bytes_min": 78631051264,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S06-s2-try0/0-C3",
+    "unit": "S06",
+    "attempt": "s2-try0",
+    "condition": "C3",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S06-s2-try0/0-C3",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S06-s2-try0/2-C1",
+     "retained_bytes": 89867448,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 16777216,
+     "disk_free_bytes_min": 78400921600,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S06-s2-try0/1-C2",
+    "unit": "S06",
+    "attempt": "s2-try0",
+    "condition": "C2",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S06-s2-try0/1-C2",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S06-s2-try0/2-C1",
+     "retained_bytes": 143005888,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 78401462272,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try0/0-C2",
+    "unit": "S04",
+    "attempt": "s3-try0",
+    "condition": "C2",
+    "block_valid": false,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": null,
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try0/0-C2",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try0/2-C1",
+     "retained_bytes": 99611280,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 78394089472,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": 0
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try0/1-C3",
+    "unit": "S04",
+    "attempt": "s3-try0",
+    "condition": "C3",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try0/1-C3",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try0/2-C1",
+     "retained_bytes": 74825968,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 78395936768,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try1/0-C2",
+    "unit": "S04",
+    "attempt": "s3-try1",
+    "condition": "C2",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try1/0-C2",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try1/2-C1",
+     "retained_bytes": 96421048,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 83886080,
+     "disk_free_bytes_min": 78156550144,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try1/1-C3",
+    "unit": "S04",
+    "attempt": "s3-try1",
+    "condition": "C3",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try1/1-C3",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try1/2-C1",
+     "retained_bytes": 90380720,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": -16777216,
+     "disk_free_bytes_min": 78156242944,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S16-s3-try0/1-C2",
+    "unit": "S16",
+    "attempt": "s3-try0",
+    "condition": "C2",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S16-s3-try0/1-C2",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S16-s3-try0/0-C1",
+     "retained_bytes": 150490264,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": -16777216,
+     "disk_free_bytes_min": 78390472704,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S16-s3-try0/2-C3",
+    "unit": "S16",
+    "attempt": "s3-try0",
+    "condition": "C3",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S16-s3-try0/2-C3",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S16-s3-try0/0-C1",
+     "retained_bytes": 88808320,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": -16777216,
+     "disk_free_bytes_min": 78388658176,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S07-s3-try0/0-C3",
+    "unit": "S07",
+    "attempt": "s3-try0",
+    "condition": "C3",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S07-s3-try0/0-C3",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S07-s3-try0/2-C1",
+     "retained_bytes": 129999776,
+     "primary_waldir_bytes": 805306368,
+     "standby_waldir_rise_bytes": -16777216,
+     "disk_free_bytes_min": 78390730752,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S07-s3-try0/1-C2",
+    "unit": "S07",
+    "attempt": "s3-try0",
+    "condition": "C2",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S07-s3-try0/1-C2",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S07-s3-try0/2-C1",
+     "retained_bytes": 96179400,
+     "primary_waldir_bytes": 805306368,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 78391050240,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S00-s3-try0/0-C2",
+    "unit": "S00",
+    "attempt": "s3-try0",
+    "condition": "C2",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S00-s3-try0/0-C2",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S00-s3-try0/1-C1",
+     "retained_bytes": 78359800,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 78385225728,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S00-s3-try0/2-C3",
+    "unit": "S00",
+    "attempt": "s3-try0",
+    "condition": "C3",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S00-s3-try0/2-C3",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S00-s3-try0/1-C1",
+     "retained_bytes": 86688056,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 78389919744,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S01-s3-try0/0-C3",
+    "unit": "S01",
+    "attempt": "s3-try0",
+    "condition": "C3",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S01-s3-try0/0-C3",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S01-s3-try0/2-C1",
+     "retained_bytes": 99084552,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 78385106944,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   },
+   {
+    "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S01-s3-try0/1-C2",
+    "unit": "S01",
+    "attempt": "s3-try0",
+    "condition": "C2",
+    "block_valid": true,
+    "session_invalid": false,
+    "unreadable": null,
+    "axis2_failed": [],
+    "axis2_checks": {
+     "pass": true,
+     "alive_at_stop": true,
+     "warmup_converged": true,
+     "lag_p99_ok": true,
+     "lag_no_growth": true,
+     "capture_started": true,
+     "no_unmatched": true,
+     "no_gap_or_resync": true,
+     "no_oom": true
+    },
+    "resources": {
+     "pass": true,
+     "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S01-s3-try0/1-C2",
+     "reference": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S01-s3-try0/2-C1",
+     "retained_bytes": 103951224,
+     "primary_waldir_bytes": 822083584,
+     "standby_waldir_rise_bytes": 0,
+     "disk_free_bytes_min": 78383632384,
+     "retained_ok": true,
+     "primary_waldir_ok": true,
+     "standby_waldir_rise_ok": true,
+     "disk_ok": true
+    },
+    "unmatched_reported_only": null
+   }
+  ]
+ },
+ "resource_failed_blocks_any_attempt": [],
+ "capture_reconciliation": [
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S14-s0-try0/1-C3",
+   "selected": false,
+   "block_valid": false,
+   "session_invalid": false,
+   "source_tokens": null,
+   "acked_tokens": null,
+   "sink_tokens": null,
+   "unmatched": null,
+   "acked_not_in_source": null,
+   "committed_without_ack": null,
+   "sink_not_in_source": null,
+   "sink_query_failures": null,
+   "observed_s_after_drain": null,
+   "straddle_s": null,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S14-s0-try1/1-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 201621,
+   "acked_tokens": 201621,
+   "sink_tokens": 201621,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.2,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S14-s0-try1/2-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 202129,
+   "acked_tokens": 202129,
+   "sink_tokens": 202129,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.4,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S08-s0-try0/0-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 201904,
+   "acked_tokens": 201904,
+   "sink_tokens": 201904,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S08-s0-try0/2-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 201939,
+   "acked_tokens": 201939,
+   "sink_tokens": 201939,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S12-s0-try0/0-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 202486,
+   "acked_tokens": 202486,
+   "sink_tokens": 202486,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.2,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S12-s0-try0/1-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 202003,
+   "acked_tokens": 202003,
+   "sink_tokens": 202003,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.2,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S18-s0-try0/1-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 201131,
+   "acked_tokens": 201131,
+   "sink_tokens": 201131,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S18-s0-try0/2-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 201768,
+   "acked_tokens": 201768,
+   "sink_tokens": 201768,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S17-s0-try0/1-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 201711,
+   "acked_tokens": 201711,
+   "sink_tokens": 201711,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.2,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S17-s0-try0/2-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 202236,
+   "acked_tokens": 202236,
+   "sink_tokens": 202236,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S19-s1-try0/1-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 202262,
+   "acked_tokens": 202262,
+   "sink_tokens": 202262,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S19-s1-try0/2-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 202016,
+   "acked_tokens": 202016,
+   "sink_tokens": 202016,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S09-s1-try0/0-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 201694,
+   "acked_tokens": 201694,
+   "sink_tokens": 201694,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S09-s1-try0/1-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 202158,
+   "acked_tokens": 202158,
+   "sink_tokens": 202158,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.2,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S15-s1-try0/0-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 201925,
+   "acked_tokens": 201925,
+   "sink_tokens": 201925,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S15-s1-try0/2-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 201943,
+   "acked_tokens": 201943,
+   "sink_tokens": 201943,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.2,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try0/0-C2",
+   "selected": false,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 202079,
+   "acked_tokens": 202079,
+   "sink_tokens": 202079,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try0/2-C3",
+   "selected": false,
+   "block_valid": false,
+   "session_invalid": false,
+   "source_tokens": 201481,
+   "acked_tokens": 201481,
+   "sink_tokens": 201481,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.2,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try1/0-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 202112,
+   "acked_tokens": 202112,
+   "sink_tokens": 202112,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try1/2-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 201492,
+   "acked_tokens": 201492,
+   "sink_tokens": 201492,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S05-s2-try0/0-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 201730,
+   "acked_tokens": 201730,
+   "sink_tokens": 201730,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.2,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S05-s2-try0/2-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 202102,
+   "acked_tokens": 202102,
+   "sink_tokens": 202102,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S02-s2-try0/0-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 202020,
+   "acked_tokens": 202020,
+   "sink_tokens": 202020,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.4,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S02-s2-try0/1-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 202339,
+   "acked_tokens": 202339,
+   "sink_tokens": 202339,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S11-s2-try0/1-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 201913,
+   "acked_tokens": 201913,
+   "sink_tokens": 201913,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S11-s2-try0/2-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 202161,
+   "acked_tokens": 202161,
+   "sink_tokens": 202161,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.2,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S03-s2-try0/0-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 202061,
+   "acked_tokens": 202061,
+   "sink_tokens": 202061,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.4,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S03-s2-try0/2-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 202074,
+   "acked_tokens": 202074,
+   "sink_tokens": 202074,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S13-s2-try0/1-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 201999,
+   "acked_tokens": 201999,
+   "sink_tokens": 201999,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S13-s2-try0/2-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 202002,
+   "acked_tokens": 202002,
+   "sink_tokens": 202002,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.2,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S06-s2-try0/0-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 202444,
+   "acked_tokens": 202444,
+   "sink_tokens": 202444,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.2,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S06-s2-try0/1-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 201985,
+   "acked_tokens": 201985,
+   "sink_tokens": 201985,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try0/0-C2",
+   "selected": false,
+   "block_valid": false,
+   "session_invalid": false,
+   "source_tokens": 202222,
+   "acked_tokens": 202222,
+   "sink_tokens": 202222,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.2,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try0/1-C3",
+   "selected": false,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 201806,
+   "acked_tokens": 201806,
+   "sink_tokens": 201806,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.2,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try1/0-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 202112,
+   "acked_tokens": 202112,
+   "sink_tokens": 202112,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.4,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try1/1-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 201819,
+   "acked_tokens": 201819,
+   "sink_tokens": 201819,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.4,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S16-s3-try0/1-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 201932,
+   "acked_tokens": 201932,
+   "sink_tokens": 201932,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.5,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S16-s3-try0/2-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 202587,
+   "acked_tokens": 202587,
+   "sink_tokens": 202587,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S07-s3-try0/0-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 201658,
+   "acked_tokens": 201658,
+   "sink_tokens": 201658,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S07-s3-try0/1-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 202113,
+   "acked_tokens": 202113,
+   "sink_tokens": 202113,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S00-s3-try0/0-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 201931,
+   "acked_tokens": 201931,
+   "sink_tokens": 201931,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S00-s3-try0/2-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 201891,
+   "acked_tokens": 201891,
+   "sink_tokens": 201891,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.4,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S01-s3-try0/0-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 201969,
+   "acked_tokens": 201969,
+   "sink_tokens": 201969,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.2,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S01-s3-try0/1-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 201839,
+   "acked_tokens": 201839,
+   "sink_tokens": 201839,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.2,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/E00-s3-try0/0-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 495177,
+   "acked_tokens": 495177,
+   "sink_tokens": 494147,
+   "unmatched": 1030,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 60.5,
+   "straddle_s": 0.54,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/E01-s4-try0/0-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 633986,
+   "acked_tokens": 633986,
+   "sink_tokens": 633986,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 2.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/E02-s4-try0/0-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 496141,
+   "acked_tokens": 496141,
+   "sink_tokens": 495038,
+   "unmatched": 1103,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 60.6,
+   "straddle_s": 0.57,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/E03-s4-try0/0-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 634604,
+   "acked_tokens": 634604,
+   "sink_tokens": 634604,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 2.3,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/E04-s4-try0/0-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 495861,
+   "acked_tokens": 495861,
+   "sink_tokens": 494753,
+   "unmatched": 1108,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 60.6,
+   "straddle_s": 0.6,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/E05-s4-try0/0-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 633989,
+   "acked_tokens": 633989,
+   "sink_tokens": 633989,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 2.2,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/E06-s4-try0/0-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 495460,
+   "acked_tokens": 495460,
+   "sink_tokens": 494510,
+   "unmatched": 950,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 60.5,
+   "straddle_s": 0.53,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/E07-s4-try0/0-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 634276,
+   "acked_tokens": 634276,
+   "sink_tokens": 634276,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 2.1,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/E08-s4-try0/0-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 494712,
+   "acked_tokens": 494712,
+   "sink_tokens": 493772,
+   "unmatched": 940,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 60.7,
+   "straddle_s": 0.7,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/E09-s4-try0/0-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 634788,
+   "acked_tokens": 634788,
+   "sink_tokens": 634788,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 2.0,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s03-s4-try0/1-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 101129,
+   "acked_tokens": 101129,
+   "sink_tokens": 101129,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.0,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s03-s4-try0/2-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 101544,
+   "acked_tokens": 101544,
+   "sink_tokens": 101544,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.1,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s04-s5-try0/1-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 101244,
+   "acked_tokens": 101244,
+   "sink_tokens": 101244,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.0,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s04-s5-try0/2-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 100927,
+   "acked_tokens": 100927,
+   "sink_tokens": 100927,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.0,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s02-s5-try0/0-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 100804,
+   "acked_tokens": 100804,
+   "sink_tokens": 100804,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.1,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s02-s5-try0/1-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 101155,
+   "acked_tokens": 101155,
+   "sink_tokens": 101155,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.0,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s00-s5-try0/0-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 100834,
+   "acked_tokens": 100834,
+   "sink_tokens": 100834,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.1,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s00-s5-try0/2-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 100746,
+   "acked_tokens": 100746,
+   "sink_tokens": 100746,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.0,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s01-s5-try0/0-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 100833,
+   "acked_tokens": 100833,
+   "sink_tokens": 100833,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.0,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s01-s5-try0/2-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 101263,
+   "acked_tokens": 101263,
+   "sink_tokens": 101263,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.0,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s05-s5-try0/0-C3",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 100953,
+   "acked_tokens": 100953,
+   "sink_tokens": 100953,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.0,
+   "straddle_s": 0.0,
+   "error": null
+  },
+  {
+   "dir": "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s05-s5-try0/1-C2",
+   "selected": true,
+   "block_valid": true,
+   "session_invalid": false,
+   "source_tokens": 101388,
+   "acked_tokens": 101388,
+   "sink_tokens": 101388,
+   "unmatched": 0,
+   "acked_not_in_source": 0,
+   "committed_without_ack": 0,
+   "sink_not_in_source": 0,
+   "sink_query_failures": 0,
+   "observed_s_after_drain": 1.0,
+   "straddle_s": 0.0,
+   "error": null
+  }
+ ],
+ "events": [
+  {
+   "unit": "E00",
+   "attempt": "s3-try0",
+   "event": "C4",
+   "status": "observed",
+   "valid": true,
+   "session_invalid": false,
+   "event_s": 24.3,
+   "phases": {
+    "before": {
+     "p50_ms": 4.526401,
+     "p99_ms": 16.161098,
+     "n": 143927
+    },
+    "during": {
+     "p50_ms": 5.625896,
+     "p99_ms": 63.81747,
+     "n": 5797
+    },
+    "after_0_5m": {
+     "p50_ms": 4.557487,
+     "p99_ms": 14.28928,
+     "n": 71892
+    },
+    "after_5m": {
+     "p50_ms": 4.484903,
+     "p99_ms": 13.282184,
+     "n": 215741
+    }
+   },
+   "recovery_s": 10,
+   "recovered_in_window": true,
+   "lag_coverage": 0.9975328909761886,
+   "gaps_after_start": 0,
+   "resyncs_after_start": 1,
+   "unmatched": 1030,
+   "primary_waldir_bytes_max": 822083584,
+   "logical_retained_bytes_max": 146902040
+  },
+  {
+   "unit": "E01",
+   "attempt": "s4-try0",
+   "event": "C5",
+   "status": "observed",
+   "valid": true,
+   "session_invalid": false,
+   "event_s": 601.3,
+   "phases": {
+    "before": {
+     "p50_ms": 4.584296,
+     "p99_ms": 14.427339,
+     "n": 144002
+    },
+    "during": {
+     "p50_ms": 4.402153,
+     "p99_ms": 13.519144,
+     "n": 144343
+    },
+    "after_0_5m": {
+     "p50_ms": 5.228135,
+     "p99_ms": 77.907177,
+     "n": 72038
+    },
+    "after_5m": {
+     "p50_ms": 4.57982,
+     "p99_ms": 15.611518,
+     "n": 215724
+    }
+   },
+   "recovery_s": 280,
+   "recovered_in_window": true,
+   "lag_coverage": 0.9995677878723707,
+   "gaps_after_start": 0,
+   "resyncs_after_start": 0,
+   "unmatched": 0,
+   "primary_waldir_bytes_max": 1375731712,
+   "logical_retained_bytes_max": 815084192
+  },
+  {
+   "unit": "E02",
+   "attempt": "s4-try0",
+   "event": "C4",
+   "status": "observed",
+   "valid": true,
+   "session_invalid": false,
+   "event_s": 24.3,
+   "phases": {
+    "before": {
+     "p50_ms": 4.510206,
+     "p99_ms": 13.425563,
+     "n": 143959
+    },
+    "during": {
+     "p50_ms": 5.645719,
+     "p99_ms": 64.375229,
+     "n": 5823
+    },
+    "after_0_5m": {
+     "p50_ms": 4.397597,
+     "p99_ms": 12.843744,
+     "n": 72197
+    },
+    "after_5m": {
+     "p50_ms": 4.501951,
+     "p99_ms": 13.253465,
+     "n": 216079
+    }
+   },
+   "recovery_s": 10,
+   "recovered_in_window": true,
+   "lag_coverage": 0.9972309476413974,
+   "gaps_after_start": 0,
+   "resyncs_after_start": 1,
+   "unmatched": 1103,
+   "primary_waldir_bytes_max": 889192448,
+   "logical_retained_bytes_max": 106678720
+  },
+  {
+   "unit": "E03",
+   "attempt": "s4-try0",
+   "event": "C5",
+   "status": "observed",
+   "valid": true,
+   "session_invalid": false,
+   "event_s": 601.2,
+   "phases": {
+    "before": {
+     "p50_ms": 4.382887,
+     "p99_ms": 12.821902,
+     "n": 144164
+    },
+    "during": {
+     "p50_ms": 4.225724,
+     "p99_ms": 12.162753,
+     "n": 144367
+    },
+    "after_0_5m": {
+     "p50_ms": 4.890116,
+     "p99_ms": 48.485006,
+     "n": 72209
+    },
+    "after_5m": {
+     "p50_ms": 4.521029,
+     "p99_ms": 18.378582,
+     "n": 215985
+    }
+   },
+   "recovery_s": 310,
+   "recovered_in_window": true,
+   "lag_coverage": 0.9999150373488879,
+   "gaps_after_start": 0,
+   "resyncs_after_start": 0,
+   "unmatched": 0,
+   "primary_waldir_bytes_max": 1375731712,
+   "logical_retained_bytes_max": 807441456
+  },
+  {
+   "unit": "E04",
+   "attempt": "s4-try0",
+   "event": "C4",
+   "status": "observed",
+   "valid": true,
+   "session_invalid": false,
+   "event_s": 24.4,
+   "phases": {
+    "before": {
+     "p50_ms": 4.264887,
+     "p99_ms": 13.079177,
+     "n": 143667
+    },
+    "during": {
+     "p50_ms": 5.590425,
+     "p99_ms": 56.523422,
+     "n": 5876
+    },
+    "after_0_5m": {
+     "p50_ms": 4.482236,
+     "p99_ms": 14.574415,
+     "n": 72112
+    },
+    "after_5m": {
+     "p50_ms": 4.532022,
+     "p99_ms": 17.358955,
+     "n": 216129
+    }
+   },
+   "recovery_s": 10,
+   "recovered_in_window": true,
+   "lag_coverage": 0.9972177996861459,
+   "gaps_after_start": 0,
+   "resyncs_after_start": 1,
+   "unmatched": 1108,
+   "primary_waldir_bytes_max": 872415232,
+   "logical_retained_bytes_max": 148962048
+  },
+  {
+   "unit": "E05",
+   "attempt": "s4-try0",
+   "event": "C5",
+   "status": "observed",
+   "valid": true,
+   "session_invalid": false,
+   "event_s": 601.2,
+   "phases": {
+    "before": {
+     "p50_ms": 4.504033,
+     "p99_ms": 14.20506,
+     "n": 143973
+    },
+    "during": {
+     "p50_ms": 4.441659,
+     "p99_ms": 12.253057,
+     "n": 144139
+    },
+    "after_0_5m": {
+     "p50_ms": 5.316855,
+     "p99_ms": 70.45235,
+     "n": 72071
+    },
+    "after_5m": {
+     "p50_ms": 4.652717,
+     "p99_ms": 15.518403,
+     "n": 215951
+    }
+   },
+   "recovery_s": 300,
+   "recovered_in_window": true,
+   "lag_coverage": 0.9998403152039018,
+   "gaps_after_start": 0,
+   "resyncs_after_start": 0,
+   "unmatched": 0,
+   "primary_waldir_bytes_max": 1342177280,
+   "logical_retained_bytes_max": 809508320
+  },
+  {
+   "unit": "E06",
+   "attempt": "s4-try0",
+   "event": "C4",
+   "status": "observed",
+   "valid": true,
+   "session_invalid": false,
+   "event_s": 19.3,
+   "phases": {
+    "before": {
+     "p50_ms": 4.188382,
+     "p99_ms": 13.017427,
+     "n": 144756
+    },
+    "during": {
+     "p50_ms": 5.026203,
+     "p99_ms": 44.864589,
+     "n": 4756
+    },
+    "after_0_5m": {
+     "p50_ms": 4.434395,
+     "p99_ms": 15.005531,
+     "n": 71611
+    },
+    "after_5m": {
+     "p50_ms": 4.454777,
+     "p99_ms": 15.120149,
+     "n": 216230
+    }
+   },
+   "recovery_s": 10,
+   "recovered_in_window": true,
+   "lag_coverage": 0.9976883661481687,
+   "gaps_after_start": 0,
+   "resyncs_after_start": 1,
+   "unmatched": 950,
+   "primary_waldir_bytes_max": 889192448,
+   "logical_retained_bytes_max": 311630832
+  },
+  {
+   "unit": "E07",
+   "attempt": "s4-try0",
+   "event": "C5",
+   "status": "observed",
+   "valid": true,
+   "session_invalid": false,
+   "event_s": 601.2,
+   "phases": {
+    "before": {
+     "p50_ms": 4.248869,
+     "p99_ms": 12.528313,
+     "n": 143968
+    },
+    "during": {
+     "p50_ms": 4.252642,
+     "p99_ms": 13.981376,
+     "n": 144250
+    },
+    "after_0_5m": {
+     "p50_ms": 5.077715,
+     "p99_ms": 38.008072,
+     "n": 72083
+    },
+    "after_5m": {
+     "p50_ms": 4.491503,
+     "p99_ms": 15.849891,
+     "n": 215969
+    }
+   },
+   "recovery_s": 310,
+   "recovered_in_window": true,
+   "lag_coverage": 0.9998507643986326,
+   "gaps_after_start": 0,
+   "resyncs_after_start": 0,
+   "unmatched": 0,
+   "primary_waldir_bytes_max": 1409286144,
+   "logical_retained_bytes_max": 816097928
+  },
+  {
+   "unit": "E08",
+   "attempt": "s4-try0",
+   "event": "C4",
+   "status": "observed",
+   "valid": true,
+   "session_invalid": false,
+   "event_s": 20.9,
+   "phases": {
+    "before": {
+     "p50_ms": 4.226732,
+     "p99_ms": 13.148879,
+     "n": 143531
+    },
+    "during": {
+     "p50_ms": 5.159153,
+     "p99_ms": 76.377003,
+     "n": 5042
+    },
+    "after_0_5m": {
+     "p50_ms": 4.426852,
+     "p99_ms": 13.254589,
+     "n": 72252
+    },
+    "after_5m": {
+     "p50_ms": 4.54369,
+     "p99_ms": 15.448721,
+     "n": 216210
+    }
+   },
+   "recovery_s": 10,
+   "recovered_in_window": true,
+   "lag_coverage": 0.9977004130103996,
+   "gaps_after_start": 0,
+   "resyncs_after_start": 1,
+   "unmatched": 940,
+   "primary_waldir_bytes_max": 889192448,
+   "logical_retained_bytes_max": 144131264
+  },
+  {
+   "unit": "E09",
+   "attempt": "s4-try0",
+   "event": "C5",
+   "status": "observed",
+   "valid": true,
+   "session_invalid": false,
+   "event_s": 601.2,
+   "phases": {
+    "before": {
+     "p50_ms": 4.630868,
+     "p99_ms": 16.429734,
+     "n": 143346
+    },
+    "during": {
+     "p50_ms": 4.32308,
+     "p99_ms": 11.168459,
+     "n": 144555
+    },
+    "after_0_5m": {
+     "p50_ms": 5.217601,
+     "p99_ms": 53.315705,
+     "n": 72019
+    },
+    "after_5m": {
+     "p50_ms": 4.64472,
+     "p99_ms": 16.470571,
+     "n": 216820
+    }
+   },
+   "recovery_s": 300,
+   "recovered_in_window": true,
+   "lag_coverage": 0.9997555224191144,
+   "gaps_after_start": 0,
+   "resyncs_after_start": 0,
+   "unmatched": 0,
+   "primary_waldir_bytes_max": 1375731712,
+   "logical_retained_bytes_max": 807292352
+  }
+ ],
+ "sham_fidelity": [
+  {
+   "unit": "S14",
+   "covers_window": true,
+   "calls": 202129,
+   "late_over_1ms": 7644,
+   "trace_seconds": 840.344622962,
+   "elapsed_seconds": 840.347491614
+  },
+  {
+   "unit": "S08",
+   "covers_window": true,
+   "calls": 201939,
+   "late_over_1ms": 19146,
+   "trace_seconds": 840.356621986,
+   "elapsed_seconds": 840.358188258
+  },
+  {
+   "unit": "S12",
+   "covers_window": true,
+   "calls": 202486,
+   "late_over_1ms": 9405,
+   "trace_seconds": 840.339510451,
+   "elapsed_seconds": 840.342926326
+  },
+  {
+   "unit": "S18",
+   "covers_window": true,
+   "calls": 201131,
+   "late_over_1ms": 14435,
+   "trace_seconds": 840.376683661,
+   "elapsed_seconds": 840.378320843
+  },
+  {
+   "unit": "S17",
+   "covers_window": true,
+   "calls": 201711,
+   "late_over_1ms": 10950,
+   "trace_seconds": 840.361957643,
+   "elapsed_seconds": 840.36410519
+  },
+  {
+   "unit": "S19",
+   "covers_window": true,
+   "calls": 202016,
+   "late_over_1ms": 7195,
+   "trace_seconds": 840.34686785,
+   "elapsed_seconds": 840.348879735
+  },
+  {
+   "unit": "S09",
+   "covers_window": true,
+   "calls": 201694,
+   "late_over_1ms": 8285,
+   "trace_seconds": 840.37518717,
+   "elapsed_seconds": 840.377188151
+  },
+  {
+   "unit": "S15",
+   "covers_window": true,
+   "calls": 201943,
+   "late_over_1ms": 8276,
+   "trace_seconds": 840.392853039,
+   "elapsed_seconds": 840.395022605
+  },
+  {
+   "unit": "S10",
+   "covers_window": true,
+   "calls": 202112,
+   "late_over_1ms": 7624,
+   "trace_seconds": 840.397948952,
+   "elapsed_seconds": 840.399853634
+  },
+  {
+   "unit": "S05",
+   "covers_window": true,
+   "calls": 201730,
+   "late_over_1ms": 22037,
+   "trace_seconds": 840.330991472,
+   "elapsed_seconds": 840.33277478
+  },
+  {
+   "unit": "S02",
+   "covers_window": true,
+   "calls": 202339,
+   "late_over_1ms": 10017,
+   "trace_seconds": 840.337321144,
+   "elapsed_seconds": 840.339572115
+  },
+  {
+   "unit": "S11",
+   "covers_window": true,
+   "calls": 201913,
+   "late_over_1ms": 5697,
+   "trace_seconds": 840.396975152,
+   "elapsed_seconds": 840.401372864
+  },
+  {
+   "unit": "S03",
+   "covers_window": true,
+   "calls": 202074,
+   "late_over_1ms": 6321,
+   "trace_seconds": 840.331959491,
+   "elapsed_seconds": 840.333299854
+  },
+  {
+   "unit": "S13",
+   "covers_window": true,
+   "calls": 202002,
+   "late_over_1ms": 11590,
+   "trace_seconds": 840.345268405,
+   "elapsed_seconds": 840.347099786
+  },
+  {
+   "unit": "S06",
+   "covers_window": true,
+   "calls": 201985,
+   "late_over_1ms": 10009,
+   "trace_seconds": 840.360223401,
+   "elapsed_seconds": 840.361899217
+  },
+  {
+   "unit": "S04",
+   "covers_window": true,
+   "calls": 202112,
+   "late_over_1ms": 18556,
+   "trace_seconds": 840.366901875,
+   "elapsed_seconds": 840.368836713
+  },
+  {
+   "unit": "S16",
+   "covers_window": true,
+   "calls": 201932,
+   "late_over_1ms": 9709,
+   "trace_seconds": 840.331593192,
+   "elapsed_seconds": 840.334292064
+  },
+  {
+   "unit": "S07",
+   "covers_window": true,
+   "calls": 202113,
+   "late_over_1ms": 6669,
+   "trace_seconds": 840.338928525,
+   "elapsed_seconds": 840.341069523
+  },
+  {
+   "unit": "S00",
+   "covers_window": true,
+   "calls": 201931,
+   "late_over_1ms": 8080,
+   "trace_seconds": 840.374798744,
+   "elapsed_seconds": 840.376634589
+  },
+  {
+   "unit": "S01",
+   "covers_window": true,
+   "calls": 201839,
+   "late_over_1ms": 15074,
+   "trace_seconds": 840.38923336,
+   "elapsed_seconds": 840.391889824
+  }
+ ],
+ "reset_covariates": {
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S14-s0-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000167,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S14-s0-try0/1-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999914,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S14-s0-try1/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999884,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S14-s0-try1/1-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000810,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S14-s0-try1/2-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999659,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S14-s0-try1/3-C2s": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999323,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P06-s0-try0/0-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999842,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P06-s0-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999989,
+   "n_dead_tup": 1078,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P05-s0-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000116,
+   "n_dead_tup": 368,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P05-s0-try0/1-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999290,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S08-s0-try0/0-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000462,
+   "n_dead_tup": 1134,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S08-s0-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999770,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S08-s0-try0/2-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999383,
+   "n_dead_tup": 782,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S08-s0-try0/3-C2s": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000001,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S12-s0-try0/0-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 998769,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S12-s0-try0/1-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000241,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S12-s0-try0/2-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000260,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S12-s0-try0/3-C2s": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999061,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P13-s0-try0/0-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000702,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P13-s0-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999550,
+   "n_dead_tup": 398,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/A00-s0-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000431,
+   "n_dead_tup": 1595,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/A00-s0-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000585,
+   "n_dead_tup": 1005,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P15-s0-try0/0-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999803,
+   "n_dead_tup": 1184,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P15-s0-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999891,
+   "n_dead_tup": 1445,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S18-s0-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000031,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S18-s0-try0/1-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000129,
+   "n_dead_tup": 760,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S18-s0-try0/2-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000319,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S18-s0-try0/3-C2s": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000701,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S17-s0-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999154,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S17-s0-try0/1-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999482,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S17-s0-try0/2-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999836,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S17-s0-try0/3-C2s": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999823,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P03-s0-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000422,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P03-s0-try0/1-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999957,
+   "n_dead_tup": 1656,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P14-s1-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000220,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P14-s1-try0/1-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000491,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S19-s1-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999896,
+   "n_dead_tup": 934,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S19-s1-try0/1-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000606,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S19-s1-try0/2-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000426,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S19-s1-try0/3-C2s": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999613,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/A01-s1-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999650,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/A01-s1-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999822,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S09-s1-try0/0-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999145,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S09-s1-try0/1-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999410,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S09-s1-try0/2-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000130,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S09-s1-try0/3-C2s": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999854,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P12-s1-try0/0-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999344,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P12-s1-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000351,
+   "n_dead_tup": 1075,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P04-s1-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 998779,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P04-s1-try0/1-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999926,
+   "n_dead_tup": 846,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P00-s1-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999964,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P00-s1-try0/1-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999686,
+   "n_dead_tup": 897,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P11-s1-try0/0-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000164,
+   "n_dead_tup": 338,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P11-s1-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000603,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P11-s1-try1/0-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999383,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P11-s1-try1/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000299,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S15-s1-try0/0-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000751,
+   "n_dead_tup": 504,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S15-s1-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000693,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S15-s1-try0/2-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000657,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S15-s1-try0/3-C2s": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999578,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/A02-s1-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000420,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/A02-s1-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999557,
+   "n_dead_tup": 1356,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P08-s1-try0/0-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999779,
+   "n_dead_tup": 1504,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P08-s1-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999978,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try0/0-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999621,
+   "n_dead_tup": 379,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000330,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try0/2-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000366,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try0/3-C2s": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999540,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try1/0-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999720,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try1/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000097,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try1/2-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999929,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S10-s1-try1/3-C2s": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999601,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P10-s2-try0/0-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999729,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P10-s2-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999982,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P07-s2-try0/0-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000241,
+   "n_dead_tup": 885,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P07-s2-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000101,
+   "n_dead_tup": 1038,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S05-s2-try0/0-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999826,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S05-s2-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999926,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S05-s2-try0/2-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000023,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S05-s2-try0/3-C2s": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999271,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S02-s2-try0/0-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999813,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S02-s2-try0/1-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999777,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S02-s2-try0/2-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000148,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S02-s2-try0/3-C2s": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000819,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/A03-s2-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000620,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/A03-s2-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999649,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S11-s2-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999728,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S11-s2-try0/1-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999976,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S11-s2-try0/2-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000068,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S11-s2-try0/3-C2s": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000003,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S03-s2-try0/0-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1001099,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S03-s2-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000595,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S03-s2-try0/2-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000524,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S03-s2-try0/3-C2s": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999699,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S13-s2-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1001065,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S13-s2-try0/1-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999569,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S13-s2-try0/2-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000533,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S13-s2-try0/3-C2s": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000372,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S06-s2-try0/0-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000855,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S06-s2-try0/1-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999968,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S06-s2-try0/2-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000506,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S06-s2-try0/3-C2s": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999917,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try0/0-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999048,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try0/1-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000458,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try0/2-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999915,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try0/3-C2s": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999770,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try1/0-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000033,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try1/1-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999534,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try1/2-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000312,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S04-s3-try1/3-C2s": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999709,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S16-s3-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000109,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S16-s3-try0/1-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000453,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S16-s3-try0/2-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999402,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S16-s3-try0/3-C2s": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000931,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/A04-s3-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999495,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/A04-s3-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999963,
+   "n_dead_tup": 459,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S07-s3-try0/0-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999400,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S07-s3-try0/1-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999417,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S07-s3-try0/2-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000672,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S07-s3-try0/3-C2s": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000686,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P09-s3-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999506,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P09-s3-try0/1-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000276,
+   "n_dead_tup": 1151,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S00-s3-try0/0-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000593,
+   "n_dead_tup": 1571,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S00-s3-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999756,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S00-s3-try0/2-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999344,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S00-s3-try0/3-C2s": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999991,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S01-s3-try0/0-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000157,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S01-s3-try0/1-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000117,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S01-s3-try0/2-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999632,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/S01-s3-try0/3-C2s": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999412,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P01-s3-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000319,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P01-s3-try0/1-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999489,
+   "n_dead_tup": 1095,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P02-s3-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000545,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/P02-s3-try0/1-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999924,
+   "n_dead_tup": 1067,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/A05-s3-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999882,
+   "n_dead_tup": 602,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/A05-s3-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999755,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/E00-s3-try0/0-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999594,
+   "n_dead_tup": 814,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/E01-s4-try0/0-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000386,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/E02-s4-try0/0-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000697,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/E03-s4-try0/0-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999484,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/E04-s4-try0/0-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999977,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/E05-s4-try0/0-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999776,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/E06-s4-try0/0-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000047,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/E07-s4-try0/0-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000232,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/E08-s4-try0/0-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000230,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/E09-s4-try0/0-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000285,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p01-s4-try0/0-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000700,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p01-s4-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999416,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p02-s4-try0/0-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 998914,
+   "n_dead_tup": 1220,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p02-s4-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999562,
+   "n_dead_tup": 190,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s03-s4-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000774,
+   "n_dead_tup": 200,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s03-s4-try0/1-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999260,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s03-s4-try0/2-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000531,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p05-s5-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999639,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p05-s5-try0/1-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000513,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p05-s5-try1/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999478,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p05-s5-try1/1-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000641,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s04-s5-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1001548,
+   "n_dead_tup": 271,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s04-s5-try0/1-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999075,
+   "n_dead_tup": 752,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s04-s5-try0/2-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000534,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s02-s5-try0/0-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 998975,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s02-s5-try0/1-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000289,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s02-s5-try0/2-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999363,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p03-s5-try0/0-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000076,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p03-s5-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999730,
+   "n_dead_tup": 265,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s00-s5-try0/0-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000560,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s00-s5-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1001344,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s00-s5-try0/2-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000056,
+   "n_dead_tup": 645,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s01-s5-try0/0-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999676,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s01-s5-try0/1-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999986,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s01-s5-try0/2-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 998501,
+   "n_dead_tup": 70,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p00-s5-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000406,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p00-s5-try0/1-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999515,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p04-s5-try0/0-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 999498,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/p04-s5-try0/1-C0": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 1000122,
+   "n_dead_tup": 168,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s05-s5-try0/0-C3": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 998342,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s05-s5-try0/1-C2": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 998716,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  },
+  "D:/Eidos-Reference-Archive/working/runtime/protect/main-v35/s05-s5-try0/2-C1": {
+   "heap_bytes": 312655872,
+   "index_bytes": 44941312,
+   "n_live_tup": 998550,
+   "n_dead_tup": 0,
+   "rows": 1000000
+  }
+ },
+ "sensitivity": {
+  "a_peak_foreign": {
+   "rule": "any block with foreign host work over 1.0 core at any probe sample",
+   "excluded_units": [
+    "A04",
+    "A05",
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E07",
+    "E08",
+    "P01",
+    "P02",
+    "P04",
+    "P09",
+    "P12",
+    "S02",
+    "S03",
+    "S04",
+    "S07",
+    "S08",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S15",
+    "S16",
+    "S18",
+    "S19",
+    "p00",
+    "s01",
+    "s02",
+    "s04",
+    "s05"
+   ],
+   "comparisons": [
+    {
+     "comparison": "C1-C0",
+     "n": 11,
+     "too_few": false,
+     "axis1": "PROTECTED",
+     "write_p50_ms": {
+      "hl": 0.03674999999999984,
+      "ci95": [
+       -0.12250000000000005,
+       0.1899999999999995
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "write_p99_ms": {
+      "hl": 0.5449999999999995,
+      "ci95": [
+       -0.6715,
+       1.608999999999999
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "err_pp": {
+      "hl": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "late250_pp": {
+      "hl": -0.0005386047815176269,
+      "ci95": [
+       -0.007647719344482243,
+       0.010306705810097946
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "stall": {
+      "hl": null,
+      "ci95": null,
+      "p": 1.0,
+      "verdict": "PASS"
+     }
+    },
+    {
+     "comparison": "C2-C1",
+     "n": 7,
+     "too_few": false,
+     "axis1": "UNKNOWN",
+     "write_p50_ms": {
+      "hl": 0.32975000000000043,
+      "ci95": [
+       0.20699999999999985,
+       0.45750000000000046
+      ],
+      "verdict": "UNKNOWN"
+     },
+     "write_p99_ms": {
+      "hl": 1.4972499999999997,
+      "ci95": [
+       -1.3699999999999992,
+       4.035500000000001
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "err_pp": {
+      "hl": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "late250_pp": {
+      "hl": -0.0008483721919077826,
+      "ci95": [
+       -0.01591559247960059,
+       0.02016140011530225
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "stall": {
+      "hl": null,
+      "ci95": null,
+      "p": 1.0,
+      "verdict": "PASS"
+     }
+    },
+    {
+     "comparison": "C3-C1",
+     "n": 7,
+     "too_few": false,
+     "axis1": "UNKNOWN",
+     "write_p50_ms": {
+      "hl": 0.3467500000000001,
+      "ci95": [
+       0.23500000000000032,
+       0.44700000000000006
+      ],
+      "verdict": "UNKNOWN"
+     },
+     "write_p99_ms": {
+      "hl": 2.435,
+      "ci95": [
+       0.5504999999999995,
+       4.178499999999999
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "err_pp": {
+      "hl": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "late250_pp": {
+      "hl": 0.022348690659107828,
+      "ci95": [
+       -0.0020970052920046053,
+       0.045850845809163224
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "stall": {
+      "hl": null,
+      "ci95": null,
+      "p": 1.0,
+      "verdict": "PASS"
+     }
+    }
+   ]
+  },
+  "b_heartbeat": {
+   "rule": "any block with a heartbeat late by more than 100 ms",
+   "excluded_units": [
+    "E00",
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09"
+   ],
+   "comparisons": [
+    {
+     "comparison": "C1-C0",
+     "n": 16,
+     "too_few": false,
+     "axis1": "PROTECTED",
+     "write_p50_ms": {
+      "hl": -0.018500000000000183,
+      "ci95": [
+       -0.11850000000000005,
+       0.09549999999999992
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "write_p99_ms": {
+      "hl": 0.3859999999999997,
+      "ci95": [
+       -0.7309999999999999,
+       1.4044999999999996
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "err_pp": {
+      "hl": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "late250_pp": {
+      "hl": -0.0024389387628957295,
+      "ci95": [
+       -0.010416549200110363,
+       0.00558459361033242
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "stall": {
+      "hl": null,
+      "ci95": null,
+      "p": 1.0,
+      "verdict": "PASS"
+     }
+    },
+    {
+     "comparison": "C2-C1",
+     "n": 20,
+     "too_few": false,
+     "axis1": "PROTECTED",
+     "write_p50_ms": {
+      "hl": 0.2692500000000002,
+      "ci95": [
+       0.19449999999999967,
+       0.3280000000000003
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "write_p99_ms": {
+      "hl": 2.2627500000000005,
+      "ci95": [
+       1.1989999999999998,
+       3.1654999999999998
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "err_pp": {
+      "hl": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "late250_pp": {
+      "hl": -0.004853349154644604,
+      "ci95": [
+       -0.012160494548891575,
+       0.00310628894669988
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "stall": {
+      "hl": null,
+      "ci95": null,
+      "p": 1.0,
+      "verdict": "PASS"
+     }
+    },
+    {
+     "comparison": "C3-C1",
+     "n": 20,
+     "too_few": false,
+     "axis1": "PROTECTED",
+     "write_p50_ms": {
+      "hl": 0.29000000000000026,
+      "ci95": [
+       0.1915,
+       0.34999999999999964
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "write_p99_ms": {
+      "hl": 2.1084999999999994,
+      "ci95": [
+       1.3244999999999996,
+       3.219999999999999
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "err_pp": {
+      "hl": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "late250_pp": {
+      "hl": 0.010945890388444394,
+      "ci95": [
+       0.0003333288906281562,
+       0.02499560287660098
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "stall": {
+      "hl": null,
+      "ci95": null,
+      "p": 1.0,
+      "verdict": "PASS"
+     }
+    }
+   ]
+  },
+  "c_low_perf": {
+   "rule": "any block with mean relative processor performance under 250%",
+   "excluded_units": [],
+   "comparisons": [
+    {
+     "comparison": "C1-C0",
+     "n": 16,
+     "too_few": false,
+     "axis1": "PROTECTED",
+     "write_p50_ms": {
+      "hl": -0.018500000000000183,
+      "ci95": [
+       -0.11850000000000005,
+       0.09549999999999992
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "write_p99_ms": {
+      "hl": 0.3859999999999997,
+      "ci95": [
+       -0.7309999999999999,
+       1.4044999999999996
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "err_pp": {
+      "hl": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "late250_pp": {
+      "hl": -0.0024389387628957295,
+      "ci95": [
+       -0.010416549200110363,
+       0.00558459361033242
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "stall": {
+      "hl": null,
+      "ci95": null,
+      "p": 1.0,
+      "verdict": "PASS"
+     }
+    },
+    {
+     "comparison": "C2-C1",
+     "n": 20,
+     "too_few": false,
+     "axis1": "PROTECTED",
+     "write_p50_ms": {
+      "hl": 0.2692500000000002,
+      "ci95": [
+       0.19449999999999967,
+       0.3280000000000003
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "write_p99_ms": {
+      "hl": 2.2627500000000005,
+      "ci95": [
+       1.1989999999999998,
+       3.1654999999999998
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "err_pp": {
+      "hl": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "late250_pp": {
+      "hl": -0.004853349154644604,
+      "ci95": [
+       -0.012160494548891575,
+       0.00310628894669988
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "stall": {
+      "hl": null,
+      "ci95": null,
+      "p": 1.0,
+      "verdict": "PASS"
+     }
+    },
+    {
+     "comparison": "C3-C1",
+     "n": 20,
+     "too_few": false,
+     "axis1": "PROTECTED",
+     "write_p50_ms": {
+      "hl": 0.29000000000000026,
+      "ci95": [
+       0.1915,
+       0.34999999999999964
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "write_p99_ms": {
+      "hl": 2.1084999999999994,
+      "ci95": [
+       1.3244999999999996,
+       3.219999999999999
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "err_pp": {
+      "hl": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "late250_pp": {
+      "hl": 0.010945890388444394,
+      "ci95": [
+       0.0003333288906281562,
+       0.02499560287660098
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "stall": {
+      "hl": null,
+      "ci95": null,
+      "p": 1.0,
+      "verdict": "PASS"
+     }
+    }
+   ]
+  },
+  "d_unscheduled_restart": {
+   "rule": "any block whose primary was restarted outside the schedule or during the block",
+   "excluded_units": [
+    "A05",
+    "S00",
+    "S08",
+    "S19",
+    "s04",
+    "s05"
+   ],
+   "comparisons": [
+    {
+     "comparison": "C1-C0",
+     "n": 16,
+     "too_few": false,
+     "axis1": "PROTECTED",
+     "write_p50_ms": {
+      "hl": -0.018500000000000183,
+      "ci95": [
+       -0.11850000000000005,
+       0.09549999999999992
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "write_p99_ms": {
+      "hl": 0.3859999999999997,
+      "ci95": [
+       -0.7309999999999999,
+       1.4044999999999996
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "err_pp": {
+      "hl": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "late250_pp": {
+      "hl": -0.0024389387628957295,
+      "ci95": [
+       -0.010416549200110363,
+       0.00558459361033242
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "stall": {
+      "hl": null,
+      "ci95": null,
+      "p": 1.0,
+      "verdict": "PASS"
+     }
+    },
+    {
+     "comparison": "C2-C1",
+     "n": 17,
+     "too_few": false,
+     "axis1": "PROTECTED",
+     "write_p50_ms": {
+      "hl": 0.27000000000000046,
+      "ci95": [
+       0.20299999999999985,
+       0.3410000000000002
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "write_p99_ms": {
+      "hl": 2.0250000000000004,
+      "ci95": [
+       0.8705000000000007,
+       3.1740000000000004
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "err_pp": {
+      "hl": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "late250_pp": {
+      "hl": -0.006590043183393305,
+      "ci95": [
+       -0.015245009609407757,
+       0.002425933925755591
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "stall": {
+      "hl": null,
+      "ci95": null,
+      "p": 1.0,
+      "verdict": "PASS"
+     }
+    },
+    {
+     "comparison": "C3-C1",
+     "n": 17,
+     "too_few": false,
+     "axis1": "PROTECTED",
+     "write_p50_ms": {
+      "hl": 0.3080000000000003,
+      "ci95": [
+       0.24399999999999977,
+       0.36949999999999994
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "write_p99_ms": {
+      "hl": 2.152,
+      "ci95": [
+       1.3555000000000001,
+       3.219999999999999
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "err_pp": {
+      "hl": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "late250_pp": {
+      "hl": 0.012148559779769525,
+      "ci95": [
+       0.0007060019348924351,
+       0.02812494593500229
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "stall": {
+      "hl": null,
+      "ci95": null,
+      "p": 1.0,
+      "verdict": "PASS"
+     }
+    }
+   ]
+  },
+  "e_agent_plus_foreign": {
+   "rule": "any block with agent plus foreign host work averaging over 0.5 core",
+   "excluded_units": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "E00",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "P00",
+    "P01",
+    "P02",
+    "P04",
+    "P07",
+    "P08",
+    "S00",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "s00",
+    "s01",
+    "s02",
+    "s05"
+   ],
+   "comparisons": [
+    {
+     "comparison": "C1-C0",
+     "n": 10,
+     "too_few": false,
+     "axis1": "PROTECTED",
+     "write_p50_ms": {
+      "hl": 0.044500000000000206,
+      "ci95": [
+       -0.0990000000000002,
+       0.20199999999999996
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "write_p99_ms": {
+      "hl": 0.6109999999999998,
+      "ci95": [
+       -0.952,
+       1.756499999999999
+      ],
+      "verdict": "NON_INFERIOR"
+     },
+     "err_pp": {
+      "hl": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "late250_pp": {
+      "hl": -0.0013743804866436062,
+      "ci95": [
+       -0.010430677803712174,
+       0.013107939551709438
+      ],
+      "p": null,
+      "verdict": "PASS"
+     },
+     "stall": {
+      "hl": null,
+      "ci95": null,
+      "p": 1.0,
+      "verdict": "PASS"
+     }
+    },
+    {
+     "comparison": "C2-C1",
+     "n": 1,
+     "too_few": true,
+     "axis1": "UNKNOWN",
+     "write_p50_ms": {
+      "hl": 0.13099999999999934,
+      "ci95": [
+       null,
+       null
+      ],
+      "verdict": "UNKNOWN"
+     },
+     "write_p99_ms": {
+      "hl": -1.3699999999999992,
+      "ci95": [
+       null,
+       null
+      ],
+      "verdict": "UNKNOWN"
+     },
+     "err_pp": {
+      "hl": 0.0,
+      "ci95": [
+       null,
+       null
+      ],
+      "p": null,
+      "verdict": "NO_INTERVAL"
+     },
+     "late250_pp": {
+      "hl": -0.011127957602481534,
+      "ci95": [
+       null,
+       null
+      ],
+      "p": null,
+      "verdict": "NO_INTERVAL"
+     },
+     "stall": {
+      "hl": null,
+      "ci95": null,
+      "p": 1.0,
+      "verdict": "UNKNOWN"
+     }
+    },
+    {
+     "comparison": "C3-C1",
+     "n": 1,
+     "too_few": true,
+     "axis1": "UNKNOWN",
+     "write_p50_ms": {
+      "hl": 0.1459999999999999,
+      "ci95": [
+       null,
+       null
+      ],
+      "verdict": "UNKNOWN"
+     },
+     "write_p99_ms": {
+      "hl": 1.6310000000000002,
+      "ci95": [
+       null,
+       null
+      ],
+      "verdict": "UNKNOWN"
+     },
+     "err_pp": {
+      "hl": 0.0,
+      "ci95": [
+       null,
+       null
+      ],
+      "p": null,
+      "verdict": "NO_INTERVAL"
+     },
+     "late250_pp": {
+      "hl": 0.0020418848446138223,
+      "ci95": [
+       null,
+       null
+      ],
+      "p": null,
+      "verdict": "NO_INTERVAL"
+     },
+     "stall": {
+      "hl": null,
+      "ci95": null,
+      "p": 1.0,
+      "verdict": "UNKNOWN"
+     }
+    }
+   ]
+  }
+ },
+ "overall_incremental_claim": "PROTECTED"
+}

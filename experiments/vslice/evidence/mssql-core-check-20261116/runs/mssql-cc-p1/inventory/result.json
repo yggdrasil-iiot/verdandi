@@ -1,0 +1,1037 @@
+{
+ "source": "lot=123197 inspection=830555 defect=99461 audit=243037 cdc_tables=4 max_lsn=0x000000FB000134300003",
+ "budget": 20000,
+ "cdc_before": {
+  "capture_instances": [
+   [
+    "dbo_defect",
+    "verdandi_cdc_reader"
+   ],
+   [
+    "dbo_inspection",
+    "verdandi_cdc_reader"
+   ],
+   [
+    "dbo_lot",
+    "verdandi_cdc_reader"
+   ],
+   [
+    "dbo_mes_audit",
+    "verdandi_cdc_reader"
+   ]
+  ],
+  "jobs": [
+   [
+    "capture",
+    "1",
+    "0"
+   ],
+   [
+    "cleanup",
+    "0",
+    "4320"
+   ]
+  ]
+ },
+ "sessions_before": {},
+ "initial_sync_s": 90.2,
+ "sessions_running": {
+  "verdandi_capture": 2,
+  "verdandi_monitor": 1
+ },
+ "writer": {
+  "commits": 1501,
+  "failures": 0,
+  "next_id": 123643,
+  "type": "writer_done",
+  "utc": 1794799861506126600
+ },
+ "catch_up": {
+  "audit_txns": 1501,
+  "audit_txns_not_in_stream": 0,
+  "differ": 0,
+  "engine": "mssqlmes",
+  "extra": 0,
+  "gap_resynced": 0,
+  "gaps": 0,
+  "history_mismatch": 0,
+  "history_orphans": 0,
+  "missing": 0,
+  "raw_changes": 1057418,
+  "sink_live_rows": 1056862,
+  "sink_txns": 1501,
+  "source_rows": 1056862,
+  "state_equal": true,
+  "type": "verify",
+  "utc": 1794799898320413000
+ },
+ "catch_up_s": 36.9,
+ "reconciler": {
+  "exit": null,
+  "pass_s": 146.4,
+  "pass": {
+   "pass": 1,
+   "tables": 3,
+   "type": "reconcile_pass",
+   "utc": 1794800044768962200,
+   "version": 1
+  },
+  "granted": [
+   {
+    "after": "",
+    "governor_mode": "NORMAL",
+    "rate": 20000,
+    "reason": "GRANTED",
+    "type": "reconcile_permit_granted",
+    "utc": 1794799898775889600
+   }
+  ],
+  "denied": [],
+  "rows": 1053213,
+  "min_pass_s_at_budget": 52.7,
+  "diverged": []
+ },
+ "collector_permit": [
+  {
+   "holder": "intake-vs_inventory",
+   "reason": "initial sync",
+   "local_rate": 20000.0,
+   "type": "snapshot_permit_wait",
+   "utc": 1794799741557000000
+  },
+  {
+   "reason": "CONTROLLER_STARTING",
+   "governor_mode": "DEGRADED",
+   "type": "snapshot_permit_denied",
+   "utc": 1794799741776000000
+  },
+  {
+   "rate": 20000.0,
+   "reason": "GRANTED",
+   "governor_mode": "NORMAL",
+   "after": "CONTROLLER_STARTING",
+   "type": "snapshot_permit_granted",
+   "utc": 1794799746795000000
+  },
+  {
+   "holder": "intake-vs_inventory",
+   "type": "snapshot_permit_released",
+   "utc": 1794799827704000000
+  }
+ ],
+ "inventory_sessions_running": {
+  "verdandi_capture": 2,
+  "verdandi_monitor": 1,
+  "verdandi_reconcile": 1
+ },
+ "stop": {
+  "reconciler": {
+   "sessions_gone_s": 0.24,
+   "lease_free_s": 9.67,
+   "lease_free_s_after_kill": 9.92
+  },
+  "collector": {
+   "sessions_gone_s": 0.21
+  },
+  "controller": {
+   "monitor_sessions_before": 1,
+   "sessions_gone_s": 0.21
+  },
+  "after": {
+   "verdandi_events_15s": 0,
+   "sessions": {}
+  }
+ },
+ "inventory": {
+  "statements": {
+   "verdandi_monitor": {
+    "connections": 1,
+    "pooled_resets": 319,
+    "refused": 0,
+    "statements": 319,
+    "kinds": {
+     "cdc": 319
+    },
+    "shapes": {
+     "sql_statement_completed: SELECT CONVERT(varchar(?), MAX(start_lsn), ?), COUNT(*) FROM cdc.change_tables": {
+      "kind": "cdc",
+      "count": 319
+     }
+    },
+    "tables_read": [],
+    "objects_read": [
+     "cdc.change_tables"
+    ],
+    "sessions": 1,
+    "errors": []
+   },
+   "verdandi_capture": {
+    "connections": 119,
+    "pooled_resets": 0,
+    "refused": 1,
+    "statements": 22100,
+    "kinds": {
+     "other": 8494,
+     "read": 7676,
+     "session": 170,
+     "cdc": 5757,
+     "session_temp_write": 2,
+     "write": 1
+    },
+    "shapes": {
+     "sp_statement_completed: return @lsn_end_time": {
+      "kind": "other",
+      "count": 6262
+     },
+     "sp_statement_completed: select @lsn_end_time = tran_end_time from [cdc].[lsn_time_mapping] where start_lsn = @lsn": {
+      "kind": "read",
+      "count": 6262
+     },
+     "sp_statement_completed: SELECT MAX(start_lsn) FROM (SELECT TOP ( @P0 + ?) start_lsn FROM [verdandimes].cdc.lsn_time_mapping WHERE start_lsn >= @P1 AND tran_id <> ? ORDER BY start_lsn) as next_lsns": {
+      "kind": "cdc",
+      "count": 2613
+     },
+     "sp_statement_completed: return ?": {
+      "kind": "other",
+      "count": 751
+     },
+     "sp_statement_completed: if (isnull(is_srvrolemember(?),?) = ?) and (isnull(is_member(?),?) = ?) and (@role is not null) and (isnull(is_member(@role),?) = ?)": {
+      "kind": "other",
+      "count": 460
+     },
+     "sp_statement_completed: select @quoted_source = [sys].[fn_cdc_get_source](@capture_instance)": {
+      "kind": "cdc",
+      "count": 460
+     },
+     "sp_statement_completed: select @quoted_source = quotename(db_name()) + ? + @quoted_source": {
+      "kind": "read",
+      "count": 460
+     },
+     "sp_statement_completed: select @role = [sys].[fn_cdc_get_role](@capture_instance)": {
+      "kind": "cdc",
+      "count": 460
+     },
+     "sp_statement_completed: if exists ( select name from sys.fn_cdc_get_column_list(@capture_instance) where has_perms_by_name(@quoted_source, ?, ?, quotename(name), ?) = ? )": {
+      "kind": "cdc",
+      "count": 460
+     },
+     "sp_statement_completed: select @capture_instance = rtrim(@capture_instance)": {
+      "kind": "read",
+      "count": 288
+     },
+     "sp_statement_completed: if ([sys].[fn_cdc_has_select_access](@capture_instance) = ?)": {
+      "kind": "cdc",
+      "count": 288
+     },
+     "sp_statement_completed: if ([sys].[fn_cdc_is_range_valid](@from_lsn, @to_lsn, @capture_instance) = ?)": {
+      "kind": "cdc",
+      "count": 288
+     },
+     "sp_statement_completed: if ((@net_changes is null) or (@net_changes = ?))": {
+      "kind": "other",
+      "count": 288
+     },
+     "sp_statement_completed: if (@row_filter_option is NULL) or (lower(rtrim(ltrim(@row_filter_option))) not in (?, ?))": {
+      "kind": "other",
+      "count": 288
+     },
+     "sp_statement_completed: select @max_lsn = ?": {
+      "kind": "read",
+      "count": 205
+     },
+     "sp_statement_completed: select @max_lsn = max(start_lsn) from [cdc].[lsn_time_mapping]": {
+      "kind": "read",
+      "count": 205
+     },
+     "sp_statement_completed: return @max_lsn": {
+      "kind": "other",
+      "count": 205
+     },
+     "sp_statement_completed: select @min_lsn = ?": {
+      "kind": "read",
+      "count": 168
+     },
+     "sp_statement_completed: if (@capture_instance is null) or ([sys].[fn_cdc_has_select_access](rtrim(@capture_instance)) != ?)": {
+      "kind": "cdc",
+      "count": 168
+     },
+     "sp_statement_completed: return @min_lsn": {
+      "kind": "other",
+      "count": 168
+     },
+     "sp_statement_completed: if (@min_lsn > [sys].[fn_cdc_get_max_lsn]())": {
+      "kind": "cdc",
+      "count": 168
+     },
+     "sp_statement_completed: select @min_lsn = [sys].[fn_cdc_get_start_lsn](rtrim(@capture_instance))": {
+      "kind": "cdc",
+      "count": 168
+     },
+     "sp_statement_completed: SELECT ct.capture_instance, sys.fn_cdc_get_min_lsn(ct.capture_instance) FROM cdc.change_tables ct WHERE ct.source_object_id = OBJECT_ID( @P0 )": {
+      "kind": "cdc",
+      "count": 168
+     },
+     "sql_statement_completed: IF @@TRANCOUNT > ?": {
+      "kind": "session",
+      "count": 83
+     },
+     "sql_statement_completed: ROLLBACK TRAN": {
+      "kind": "session",
+      "count": 73
+     },
+     "sp_statement_completed: SELECT [verdandimes].sys.fn_cdc_increment_lsn( @P0 )": {
+      "kind": "cdc",
+      "count": 72
+     },
+     "sp_statement_completed: SELECT * FROM [verdandimes].cdc.change_tables WHERE start_lsn BETWEEN @P0 AND @P1": {
+      "kind": "cdc",
+      "count": 72
+     },
+     "sp_statement_completed: SELECT [__$start_lsn], [__$seqval], [__$operation], [__$update_mask], [insp_id], [lot_id], [station], [measured_at], [value], [result], TODATETIMEOFFSET([verdandimes].sys.fn_cdc_map_lsn_to_time([__$start_lsn]), DA": {
+      "kind": "cdc",
+      "count": 72
+     },
+     "sp_statement_completed: SELECT [__$start_lsn], [__$seqval], [__$operation], [__$update_mask], [lot_id], [product], [line], [started_at], [state], TODATETIMEOFFSET([verdandimes].sys.fn_cdc_map_lsn_to_time([__$start_lsn]), DATEPART(TZOFFSE": {
+      "kind": "cdc",
+      "count": 72
+     },
+     "sp_statement_completed: SELECT [__$start_lsn], [__$seqval], [__$operation], [__$update_mask], [defect_id], [lot_id], [station], [code], [qty], TODATETIMEOFFSET([verdandimes].sys.fn_cdc_map_lsn_to_time([__$start_lsn]), DATEPART(TZOFFSET,": {
+      "kind": "cdc",
+      "count": 72
+     },
+     "sp_statement_completed: SELECT [__$start_lsn], [__$seqval], [__$operation], [__$update_mask], [token], [ops], [created], TODATETIMEOFFSET([verdandimes].sys.fn_cdc_map_lsn_to_time([__$start_lsn]), DATEPART(TZOFFSET, SYSDATETIMEOFFSET()))": {
+      "kind": "cdc",
+      "count": 72
+     },
+     "sp_statement_completed: SELECT sys.fn_cdc_get_max_lsn()": {
+      "kind": "cdc",
+      "count": 36
+     },
+     "sp_statement_completed: SELECT MAX(start_lsn) FROM cdc.lsn_time_mapping WHERE tran_id <> ?": {
+      "kind": "cdc",
+      "count": 36
+     },
+     "sp_statement_completed: if @table_qualifier is not null": {
+      "kind": "other",
+      "count": 7
+     },
+     "sp_statement_completed: if db_name() <> @table_qualifier": {
+      "kind": "other",
+      "count": 7
+     },
+     "sp_statement_completed: if (charindex(?,@table_type) <> ?)": {
+      "kind": "other",
+      "count": 6
+     },
+     "sp_statement_completed: if @table_owner = ?": {
+      "kind": "other",
+      "count": 6
+     },
+     "sp_statement_completed: select @table_id = object_id(@full_table_name)": {
+      "kind": "read",
+      "count": 5
+     },
+     "sql_statement_completed: set implicit_transactions on": {
+      "kind": "session",
+      "count": 4
+     },
+     "sp_statement_completed: if @table_qualifier = ? and @table_owner = ? and @table_name = ?": {
+      "kind": "other",
+      "count": 4
+     }
+    },
+    "tables_read": [
+     "dbo.defect",
+     "dbo.inspection",
+     "dbo.lot"
+    ],
+    "objects_read": [
+     "#capture_instances",
+     "cdc.change_tables",
+     "cdc.dbo",
+     "cdc.dbo_defect_ct",
+     "cdc.dbo_i",
+     "cdc.dbo_inspection_ct",
+     "cdc.dbo_lo",
+     "cdc.dbo_lot_ct",
+     "cdc.dbo_mes",
+     "cdc.dbo_mes_audit_ct",
+     "cdc.lsn_time_mapping",
+     "sys.databases",
+     "sys.dm_cdc_log_scan_sessions",
+     "sys.dm_server_services",
+     "sys.fn_cdc_get_column_list",
+     "sys.syscolpars",
+     "verdandimes.cdc.captured_columns",
+     "verdandimes.cdc.change_tables",
+     "verdandimes.cdc.lsn_time_mapping"
+    ],
+    "sessions": 4,
+    "errors": [
+     "Caller is not authorized to initiate the requested action. DBO privileges are required."
+    ]
+   },
+   "verdandi_reconcile": {
+    "connections": 1,
+    "pooled_resets": 1,
+    "refused": 0,
+    "statements": 1295,
+    "kinds": {
+     "read": 651,
+     "session": 2,
+     "cdc": 428,
+     "other": 214
+    },
+    "shapes": {
+     "sql_statement_completed: SELECT sys.fn_cdc_get_max_lsn()": {
+      "kind": "cdc",
+      "count": 214
+     },
+     "sp_statement_completed: select @max_lsn = max(start_lsn) from [cdc].[lsn_time_mapping]": {
+      "kind": "read",
+      "count": 214
+     },
+     "sp_statement_completed: return @max_lsn": {
+      "kind": "other",
+      "count": 214
+     },
+     "sp_statement_completed: select @max_lsn = ?": {
+      "kind": "read",
+      "count": 214
+     },
+     "sql_statement_completed: SELECT MAX(start_lsn) FROM cdc.lsn_time_mapping WHERE tran_id <> ?": {
+      "kind": "cdc",
+      "count": 214
+     },
+     "sp_statement_completed: SELECT TOP (?) CAST(t.[insp_id] AS nvarchar(?)), (SELECT t.[insp_id] AS [insp_id], t.[lot_id] AS [lot_id], CONVERT(varchar(?), t.[measured_at], ?) + ? AS [measured_at], t.[result] AS [result], t.[stati": {
+      "kind": "read",
+      "count": 166
+     },
+     "sp_statement_completed: SELECT TOP (?) CAST(t.[lot_id] AS nvarchar(?)), (SELECT t.[line] AS [line], t.[lot_id] AS [lot_id], t.[product] AS [product], CONVERT(varchar(?), t.[started_at], ?) + ? AS [started_at], t.[state] AS [s": {
+      "kind": "read",
+      "count": 24
+     },
+     "sp_statement_completed: SELECT TOP (?) CAST(t.[defect_id] AS nvarchar(?)), (SELECT t.[code] AS [code], t.[defect_id] AS [defect_id], t.[lot_id] AS [lot_id], t.[qty] AS [qty], t.[station] AS [station] FOR JSON PATH, WITHOUT_ARRAY_W": {
+      "kind": "read",
+      "count": 20
+     },
+     "sp_statement_completed: SELECT c.name, TYPE_NAME(c.system_type_id), ISNULL(c.collation_name, ?) FROM sys.indexes i JOIN sys.index_columns ic ON ic.object_id = i.object_id AND ic.index_id = i.index_id JOIN sys.columns c ON c.o": {
+      "kind": "read",
+      "count": 3
+     },
+     "sp_statement_completed: SELECT c.name FROM sys.columns c WHERE c.object_id = OBJECT_ID(@p1) AND TYPE_NAME(c.system_type_id) IN (?,?,?)": {
+      "kind": "read",
+      "count": 3
+     },
+     "sql_statement_completed: SELECT TOP (?) CAST(t.[defect_id] AS nvarchar(?)), (SELECT t.[code] AS [code], t.[defect_id] AS [defect_id], t.[lot_id] AS [lot_id], t.[qty] AS [qty], t.[station] AS [station] FOR JSON PATH, WITHOUT_ARRAY_": {
+      "kind": "read",
+      "count": 2
+     },
+     "sql_statement_completed: select ?": {
+      "kind": "read",
+      "count": 1
+     },
+     "sql_statement_completed: SET TRANSACTION ISOLATION LEVEL READ COMMITTED": {
+      "kind": "session",
+      "count": 1
+     },
+     "sql_statement_completed: SET LOCK_TIMEOUT ?": {
+      "kind": "session",
+      "count": 1
+     },
+     "sp_statement_completed: SELECT StatMan([SC0]) FROM (SELECT TOP ? PERCENT [defect_id] AS [SC0] FROM [dbo].[defect] WITH (READUNCOMMITTED) ORDER BY [SC0] ) AS _MS_UPDSTATS_TBL OPTION (MAXDOP ?)": {
+      "kind": "read",
+      "count": 1
+     },
+     "sql_statement_completed: SELECT TOP (?) CAST(t.[insp_id] AS nvarchar(?)), (SELECT t.[insp_id] AS [insp_id], t.[lot_id] AS [lot_id], CONVERT(varchar(?), t.[measured_at], ?) + ? AS [measured_at], t.[result] AS [result], t.[stat": {
+      "kind": "read",
+      "count": 1
+     },
+     "sp_statement_completed: SELECT StatMan([SC0], [SB0000]) FROM (SELECT TOP ? PERCENT [SC0], step_direction([SC0]) over (order by NULL) AS [SB0000] FROM (SELECT [insp_id] AS [SC0] FROM [dbo].[inspection] TABLESAMPLE SYSTEM (?.028648e+?": {
+      "kind": "read",
+      "count": 1
+     },
+     "sql_statement_completed: SELECT TOP (?) CAST(t.[lot_id] AS nvarchar(?)), (SELECT t.[line] AS [line], t.[lot_id] AS [lot_id], t.[product] AS [product], CONVERT(varchar(?), t.[started_at], ?) + ? AS [started_at], t.[state] AS [": {
+      "kind": "read",
+      "count": 1
+     }
+    },
+    "tables_read": [
+     "dbo.defect",
+     "dbo.inspection"
+    ],
+    "objects_read": [
+     "cdc.lsn_time_mapping",
+     "sys.columns",
+     "sys.index_columns",
+     "sys.indexes"
+    ],
+    "sessions": 1,
+    "errors": []
+   }
+  },
+  "catalog": {
+   "logins": [
+    [
+     "verdandi_agent_status_login",
+     "CERTIFICATE_MAPPED_LOGIN",
+     "0",
+     "master"
+    ],
+    [
+     "verdandi_capture",
+     "SQL_LOGIN",
+     "0",
+     "verdandimes"
+    ],
+    [
+     "verdandi_monitor",
+     "SQL_LOGIN",
+     "0",
+     "verdandimes"
+    ],
+    [
+     "verdandi_reconcile",
+     "SQL_LOGIN",
+     "0",
+     "verdandimes"
+    ]
+   ],
+   "server_permissions": [
+    [
+     "verdandi_agent_status_login",
+     "GRANT",
+     "CONNECT SQL"
+    ],
+    [
+     "verdandi_agent_status_login",
+     "GRANT",
+     "VIEW SERVER STATE"
+    ],
+    [
+     "verdandi_capture",
+     "GRANT",
+     "CONNECT SQL"
+    ],
+    [
+     "verdandi_monitor",
+     "GRANT",
+     "CONNECT SQL"
+    ],
+    [
+     "verdandi_reconcile",
+     "GRANT",
+     "CONNECT SQL"
+    ]
+   ],
+   "users": [
+    [
+     "verdandi_capture",
+     "SQL_USER",
+     "dbo"
+    ],
+    [
+     "verdandi_monitor",
+     "SQL_USER",
+     "dbo"
+    ],
+    [
+     "verdandi_reconcile",
+     "SQL_USER",
+     "dbo"
+    ]
+   ],
+   "permissions": [
+    [
+     "verdandi_capture",
+     "GRANT",
+     "CONNECT",
+     "DATABASE"
+    ],
+    [
+     "verdandi_capture",
+     "GRANT",
+     "EXECUTE",
+     "dbo.verdandi_agent_running"
+    ],
+    [
+     "verdandi_capture",
+     "GRANT",
+     "SELECT",
+     "cdc.captured_columns"
+    ],
+    [
+     "verdandi_capture",
+     "GRANT",
+     "SELECT",
+     "cdc.change_tables"
+    ],
+    [
+     "verdandi_capture",
+     "GRANT",
+     "SELECT",
+     "dbo.defect"
+    ],
+    [
+     "verdandi_capture",
+     "GRANT",
+     "SELECT",
+     "dbo.inspection"
+    ],
+    [
+     "verdandi_capture",
+     "GRANT",
+     "SELECT",
+     "dbo.lot"
+    ],
+    [
+     "verdandi_capture",
+     "GRANT",
+     "SELECT",
+     "dbo.mes_audit"
+    ],
+    [
+     "verdandi_capture",
+     "GRANT",
+     "VIEW DATABASE PERFORMANCE STATE",
+     "DATABASE"
+    ],
+    [
+     "verdandi_monitor",
+     "GRANT",
+     "CONNECT",
+     "DATABASE"
+    ],
+    [
+     "verdandi_monitor",
+     "GRANT",
+     "SELECT",
+     "cdc.change_tables(capture_instance)"
+    ],
+    [
+     "verdandi_monitor",
+     "GRANT",
+     "SELECT",
+     "cdc.change_tables(start_lsn)"
+    ],
+    [
+     "verdandi_reconcile",
+     "GRANT",
+     "CONNECT",
+     "DATABASE"
+    ],
+    [
+     "verdandi_reconcile",
+     "GRANT",
+     "SELECT",
+     "dbo.defect"
+    ],
+    [
+     "verdandi_reconcile",
+     "GRANT",
+     "SELECT",
+     "dbo.inspection"
+    ],
+    [
+     "verdandi_reconcile",
+     "GRANT",
+     "SELECT",
+     "dbo.lot"
+    ]
+   ],
+   "role_memberships": [
+    [
+     "verdandi_capture",
+     "verdandi_cdc_reader"
+    ]
+   ],
+   "settings": [
+    [
+     "is_cdc_enabled",
+     "1"
+    ],
+    [
+     "recovery_model",
+     "SIMPLE"
+    ],
+    [
+     "agent_function_signed",
+     "1"
+    ]
+   ],
+   "cdc": {
+    "capture_instances": [
+     [
+      "dbo_defect",
+      "verdandi_cdc_reader"
+     ],
+     [
+      "dbo_inspection",
+      "verdandi_cdc_reader"
+     ],
+     [
+      "dbo_lot",
+      "verdandi_cdc_reader"
+     ],
+     [
+      "dbo_mes_audit",
+      "verdandi_cdc_reader"
+     ]
+    ],
+    "jobs": [
+     [
+      "capture",
+      "1",
+      "0"
+     ],
+     [
+      "cleanup",
+      "0",
+      "4320"
+     ]
+    ]
+   },
+   "sessions": {},
+   "owned_objects": 0
+  }
+ },
+ "cdc_after": {
+  "capture_instances": [
+   [
+    "dbo_defect",
+    "verdandi_cdc_reader"
+   ],
+   [
+    "dbo_inspection",
+    "verdandi_cdc_reader"
+   ],
+   [
+    "dbo_lot",
+    "verdandi_cdc_reader"
+   ],
+   [
+    "dbo_mes_audit",
+    "verdandi_cdc_reader"
+   ]
+  ],
+  "jobs": [
+   [
+    "capture",
+    "1",
+    "0"
+   ],
+   [
+    "cleanup",
+    "0",
+    "4320"
+   ]
+  ]
+ },
+ "sessions_before_withdrawal": {
+  "verdandi_capture": 1,
+  "verdandi_monitor": 1,
+  "verdandi_reconcile": 1
+ },
+ "drop_login_while_connected": {
+  "login": "verdandi_monitor",
+  "sessions_before": 1,
+  "ok": false,
+  "err": "verdandi-cdc-mssql: Msg 15434, Level 16, State 1, Server 0ad8e44909b2, Line 2\nCould not drop login 'verdandi_monitor' as the user is currently logged in.",
+  "login_exists_after": true,
+  "sessions_after_1s": 1
+ },
+ "sessions_gone_after_kill_s": 0.22,
+ "withdrawal_as_written": {
+  "steps": [
+   {
+    "db": "master",
+    "sql": "KILL 59",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "master",
+    "sql": "KILL 60",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "master",
+    "sql": "KILL 61",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "verdandimes",
+    "sql": "DROP USER IF EXISTS verdandi_capture",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "verdandimes",
+    "sql": "DROP USER IF EXISTS verdandi_reconcile",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "verdandimes",
+    "sql": "DROP USER IF EXISTS verdandi_monitor",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "verdandimes",
+    "sql": "DROP FUNCTION IF EXISTS dbo.verdandi_agent_running",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "verdandimes",
+    "sql": "IF CERT_ID('verdandi_agent_status_cert') IS NOT NULL DROP CERTIFICATE verdandi_agent_status_cert",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "master",
+    "sql": "IF SUSER_ID('verdandi_capture') IS NOT NULL DROP LOGIN verdandi_capture",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "master",
+    "sql": "IF SUSER_ID('verdandi_reconcile') IS NOT NULL DROP LOGIN verdandi_reconcile",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "master",
+    "sql": "IF SUSER_ID('verdandi_monitor') IS NOT NULL DROP LOGIN verdandi_monitor",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "master",
+    "sql": "IF SUSER_ID('verdandi_agent_status_login') IS NOT NULL DROP LOGIN verdandi_agent_status_login",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "master",
+    "sql": "IF CERT_ID('verdandi_agent_status_cert') IS NOT NULL DROP CERTIFICATE verdandi_agent_status_cert",
+    "ok": true,
+    "err": ""
+   }
+  ],
+  "residue": {
+   "logins": [],
+   "users": [],
+   "sessions": {},
+   "owned_objects": 0,
+   "agent_function": [],
+   "certificates": []
+  },
+  "left_to_dba": {
+   "capture_instances": [
+    [
+     "dbo_defect",
+     "verdandi_cdc_reader"
+    ],
+    [
+     "dbo_inspection",
+     "verdandi_cdc_reader"
+    ],
+    [
+     "dbo_lot",
+     "verdandi_cdc_reader"
+    ],
+    [
+     "dbo_mes_audit",
+     "verdandi_cdc_reader"
+    ]
+   ],
+   "jobs": [
+    [
+     "capture",
+     "1",
+     "0"
+    ],
+    [
+     "cleanup",
+     "0",
+     "4320"
+    ]
+   ]
+  }
+ },
+ "withdrawal_complete": {
+  "steps": [
+   {
+    "db": "master",
+    "sql": "KILL 59",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "master",
+    "sql": "KILL 60",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "master",
+    "sql": "KILL 61",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "verdandimes",
+    "sql": "DROP USER IF EXISTS verdandi_capture",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "verdandimes",
+    "sql": "DROP USER IF EXISTS verdandi_reconcile",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "verdandimes",
+    "sql": "DROP USER IF EXISTS verdandi_monitor",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "verdandimes",
+    "sql": "DROP FUNCTION IF EXISTS dbo.verdandi_agent_running",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "verdandimes",
+    "sql": "IF CERT_ID('verdandi_agent_status_cert') IS NOT NULL DROP CERTIFICATE verdandi_agent_status_cert",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "master",
+    "sql": "IF SUSER_ID('verdandi_capture') IS NOT NULL DROP LOGIN verdandi_capture",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "master",
+    "sql": "IF SUSER_ID('verdandi_reconcile') IS NOT NULL DROP LOGIN verdandi_reconcile",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "master",
+    "sql": "IF SUSER_ID('verdandi_monitor') IS NOT NULL DROP LOGIN verdandi_monitor",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "master",
+    "sql": "IF SUSER_ID('verdandi_agent_status_login') IS NOT NULL DROP LOGIN verdandi_agent_status_login",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "db": "master",
+    "sql": "IF CERT_ID('verdandi_agent_status_cert') IS NOT NULL DROP CERTIFICATE verdandi_agent_status_cert",
+    "ok": true,
+    "err": ""
+   }
+  ],
+  "residue": {
+   "logins": [],
+   "users": [],
+   "sessions": {},
+   "owned_objects": 0,
+   "agent_function": [],
+   "certificates": []
+  },
+  "left_to_dba": {
+   "capture_instances": [
+    [
+     "dbo_defect",
+     "verdandi_cdc_reader"
+    ],
+    [
+     "dbo_inspection",
+     "verdandi_cdc_reader"
+    ],
+    [
+     "dbo_lot",
+     "verdandi_cdc_reader"
+    ],
+    [
+     "dbo_mes_audit",
+     "verdandi_cdc_reader"
+    ]
+   ],
+   "jobs": [
+    [
+     "capture",
+     "1",
+     "0"
+    ],
+    [
+     "cleanup",
+     "0",
+     "4320"
+    ]
+   ]
+  }
+ },
+ "restored": {
+  "exit": 0,
+  "out": "accounts: verdandi_capture, verdandi_reconcile, verdandi_monitor on verdandi-cdc-mssql\n",
+  "residue_check": {
+   "logins": [
+    "verdandi_agent_status_login",
+    "verdandi_capture",
+    "verdandi_monitor",
+    "verdandi_reconcile"
+   ],
+   "users": [
+    "verdandi_capture",
+    "verdandi_monitor",
+    "verdandi_reconcile"
+   ],
+   "sessions": {},
+   "owned_objects": 0,
+   "agent_function": [
+    "verdandi_agent_running"
+   ],
+   "certificates": [
+    "master",
+    "verdandimes"
+   ]
+  }
+ },
+ "checks": {
+  "inventory_three_accounts_only": true,
+  "inventory_no_write_statement": false,
+  "inventory_reads_approved_tables_only": true,
+  "inventory_monitor_reads_no_table": true,
+  "inventory_cdc_by_capture_and_monitor_only": false,
+  "inventory_no_reader_state_by_verdandi": true,
+  "inventory_no_owned_objects": true,
+  "snapshot_granted_before_stream": true,
+  "reconciler_granted_controller_budget": true,
+  "reconciler_pass_within_budget": true,
+  "reconciler_no_divergence": true,
+  "stop_reconciler_sessions_10s": true,
+  "stop_reconciler_lease_free_15s": true,
+  "stop_collector_sessions_30s": true,
+  "stop_controller_sessions_10s": true,
+  "stop_no_source_work_after": true,
+  "withdrawal_steps_succeeded": true,
+  "withdrawal_nothing_left": true,
+  "withdrawal_cdc_left_to_dba": true,
+  "restored": true
+ },
+ "pass": false
+}

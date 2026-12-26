@@ -1,0 +1,529 @@
+[
+ {
+  "counts": "lot=140187 inspection=929940 defect=116909 audit=298715 cdc_tables=4 max_lsn=0x00000104000139100003",
+  "step": "source_before",
+  "t": 1.1
+ },
+ {
+  "seconds": 90.2,
+  "step": "initial_sync_done",
+  "t": 91.2
+ },
+ {
+  "coverage": "INITIAL_SNAPSHOT",
+  "id": "00000104000168300007-a5a859c6",
+  "manifest": "<runs>\\core371-mssqlmes\\cut\\store\\snapshots\\00000104000168300007-a5a859c6\\manifest.json",
+  "manifest_sha": "4075f56daeb57740ec8a0c5a0a712f15106ffd111f2a3094cbd0ff60c9b9a76f",
+  "objects": {
+   "dbo.defect": {
+    "bytes": 3268774,
+    "rows": 117131,
+    "sha": "96666fa2e80449c5950ce343abd3b913c0339faa04b5eaf0007ea7f00ef0cf06"
+   },
+   "dbo.inspection": {
+    "bytes": 57058902,
+    "rows": 931263,
+    "sha": "eb98fbe00c2fa52726bb90eb15ba6b34b859ae624cc71c1c72a19fe99b8a4c03"
+   },
+   "dbo.lot": {
+    "bytes": 7501009,
+    "rows": 140393,
+    "sha": "842f2d7b3e48c68115a05bf7b0a517d530d9bd822b9926b6871a298715942937"
+   }
+  },
+  "position": "00000104000168300007",
+  "sink_txns": 725,
+  "source_lsn": "00000104:00016170:0056",
+  "type": "cut",
+  "utc": 1794835867947406400,
+  "exit": 0,
+  "seconds": 9.56,
+  "phase": "live",
+  "verify": {
+   "equal": true,
+   "files_bad": 0,
+   "history_differ": 0,
+   "history_extra": 0,
+   "history_missing": 0,
+   "id": "00000104000168300007-a5a859c6",
+   "position": "00000104000168300007",
+   "rows": 1188787,
+   "type": "verify_cut",
+   "utc": 1794835883524307100
+  },
+  "step": "cut",
+  "t": 133.3
+ },
+ {
+  "coverage": "INITIAL_SNAPSHOT",
+  "id": "000001040001cb080007-a5a859c6",
+  "manifest": "<runs>\\core371-mssqlmes\\cut\\store\\snapshots\\000001040001cb080007-a5a859c6\\manifest.json",
+  "manifest_sha": "19840566a376911a93acb4532a4de98eb630a755fe28c537efd2655b352e418c",
+  "objects": {
+   "dbo.defect": {
+    "bytes": 3288614,
+    "rows": 117771,
+    "sha": "03b04374556ab651c018407e17b56622ebd87a8d49d2668330192fdfd60d5ab4"
+   },
+   "dbo.inspection": {
+    "bytes": 57276202,
+    "rows": 934803,
+    "sha": "d228b14df87f043fda4bf53cb31db07c9541151cf13190d04268e05bd70b5592"
+   },
+   "dbo.lot": {
+    "bytes": 7535053,
+    "rows": 141032,
+    "sha": "d1406f40b76b6d909da561f324ba5dac3c81556add62316f995cdd8808402697"
+   }
+  },
+  "position": "000001040001cb080007",
+  "sink_txns": 2738,
+  "source_lsn": "00000104:0001c968:0006",
+  "type": "cut",
+  "utc": 1794835908613286400,
+  "exit": 0,
+  "seconds": 10.01,
+  "phase": "live",
+  "verify": {
+   "equal": true,
+   "files_bad": 0,
+   "history_differ": 0,
+   "history_extra": 0,
+   "history_missing": 0,
+   "id": "000001040001cb080007-a5a859c6",
+   "position": "000001040001cb080007",
+   "rows": 1193606,
+   "type": "verify_cut",
+   "utc": 1794835921492463700
+  },
+  "step": "cut",
+  "t": 171.3
+ },
+ {
+  "coverage": "INITIAL_SNAPSHOT",
+  "id": "00000105000028080004-a5a859c6",
+  "manifest": "<runs>\\core371-mssqlmes\\cut\\store\\snapshots\\00000105000028080004-a5a859c6\\manifest.json",
+  "manifest_sha": "06cc0a002f9b11f0dc37154e38c4880641e44b9cbb18def8f848017763090958",
+  "objects": {
+   "dbo.defect": {
+    "bytes": 3306718,
+    "rows": 118355,
+    "sha": "8cc0efbfc28e16038199ff3f4d669d7d8f60b57d58dbb08535cce082093f677c"
+   },
+   "dbo.inspection": {
+    "bytes": 57483655,
+    "rows": 938182,
+    "sha": "c82fce8f501b0c1eee5975799b49c4d2b8943d621896f467ce7a12283a44aa34"
+   },
+   "dbo.lot": {
+    "bytes": 7565826,
+    "rows": 141610,
+    "sha": "362ed6ce00a746b5c19263506e367a5369204ea2b6255d084d3542a06aa1e5f8"
+   }
+  },
+  "position": "00000105000028080004",
+  "sink_txns": 4613,
+  "source_lsn": "00000105:000022b0:0004",
+  "type": "cut",
+  "utc": 1794835945127630000,
+  "exit": 0,
+  "seconds": 8.56,
+  "phase": "live",
+  "verify": {
+   "equal": true,
+   "files_bad": 0,
+   "history_differ": 0,
+   "history_extra": 0,
+   "history_missing": 0,
+   "id": "00000105000028080004-a5a859c6",
+   "position": "00000105000028080004",
+   "rows": 1198147,
+   "type": "verify_cut",
+   "utc": 1794835957571725300
+  },
+  "step": "cut",
+  "t": 207.4
+ },
+ {
+  "coverage": "INITIAL_SNAPSHOT",
+  "id": "00000105000082300007-a5a859c6",
+  "manifest": "<runs>\\core371-mssqlmes\\cut\\store\\snapshots\\00000105000082300007-a5a859c6\\manifest.json",
+  "manifest_sha": "75e9fab76783ac5af7a95e97a3d0499489f9eef45d0a83ef095e7c8016cab195",
+  "objects": {
+   "dbo.defect": {
+    "bytes": 3323458,
+    "rows": 118895,
+    "sha": "d175c624921b97768dc6c1f7c4b7b07c5928cd52c441a825d356e65095670812"
+   },
+   "dbo.inspection": {
+    "bytes": 57685244,
+    "rows": 941466,
+    "sha": "e17492004894bbd9ca6ca652ddca2b046597e95d658df5160fa37c33281809a1"
+   },
+   "dbo.lot": {
+    "bytes": 7596653,
+    "rows": 142189,
+    "sha": "e49f9e0cb6adf74107f06a2a0b001e767e5102613fb70271bc2edb79593f10b6"
+   }
+  },
+  "position": "00000105000082300007",
+  "sink_txns": 6446,
+  "source_lsn": "00000105:00007a30:0005",
+  "type": "cut",
+  "utc": 1794835981026350600,
+  "exit": 0,
+  "seconds": 8.38,
+  "phase": "live",
+  "verify": {
+   "equal": true,
+   "files_bad": 0,
+   "history_differ": 0,
+   "history_extra": 0,
+   "history_missing": 0,
+   "id": "00000105000082300007-a5a859c6",
+   "position": "00000105000082300007",
+   "rows": 1202550,
+   "type": "verify_cut",
+   "utc": 1794835993888546000
+  },
+  "step": "cut",
+  "t": 243.7
+ },
+ {
+  "writer": {
+   "commits": 7501,
+   "failures": 0,
+   "next_id": 142489,
+   "type": "writer_done",
+   "utc": 1794835993467840200
+  },
+  "step": "writer_done",
+  "t": 243.7
+ },
+ {
+  "seconds": 62.5,
+  "verify": {
+   "audit_txns": 7501,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "mssqlmes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 1207957,
+   "sink_live_rows": 1205043,
+   "sink_txns": 7501,
+   "source_rows": 1205043,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794836056268916000
+  },
+  "step": "caught_up",
+  "t": 306.2
+ },
+ {
+  "coverage": "INITIAL_SNAPSHOT",
+  "id": "000001050000b5900006-a5a859c6",
+  "manifest": "<runs>\\core371-mssqlmes\\cut\\store\\snapshots\\000001050000b5900006-a5a859c6\\manifest.json",
+  "manifest_sha": "1f8d56686af471217c8f78b75ef17a1bb9efd3de39d67d08e18fa06901160a83",
+  "objects": {
+   "dbo.defect": {
+    "bytes": 3334277,
+    "rows": 119244,
+    "sha": "1a578c6c4bc73a00bdda3fdee6910177bec49e01dc36613d5b11f2d0baf3439c"
+   },
+   "dbo.inspection": {
+    "bytes": 57798450,
+    "rows": 943310,
+    "sha": "730ddbe131b4c731afdd5c7128747213bbe93bde73c027123b969a77659fc92b"
+   },
+   "dbo.lot": {
+    "bytes": 7612651,
+    "rows": 142489,
+    "sha": "d6434f63f96aadb8d47645278d73eb87ebbcaa70cafda845f511da01a1f4cc8c"
+   }
+  },
+  "position": "000001050000b5900006",
+  "sink_txns": 7501,
+  "source_lsn": "00000105:0000b590:0006",
+  "type": "cut",
+  "utc": 1794836064916105700,
+  "exit": 0,
+  "seconds": 8.46,
+  "phase": "quiesced",
+  "verify": {
+   "equal": true,
+   "files_bad": 0,
+   "history_differ": 0,
+   "history_extra": 0,
+   "history_missing": 0,
+   "id": "000001050000b5900006-a5a859c6",
+   "position": "000001050000b5900006",
+   "rows": 1205043,
+   "source_differ": 0,
+   "source_extra": 0,
+   "source_missing": 0,
+   "type": "verify_cut",
+   "utc": 1794836086529532900
+  },
+  "step": "cut",
+  "t": 336.4
+ },
+ {
+  "id": "000001050000b5900006-a5a859c6",
+  "manifest": "<runs>\\core371-mssqlmes\\cut\\store\\snapshots\\000001050000b5900006-a5a859c6\\manifest.json",
+  "type": "cut_exists",
+  "utc": 1794836086823636600,
+  "exit": 0,
+  "seconds": 0.18,
+  "step": "cut_again",
+  "t": 336.6
+ },
+ {
+  "gap": {
+   "retention_status": "cdc_cleanup_to_max_lsn",
+   "max_lsn_at_stop": "0x000001050000B5900006",
+   "max_lsn_after_writer": "0x000001050000BF300008",
+   "writer": "{\"commits\":151,\"failures\":0,\"next_id\":142538,\"type\":\"writer_done\",\"utc\":1794836090321064700}",
+   "min_lsn": [
+    "dbo_defect=0x000001050000C0280004",
+    "dbo_inspection=0x000001050000C0280004",
+    "dbo_lot=0x000001050000C0280004",
+    "dbo_mes_audit=0x000001050000C0280004"
+   ]
+  },
+  "step": "slot_lost",
+  "t": 341.4
+ },
+ {
+  "exit": 77,
+  "coverage": "GAP",
+  "step": "resync_crashed",
+  "t": 449.1
+ },
+ {
+  "coverage_seq": 2,
+  "cursor": "00000105:0000b590:0006",
+  "reason": "open_gap",
+  "slot": "vs_s2",
+  "type": "cut_refused",
+  "utc": 1794836201011707700,
+  "exit": 3,
+  "seconds": 1.65,
+  "catalog_before": 5,
+  "catalog_after": 5,
+  "part_dirs": [],
+  "step": "cut_open_gap",
+  "t": 450.8
+ },
+ {
+  "seconds": 196.6,
+  "verify": {
+   "audit_txns": 0,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "mssqlmes",
+   "extra": 0,
+   "gap_resynced": 1,
+   "gaps": 1,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 2413354,
+   "sink_live_rows": 1205397,
+   "sink_txns": 7501,
+   "source_rows": 1205397,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794836397431609900
+  },
+  "step": "resynced",
+  "t": 647.4
+ },
+ {
+  "writer": {
+   "commits": 151,
+   "failures": 0,
+   "next_id": 142586,
+   "type": "writer_done",
+   "utc": 1794836400867105600
+  },
+  "step": "writer_after_resync",
+  "t": 650.6
+ },
+ {
+  "seconds": 78.4,
+  "verify": {
+   "audit_txns": 151,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "mssqlmes",
+   "extra": 0,
+   "gap_resynced": 1,
+   "gaps": 1,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 2413776,
+   "sink_live_rows": 1205763,
+   "sink_txns": 7652,
+   "source_rows": 1205763,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794836479197174900
+  },
+  "step": "caught_up_after_resync",
+  "t": 729.0
+ },
+ {
+  "coverage": "GAP_RESYNCED",
+  "id": "000001050001b7900006-a5a859c6",
+  "manifest": "<runs>\\core371-mssqlmes\\cut\\store\\snapshots\\000001050001b7900006-a5a859c6\\manifest.json",
+  "manifest_sha": "e936a06b4f6fbfecb60be62ff18887b4af86041b879a562069e9c976ba719bcc",
+  "objects": {
+   "dbo.defect": {
+    "bytes": 3337284,
+    "rows": 119341,
+    "sha": "3e9dda347cbd7232499701c49da7c561fe5f37d0dab8a1b923eecb7ff6fa2227"
+   },
+   "dbo.inspection": {
+    "bytes": 57830758,
+    "rows": 943836,
+    "sha": "64151179a751125c9c905571d95bb6659992cf6eee7ca5e31242498f7b55c65f"
+   },
+   "dbo.lot": {
+    "bytes": 7617826,
+    "rows": 142586,
+    "sha": "dfd8c5ec37a326d7472a95ffef611b5f26365733f9d468a85a3115bf74ca338b"
+   }
+  },
+  "position": "000001050001b7900006",
+  "sink_txns": 7652,
+  "source_lsn": "00000105:0001b790:0006",
+  "type": "cut",
+  "utc": 1794836490280674800,
+  "exit": 0,
+  "seconds": 11.01,
+  "phase": "after_resync",
+  "verify": {
+   "equal": true,
+   "files_bad": 0,
+   "history_differ": 0,
+   "history_extra": 0,
+   "history_missing": 0,
+   "id": "000001050001b7900006-a5a859c6",
+   "position": "000001050001b7900006",
+   "rows": 1205763,
+   "source_differ": 0,
+   "source_extra": 0,
+   "source_missing": 0,
+   "type": "verify_cut",
+   "utc": 1794836520724900100
+  },
+  "step": "cut",
+  "t": 770.7
+ },
+ {
+  "results": [
+   {
+    "equal": true,
+    "files_bad": 0,
+    "history_differ": 0,
+    "history_extra": 0,
+    "history_missing": 0,
+    "id": "00000104000168300007-a5a859c6",
+    "position": "00000104000168300007",
+    "rows": 1188787,
+    "type": "verify_cut",
+    "utc": 1794836535499999600
+   },
+   {
+    "equal": true,
+    "files_bad": 0,
+    "history_differ": 0,
+    "history_extra": 0,
+    "history_missing": 0,
+    "id": "000001040001cb080007-a5a859c6",
+    "position": "000001040001cb080007",
+    "rows": 1193606,
+    "type": "verify_cut",
+    "utc": 1794836550064365800
+   },
+   {
+    "equal": true,
+    "files_bad": 0,
+    "history_differ": 0,
+    "history_extra": 0,
+    "history_missing": 0,
+    "id": "00000105000028080004-a5a859c6",
+    "position": "00000105000028080004",
+    "rows": 1198147,
+    "type": "verify_cut",
+    "utc": 1794836564711623500
+   },
+   {
+    "equal": true,
+    "files_bad": 0,
+    "history_differ": 0,
+    "history_extra": 0,
+    "history_missing": 0,
+    "id": "00000105000082300007-a5a859c6",
+    "position": "00000105000082300007",
+    "rows": 1202550,
+    "type": "verify_cut",
+    "utc": 1794836579516404800
+   },
+   {
+    "equal": true,
+    "files_bad": 0,
+    "history_differ": 0,
+    "history_extra": 0,
+    "history_missing": 0,
+    "id": "000001050000b5900006-a5a859c6",
+    "position": "000001050000b5900006",
+    "rows": 1205043,
+    "type": "verify_cut",
+    "utc": 1794836594450664900
+   },
+   {
+    "equal": true,
+    "files_bad": 0,
+    "history_differ": 0,
+    "history_extra": 0,
+    "history_missing": 0,
+    "id": "000001050001b7900006-a5a859c6",
+    "position": "000001050001b7900006",
+    "rows": 1205763,
+    "type": "verify_cut",
+    "utc": 1794836613686914800
+   }
+  ],
+  "step": "recheck",
+  "t": 863.5
+ },
+ {
+  "counts": "lot=142586 inspection=943836 defect=119341 audit=306518 cdc_tables=4 max_lsn=0x000001050001B7900006",
+  "step": "source_after",
+  "t": 864.1
+ },
+ {
+  "cuts": 6,
+  "live_cuts": 4,
+  "all_cuts_equal": true,
+  "source_checked": [
+   "quiesced",
+   "after_resync"
+  ],
+  "repeat_returns_registered": true,
+  "open_gap_refused": true,
+  "gap_resynced": 1,
+  "recheck_equal": true,
+  "catalog_snapshots": 6,
+  "pass": true,
+  "step": "result",
+  "t": 864.1
+ }
+]

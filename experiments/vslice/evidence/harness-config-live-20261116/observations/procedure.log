@@ -1,0 +1,15 @@
+2026-11-15T22:41:09Z lock taken D:/vs/measure.lock
+2026-11-15T22:41:09Z code: 1565947 dirty=3
+2026-11-15T22:41:09Z code preflight.py sha256=559761d3205e164e
+2026-11-15T22:41:09Z code v1_supervise_oracle.py sha256=059046a75c817afa
+2026-11-15T22:41:10Z code v1_resync_approval_mysql.py sha256=cfd396a9af45d3dc
+2026-11-15T22:41:10Z bin verdandi-fanout.exe sha256=01c4e229a4b5881d
+2026-11-15T22:41:10Z bin verdandi-cdc.exe sha256=68d01bc9052337d2
+2026-11-15T22:41:10Z start v1_supervise_oracle
+2026-11-15T22:44:52Z end v1_supervise_oracle exit=0
+2026-11-15T22:44:53Z result results/v1-supervise-oracle.json copied, restored from git exit=0
+2026-11-15T22:44:53Z start v1_resync_approval_mysql
+2026-11-15T22:55:27Z end v1_resync_approval_mysql exit=0
+2026-11-15T22:55:28Z result results/v1-resync-approval-mysql.json copied, restored from git exit=0
+2026-11-15T22:55:28Z lock released exit=0
+2026-11-15T22:55:29Z collect.py exit=0

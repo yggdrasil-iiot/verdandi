@@ -1,0 +1,2 @@
+case G: exit 1; message: zstd-jni-1.5.0-2.jar is no longer in the kit; review PROJECT_LICENSE and MPL_TEXT by hand; components.json written: False
+case H: exit 1; message: zstd-jni-1.5.0-2.jar offers MPL-1.1; review its MPL-1.1 text by hand; components.json written: False

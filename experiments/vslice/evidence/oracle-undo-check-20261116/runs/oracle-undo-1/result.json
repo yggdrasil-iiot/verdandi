@@ -1,0 +1,157 @@
+{
+ "fit_rate": 20000,
+ "over_rate": 500,
+ "num_rows_before": [
+  "DEFECT=106128",
+  "INSPECTION=879767",
+  "LOT=131835"
+ ],
+ "num_rows_gathered": [
+  "DEFECT=106131",
+  "INSPECTION=879767",
+  "LOT=131835"
+ ],
+ "U1": {
+  "rate": 20000,
+  "approve_exit": 0,
+  "seconds": 15.2,
+  "supervise_running": true,
+  "permit_granted": [
+   {
+    "rate": 20000.0,
+    "reason": "GRANTED",
+    "governor_mode": "NORMAL",
+    "after": "",
+    "type": "snapshot_permit_granted",
+    "utc": 1794829324534000000
+   }
+  ],
+  "check": [
+   {
+    "tables": "VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT",
+    "rows_estimate": 1117733,
+    "tables_without_statistics": "",
+    "rate": 20000.0,
+    "estimate_s": 56,
+    "undo_retention_s": 900,
+    "tuned_undo_retention_s": 900,
+    "retention_compared_s": 900,
+    "retention_guarantee": "NOGUARANTEE",
+    "warning": "",
+    "type": "snapshot_undo_check",
+    "utc": 1794829326208000000
+   }
+  ],
+  "warning": [],
+  "check_failed": [],
+  "progress_after": 1
+ },
+ "U2": {
+  "rate": 500,
+  "approve_exit": 0,
+  "seconds": 11.2,
+  "supervise_running": true,
+  "permit_granted": [
+   {
+    "rate": 500.0,
+    "reason": "GRANTED",
+    "governor_mode": "NORMAL",
+    "after": "",
+    "type": "snapshot_permit_granted",
+    "utc": 1794829350848000000
+   }
+  ],
+  "check": [
+   {
+    "tables": "VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT",
+    "rows_estimate": 1117733,
+    "tables_without_statistics": "",
+    "rate": 500.0,
+    "estimate_s": 2236,
+    "undo_retention_s": 900,
+    "tuned_undo_retention_s": 900,
+    "retention_compared_s": 900,
+    "retention_guarantee": "NOGUARANTEE",
+    "warning": "estimate_over_retention",
+    "type": "snapshot_undo_check",
+    "utc": 1794829351823000000
+   }
+  ],
+  "warning": [
+   {
+    "warning": "estimate_over_retention",
+    "estimate_s": 2236,
+    "retention_compared_s": 900,
+    "remedy": "raise UNDO_RETENTION and the undo tablespace above the snapshot read time (rows / rate), or raise source_read_rate; gather table statistics for an estimate",
+    "type": "snapshot_undo_warning",
+    "utc": 1794829351823000000
+   }
+  ],
+  "check_failed": [],
+  "progress_after": 1
+ },
+ "num_rows_deleted": [
+  "DEFECT=null",
+  "INSPECTION=879767",
+  "LOT=131835"
+ ],
+ "U3": {
+  "rate": 20000,
+  "approve_exit": 0,
+  "seconds": 9.2,
+  "supervise_running": true,
+  "permit_granted": [
+   {
+    "rate": 20000.0,
+    "reason": "GRANTED",
+    "governor_mode": "NORMAL",
+    "after": "",
+    "type": "snapshot_permit_granted",
+    "utc": 1794829373580000000
+   }
+  ],
+  "check": [
+   {
+    "tables": "VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT",
+    "rows_estimate": 1011602,
+    "tables_without_statistics": "VERDANDIMES.DEFECT",
+    "rate": 20000.0,
+    "estimate_s": -1,
+    "undo_retention_s": 900,
+    "tuned_undo_retention_s": 900,
+    "retention_compared_s": 900,
+    "retention_guarantee": "NOGUARANTEE",
+    "warning": "no_statistics",
+    "type": "snapshot_undo_check",
+    "utc": 1794829374266000000
+   }
+  ],
+  "warning": [
+   {
+    "warning": "no_statistics",
+    "estimate_s": -1,
+    "retention_compared_s": 900,
+    "remedy": "raise UNDO_RETENTION and the undo tablespace above the snapshot read time (rows / rate), or raise source_read_rate; gather table statistics for an estimate",
+    "type": "snapshot_undo_warning",
+    "utc": 1794829374266000000
+   }
+  ],
+  "check_failed": [],
+  "progress_after": 1
+ },
+ "num_rows_after": [
+  "DEFECT=106131",
+  "INSPECTION=879767",
+  "LOT=131835"
+ ],
+ "checks": {
+  "U1_check_no_warning": true,
+  "U1_snapshot_went_on": true,
+  "U2_warning_over_retention": true,
+  "U2_snapshot_went_on": true,
+  "U3_warning_no_statistics": true,
+  "no_check_failed": true,
+  "statistics_restored": true
+ },
+ "pass": true
+}

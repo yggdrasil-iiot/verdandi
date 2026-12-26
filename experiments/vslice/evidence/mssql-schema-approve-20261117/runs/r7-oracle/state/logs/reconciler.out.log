@@ -1,0 +1,53 @@
+{"after":"","governor_mode":"PAUSED","rate":20000,"reason":"GRANTED","type":"reconcile_permit_granted","utc":1794893413801122600}
+{"behind":824,"l1":"scn 25521313","table":"VERDANDIMES.DEFECT","type":"reconcile_wait_timeout","utc":1794893474767235400}
+{"batch":4,"behind":1222,"judge_ms":563,"paced_ms":1,"pass":1,"read_ms":38,"rows":5000,"table":"VERDANDIMES.DEFECT","type":"reconcile_chunk","utc":1794893525585645000,"via":"quiet","wait_ms":49337}
+{"batch":4,"behind":1222,"judge_ms":285,"paced_ms":12,"pass":1,"read_ms":33,"rows":5000,"table":"VERDANDIMES.DEFECT","type":"reconcile_chunk","utc":1794893525980078400,"via":"quiet","wait_ms":0}
+{"batch":4,"behind":1222,"judge_ms":190,"paced_ms":16,"pass":1,"read_ms":38,"rows":5000,"table":"VERDANDIMES.DEFECT","type":"reconcile_chunk","utc":1794893526204941400,"via":"quiet","wait_ms":0}
+{"batch":4,"behind":1222,"judge_ms":504,"paced_ms":11,"pass":1,"read_ms":41,"rows":5000,"table":"VERDANDIMES.DEFECT","type":"reconcile_chunk","utc":1794893526881818500,"via":"quiet","wait_ms":0}
+{"behind":1570,"l1":"scn 25522059","table":"VERDANDIMES.DEFECT","type":"reconcile_wait_timeout","utc":1794893587989174100}
+{"behind":1975,"l1":"scn 25522464","table":"VERDANDIMES.DEFECT","type":"reconcile_wait_timeout","utc":1794893648886862800}
+{"behind":2378,"l1":"scn 25522867","table":"VERDANDIMES.DEFECT","type":"reconcile_wait_timeout","utc":1794893709877690500}
+{"batch":4,"behind":2785,"judge_ms":312,"paced_ms":1,"pass":1,"read_ms":32,"rows":5000,"table":"VERDANDIMES.DEFECT","type":"reconcile_chunk","utc":1794893717087902000,"via":"quiet","wait_ms":5697}
+{"batch":4,"behind":2785,"judge_ms":193,"paced_ms":18,"pass":1,"read_ms":35,"rows":5000,"table":"VERDANDIMES.DEFECT","type":"reconcile_chunk","utc":1794893717315273800,"via":"quiet","wait_ms":0}
+{"batch":4,"behind":2785,"judge_ms":494,"paced_ms":15,"pass":1,"read_ms":35,"rows":5000,"table":"VERDANDIMES.DEFECT","type":"reconcile_chunk","utc":1794893717872660100,"via":"quiet","wait_ms":0}
+{"batch":4,"behind":2785,"judge_ms":422,"paced_ms":15,"pass":1,"read_ms":31,"rows":5000,"table":"VERDANDIMES.DEFECT","type":"reconcile_chunk","utc":1794893718400134300,"via":"quiet","wait_ms":0}
+{"behind":2850,"l1":"scn 25523339","table":"VERDANDIMES.DEFECT","type":"reconcile_wait_timeout","utc":1794893779549526400}
+{"behind":3257,"l1":"scn 25523746","table":"VERDANDIMES.DEFECT","type":"reconcile_wait_timeout","utc":1794893840486524600}
+{"behind":3657,"l1":"scn 25524146","table":"VERDANDIMES.DEFECT","type":"reconcile_wait_timeout","utc":1794893901403616300}
+{"behind":4058,"l1":"scn 25524547","table":"VERDANDIMES.DEFECT","type":"reconcile_wait_timeout","utc":1794893962258271400}
+{"batch":4,"behind":4461,"judge_ms":739,"paced_ms":1,"pass":1,"read_ms":34,"rows":5000,"table":"VERDANDIMES.DEFECT","type":"reconcile_chunk","utc":1794894019607076800,"via":"quiet","wait_ms":55125}
+{"batch":4,"behind":4461,"judge_ms":355,"paced_ms":15,"pass":1,"read_ms":31,"rows":5000,"table":"VERDANDIMES.DEFECT","type":"reconcile_chunk","utc":1794894020121435900,"via":"quiet","wait_ms":0}
+{"batch":4,"behind":4461,"judge_ms":351,"paced_ms":18,"pass":1,"read_ms":34,"rows":5000,"table":"VERDANDIMES.DEFECT","type":"reconcile_chunk","utc":1794894020519148200,"via":"quiet","wait_ms":0}
+{"batch":4,"behind":4461,"judge_ms":314,"paced_ms":14,"pass":1,"read_ms":32,"rows":5000,"table":"VERDANDIMES.DEFECT","type":"reconcile_chunk","utc":1794894020979688800,"via":"quiet","wait_ms":0}
+{"batch":4,"behind":4861,"judge_ms":196,"paced_ms":1,"pass":1,"read_ms":50,"rows":5000,"table":"VERDANDIMES.DEFECT","type":"reconcile_chunk","utc":1794894079103748100,"via":"quiet","wait_ms":56860}
+{"batch":4,"behind":4861,"judge_ms":734,"paced_ms":0,"pass":1,"read_ms":45,"rows":5000,"table":"VERDANDIMES.DEFECT","type":"reconcile_chunk","utc":1794894079896774800,"via":"quiet","wait_ms":0}
+{"batch":4,"behind":4861,"judge_ms":295,"paced_ms":5,"pass":1,"read_ms":47,"rows":5000,"table":"VERDANDIMES.DEFECT","type":"reconcile_chunk","utc":1794894080262116700,"via":"quiet","wait_ms":0}
+{"batch":4,"behind":4861,"judge_ms":294,"paced_ms":3,"pass":1,"read_ms":52,"rows":5000,"table":"VERDANDIMES.DEFECT","type":"reconcile_chunk","utc":1794894080586091100,"via":"quiet","wait_ms":0}
+{"batch":4,"behind":5434,"judge_ms":357,"paced_ms":2,"pass":1,"read_ms":45,"rows":5000,"table":"VERDANDIMES.DEFECT","type":"reconcile_chunk","utc":1794894100369676800,"via":"quiet","wait_ms":18332}
+{"batch":4,"behind":5434,"judge_ms":410,"paced_ms":4,"pass":1,"read_ms":37,"rows":5000,"table":"VERDANDIMES.DEFECT","type":"reconcile_chunk","utc":1794894100969516700,"via":"quiet","wait_ms":0}
+{"batch":4,"behind":5434,"judge_ms":221,"paced_ms":12,"pass":1,"read_ms":34,"rows":5000,"table":"VERDANDIMES.DEFECT","type":"reconcile_chunk","utc":1794894101277251400,"via":"quiet","wait_ms":0}
+{"batch":4,"behind":5434,"judge_ms":185,"paced_ms":15,"pass":1,"read_ms":34,"rows":5000,"table":"VERDANDIMES.DEFECT","type":"reconcile_chunk","utc":1794894101486801400,"via":"quiet","wait_ms":0}
+{"batch":3,"behind":6671,"judge_ms":466,"paced_ms":3,"pass":1,"read_ms":39,"rows":5000,"table":"VERDANDIMES.DEFECT","type":"reconcile_chunk","utc":1794894127321498700,"via":"quiet","wait_ms":24445}
+{"batch":3,"behind":6671,"judge_ms":158,"paced_ms":10,"pass":1,"read_ms":44,"rows":5000,"table":"VERDANDIMES.DEFECT","type":"reconcile_chunk","utc":1794894127613419700,"via":"quiet","wait_ms":0}
+{"batch":3,"behind":6671,"judge_ms":41,"paced_ms":6,"pass":1,"read_ms":14,"rows":1286,"table":"VERDANDIMES.DEFECT","type":"reconcile_chunk","utc":1794894127685654300,"via":"quiet","wait_ms":0}
+{"behind":6852,"l1":"scn 25527341","table":"VERDANDIMES.INSPECTION","type":"reconcile_wait_timeout","utc":1794894188750409200}
+{"behind":7260,"l1":"scn 25527749","table":"VERDANDIMES.INSPECTION","type":"reconcile_wait_timeout","utc":1794894249659033000}
+{"behind":7661,"l1":"scn 25528150","table":"VERDANDIMES.INSPECTION","type":"reconcile_wait_timeout","utc":1794894310643333800}
+{"batch":4,"behind":8064,"judge_ms":236,"paced_ms":1,"pass":1,"read_ms":52,"rows":5000,"table":"VERDANDIMES.INSPECTION","type":"reconcile_chunk","utc":1794894323188647200,"via":"quiet","wait_ms":10319}
+{"batch":4,"behind":8064,"judge_ms":642,"paced_ms":0,"pass":1,"read_ms":44,"rows":5000,"table":"VERDANDIMES.INSPECTION","type":"reconcile_chunk","utc":1794894325305025400,"via":"quiet","wait_ms":0}
+{"batch":4,"behind":8064,"judge_ms":220,"paced_ms":5,"pass":1,"read_ms":44,"rows":5000,"table":"VERDANDIMES.INSPECTION","type":"reconcile_chunk","utc":1794894327001030100,"via":"quiet","wait_ms":0}
+{"batch":4,"behind":8064,"judge_ms":509,"paced_ms":6,"pass":1,"read_ms":50,"rows":5000,"table":"VERDANDIMES.INSPECTION","type":"reconcile_chunk","utc":1794894328871485600,"via":"quiet","wait_ms":0}
+{"behind":8200,"l1":"scn 25528689","table":"VERDANDIMES.INSPECTION","type":"reconcile_wait_timeout","utc":1794894390142848700}
+{"batch":4,"behind":8607,"judge_ms":342,"paced_ms":1,"pass":1,"read_ms":43,"rows":5000,"table":"VERDANDIMES.INSPECTION","type":"reconcile_chunk","utc":1794894430203204000,"via":"quiet","wait_ms":37400}
+{"batch":4,"behind":8607,"judge_ms":221,"paced_ms":6,"pass":1,"read_ms":46,"rows":5000,"table":"VERDANDIMES.INSPECTION","type":"reconcile_chunk","utc":1794894431918956900,"via":"quiet","wait_ms":0}
+{"batch":4,"behind":8607,"judge_ms":497,"paced_ms":4,"pass":1,"read_ms":42,"rows":5000,"table":"VERDANDIMES.INSPECTION","type":"reconcile_chunk","utc":1794894435158450700,"via":"quiet","wait_ms":0}
+{"batch":4,"behind":8607,"judge_ms":539,"paced_ms":9,"pass":1,"read_ms":58,"rows":5000,"table":"VERDANDIMES.INSPECTION","type":"reconcile_chunk","utc":1794894438494461700,"via":"quiet","wait_ms":0}
+{"behind":8932,"l1":"scn 25529421","table":"VERDANDIMES.INSPECTION","type":"reconcile_wait_timeout","utc":1794894499774064600}
+{"behind":9336,"l1":"scn 25529825","table":"VERDANDIMES.INSPECTION","type":"reconcile_wait_timeout","utc":1794894560751464900}
+{"behind":9740,"l1":"scn 25530229","table":"VERDANDIMES.INSPECTION","type":"reconcile_wait_timeout","utc":1794894621747903700}
+{"batch":4,"behind":10144,"judge_ms":523,"paced_ms":2,"pass":1,"read_ms":92,"rows":5000,"table":"VERDANDIMES.INSPECTION","type":"reconcile_chunk","utc":1794894631060402100,"via":"quiet","wait_ms":5497}
+{"batch":4,"behind":10144,"judge_ms":516,"paced_ms":0,"pass":1,"read_ms":77,"rows":5000,"table":"VERDANDIMES.INSPECTION","type":"reconcile_chunk","utc":1794894632346687000,"via":"quiet","wait_ms":0}
+{"batch":4,"behind":10144,"judge_ms":627,"paced_ms":0,"pass":1,"read_ms":68,"rows":5000,"table":"VERDANDIMES.INSPECTION","type":"reconcile_chunk","utc":1794894634367893100,"via":"quiet","wait_ms":0}
+{"batch":4,"behind":10144,"judge_ms":700,"paced_ms":0,"pass":1,"read_ms":308,"rows":5000,"table":"VERDANDIMES.INSPECTION","type":"reconcile_chunk","utc":1794894637239065300,"via":"quiet","wait_ms":0}
+{"behind":10254,"l1":"scn 25530743","table":"VERDANDIMES.INSPECTION","type":"reconcile_wait_timeout","utc":1794894698306648600}
+{"behind":10653,"l1":"scn 25531142","table":"VERDANDIMES.INSPECTION","type":"reconcile_wait_timeout","utc":1794894759493769700}

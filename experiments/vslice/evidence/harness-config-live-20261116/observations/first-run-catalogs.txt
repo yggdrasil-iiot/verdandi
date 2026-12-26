@@ -1,0 +1,5 @@
+store/catalog.sqlite version 1 approver v1-supervise engine oracle tables VERDANDIMES.DEFECT,VERDANDIMES.INSPECTION,VERDANDIMES.LOT
+store/catalog.sqlite version 2 approver v1-supervise engine oracle tables VERDANDIMES.DEFECT,VERDANDIMES.INSPECTION,VERDANDIMES.LOT
+store/catalog.sqlite version 3 approver v1-supervise engine oracle tables VERDANDIMES.INSPECTION,VERDANDIMES.LOT
+mysql-catalog.sqlite version 1 approver v1-supervise engine mysql tables verdandimes.defect,verdandimes.inspection,verdandimes.lot
+mysql-catalog.sqlite version 2 approver v1-supervise engine mysql tables verdandimes.inspection,verdandimes.lot

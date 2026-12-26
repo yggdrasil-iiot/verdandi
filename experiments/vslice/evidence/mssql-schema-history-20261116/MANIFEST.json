@@ -1,0 +1,3313 @@
+{
+ "bundle": "experiments/vslice/evidence/mssql-schema-history-20261116",
+ "note": "code paths are relative to the repository root",
+ "files": [
+  {
+   "path": "core371/core371-mssqlmes/budget/collector.err",
+   "bytes": 78845,
+   "sha256": "44202f83bfab62adc9ce1feb6b399e6b983154306605c99beb001ebb1dea9af8"
+  },
+  {
+   "path": "core371/core371-mssqlmes/budget/collector.jsonl",
+   "bytes": 9423,
+   "sha256": "27c126838047b9e4d2ba4ed12bd127f96d85c824917a76ca823456af02e4a548"
+  },
+  {
+   "path": "core371/core371-mssqlmes/budget/control/admission.jsonl",
+   "bytes": 2705,
+   "sha256": "a497b2c1c5e3b664f5e238f62ced6953e1d3e5519c70618779020888e74cbe00"
+  },
+  {
+   "path": "core371/core371-mssqlmes/budget/control/controller-events.jsonl",
+   "bytes": 671,
+   "sha256": "274bd0a49f1fac432f22a79122fb8f27db534c29ebd7eabb20708cc9b0b67964"
+  },
+  {
+   "path": "core371/core371-mssqlmes/budget/control/controller-owner.json",
+   "bytes": 169,
+   "sha256": "488879109ab06d72f84523bebe52a9495667d0b4da139cd2a9bf463745ce3cf9"
+  },
+  {
+   "path": "core371/core371-mssqlmes/budget/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "core371/core371-mssqlmes/budget/intake-10000.properties",
+   "bytes": 1007,
+   "sha256": "07b8d72939972a1531ebc7d7b9a51c0f182df3413af2812e7f069908df74b4ca"
+  },
+  {
+   "path": "core371/core371-mssqlmes/budget/intake-20000.properties",
+   "bytes": 1007,
+   "sha256": "3976a0a6b29016eb1bf2716873b310855c56ab2b53080650fefadff7958360dc"
+  },
+  {
+   "path": "core371/core371-mssqlmes/budget/intake-None.properties",
+   "bytes": 984,
+   "sha256": "77cae83f9503eeaeb2f88f909c8190fd7ab5f58572b6ed89c152c89894ec0fb4"
+  },
+  {
+   "path": "core371/core371-mssqlmes/budget/result.json",
+   "bytes": 1757,
+   "sha256": "1b44b4b72b10a8c9fc2ce5346c47c75e62d33efa7fa9da3be3c27adbf90af33a"
+  },
+  {
+   "path": "core371/core371-mssqlmes/budget/samples-C.json",
+   "bytes": 4057,
+   "sha256": "b73fb773d781da3fc2b0717539e58503cd2c5bac01e90f9c16405f2409f49c48"
+  },
+  {
+   "path": "core371/core371-mssqlmes/budget/samples-L.json",
+   "bytes": 3369,
+   "sha256": "7b3402b4d487f21effc8b55c08663602c8fad2e921c74d4675b4e79d49e0eef8"
+  },
+  {
+   "path": "core371/core371-mssqlmes/budget/samples-U.json",
+   "bytes": 2185,
+   "sha256": "b31ed22f8c31eb75a271edbea388e2b0998fdd2c128d1edf3c5517c992c737a1"
+  },
+  {
+   "path": "core371/core371-mssqlmes/budget/steps.json",
+   "bytes": 1935,
+   "sha256": "0bd48bda615748704c2061b4380c98e3dd1f4c0227bf3efe1f8ae2a9913b98df"
+  },
+  {
+   "path": "core371/core371-mssqlmes/budget.log",
+   "bytes": 1751,
+   "sha256": "4f9f5815a07509a376723bb7fce751748ead56c9ac74da3a72bf5ac0c8168af1"
+  },
+  {
+   "path": "core371/core371-mssqlmes/core-check.json",
+   "bytes": 6182,
+   "sha256": "c02c23771dc5847db145e8e816341676f4b2be479120bbb8909e905205788964"
+  },
+  {
+   "path": "core371/core371-mssqlmes/core-check.md",
+   "bytes": 2105,
+   "sha256": "27c7a8c8d2bae2f6a20c088de9a7114f9cb2bd844b761aff0427aa7e984697d1"
+  },
+  {
+   "path": "core371/core371-mssqlmes/cut/catchup.jsonl",
+   "bytes": 2898,
+   "sha256": "088bae265e6ccdd5d7da2c915d7dddfd30c8038e845250e83855606f824c6b5f"
+  },
+  {
+   "path": "core371/core371-mssqlmes/cut/collector.err",
+   "bytes": 77684,
+   "sha256": "484214472a35928d9570fafac0a6c572ac344cb9a5c8f00bac95e5d52689e8e1"
+  },
+  {
+   "path": "core371/core371-mssqlmes/cut/collector.jsonl",
+   "bytes": 10799,
+   "sha256": "688ec3479171a70d0924e96fc167c22246dd7f84d37bca89f0c8da821fc3cc5c"
+  },
+  {
+   "path": "core371/core371-mssqlmes/cut/result.json",
+   "bytes": 259,
+   "sha256": "0867fefd5e55c3816418e9cf44323d478102855cb41ff071e0c5fb388abbc793"
+  },
+  {
+   "path": "core371/core371-mssqlmes/cut/steps.json",
+   "bytes": 13107,
+   "sha256": "f5f04e92b2948421c6294a95deff974d5bdfd137451e8da4fff22c3c66ed024c"
+  },
+  {
+   "path": "core371/core371-mssqlmes/cut/store/snapshots/00000104000168300007-a5a859c6/manifest.json",
+   "bytes": 1787,
+   "sha256": "f564505beba955b854031ef012ea03821321d41a7a836d35ae14738fde807996"
+  },
+  {
+   "path": "core371/core371-mssqlmes/cut/store/snapshots/000001040001cb080007-a5a859c6/manifest.json",
+   "bytes": 1788,
+   "sha256": "995da119e99cd9a775fdc9a2d84a190037d6f59412a73bc5c0d0f3c68d7b11f4"
+  },
+  {
+   "path": "core371/core371-mssqlmes/cut/store/snapshots/00000105000028080004-a5a859c6/manifest.json",
+   "bytes": 1788,
+   "sha256": "3096469642b5682f9af9961a2ff76bb3cd4f2e60ecf8427b40fe1d15c5fd4629"
+  },
+  {
+   "path": "core371/core371-mssqlmes/cut/store/snapshots/00000105000082300007-a5a859c6/manifest.json",
+   "bytes": 1788,
+   "sha256": "076180bbac51726baeed6954c68cf35441fb5fd3570bad2f1eefb97e87307839"
+  },
+  {
+   "path": "core371/core371-mssqlmes/cut/store/snapshots/000001050000b5900006-a5a859c6/manifest.json",
+   "bytes": 1788,
+   "sha256": "fce3986f0e23ea411b4e0f00c03ddec64d01e35319d393b1d8a5338c79be9c6f"
+  },
+  {
+   "path": "core371/core371-mssqlmes/cut/store/snapshots/000001050001b7900006-a5a859c6/manifest.json",
+   "bytes": 1784,
+   "sha256": "fac57374d0ff0a2c9674dd4cd40e878e52a0a784c359cd6c5cc4d4d856141b8c"
+  },
+  {
+   "path": "core371/core371-mssqlmes/cut.log",
+   "bytes": 11522,
+   "sha256": "c4db546e2dbffc7c909534d111e23077511f9d377a9d2c8119a262037132cb66"
+  },
+  {
+   "path": "core371/core371-mssqlmes/inventory/catchup.jsonl",
+   "bytes": 361,
+   "sha256": "3ed8ba06f545b1c34cc81c473994ccc6a14cb010e076b2489178cbf384cef153"
+  },
+  {
+   "path": "core371/core371-mssqlmes/inventory/collector.err",
+   "bytes": 26911,
+   "sha256": "5a0f278fbfb5e84bf4b353f0d26ca00da9adb15edff38facc9ca0b2a090046a6"
+  },
+  {
+   "path": "core371/core371-mssqlmes/inventory/collector.jsonl",
+   "bytes": 4157,
+   "sha256": "8638cecdc7fba7a4133a3590cd49d00be454651e69be1b21c37d5b938dca679c"
+  },
+  {
+   "path": "core371/core371-mssqlmes/inventory/control/admission.jsonl",
+   "bytes": 3014,
+   "sha256": "61b8ca6f94e846cad07d1bd0580e62d94dfe5e362d47f0f103881272f91c42af"
+  },
+  {
+   "path": "core371/core371-mssqlmes/inventory/control/controller-events.jsonl",
+   "bytes": 785,
+   "sha256": "3797b376091f09d872c0fb00e950a72e9a869dc534fba096b48ccfdeeffd72ab"
+  },
+  {
+   "path": "core371/core371-mssqlmes/inventory/control/controller-owner.json",
+   "bytes": 172,
+   "sha256": "0f7fe1e9b9bd1ba57e0f85fd758f1a0d656fdf41def9a556cc629f804bff4693"
+  },
+  {
+   "path": "core371/core371-mssqlmes/inventory/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "core371/core371-mssqlmes/inventory/intake-approved.properties",
+   "bytes": 1328,
+   "sha256": "46cba65d18b5fa69069102321f561511d418113d02a613c3a43ff969b56221ba"
+  },
+  {
+   "path": "core371/core371-mssqlmes/inventory/inventory.md",
+   "bytes": 7304,
+   "sha256": "7a76237a1e5e185a4a7ed4c1238b312a341c5cce36cf1804bccc7da71ff77614"
+  },
+  {
+   "path": "core371/core371-mssqlmes/inventory/reconcile.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "core371/core371-mssqlmes/inventory/reconcile.jsonl",
+   "bytes": 46337,
+   "sha256": "7c5aaaf7e3cfdfcd820c2d74a46dffc0f99601d802f181d96fc365d6dcea4cdc"
+  },
+  {
+   "path": "core371/core371-mssqlmes/inventory/result.json",
+   "bytes": 24196,
+   "sha256": "a784a07e413e02f7ffcbbd73a77f165e180997efe339de01a636e7be599fd27a"
+  },
+  {
+   "path": "core371/core371-mssqlmes/inventory/steps.json",
+   "bytes": 1081,
+   "sha256": "d48bbc04a1eee2d5f44915e057c7880c11de1ce5ae570976944c85f66e3bea08"
+  },
+  {
+   "path": "core371/core371-mssqlmes/inventory.log",
+   "bytes": 1004,
+   "sha256": "0c819a6a8dea38823d488812ccaed5ae2da2a044fc55cc33635d92dabb2b2632"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/catchup.jsonl",
+   "bytes": 723,
+   "sha256": "6964e8067c7772837d9e6f0649def60c91dfeaa6102b5584f3a67bc5fd82b069"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/collector.err",
+   "bytes": 93237,
+   "sha256": "60675b6efd7130df034e75bcbac3b1fc681926895a4aed931f781b2bb0a737f5"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/collector.jsonl",
+   "bytes": 16132,
+   "sha256": "c3445bb047b2d3e0b6a8b24896fa39d51dc5b6dc1007e54ee05d8bc88583558e"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/admission.jsonl",
+   "bytes": 17670,
+   "sha256": "31014652cbf280f7f67056318b904d17baa122ed810a29b28ae15f6a952d6875"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/controller-events.jsonl",
+   "bytes": 26088,
+   "sha256": "463d66ac5323693e1ec7a8c70a61174abf1cc92f48006c53fa55229f3eac6672"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/controller-owner.json",
+   "bytes": 171,
+   "sha256": "7a759271049feb0b88b6178eed87c917ad329e329c85af0254939c712fa2ea29"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/defect_by_product-m6/work-0.json",
+   "bytes": 990,
+   "sha256": "c30995534f36b4d5f846abfff8cf6a0529a65246a565d7510f815b975a6eb48e"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/defect_by_product-m6/work-1.json",
+   "bytes": 990,
+   "sha256": "c30995534f36b4d5f846abfff8cf6a0529a65246a565d7510f815b975a6eb48e"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/defect_by_product-m6/work-2.json",
+   "bytes": 990,
+   "sha256": "c30995534f36b4d5f846abfff8cf6a0529a65246a565d7510f815b975a6eb48e"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/defect_pareto-m3/work-0.json",
+   "bytes": 630,
+   "sha256": "0437d004674121d6b0a743405276b2882287c05fbdf2474cc762a75ba1f966df"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/defect_pareto-m3/work-1.json",
+   "bytes": 630,
+   "sha256": "0437d004674121d6b0a743405276b2882287c05fbdf2474cc762a75ba1f966df"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/defect_pareto-m3/work-2.json",
+   "bytes": 630,
+   "sha256": "0437d004674121d6b0a743405276b2882287c05fbdf2474cc762a75ba1f966df"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/defect_pareto-m6/work-0.json",
+   "bytes": 630,
+   "sha256": "5c76361d5dcb2e8ba382e8549e866e348d36e4fa0d1e6d7e0d5c7297860fe312"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/defect_pareto-m6/work-1.json",
+   "bytes": 630,
+   "sha256": "5c76361d5dcb2e8ba382e8549e866e348d36e4fa0d1e6d7e0d5c7297860fe312"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/defect_pareto-m6/work-2.json",
+   "bytes": 630,
+   "sha256": "5c76361d5dcb2e8ba382e8549e866e348d36e4fa0d1e6d7e0d5c7297860fe312"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/defect_pareto-offline/work-0.json",
+   "bytes": 716,
+   "sha256": "2ac246f3f1bdcee6e9ad4f4ad1d460933470459a85af0e38e8b5385bf1a47ade"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/defect_pareto-offline-newer/work-0.json",
+   "bytes": 722,
+   "sha256": "46a72c47c4e404bd153448c890eea9848187f72ecb7cc474591603e6ff31038b"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/defect_pareto-offline-older/work-0.json",
+   "bytes": 722,
+   "sha256": "bb5023729a2be572888721a2b102da243da5a8c19dddbfcebc405c71cc8520dd"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/076efb3c29a32ed8/attempt-1-epoch-1/work.json",
+   "bytes": 2228,
+   "sha256": "b1fd4231d12f696153c54935043cc7961bff3d8e1c465f841e12b41a438428a2"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/completion.json",
+   "bytes": 279,
+   "sha256": "dcbf8aac336121bf19ad1149ae91bdef19d67ecab78891b26cb8e9118771e2c4"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/profile.json",
+   "bytes": 28200,
+   "sha256": "e99abf4e67968c6bb96824ac85635b5ffe372a5608e2251eec8c0262849bcc8c"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/work.json",
+   "bytes": 2228,
+   "sha256": "89acb2792122b6efd6f76d911cffd5a708f37e5746786e6ab19014d038bb7194"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/087ce1def7bdb63f/attempt-1-epoch-2/completion.json",
+   "bytes": 279,
+   "sha256": "3b11eb5a545eb3f33909d084d8f3010bb92220d10ef92295aef74257a6f99b80"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/087ce1def7bdb63f/attempt-1-epoch-2/profile.json",
+   "bytes": 10482,
+   "sha256": "c784a3b4f87edbd612e09c4daa7800ac5c524ff6ffe7ac7e6180cc49b1b8e26b"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/087ce1def7bdb63f/attempt-1-epoch-2/work.json",
+   "bytes": 1629,
+   "sha256": "d33f003e5ca69378f85b4db611635bae711f3035a195a48ba090d1349a22bda3"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/12e3cbe216d9be63/attempt-1-epoch-2/completion.json",
+   "bytes": 279,
+   "sha256": "065eca50b59c0639b38dd9a43fc96fee637e6c06ec6e9a370bae83d2bfdcce1d"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/12e3cbe216d9be63/attempt-1-epoch-2/profile.json",
+   "bytes": 6919,
+   "sha256": "eab535faa9c489da626e9432cda139e6c5a45530480fa08841bf091742bbb288"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/12e3cbe216d9be63/attempt-1-epoch-2/work.json",
+   "bytes": 1077,
+   "sha256": "1629c0de6a53b1f79783f7cac97519e80b74e5b0df2ff3c262770f6a98bc71d6"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/152543d3b774e1ae/attempt-1-epoch-2/completion.json",
+   "bytes": 279,
+   "sha256": "37597ef3ccfe86f9e00c2629d7ed9c67cff44d1cba897c8b67b96ef1b91ad1ec"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/152543d3b774e1ae/attempt-1-epoch-2/profile.json",
+   "bytes": 28201,
+   "sha256": "c1dd4f12dcddaa863a839d170351c58a4a69c3a15995ca6aef27bb9004fa519d"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/152543d3b774e1ae/attempt-1-epoch-2/work.json",
+   "bytes": 2219,
+   "sha256": "1c05a1a24227bc3977d751fe2350ad4c4163170a202bb08cd6356fe7214fab80"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/15b19c20fd888de3/attempt-1-epoch-2/completion.json",
+   "bytes": 279,
+   "sha256": "46556fc39f1e743bcd8f95f98f7847f1e9117483040fb96288c2953583b5a6b2"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/15b19c20fd888de3/attempt-1-epoch-2/profile.json",
+   "bytes": 6964,
+   "sha256": "3700f62da575e62ad322f73a89f785d2a6b3c617f881288466ccc0a41ed7e0dd"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/15b19c20fd888de3/attempt-1-epoch-2/work.json",
+   "bytes": 1077,
+   "sha256": "0ed3d58f7a93f84b135026f09e9594866a0243e24f723e0c703eff170dea49b0"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/28a74a61eae78399/attempt-1-epoch-2/completion.json",
+   "bytes": 279,
+   "sha256": "2bb5173c1832dcd4d3e48da500b42722199abf0ec278c565d36d74831e411eaf"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/28a74a61eae78399/attempt-1-epoch-2/profile.json",
+   "bytes": 6548,
+   "sha256": "855a3d66c447bf41786cd01d7940dd2cc958ae1e15c941a96fecccc056804814"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/28a74a61eae78399/attempt-1-epoch-2/work.json",
+   "bytes": 1036,
+   "sha256": "2d3e2b4f30d7717c6950a8b085f7e4e313a9aef55670b1048c65d38b9ef6c334"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/3cd13ecf83331531/attempt-1-epoch-2/completion.json",
+   "bytes": 279,
+   "sha256": "7cacc4e1f06f3ad191b310d5ab5671d1df78e15279b527cfe6d84892855cd5ff"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/3cd13ecf83331531/attempt-1-epoch-2/profile.json",
+   "bytes": 28162,
+   "sha256": "38051ae5a0efb458f3eaf5d3bcad37e706733f8222cef3dc984b01fadc6ed77c"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/3cd13ecf83331531/attempt-1-epoch-2/work.json",
+   "bytes": 2219,
+   "sha256": "46b9f1ac40979c5cea9834f4d984bc06456dfd86df5f803f38a2e90381204716"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/431630ff32b8d941/attempt-1-epoch-2/completion.json",
+   "bytes": 279,
+   "sha256": "eba90c0bfbe543994019336f00e5e51499f1e27ae7fed0d9244810e6171e2c40"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/431630ff32b8d941/attempt-1-epoch-2/profile.json",
+   "bytes": 10218,
+   "sha256": "0e22a04f46487d47b7b97e073e876530a0928a818b592e954bfb8441588e7b5e"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/431630ff32b8d941/attempt-1-epoch-2/work.json",
+   "bytes": 1537,
+   "sha256": "d22bfb9d6e1739bb65590448e1ebc983f6e01dae2915e05b66e9a06c5a509ca9"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/79c7f0d780a9155d/attempt-1-epoch-2/completion.json",
+   "bytes": 279,
+   "sha256": "1df2816972dbb79c286da5f67e100bf04cdf099aac0f4242f2843b726b2210fa"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/79c7f0d780a9155d/attempt-1-epoch-2/profile.json",
+   "bytes": 6964,
+   "sha256": "3776dbab0efba39a1df42f985ccd06335ab64ded5fa0662aa0091c9ac5b6bf31"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/79c7f0d780a9155d/attempt-1-epoch-2/work.json",
+   "bytes": 1162,
+   "sha256": "d15cf5af34089a8a8af10b8d2ff445c0b38fd43207fd5ebaad06cc034f4d005f"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/a216bfc25f95dbe4/attempt-1-epoch-1/work.json",
+   "bytes": 1634,
+   "sha256": "3ca79e5edcdd1c13a60c49e05a66a36bc5909530ac20649d4dc8de1ebd384c8b"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/completion.json",
+   "bytes": 279,
+   "sha256": "8d3d037cdd8ca58b63583fd9e001fa43ccc98151b7090dca415904169323ab92"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/profile.json",
+   "bytes": 10441,
+   "sha256": "998f1e7907064f856f48d779f7323da1ef137a952f32d3ce29ea5fa0ded66c78"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/work.json",
+   "bytes": 1634,
+   "sha256": "15315a76db85015a9d181efda3e6c7f833624fdbea55bc873f75c8861fb66566"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/b0ad1927ad512455/attempt-1-epoch-2/completion.json",
+   "bytes": 279,
+   "sha256": "ef640236eb37ac4eeb7e9d90ef800879584f90fcb96984fe3b897e9db3df6b28"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/b0ad1927ad512455/attempt-1-epoch-2/profile.json",
+   "bytes": 10465,
+   "sha256": "20f496147b1292ffd66cdd22a8ec4b898cf2ea288c92125f759d811812051e46"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/b0ad1927ad512455/attempt-1-epoch-2/work.json",
+   "bytes": 1629,
+   "sha256": "0c3303c71992e0247177f6211bd8e455e833ae3e8d1f399b6962cfb72af1d5f1"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/bc8638b37185529a/attempt-1-epoch-2/completion.json",
+   "bytes": 279,
+   "sha256": "b7b3e85315d25ff1743e46eff9983ac6c0389678203a03a0d16f1bd19245dac8"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/bc8638b37185529a/attempt-1-epoch-2/profile.json",
+   "bytes": 6552,
+   "sha256": "d9c7098efbd8620504c125ceb978146f4985729e38539ab608087be57a85abb7"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/bc8638b37185529a/attempt-1-epoch-2/work.json",
+   "bytes": 1132,
+   "sha256": "5cb68f36a5bb82fec08db2a5b853e9eb59f90bbb0fd71e20c073275944018274"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/df035bf2dd6c108c/attempt-1-epoch-2/completion.json",
+   "bytes": 279,
+   "sha256": "8cd497710ebfa6c631d8419e1f986a2e326a055d2b24938a6cffd20c9488c695"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/df035bf2dd6c108c/attempt-1-epoch-2/profile.json",
+   "bytes": 10440,
+   "sha256": "4452b61e0324cdc071d0f4f155be99176f8e7594ebc35228cb5f9759e0b38cdd"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/executions/df035bf2dd6c108c/attempt-1-epoch-2/work.json",
+   "bytes": 1629,
+   "sha256": "1c097244e345165e3997e25d26bb475bd4ba15f75123d93ed56b00376792bc4d"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/lot_state_mix-m6/work-0.json",
+   "bytes": 589,
+   "sha256": "2ba4e7ad6a2598fd9781e4f6bb892a7a56cbf3a37f784b83e29779ad3931d6a2"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/lot_state_mix-m6/work-1.json",
+   "bytes": 589,
+   "sha256": "2ba4e7ad6a2598fd9781e4f6bb892a7a56cbf3a37f784b83e29779ad3931d6a2"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/lot_state_mix-m6/work-2.json",
+   "bytes": 589,
+   "sha256": "2ba4e7ad6a2598fd9781e4f6bb892a7a56cbf3a37f784b83e29779ad3931d6a2"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/lot_trace-m3/work-0.json",
+   "bytes": 1552,
+   "sha256": "a6d35604eb904d6dde66e44cca48f3f7be6696b1563917d958901f9a1565141e"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/lot_trace-m3/work-1.json",
+   "bytes": 1552,
+   "sha256": "a6d35604eb904d6dde66e44cca48f3f7be6696b1563917d958901f9a1565141e"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/lot_trace-m3/work-2.json",
+   "bytes": 1552,
+   "sha256": "a6d35604eb904d6dde66e44cca48f3f7be6696b1563917d958901f9a1565141e"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/lot_trace-m6/work-0.json",
+   "bytes": 1552,
+   "sha256": "2f1e9b84c587dcc19ebdc65816d3c0ff9f25d7eb8a098ef89ded5134af6e1f26"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/lot_trace-m6/work-1.json",
+   "bytes": 1552,
+   "sha256": "2f1e9b84c587dcc19ebdc65816d3c0ff9f25d7eb8a098ef89ded5134af6e1f26"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/lot_trace-m6/work-2.json",
+   "bytes": 1552,
+   "sha256": "2f1e9b84c587dcc19ebdc65816d3c0ff9f25d7eb8a098ef89ded5134af6e1f26"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/lot_trace-worker-kill/work-0.json",
+   "bytes": 1583,
+   "sha256": "62a733fbffb6e5d1563618c8f60a27f9c3fc10e5cbe6ba468c83cf148eb113ed"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/lot_trace-worker-kill/work-1.json",
+   "bytes": 1583,
+   "sha256": "62a733fbffb6e5d1563618c8f60a27f9c3fc10e5cbe6ba468c83cf148eb113ed"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/station_yield-m6/work-0.json",
+   "bytes": 677,
+   "sha256": "9abc29e06ef64b94d965618bf655a5c5c64889448322e5e65668a6b5d25f589c"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/station_yield-m6/work-1.json",
+   "bytes": 677,
+   "sha256": "9abc29e06ef64b94d965618bf655a5c5c64889448322e5e65668a6b5d25f589c"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/station_yield-m6/work-2.json",
+   "bytes": 677,
+   "sha256": "9abc29e06ef64b94d965618bf655a5c5c64889448322e5e65668a6b5d25f589c"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/yield-controller-kill/work-0.json",
+   "bytes": 1093,
+   "sha256": "7796dfd6b73aca0d12b43c2462402aa8a89efaedd3849b0a3229b5da530ea40a"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/yield-controller-kill/work-1.json",
+   "bytes": 1093,
+   "sha256": "7796dfd6b73aca0d12b43c2462402aa8a89efaedd3849b0a3229b5da530ea40a"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/yield-m1/work-0.json",
+   "bytes": 1062,
+   "sha256": "d4e9b31cd5c53539c2a0f95f8ff00bab0bfcf1328fe1a49c63341d3c3173cc50"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/yield-m3/work-0.json",
+   "bytes": 1062,
+   "sha256": "cf2b5e5ce4b22f8ef91fdba3af73b26a52fa8282a0d9e2fc3f18e65858fa6ce4"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/control/yield-m6/work-0.json",
+   "bytes": 1062,
+   "sha256": "1b02dc881b80cac72856960bcfa2476bd2d91579c1865419d3700e1ec55e5222"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/details.json",
+   "bytes": 8550,
+   "sha256": "e1760cd9a0e503d9f572521d7be480753f4fc1e23f77582e64bccd2387b2e380"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/result.json",
+   "bytes": 1070,
+   "sha256": "41265e278f84cf14b30d8115835b66fc9df9c9453b9ea58e352a951775dd48d6"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/steps.json",
+   "bytes": 12847,
+   "sha256": "12631e0d319ec5791b1d24921afc9f49bff993fb516f148504a63f6f8bee13e8"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/store/snapshots/0000010600001df80007-a5a859c6/manifest.json",
+   "bytes": 1803,
+   "sha256": "5f079dd0241d9ff2c789924599fdba6bf16f17a792ac8f2fd01db9db18153e6f"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery/store/snapshots/00000108000034180007-a5a859c6/manifest.json",
+   "bytes": 1803,
+   "sha256": "6f46b4eed7e94f44f0f89296a5f6b9f3bef3be72f8233817eee5880c86e7fd26"
+  },
+  {
+   "path": "core371/core371-mssqlmes/recovery.log",
+   "bytes": 10986,
+   "sha256": "d18b7131f8c57ff321fcfc051095becbd6f37d0411c3e1f3edef851cd117d5a6"
+  },
+  {
+   "path": "core371/core371-mssqlmes/unit/result.json",
+   "bytes": 537,
+   "sha256": "576bbecddec4f4610fce39f26d5eaabe2740d330e981739854e37bff39f99785"
+  },
+  {
+   "path": "core371/core371-mssqlmes.log",
+   "bytes": 2360,
+   "sha256": "5943a9fa9e5a82d560c40a63976361ba960a9fba5a6517195b4639befa1889a6"
+  },
+  {
+   "path": "core371/core371-mysqlmes/budget/collector.err",
+   "bytes": 90179,
+   "sha256": "54152ec09eabec18876cb3e1020f8dcf5c705d80638391320e2d25e59bb612e1"
+  },
+  {
+   "path": "core371/core371-mysqlmes/budget/collector.jsonl",
+   "bytes": 6675,
+   "sha256": "47e6f876024063ac1d6a3a544d7a1b0e8021760db172d85c918f45fa1aab5671"
+  },
+  {
+   "path": "core371/core371-mysqlmes/budget/control/admission.jsonl",
+   "bytes": 2706,
+   "sha256": "c74ca131b86bc47beaaa6fc1712b14d73be81c510d95fa56501c6c407fc9f750"
+  },
+  {
+   "path": "core371/core371-mysqlmes/budget/control/controller-events.jsonl",
+   "bytes": 671,
+   "sha256": "12ab18eaef4f8dc926cbb3dec76c7a030a298c3c819da557891a5a2cae0808d2"
+  },
+  {
+   "path": "core371/core371-mysqlmes/budget/control/controller-owner.json",
+   "bytes": 169,
+   "sha256": "91c2579189b73b7622463bd4bd1666682a44c27dd8e1e299b4c3ef27a3ae094d"
+  },
+  {
+   "path": "core371/core371-mysqlmes/budget/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "core371/core371-mysqlmes/budget/intake-10000.properties",
+   "bytes": 647,
+   "sha256": "ca3348fe40fc91f95ccc9d5e6306dce0078a445841e00c9589e4cc64f3cd78ce"
+  },
+  {
+   "path": "core371/core371-mysqlmes/budget/intake-20000.properties",
+   "bytes": 647,
+   "sha256": "dd7826a728ff7a65f2a04703606a2574149dc4348d2d08021971396434f584c6"
+  },
+  {
+   "path": "core371/core371-mysqlmes/budget/intake-None.properties",
+   "bytes": 624,
+   "sha256": "54df9ec8312d321240f4c98c32234781a81897c26479373724faca05f6981944"
+  },
+  {
+   "path": "core371/core371-mysqlmes/budget/result.json",
+   "bytes": 1711,
+   "sha256": "0db6e09ee081b6d95e2010ae02d51b58b649fed913fe74360f77ff17c6af020e"
+  },
+  {
+   "path": "core371/core371-mysqlmes/budget/samples-C.json",
+   "bytes": 3588,
+   "sha256": "d6ba5438461b20a0f14711344727edbf380b3830504efc6dfb7636d558bc24c8"
+  },
+  {
+   "path": "core371/core371-mysqlmes/budget/samples-L.json",
+   "bytes": 3054,
+   "sha256": "9bc532696d1d717bb2e3fc768ef4ec2813e8c0d5e140aafa7c91ac8454b5f8fd"
+  },
+  {
+   "path": "core371/core371-mysqlmes/budget/samples-U.json",
+   "bytes": 1214,
+   "sha256": "30366037def6819d0fd185479cd9da60e0df49b6904f7a8d1fa8d7f5868c699f"
+  },
+  {
+   "path": "core371/core371-mysqlmes/budget/steps.json",
+   "bytes": 1888,
+   "sha256": "86e493ac525824eddfc4c90f25d169cce558103124c29e10dfaa07f671d4a86b"
+  },
+  {
+   "path": "core371/core371-mysqlmes/budget.log",
+   "bytes": 1704,
+   "sha256": "61b18aff517a07d0ece481dbf418cd6ae1c028677fa40d332117e301a1ffd770"
+  },
+  {
+   "path": "core371/core371-mysqlmes/core-check.json",
+   "bytes": 4886,
+   "sha256": "8bb6e37e2ec9ee34b8b6749bc088b73110eae08e741f7676e0da6da0a54b6719"
+  },
+  {
+   "path": "core371/core371-mysqlmes/core-check.md",
+   "bytes": 2019,
+   "sha256": "02b6a7c369a8f60129662f1d85d6bf8184907ff00f3808157439337c62289d64"
+  },
+  {
+   "path": "core371/core371-mysqlmes/cut/catchup.jsonl",
+   "bytes": 3598,
+   "sha256": "35ff1b78dc869c6bde25a9b736a8861697016ec7efa034c3ae2afc2b76863e51"
+  },
+  {
+   "path": "core371/core371-mysqlmes/cut/collector.err",
+   "bytes": 178217,
+   "sha256": "17d8238e05169a1ed33f951b636ca3d3b10eed9e80488d28399f5937e9349812"
+  },
+  {
+   "path": "core371/core371-mysqlmes/cut/collector.jsonl",
+   "bytes": 10383,
+   "sha256": "9ea98a198bb71fe428bce1afd7b0710b2101bad51a7d746ade073b0a70b32f2a"
+  },
+  {
+   "path": "core371/core371-mysqlmes/cut/result.json",
+   "bytes": 282,
+   "sha256": "dfe6d5047858a6f68f0c37b2e623acefa595532613bfb66887d782692b717762"
+  },
+  {
+   "path": "core371/core371-mysqlmes/cut/result.prev.json",
+   "bytes": 260,
+   "sha256": "70fa9b9c582a75b0e61192cd12aea208d066c9dfaca801e6dc48b909ef65a233"
+  },
+  {
+   "path": "core371/core371-mysqlmes/cut/steps.json",
+   "bytes": 12874,
+   "sha256": "edb460ca104434435c786bbafdd05115da14e9efd69656c486ceaf484553ce85"
+  },
+  {
+   "path": "core371/core371-mysqlmes/cut/store/snapshots/000000000007487b-e0582312/manifest.json",
+   "bytes": 1861,
+   "sha256": "bf1e578b47f895454f72785397f273e7a895848a621d58c6de6dc5c5d25053d7"
+  },
+  {
+   "path": "core371/core371-mysqlmes/cut/store/snapshots/0000000000074ed1-e0582312/manifest.json",
+   "bytes": 1862,
+   "sha256": "fd4d0efa338ab231271503c7cb86e9a7818e5d4ad3dd42091c27db63af8b0e00"
+  },
+  {
+   "path": "core371/core371-mysqlmes/cut/store/snapshots/0000000000075517-e0582312/manifest.json",
+   "bytes": 1862,
+   "sha256": "7e6b7d9846df5346721e98a5835c8017c6efef00bf47d85c13ab13355e1f6ace"
+  },
+  {
+   "path": "core371/core371-mysqlmes/cut/store/snapshots/0000000000075bf4-e0582312/manifest.json",
+   "bytes": 1862,
+   "sha256": "cb1d167abf54db61b5f3fbe61662d16d66826369b9533332e6eb6d765cfb6b20"
+  },
+  {
+   "path": "core371/core371-mysqlmes/cut/store/snapshots/0000000000076198-e0582312/manifest.json",
+   "bytes": 1862,
+   "sha256": "e44df3543291e433e9cb7c5fb7b6233b2083785c827924add3ffdee6fc7a2d0f"
+  },
+  {
+   "path": "core371/core371-mysqlmes/cut/store/snapshots/000000000007622e-e0582312/manifest.json",
+   "bytes": 1858,
+   "sha256": "eb37e5a7d2e81586940f88afe304449dca42bb359e2dd982c0c21a9d04406b03"
+  },
+  {
+   "path": "core371/core371-mysqlmes/cut/store/snapshots/0000000000078133-e0582312/manifest.json",
+   "bytes": 1861,
+   "sha256": "1fb8f3aa277a1922ef1aedd7fa28c69ee78d1cc0a621fd112d0be024307a7a0a"
+  },
+  {
+   "path": "core371/core371-mysqlmes/cut/store/snapshots/0000000000078913-e0582312/manifest.json",
+   "bytes": 1862,
+   "sha256": "f681e036f7c2d9ca026aecac21fe37dbf2a9ca8b7e62c947ea2206417b19d673"
+  },
+  {
+   "path": "core371/core371-mysqlmes/cut/store/snapshots/0000000000078fd1-e0582312/manifest.json",
+   "bytes": 1862,
+   "sha256": "1444cab8131da946ad96104a5e6583850e73a07da2f50f3e95481027e7ab9575"
+  },
+  {
+   "path": "core371/core371-mysqlmes/cut/store/snapshots/000000000007967f-e0582312/manifest.json",
+   "bytes": 1862,
+   "sha256": "15e5801c04a45e8eec707fc524b2eb4ab43b48aa50b0114dffdc2d46d846d345"
+  },
+  {
+   "path": "core371/core371-mysqlmes/cut/store/snapshots/0000000000079b9e-e0582312/manifest.json",
+   "bytes": 1862,
+   "sha256": "0b676372b3d7452a30395ade50497d382bc6f526880963366c4860846293c91e"
+  },
+  {
+   "path": "core371/core371-mysqlmes/cut/store/snapshots/0000000000079c35-e0582312/manifest.json",
+   "bytes": 1858,
+   "sha256": "9e60df98c69c8140dfae3ad2d919c25c1a202923a250c078a6b9d2e6949cd906"
+  },
+  {
+   "path": "core371/core371-mysqlmes/cut.log",
+   "bytes": 11314,
+   "sha256": "a4dc92e8b407fc418066ff4ae677a7648b366a4f688972762ccc0754df37e7eb"
+  },
+  {
+   "path": "core371/core371-mysqlmes/inventory/catchup.jsonl",
+   "bytes": 8712,
+   "sha256": "25164dbe42d3120b7b3e1dd2115c7e8fa90904e3e1ff5dd7dc6030c25fb0f972"
+  },
+  {
+   "path": "core371/core371-mysqlmes/inventory/collector.err",
+   "bytes": 33894,
+   "sha256": "495524b23ee643bd83099745a4a19a30bc79612f755d7b0512dff4a084a66f54"
+  },
+  {
+   "path": "core371/core371-mysqlmes/inventory/collector.jsonl",
+   "bytes": 1807,
+   "sha256": "5b6aaefced4156991499e97cb0ab3c433bacaec5ab356ada673329c5efa66e02"
+  },
+  {
+   "path": "core371/core371-mysqlmes/inventory/control/admission.jsonl",
+   "bytes": 2103,
+   "sha256": "580ca9049b2dfb594da3ef0ce848aacd756861a79645fbca77e710792f8b1d75"
+  },
+  {
+   "path": "core371/core371-mysqlmes/inventory/control/controller-events.jsonl",
+   "bytes": 785,
+   "sha256": "338699c9b9e0bf27d149be0f732fcfe74396bd6cfd5654713c379927bae95aaa"
+  },
+  {
+   "path": "core371/core371-mysqlmes/inventory/control/controller-owner.json",
+   "bytes": 172,
+   "sha256": "5f1ac889bf5d4d567f071af3c6bfae9cc5116c8270af1f39cc80a1128da5add3"
+  },
+  {
+   "path": "core371/core371-mysqlmes/inventory/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "core371/core371-mysqlmes/inventory/intake-approved.properties",
+   "bytes": 1096,
+   "sha256": "d3c826fa4d016fbfb73e1b22f2578f195c8a3ea6dbf5427482e926c59a8e6e2b"
+  },
+  {
+   "path": "core371/core371-mysqlmes/inventory/steps.json",
+   "bytes": 110,
+   "sha256": "43ff41d34a2fea0fc6f3d16e641f88fe19374c142acf4df454a1ce786f4c96a6"
+  },
+  {
+   "path": "core371/core371-mysqlmes/inventory.log",
+   "bytes": 588,
+   "sha256": "cd7c1716abc726fa9796e8481fef196e63e524840c991673fc4b97ee70c06e2b"
+  },
+  {
+   "path": "core371/core371-mysqlmes/recovery/catchup.jsonl",
+   "bytes": 361,
+   "sha256": "76ceef99a73fae361c93af131cf96323e79416d31bfb1b57ec7e7d1370d49ae3"
+  },
+  {
+   "path": "core371/core371-mysqlmes/recovery/collector.err",
+   "bytes": 205874,
+   "sha256": "57a1bfb34fb586a4febae24d5b76e683a3f6ceea357e31db07178f86db67945b"
+  },
+  {
+   "path": "core371/core371-mysqlmes/recovery/collector.jsonl",
+   "bytes": 14423,
+   "sha256": "b66297f9e525b6ac2112acff82898f66b74b3695bd97b7d3053325d6990eb85f"
+  },
+  {
+   "path": "core371/core371-mysqlmes/recovery/control/admission.jsonl",
+   "bytes": 8428,
+   "sha256": "0f9ef49ef2140f05d07bf5cc6b5f0f2b81b36a4066eb52bf51be270d51336174"
+  },
+  {
+   "path": "core371/core371-mysqlmes/recovery/control/controller-events.jsonl",
+   "bytes": 7890,
+   "sha256": "9226755979870e6a386bf9441fe3aa72cd9b9dfe9f475593656643cfe60a1663"
+  },
+  {
+   "path": "core371/core371-mysqlmes/recovery/control/controller-owner.json",
+   "bytes": 171,
+   "sha256": "6882cf80f25562e530cd2f321c92ac5a3736ee579a6707c7bec2f94e191fc276"
+  },
+  {
+   "path": "core371/core371-mysqlmes/recovery/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "core371/core371-mysqlmes/recovery/control/executions/076efb3c29a32ed8/attempt-1-epoch-1/work.json",
+   "bytes": 2239,
+   "sha256": "7d45a3c9648ecefa3bb056fc5d205e0b6c34e0e50e0c3ae01f78d613b9abf3cf"
+  },
+  {
+   "path": "core371/core371-mysqlmes/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/completion.json",
+   "bytes": 279,
+   "sha256": "5b17661d2615a89b2c758e262abe39ee5065ba90511053e209f19398e2c43bb8"
+  },
+  {
+   "path": "core371/core371-mysqlmes/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/profile.json",
+   "bytes": 28111,
+   "sha256": "19ad309b20751b2f7e0fff9423f45dd288386ab260bba537108c07431ab91493"
+  },
+  {
+   "path": "core371/core371-mysqlmes/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/work.json",
+   "bytes": 2239,
+   "sha256": "9bc2fe21822716b87246e6928be0c07beeebb72d743a7939c860dfe46ef50f1f"
+  },
+  {
+   "path": "core371/core371-mysqlmes/recovery/control/executions/a216bfc25f95dbe4/attempt-1-epoch-1/work.json",
+   "bytes": 1642,
+   "sha256": "48dd1c8cbe62b7c6a317c393cc42146e9ac7e4820698c0c1912d83bae11b038b"
+  },
+  {
+   "path": "core371/core371-mysqlmes/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/completion.json",
+   "bytes": 279,
+   "sha256": "7c78bbd3c8ad94b62047ac3ea35d6555b42bf9cb2f277de8a80691d31aba2e80"
+  },
+  {
+   "path": "core371/core371-mysqlmes/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/profile.json",
+   "bytes": 10459,
+   "sha256": "7e6bfe62a8ba99661380c731c6daa7b70800a760e19ab33966f1cc240169b4c6"
+  },
+  {
+   "path": "core371/core371-mysqlmes/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/work.json",
+   "bytes": 1642,
+   "sha256": "bd560a70c5a80a106ad2768600b465b37497029b0f1b28b7f2f3ae428dd421f7"
+  },
+  {
+   "path": "core371/core371-mysqlmes/recovery/control/lot_trace-worker-kill/work-0.json",
+   "bytes": 1594,
+   "sha256": "29875b2ef4d6054ccc1d9e8d4d874e4c65c10b630984ec6fde6ddb6e151770fc"
+  },
+  {
+   "path": "core371/core371-mysqlmes/recovery/control/lot_trace-worker-kill/work-1.json",
+   "bytes": 1594,
+   "sha256": "1b983068f2097cbaa249b7a1824c370e34a23556240da1f2af4a4d3f36b00111"
+  },
+  {
+   "path": "core371/core371-mysqlmes/recovery/control/yield-controller-kill/work-0.json",
+   "bytes": 1101,
+   "sha256": "e4898aed14e24b0ad3cc6fbc0aa39009977d171b1e663bb0f7584431d857a96c"
+  },
+  {
+   "path": "core371/core371-mysqlmes/recovery/control/yield-controller-kill/work-1.json",
+   "bytes": 1101,
+   "sha256": "e4898aed14e24b0ad3cc6fbc0aa39009977d171b1e663bb0f7584431d857a96c"
+  },
+  {
+   "path": "core371/core371-mysqlmes/recovery/steps.json",
+   "bytes": 1535,
+   "sha256": "d619a749a2a72b4a34c37ef86119013c3f15b6f5afa9647f5d80936197647214"
+  },
+  {
+   "path": "core371/core371-mysqlmes/recovery/store/snapshots/0000000000076893-e0582312/manifest.json",
+   "bytes": 1877,
+   "sha256": "9cb3830a000e294ce8827f7baecebfae4aacc4559c1bb55384671a63733901e6"
+  },
+  {
+   "path": "core371/core371-mysqlmes/recovery/store/snapshots/000000000007a343-e0582312/manifest.json",
+   "bytes": 1877,
+   "sha256": "e489fe1bbb5ecd5886a09c126b4b01f830e9e2ed28877b4abd6dd79ad24b75e6"
+  },
+  {
+   "path": "core371/core371-mysqlmes/recovery.log",
+   "bytes": 1778,
+   "sha256": "8f9d32b8c53758b223e8092f8d00d6b6cf127188736543994e9df3d490651564"
+  },
+  {
+   "path": "core371/core371-mysqlmes/unit/result.json",
+   "bytes": 555,
+   "sha256": "3024b63d3503ca9326554abcbcebd03c689dfa41ae044d09ba3cfc6046536d99"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/budget/collector.err",
+   "bytes": 90804,
+   "sha256": "7e61ba0271d007fd97a94f07f0e8e7c589f197a9f2839198774ca4e3dec4baa1"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/budget/collector.jsonl",
+   "bytes": 7189,
+   "sha256": "5a46aaf3e810a9b191551c95b2e14afaa01f8b608c1d0317add95d04936da741"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/budget/control/admission.jsonl",
+   "bytes": 2706,
+   "sha256": "f039d92d0f8af6023f90c335888e773db33e17fef25b1e33e4ee25b14ec94f50"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/budget/control/controller-events.jsonl",
+   "bytes": 671,
+   "sha256": "fb79379df33fe2e13350f7978ffa31a983e6ae8555145c6518834515158fbde8"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/budget/control/controller-owner.json",
+   "bytes": 171,
+   "sha256": "bd20b679bc0464a7e7024e01b97962b3991077a9e1546832f3e1b84e77371afd"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/budget/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/budget/intake-10000.properties",
+   "bytes": 647,
+   "sha256": "ca3348fe40fc91f95ccc9d5e6306dce0078a445841e00c9589e4cc64f3cd78ce"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/budget/intake-20000.properties",
+   "bytes": 647,
+   "sha256": "dd7826a728ff7a65f2a04703606a2574149dc4348d2d08021971396434f584c6"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/budget/intake-None.properties",
+   "bytes": 624,
+   "sha256": "54df9ec8312d321240f4c98c32234781a81897c26479373724faca05f6981944"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/budget/result.json",
+   "bytes": 1711,
+   "sha256": "8c575af7768b27e8387f4331264853721b7ffe91554afe7c57825b9e8a505863"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/budget/samples-C.json",
+   "bytes": 3833,
+   "sha256": "893fe6642a95aed2807048865a8d638d5aba2c7c69e50640d3b917f494f94078"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/budget/samples-L.json",
+   "bytes": 3213,
+   "sha256": "0e52356c424a75a7357ddf94b1a06665a76fd1f44b280fe5f2a648e9c55741b5"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/budget/samples-U.json",
+   "bytes": 1344,
+   "sha256": "324b7712c87e9ee6b1715d40caac3fe45143353471d8baa7b912d147f3282cd4"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/budget/steps.json",
+   "bytes": 1888,
+   "sha256": "7093b98d59328ffafe1c6711506b02a79c78902fe095bc934834efab8bc6e132"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/budget.log",
+   "bytes": 1704,
+   "sha256": "c118362d17dd0c20d0bf605a207650ef189af8972d12e4a416507914b460b7b1"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/core-check.json",
+   "bytes": 6171,
+   "sha256": "adbd88ae85bc6bdff6265f2804635f6920f37a82d88c88d972202046a67b76f7"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/core-check.md",
+   "bytes": 2094,
+   "sha256": "d1e594475a6c21f25ad68e9797727aec254d144fc3743df7c174a88cac66ae21"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/cut/catchup.jsonl",
+   "bytes": 1804,
+   "sha256": "370f8133fd88a1bf04611f48f03410585ad86e0d776c7b5d18ee9ddf7e4c631e"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/cut/collector.err",
+   "bytes": 89374,
+   "sha256": "b7ddf9f23cb3834325680b5f80518d8152fd5d53af302e97dcdfa734fbdcdea1"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/cut/collector.jsonl",
+   "bytes": 5244,
+   "sha256": "2888073d8092ed2e21c8f0ccf0bd6d75bb395427f215328ec8788563d19566fe"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/cut/result.json",
+   "bytes": 280,
+   "sha256": "ffa65124b39a1e79379fbea906e48720cc09fc1655306ec378afff4e7defb2f7"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/cut/steps.json",
+   "bytes": 12895,
+   "sha256": "3668e7babb32a7926ad3d26aff9861073c3bfd8ce6fb751e3a74365efc7f6455"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/cut/store/snapshots/000000000007c24b-e0582312/manifest.json",
+   "bytes": 1867,
+   "sha256": "afd83a1ec5f037dbf30d1440737128c74ab200cd4b5126e92549a40f40bc3eac"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/cut/store/snapshots/000000000007c900-e0582312/manifest.json",
+   "bytes": 1869,
+   "sha256": "e4d8516a0896e557da4aa3918faa78cc11960995c7ef2a242975db3930debf45"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/cut/store/snapshots/000000000007d10d-e0582312/manifest.json",
+   "bytes": 1869,
+   "sha256": "7d537cb34b1793788f1b243aded60728b2820fda9661a16fce734bde46e1897d"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/cut/store/snapshots/000000000007d85e-e0582312/manifest.json",
+   "bytes": 1869,
+   "sha256": "dc76df059e0000dd4327d74ff66e0e3fb9a042f57d7deea4b10db5f59aef3b0d"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/cut/store/snapshots/000000000007dcac-e0582312/manifest.json",
+   "bytes": 1869,
+   "sha256": "1fc774327923d89cf05c0d3ee8d2e01463f3b4925487aac59a201025e3fecef7"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/cut/store/snapshots/000000000007dd41-e0582312/manifest.json",
+   "bytes": 1865,
+   "sha256": "fc55ff20ff6583b32bc6e848f8cfb48814d8ebd4fa93ba0ec462a61335396936"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/cut.log",
+   "bytes": 11335,
+   "sha256": "d2cc6d3508e18151dc824454103ab78067d11721fb7a5574d6015962e633e2f9"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/inventory/catchup.jsonl",
+   "bytes": 361,
+   "sha256": "9ecdede1a82803dc25ee70709fef451171c45b910cc520dba77ad4236e96df68"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/inventory/collector.err",
+   "bytes": 30700,
+   "sha256": "ab65c90e3bcf74a4a30c1a4090f6a208be42b2a4f7ab00d7020565e1ab26b383"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/inventory/collector.jsonl",
+   "bytes": 1807,
+   "sha256": "6c1dc446e86f5d27a521de9aa1119b54f6fecf6eedd78df59a4a052aba555e20"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/inventory/control/admission.jsonl",
+   "bytes": 3035,
+   "sha256": "e8299a684255c5117a13e278f45c231e2b895ad803e30ce13cc94c2156861463"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/inventory/control/controller-events.jsonl",
+   "bytes": 785,
+   "sha256": "10a65bbf23eaaafb1185abf84ebcbe698b6d307ca4ea88e9ecd109113b080a30"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/inventory/control/controller-owner.json",
+   "bytes": 174,
+   "sha256": "b564b1f49bb028ecac7886c83c48b22ee6b5b8f1cf268162fdb834af0a802f2a"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/inventory/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/inventory/intake-approved.properties",
+   "bytes": 1096,
+   "sha256": "d3c826fa4d016fbfb73e1b22f2578f195c8a3ea6dbf5427482e926c59a8e6e2b"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/inventory/inventory.md",
+   "bytes": 5179,
+   "sha256": "f49b04441d42a6e711ead879848a8b3d8c6b594a362e77019d42add97a199d7e"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/inventory/reconcile.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/inventory/reconcile.jsonl",
+   "bytes": 42871,
+   "sha256": "a89debdaa2f9b67e341f43170e98512ccfeca44da7adca9be9495f94c0911909"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/inventory/result.json",
+   "bytes": 16064,
+   "sha256": "ffacfaa4f24d427b3dbbab9b9daee153abdfddaa2b7fc3a8174586245a24f0b8"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/inventory/steps.json",
+   "bytes": 1036,
+   "sha256": "ac5f7d61a4f7426339c50f129a48da04fc4c01416c9232817e1117c66876b3d7"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/inventory.log",
+   "bytes": 959,
+   "sha256": "72c90d946691f81d4e04ccd859a7f4531cea7c8c0a3a292559acca37b7119cb8"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/catchup.jsonl",
+   "bytes": 361,
+   "sha256": "98c7d74b6811caefd4af1e45f8532689685d3743819dffa7916690ca8a9d3fd6"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/collector.err",
+   "bytes": 103880,
+   "sha256": "b64f99c8664c59bced3c2979cb0537e23c81e72ea12005610ae48ab3993591e1"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/collector.jsonl",
+   "bytes": 9360,
+   "sha256": "2a501e5655bf4bc2e1b17c05d56acf1730aeedcdf1130647d4cae4ec44017272"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/admission.jsonl",
+   "bytes": 17532,
+   "sha256": "c868164a1a65744dea428ef8a472b60fcac3d6c2f50ff5abbb32a824f1e9dc1b"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/controller-events.jsonl",
+   "bytes": 26133,
+   "sha256": "57a02f91552bb2cfee526b0971588df5d6d5379a703649ce47ab641c585a2917"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/controller-owner.json",
+   "bytes": 173,
+   "sha256": "5a0c026cf962d994570a17f9eae362f78d42c460fdaa15af01d53dedf22e39e8"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/controller.err",
+   "bytes": 570,
+   "sha256": "881bb54db1b4452ac2f941442195b9e8eb33e0533df783ddf2e05a983730fe7e"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/defect_by_product-m6/work-0.json",
+   "bytes": 1004,
+   "sha256": "a3edf339f0a53bc21e590f29090812ec796067a2574862595f2bfbc14464db11"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/defect_by_product-m6/work-1.json",
+   "bytes": 1004,
+   "sha256": "a3edf339f0a53bc21e590f29090812ec796067a2574862595f2bfbc14464db11"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/defect_by_product-m6/work-2.json",
+   "bytes": 1004,
+   "sha256": "a3edf339f0a53bc21e590f29090812ec796067a2574862595f2bfbc14464db11"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/defect_pareto-m3/work-0.json",
+   "bytes": 638,
+   "sha256": "2d038fa2476d418d4ba3099f77c3cd93f81edc391489f4da0c56215261ec2e88"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/defect_pareto-m3/work-1.json",
+   "bytes": 638,
+   "sha256": "2d038fa2476d418d4ba3099f77c3cd93f81edc391489f4da0c56215261ec2e88"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/defect_pareto-m3/work-2.json",
+   "bytes": 638,
+   "sha256": "2d038fa2476d418d4ba3099f77c3cd93f81edc391489f4da0c56215261ec2e88"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/defect_pareto-m6/work-0.json",
+   "bytes": 638,
+   "sha256": "8eb8bc8301b24199ce17b5ab6ec558c3946a2476edb1c721b9f610ac7da4091e"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/defect_pareto-m6/work-1.json",
+   "bytes": 638,
+   "sha256": "8eb8bc8301b24199ce17b5ab6ec558c3946a2476edb1c721b9f610ac7da4091e"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/defect_pareto-m6/work-2.json",
+   "bytes": 638,
+   "sha256": "8eb8bc8301b24199ce17b5ab6ec558c3946a2476edb1c721b9f610ac7da4091e"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/defect_pareto-offline/work-0.json",
+   "bytes": 770,
+   "sha256": "3d9e75e8a84e22302d77a670a7ee69112de2afea96208cfa0e29c93636d8947a"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/defect_pareto-offline-newer/work-0.json",
+   "bytes": 776,
+   "sha256": "564d0a53b6eb3e541bfefab19713072ff6d9d913d7fc078199b1cca57ba3c38e"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/defect_pareto-offline-older/work-0.json",
+   "bytes": 776,
+   "sha256": "b95429dd6e2776448b2581d0f7a940d5954adee1f8a2e78ab89ad41f04575c36"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/076efb3c29a32ed8/attempt-1-epoch-1/work.json",
+   "bytes": 2250,
+   "sha256": "ad1a04eeb9e3efe003ed2e1f12d3d2f9c135816592ba2ca96ae8913eaeb6d6a4"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/completion.json",
+   "bytes": 281,
+   "sha256": "fc762aadfc043b026cca4efa5463d0481655510c85a048ca26b30bb643404ec6"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/profile.json",
+   "bytes": 28197,
+   "sha256": "b539f44ee82ec8fc55942dd10c0dd4aa3e55e33b3cffcfe82cdd4826e298925e"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/work.json",
+   "bytes": 2250,
+   "sha256": "1612bc70243e05b17e32a2af87d4baed321972e76c179ee43eb03530199275c4"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/087ce1def7bdb63f/attempt-1-epoch-2/completion.json",
+   "bytes": 281,
+   "sha256": "3379cafe5146efe731d10d6e9cb7d183c17fce2b1bda71e664d793707f1cce98"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/087ce1def7bdb63f/attempt-1-epoch-2/profile.json",
+   "bytes": 10463,
+   "sha256": "a1c5739dd140c033987a56d95d27d2be30ff992bb484b2dc1f9cb2e3fdb3e377"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/087ce1def7bdb63f/attempt-1-epoch-2/work.json",
+   "bytes": 1645,
+   "sha256": "9b2405079a52cd8d6b8e54891e99eb845ede4510e52ae584a5258e1d1f796677"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/12e3cbe216d9be63/attempt-1-epoch-2/completion.json",
+   "bytes": 281,
+   "sha256": "013da7000eea3f3101d035e87404611ac822dace8a17f3b7374211b03edbfbec"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/12e3cbe216d9be63/attempt-1-epoch-2/profile.json",
+   "bytes": 6881,
+   "sha256": "db0a798224521af65f2c9006df3ee9214977e2191b043c3ef6cbd8621f6b4ae5"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/12e3cbe216d9be63/attempt-1-epoch-2/work.json",
+   "bytes": 1087,
+   "sha256": "cac159cce86e0a32157945c60f0708057727f4187df424b78f37be63355f68de"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/152543d3b774e1ae/attempt-1-epoch-2/completion.json",
+   "bytes": 281,
+   "sha256": "24b14b79d68cfecc5a02db5a9832f3ddf534bca98814324c044409a8bfeb958d"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/152543d3b774e1ae/attempt-1-epoch-2/profile.json",
+   "bytes": 28238,
+   "sha256": "fd1d719608d84ac9e1f05ff915dc0d30a86d7bf2094ca91eb82349253a2f2b34"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/152543d3b774e1ae/attempt-1-epoch-2/work.json",
+   "bytes": 2241,
+   "sha256": "2ace294978f9e55d8102e9b7e5416e7a42b63fb4578c2f023e65964a523f61e8"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/15b19c20fd888de3/attempt-1-epoch-2/completion.json",
+   "bytes": 281,
+   "sha256": "771ac26160445f6a1fb0ead086279f165b01a30bed82df5e533c65d69285044e"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/15b19c20fd888de3/attempt-1-epoch-2/profile.json",
+   "bytes": 6912,
+   "sha256": "bca36d61bf3bdeae312c43bc0cf57ea9d1e6c13a442693f41965f2957a4a3c8a"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/15b19c20fd888de3/attempt-1-epoch-2/work.json",
+   "bytes": 1087,
+   "sha256": "1dcf0f65cf468b159b9dd99c77356e312f393e0aa5a4e39cab761b2330a97edf"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/28a74a61eae78399/attempt-1-epoch-2/completion.json",
+   "bytes": 281,
+   "sha256": "51ed29b254bbff934fbfce44eb2797e0daa121e62163791864a16bf823e70f68"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/28a74a61eae78399/attempt-1-epoch-2/profile.json",
+   "bytes": 6606,
+   "sha256": "5735f42145fd0616c76ca6ec972854dc600073b96b1ac68ad35e3324482411e4"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/28a74a61eae78399/attempt-1-epoch-2/work.json",
+   "bytes": 1046,
+   "sha256": "3292178481168e22f5ebcdb6f2024011f7f92b3214744027c6a9839c96ab6d80"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/3cd13ecf83331531/attempt-1-epoch-2/completion.json",
+   "bytes": 281,
+   "sha256": "d0cd957795ebcf6aef7ab184dea3722ff5c44479a14d86a28f2399d389b1b58e"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/3cd13ecf83331531/attempt-1-epoch-2/profile.json",
+   "bytes": 28254,
+   "sha256": "acefd54ca7884129d2bb5cf88b9b5ce72094b139226f2e31c99598be5a9f2b62"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/3cd13ecf83331531/attempt-1-epoch-2/work.json",
+   "bytes": 2241,
+   "sha256": "cfd3432ed64a69436fe04e3a0940801b63fdbe2432568dfe20e0cf9eb2a54e06"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/431630ff32b8d941/attempt-1-epoch-2/completion.json",
+   "bytes": 281,
+   "sha256": "5fc45083110e2c7d9a7c2d530077441af8944365ecfa8f6724977fd029c0ff19"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/431630ff32b8d941/attempt-1-epoch-2/profile.json",
+   "bytes": 10227,
+   "sha256": "5cef371d0adb8d023077b86ec78eed081029abc1fe6a6ecb2ba8bbeea728aba4"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/431630ff32b8d941/attempt-1-epoch-2/work.json",
+   "bytes": 1553,
+   "sha256": "7aaa208c11923a59c1f8ca6bff258c624200ba2bd7d8824ec238dbbfac75ef7a"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/79c7f0d780a9155d/attempt-1-epoch-2/completion.json",
+   "bytes": 281,
+   "sha256": "c7b64a243b794686c7b596602769c7aa9d64426c943dad704802f7d2c4550547"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/79c7f0d780a9155d/attempt-1-epoch-2/profile.json",
+   "bytes": 6959,
+   "sha256": "39791bb7feb161d9c815d8cb60578208b63a411afe4b8fde0df3c571ae2c6f3d"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/79c7f0d780a9155d/attempt-1-epoch-2/work.json",
+   "bytes": 1218,
+   "sha256": "dc074bf710ff45edadb36e3a38616f7a1f62b1f7a377b8851b1f608d3fca7041"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/a216bfc25f95dbe4/attempt-1-epoch-1/work.json",
+   "bytes": 1650,
+   "sha256": "5262240c03cc2d0e7edfb89ac4f95f6224a170888e634d24de435588189100bb"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/completion.json",
+   "bytes": 281,
+   "sha256": "f40d8cdfc65c33348910e409e4be6adbf50d2bf5a41e2832c85fa19852f1f882"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/profile.json",
+   "bytes": 10469,
+   "sha256": "6056c12fd07462dc924bdc3670008e73a0653cf03481124f6674b01dec7716fb"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/work.json",
+   "bytes": 1650,
+   "sha256": "f815b75d4fe3500bb2351ed96e5bda9e41c32c9088e6e4b025cbb8b031d77ed8"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/b0ad1927ad512455/attempt-1-epoch-2/completion.json",
+   "bytes": 281,
+   "sha256": "5795461072ee8c720676d8d9956953539501f5fb9dd374b262f916424dd39ce1"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/b0ad1927ad512455/attempt-1-epoch-2/profile.json",
+   "bytes": 10460,
+   "sha256": "3f90b2417bec2ef43eefdbc308a37ceab731a8d764c1ed302f0ec8b2d0ccc7e5"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/b0ad1927ad512455/attempt-1-epoch-2/work.json",
+   "bytes": 1645,
+   "sha256": "8b66915268d00c3f4ba9c3be4cd2e789cd1b5c00587db020874b1b4288f758aa"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/bc8638b37185529a/attempt-1-epoch-2/completion.json",
+   "bytes": 281,
+   "sha256": "ac6816811448383c189204a5191d893963285c3baecd527b20a0e05cdd4a3433"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/bc8638b37185529a/attempt-1-epoch-2/profile.json",
+   "bytes": 6645,
+   "sha256": "e70fcd2d259ab9a213a5d35fa060d9bd3d0c092ad7aeffc9ef6422b25cdf3188"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/bc8638b37185529a/attempt-1-epoch-2/work.json",
+   "bytes": 1142,
+   "sha256": "e504c0830f408bbfd690d790cffbe771f6b0b75254ccd097571cde5441836add"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/df035bf2dd6c108c/attempt-1-epoch-2/completion.json",
+   "bytes": 281,
+   "sha256": "4d28ae48ee789078940d4937738681d8f80119e5a3f3314251000f02b7d0149d"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/df035bf2dd6c108c/attempt-1-epoch-2/profile.json",
+   "bytes": 10475,
+   "sha256": "6fc19667e2e982adbd1dfb86e2539f7162ef9ee1d6dfaf9b4e377c37fa5b6e38"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/executions/df035bf2dd6c108c/attempt-1-epoch-2/work.json",
+   "bytes": 1645,
+   "sha256": "ad1fbece23880064cf040e3b31baaa8edf775d64934402762f4a1c8bfe019835"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/lot_state_mix-m6/work-0.json",
+   "bytes": 597,
+   "sha256": "d97f4ec6803796dc8332508c42d45a76bf74e3cd6829e65992c4bd9013160def"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/lot_state_mix-m6/work-1.json",
+   "bytes": 597,
+   "sha256": "d97f4ec6803796dc8332508c42d45a76bf74e3cd6829e65992c4bd9013160def"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/lot_state_mix-m6/work-2.json",
+   "bytes": 597,
+   "sha256": "d97f4ec6803796dc8332508c42d45a76bf74e3cd6829e65992c4bd9013160def"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/lot_trace-m3/work-0.json",
+   "bytes": 1572,
+   "sha256": "8b5ed3308690962fe54e72bacbc0ecede6e9af78177546f49e2d851d45fd3c63"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/lot_trace-m3/work-1.json",
+   "bytes": 1572,
+   "sha256": "8b5ed3308690962fe54e72bacbc0ecede6e9af78177546f49e2d851d45fd3c63"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/lot_trace-m3/work-2.json",
+   "bytes": 1572,
+   "sha256": "8b5ed3308690962fe54e72bacbc0ecede6e9af78177546f49e2d851d45fd3c63"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/lot_trace-m6/work-0.json",
+   "bytes": 1572,
+   "sha256": "f1e493fe385f8f0ba5c7db1a3506cdea7bd5dba19d42ac9595775809126de1b3"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/lot_trace-m6/work-1.json",
+   "bytes": 1572,
+   "sha256": "f1e493fe385f8f0ba5c7db1a3506cdea7bd5dba19d42ac9595775809126de1b3"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/lot_trace-m6/work-2.json",
+   "bytes": 1572,
+   "sha256": "f1e493fe385f8f0ba5c7db1a3506cdea7bd5dba19d42ac9595775809126de1b3"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/lot_trace-worker-kill/work-0.json",
+   "bytes": 1603,
+   "sha256": "c6e3d5766ac08f24a4b050fea1104d2791f68d2d43918f1966ec67ba183621e5"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/station_yield-m6/work-0.json",
+   "bytes": 685,
+   "sha256": "de871b76db33c146f11e0926c5038df2760488cdf6c57b24054e449a4245caea"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/station_yield-m6/work-1.json",
+   "bytes": 685,
+   "sha256": "de871b76db33c146f11e0926c5038df2760488cdf6c57b24054e449a4245caea"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/station_yield-m6/work-2.json",
+   "bytes": 685,
+   "sha256": "de871b76db33c146f11e0926c5038df2760488cdf6c57b24054e449a4245caea"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/yield-controller-kill/work-0.json",
+   "bytes": 1107,
+   "sha256": "44f3584b2b70e625cccec797a29d70b6826ec0feb6d5791bdc00fc2cf9bc74ba"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/yield-controller-kill/work-1.json",
+   "bytes": 1107,
+   "sha256": "44f3584b2b70e625cccec797a29d70b6826ec0feb6d5791bdc00fc2cf9bc74ba"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/yield-m1/work-0.json",
+   "bytes": 1076,
+   "sha256": "a6ef85a5933a97bbec9d1321b9b7a15046556a49f1a5c3acab02797e14bfb7e8"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/yield-m3/work-0.json",
+   "bytes": 1076,
+   "sha256": "a9935078b9205add64ea8cbf883c6cf6a288576d2120c2a766e136ef01bb12ae"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/control/yield-m6/work-0.json",
+   "bytes": 1076,
+   "sha256": "1f678ac1b2a6498082fe1a4a0dc74e70a55d5e790c972ed34fe64a8fd1ce7c4d"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/details.json",
+   "bytes": 7164,
+   "sha256": "411c818717a6b94cde9e42acdffe76b29637032daee3921eeef83d1c991ec410"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/result.json",
+   "bytes": 944,
+   "sha256": "0f3df0dfb8b765dfa3cd555ee7e140d2bd27e0103fe21455a2c1fbe3670e225a"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/steps.json",
+   "bytes": 11408,
+   "sha256": "2a743df1055a15fee63a8060216045ae2e3e6babdfb54c95620ab06b4a9f4c1a"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/store/snapshots/000000000007e44c-e0582312/manifest.json",
+   "bytes": 1884,
+   "sha256": "b866a6f7c077b601ce6839bdb89900a11396fe86c1c9009da28b535a307b3d8d"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery/store/snapshots/000000000007fa8e-e0582312/manifest.json",
+   "bytes": 1884,
+   "sha256": "9d5839a2f2081a0f6e67613182066a08454598bb68fec5237ef7c5ed49952740"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/recovery.log",
+   "bytes": 9940,
+   "sha256": "35be961fba19f3baa3815ec557901870e27ada52ec657dbcf4a8a85aba71fbe7"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2/unit/result.json",
+   "bytes": 555,
+   "sha256": "c7d6fbb61fa252433ad55d6490fadc6db534f289686f4e2fcda56d26b3ecc0de"
+  },
+  {
+   "path": "core371/core371-mysqlmes-2.log",
+   "bytes": 2349,
+   "sha256": "b3cc65b9426d46c31deb66b847e89ddeb29a5c5a390478a9064a5975ab7c1c4e"
+  },
+  {
+   "path": "core371/core371-mysqlmes-rerun.log",
+   "bytes": 2178,
+   "sha256": "4f307eb21701f36bf37f5da20e29a1ff50d3d24a429ebe5e85abdbbbb54f97b4"
+  },
+  {
+   "path": "core371/core371-mysqlmes.log",
+   "bytes": 2270,
+   "sha256": "3589e875a2de1a7e79e2b9950ab73a361acf140478430f571b346a0dd47a7a76"
+  },
+  {
+   "path": "core371/core371-oraclemes/budget/collector.err",
+   "bytes": 80052,
+   "sha256": "ce50aee69c02f37a892fd2374a44ad366dd7686ff4d1d114fa800c9ee786e285"
+  },
+  {
+   "path": "core371/core371-oraclemes/budget/collector.jsonl",
+   "bytes": 9596,
+   "sha256": "7c8c0eabb1169f9fac12078b0447dc8a1d75bdf9b9033d9c515403b6e36390d2"
+  },
+  {
+   "path": "core371/core371-oraclemes/budget/control/admission.jsonl",
+   "bytes": 2706,
+   "sha256": "78abc21888078add0095a9cf2d4738c7363fa656de122ae0e8e2c802fef79267"
+  },
+  {
+   "path": "core371/core371-oraclemes/budget/control/controller-events.jsonl",
+   "bytes": 671,
+   "sha256": "90e0ce97dbcfcf675f49c67081e2f145c29dffdb6ad1c1d61674fc7702b838d5"
+  },
+  {
+   "path": "core371/core371-oraclemes/budget/control/controller-owner.json",
+   "bytes": 170,
+   "sha256": "856572a7244235efa522e7476e89bada29ee74a07ee5126a52ab50a84f0023d5"
+  },
+  {
+   "path": "core371/core371-oraclemes/budget/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "core371/core371-oraclemes/budget/intake-10000.properties",
+   "bytes": 1076,
+   "sha256": "4e099a68095e4ede02ac23abeef703e0e773ac497e382c1903ed54d0e43de10a"
+  },
+  {
+   "path": "core371/core371-oraclemes/budget/intake-20000.properties",
+   "bytes": 1076,
+   "sha256": "5a0cc39711949144cb0c07fcb54ab2aaf10f415d3d72e285120bafa709699499"
+  },
+  {
+   "path": "core371/core371-oraclemes/budget/intake-None.properties",
+   "bytes": 1053,
+   "sha256": "b45bb799c8c9ba01a8ded1435693b08f87a60eaae05993bc5b46da0c51970fe3"
+  },
+  {
+   "path": "core371/core371-oraclemes/budget/result.json",
+   "bytes": 2624,
+   "sha256": "0dbd27244e6cd9f70ed1ad37456753028810a9bcf1cb7ed94e122024faa5a48f"
+  },
+  {
+   "path": "core371/core371-oraclemes/budget/samples-C.json",
+   "bytes": 4034,
+   "sha256": "a4cd1ae584e671b11c202bb79d0b89c87f8f73cd1e6820985fe1d19bccb9962c"
+  },
+  {
+   "path": "core371/core371-oraclemes/budget/samples-L.json",
+   "bytes": 3413,
+   "sha256": "972dac7532d7734fee2897d0abd04f35cd54182b4e84014e1b1c4a49a9aca207"
+  },
+  {
+   "path": "core371/core371-oraclemes/budget/samples-U.json",
+   "bytes": 1422,
+   "sha256": "618cc0e2aefb91acca0382bfcd800a5d184be0a4058705ac409090fb3820acea"
+  },
+  {
+   "path": "core371/core371-oraclemes/budget/steps.json",
+   "bytes": 2801,
+   "sha256": "552b13aa613d3e27220806dc6aa4946d28f057d24b8f7ee61c1d55ede3730f9c"
+  },
+  {
+   "path": "core371/core371-oraclemes/budget.log",
+   "bytes": 2545,
+   "sha256": "78d2cd2a754bffa7cb925481ff09bfd90b1e8bd9007fa6febf8e02bf7e2e3a62"
+  },
+  {
+   "path": "core371/core371-oraclemes/core-check.json",
+   "bytes": 6226,
+   "sha256": "86611a113ee6f1b91988a17fb43db26d23ac7b9eedfbcd207f91eaf1a240b1bc"
+  },
+  {
+   "path": "core371/core371-oraclemes/core-check.md",
+   "bytes": 2099,
+   "sha256": "7f492dff06930f1f973cb1e25d25fe0e1e8173f0434cd94ff45dd4698b966ff8"
+  },
+  {
+   "path": "core371/core371-oraclemes/cut/catchup.jsonl",
+   "bytes": 1445,
+   "sha256": "e7b5f8c69ae128bf314263584546a848f73965293c45d234002d1636e14d85fa"
+  },
+  {
+   "path": "core371/core371-oraclemes/cut/collector.err",
+   "bytes": 78268,
+   "sha256": "de01aa0db1817eaa43eb55292e3e4216e66cc035a3cafd465ab47799c6a4859f"
+  },
+  {
+   "path": "core371/core371-oraclemes/cut/collector.jsonl",
+   "bytes": 8927,
+   "sha256": "4c39e4552b564589791d2c2356056940cca6716c9a83acee33120b51cf1748d8"
+  },
+  {
+   "path": "core371/core371-oraclemes/cut/result.json",
+   "bytes": 259,
+   "sha256": "0867fefd5e55c3816418e9cf44323d478102855cb41ff071e0c5fb388abbc793"
+  },
+  {
+   "path": "core371/core371-oraclemes/cut/steps.json",
+   "bytes": 11879,
+   "sha256": "de5f292b0b281347d76eb35ddbedfef250221ed37113bc414bb4d8a01e239887"
+  },
+  {
+   "path": "core371/core371-oraclemes/cut/store/snapshots/00000000017d50fb-ff40e63a/manifest.json",
+   "bytes": 1828,
+   "sha256": "a211202c5a37ab4b6e0c5b22adab699f35296faef9e8611b452c9634c19a778b"
+  },
+  {
+   "path": "core371/core371-oraclemes/cut/store/snapshots/00000000017d6ca4-ff40e63a/manifest.json",
+   "bytes": 1829,
+   "sha256": "0c727b4f9ed1612e7a1fb974fbc7d08a55b9ab4d695936e53094989234536904"
+  },
+  {
+   "path": "core371/core371-oraclemes/cut/store/snapshots/00000000017d865c-ff40e63a/manifest.json",
+   "bytes": 1829,
+   "sha256": "e55418edafff346c2f8f52b959bac737536ab44dca1c9a710e50f076f8dd9576"
+  },
+  {
+   "path": "core371/core371-oraclemes/cut/store/snapshots/00000000017da0f1-ff40e63a/manifest.json",
+   "bytes": 1829,
+   "sha256": "ad1a7b9effa94dcf6475603280366e09d0911006102a603e8d5f1e4a2cc0d5ae"
+  },
+  {
+   "path": "core371/core371-oraclemes/cut/store/snapshots/00000000017da496-ff40e63a/manifest.json",
+   "bytes": 1829,
+   "sha256": "c3a0c2626aa8b545e2c684cf2b13a5112b9b303f676fe0ae139ed71804ae9e14"
+  },
+  {
+   "path": "core371/core371-oraclemes/cut/store/snapshots/00000000017daa4a-ff40e63a/manifest.json",
+   "bytes": 1825,
+   "sha256": "e8f3b46036a5a11551c41672d2f63700e416022faeb99bdf16632fa365c8526a"
+  },
+  {
+   "path": "core371/core371-oraclemes/cut.log",
+   "bytes": 10419,
+   "sha256": "5cf6c6d5da354a28acb778173efd31965e6974eb9bebb170fc36a4dfe05ad18c"
+  },
+  {
+   "path": "core371/core371-oraclemes/inventory/catchup.jsonl",
+   "bytes": 362,
+   "sha256": "3a7fb228125712a367822659c353dd3c18e421f20cd48f7552c23d4b69f6dd1a"
+  },
+  {
+   "path": "core371/core371-oraclemes/inventory/collector.err",
+   "bytes": 27576,
+   "sha256": "f771e5f5f74f955818f34a55f65450311707c2eb2bf02194761a2993525c31de"
+  },
+  {
+   "path": "core371/core371-oraclemes/inventory/collector.jsonl",
+   "bytes": 12077,
+   "sha256": "929f20d7fa413b3301ad16790b10d05348f5ef43d4a4306516d31a438ce01f7a"
+  },
+  {
+   "path": "core371/core371-oraclemes/inventory/control/admission.jsonl",
+   "bytes": 26826,
+   "sha256": "83b24ed2b2781452fb5c5728037a60c2d9e1badd26e964214f8792ef2ab8b1da"
+  },
+  {
+   "path": "core371/core371-oraclemes/inventory/control/controller-events.jsonl",
+   "bytes": 786,
+   "sha256": "def0ccf45f23793724ff4ce716358ab08a3a0e049d8acf4bc02d46b160797ded"
+  },
+  {
+   "path": "core371/core371-oraclemes/inventory/control/controller-owner.json",
+   "bytes": 173,
+   "sha256": "a92caa8e9e79c825eea8b4f700df89f9a1eddd240880f7b1db498d55a16bbc0c"
+  },
+  {
+   "path": "core371/core371-oraclemes/inventory/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "core371/core371-oraclemes/inventory/intake-approved.properties",
+   "bytes": 1525,
+   "sha256": "0c0555b2a4386399636c34054058f8ac2388a2444dde729a7d8bccba8993a53c"
+  },
+  {
+   "path": "core371/core371-oraclemes/inventory/inventory.md",
+   "bytes": 8345,
+   "sha256": "a791356c7ee67185a0e408bb97de285084a0319a5423234c24a81f2fcf78c5fa"
+  },
+  {
+   "path": "core371/core371-oraclemes/inventory/reconcile.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "core371/core371-oraclemes/inventory/reconcile.jsonl",
+   "bytes": 46604,
+   "sha256": "64785ff73f86155c469f74df85654006940f3f135412d5a02cc6c756aac9f796"
+  },
+  {
+   "path": "core371/core371-oraclemes/inventory/result.json",
+   "bytes": 23666,
+   "sha256": "e1e5bb6fab84b5d7db0925834fc7ea0aaa547ce31aa7f4410dd6681df8469611"
+  },
+  {
+   "path": "core371/core371-oraclemes/inventory/steps.json",
+   "bytes": 1089,
+   "sha256": "61b7f1216802520b065f416c6a574a9d415b04723e4326b90b07f617d84ea5af"
+  },
+  {
+   "path": "core371/core371-oraclemes/inventory.log",
+   "bytes": 1010,
+   "sha256": "1b884835ad2e43a89f074e135a59c4877f881cb8ef2468ed6e3f607388084f9b"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/catchup.jsonl",
+   "bytes": 362,
+   "sha256": "d6f60c00f7c1c984dc9c64c2d31e3ce414de186d10d8e983e21820dd2a279f68"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/collector.err",
+   "bytes": 79861,
+   "sha256": "7b78af273c1a7739a11c3faaf657d4147519a6493f8572e3a8e6ec569a2a7b06"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/collector.jsonl",
+   "bytes": 23248,
+   "sha256": "7e5e8734063ffa68bae0374da7b233b8f008a3c74605a41d1d2fcb71347c20bf"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/admission.jsonl",
+   "bytes": 17607,
+   "sha256": "d076d2035b609737bffce0921981ba8e5727d240788fb2b346d920bf640357cb"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/controller-events.jsonl",
+   "bytes": 25970,
+   "sha256": "7e5fec79d7a1a98b68cc7d28b9c5ba8948eb7296cb3855900ae453f5999ab368"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/controller-owner.json",
+   "bytes": 172,
+   "sha256": "d87aa9701cc584d320726137a9f8c33fde4bd29aeb0652d8c2e3af5b7da25a34"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/defect_by_product-m6/work-0.json",
+   "bytes": 1001,
+   "sha256": "df23d85f02c5a5ec7d1b628f5aba926ae6fa80f7ad54020392df142aa0dc31cb"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/defect_by_product-m6/work-1.json",
+   "bytes": 1001,
+   "sha256": "df23d85f02c5a5ec7d1b628f5aba926ae6fa80f7ad54020392df142aa0dc31cb"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/defect_by_product-m6/work-2.json",
+   "bytes": 1001,
+   "sha256": "df23d85f02c5a5ec7d1b628f5aba926ae6fa80f7ad54020392df142aa0dc31cb"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/defect_pareto-m3/work-0.json",
+   "bytes": 636,
+   "sha256": "1988a18c6cd1a575621bda98893921630accfed8c4f97401fa575d20d41159f0"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/defect_pareto-m3/work-1.json",
+   "bytes": 636,
+   "sha256": "1988a18c6cd1a575621bda98893921630accfed8c4f97401fa575d20d41159f0"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/defect_pareto-m3/work-2.json",
+   "bytes": 636,
+   "sha256": "1988a18c6cd1a575621bda98893921630accfed8c4f97401fa575d20d41159f0"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/defect_pareto-m6/work-0.json",
+   "bytes": 636,
+   "sha256": "66776894020f5b47cc49256b06f1c8110de347b67cecaa4311840f70b6e75557"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/defect_pareto-m6/work-1.json",
+   "bytes": 636,
+   "sha256": "66776894020f5b47cc49256b06f1c8110de347b67cecaa4311840f70b6e75557"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/defect_pareto-m6/work-2.json",
+   "bytes": 636,
+   "sha256": "66776894020f5b47cc49256b06f1c8110de347b67cecaa4311840f70b6e75557"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/defect_pareto-offline/work-0.json",
+   "bytes": 694,
+   "sha256": "6b70f0184f713346748499150ab6dca8121c60a4cb4b936d3c8200a454f6572e"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/defect_pareto-offline-newer/work-0.json",
+   "bytes": 700,
+   "sha256": "389c298f9883f8f39870b103d822191c598ecb523ec93b82b91a1c8acd4c9da0"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/defect_pareto-offline-older/work-0.json",
+   "bytes": 700,
+   "sha256": "1d6b4b88c61d5ae97880cc2b2e814af71e8c25b484e88fd2f26da7d233aae8bc"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/076efb3c29a32ed8/attempt-1-epoch-1/work.json",
+   "bytes": 2245,
+   "sha256": "c323a7db8c32f3f73131ea18b695847d59fa000a12ab05d9dc14718d60e53932"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/completion.json",
+   "bytes": 280,
+   "sha256": "ac5a4142c3ed1093691687a1713f2f99cb68ba19a6d425fbb04c592b04ff3ec8"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/profile.json",
+   "bytes": 28246,
+   "sha256": "42e5e105f3ed8ca574446fc29cfb25616a8853709434ba47c07ec30433bb7aae"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/work.json",
+   "bytes": 2245,
+   "sha256": "a09d4ba8d83d340c5912fec87bbff7e3708041305709cc185b83b0b1d978ce39"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/087ce1def7bdb63f/attempt-1-epoch-2/completion.json",
+   "bytes": 280,
+   "sha256": "10e1220da6924e30bb971f695159b835a814b8ab1190fe0e57b405ab58a69985"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/087ce1def7bdb63f/attempt-1-epoch-2/profile.json",
+   "bytes": 10477,
+   "sha256": "e7e490f0d4af1d03956cf447a58e29f047c5ff3a63e529015495fe66b1e4701f"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/087ce1def7bdb63f/attempt-1-epoch-2/work.json",
+   "bytes": 1641,
+   "sha256": "b81d277ab9668ed83924fd5088a2e67291f4d7a78af2efc40602d1a21b5a537c"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/12e3cbe216d9be63/attempt-1-epoch-2/completion.json",
+   "bytes": 280,
+   "sha256": "d1245035cb59152cc068bfa3163c27c1e6a7a2cb9c4200b0c8ba7804af35b655"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/12e3cbe216d9be63/attempt-1-epoch-2/profile.json",
+   "bytes": 6873,
+   "sha256": "6ebfc866621365d1ce9bb554bc07b4753e47421d71ecb9f0a74f8138c23d6bf1"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/12e3cbe216d9be63/attempt-1-epoch-2/work.json",
+   "bytes": 1084,
+   "sha256": "f0f16bccab52ec14086c1aa006dd9e48a82b4fc3d68a3f82cf1c453a18559dc2"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/152543d3b774e1ae/attempt-1-epoch-2/completion.json",
+   "bytes": 280,
+   "sha256": "e4fc0418bd6f1c18bb747266c01ba31f61d33c3365dcd06207a08927de64a10e"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/152543d3b774e1ae/attempt-1-epoch-2/profile.json",
+   "bytes": 28179,
+   "sha256": "2422896f9da8479e577ecef5e608ac8c9512434eff4c97e583edcd371eb64e07"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/152543d3b774e1ae/attempt-1-epoch-2/work.json",
+   "bytes": 2236,
+   "sha256": "0b320dc2663b6806e6e08600267b248ffdbd74ef137e5d9ba040e29f59ec4292"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/15b19c20fd888de3/attempt-1-epoch-2/completion.json",
+   "bytes": 280,
+   "sha256": "5ac6015e4955cd7bedf0e145ad86292da73e89e9f3dab800cc243d6fbb4a9349"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/15b19c20fd888de3/attempt-1-epoch-2/profile.json",
+   "bytes": 6957,
+   "sha256": "cee4e9bf6e9362423a0985fa53fb6a4f1ea1389c4b5d83499a4a412ac679b85d"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/15b19c20fd888de3/attempt-1-epoch-2/work.json",
+   "bytes": 1084,
+   "sha256": "aa95c80ad8d415beb1900d524c6f34e7d1207bfe7e814327eef2bb2d7f4ef2b5"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/28a74a61eae78399/attempt-1-epoch-2/completion.json",
+   "bytes": 280,
+   "sha256": "aa22c4518826d1e6fea79e852c396680a88041255275d4f00920917a69527376"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/28a74a61eae78399/attempt-1-epoch-2/profile.json",
+   "bytes": 6588,
+   "sha256": "337c217025fa1df528b4635ea68efb7e4d3d2ff548a74a030088a3f0ddbc7abf"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/28a74a61eae78399/attempt-1-epoch-2/work.json",
+   "bytes": 1043,
+   "sha256": "9300ab3c9e44d8fe99aeebc1cc1a1e8290c3330b6cebcf78929f4f860d27dd3d"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/3cd13ecf83331531/attempt-1-epoch-2/completion.json",
+   "bytes": 280,
+   "sha256": "448b5feae313709e55176af81300ed3da95ed9f1fe1323b6ccae66d384aab58a"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/3cd13ecf83331531/attempt-1-epoch-2/profile.json",
+   "bytes": 28245,
+   "sha256": "463544c8508066fa24fd0556c9830072c5cd61f6cb3881d59ba3c6e47543a603"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/3cd13ecf83331531/attempt-1-epoch-2/work.json",
+   "bytes": 2236,
+   "sha256": "7fcedd4d14a2497390c50cbb5dad0a03ff14304e11ed57293cdc100f02b8ce70"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/431630ff32b8d941/attempt-1-epoch-2/completion.json",
+   "bytes": 280,
+   "sha256": "641898b0b1ba911564367ac714f4a89e8fd6d4f7abe38c33afaa0b83b9dfdb24"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/431630ff32b8d941/attempt-1-epoch-2/profile.json",
+   "bytes": 10121,
+   "sha256": "d82268e23d34f61290d9cc58938c979349a1dc692db5d9f30938e6a8e2e8253f"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/431630ff32b8d941/attempt-1-epoch-2/work.json",
+   "bytes": 1549,
+   "sha256": "3f686f564fe706f8427ad3c4517bcf6c394880ed3337c3e89f5c219e86f3d7d8"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/79c7f0d780a9155d/attempt-1-epoch-2/completion.json",
+   "bytes": 280,
+   "sha256": "8bf22507f96956bad6123bcc12e90ccd42bd8cf6c7214d513a81a1a5ae6fe21a"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/79c7f0d780a9155d/attempt-1-epoch-2/profile.json",
+   "bytes": 6936,
+   "sha256": "4445c0600612b36d7ee5ba72ce021a62c1d98cc961fc4db6ef89df812bb56404"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/79c7f0d780a9155d/attempt-1-epoch-2/work.json",
+   "bytes": 1141,
+   "sha256": "9d8fd9bda62a9e41c462bba52ccb9d558462b7658aef5f67a862fcf4219e4eda"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/a216bfc25f95dbe4/attempt-1-epoch-1/work.json",
+   "bytes": 1646,
+   "sha256": "55d6f661e5547212fe81d9ebddbefd969d98f5189d695d7861f087e3768720a6"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/completion.json",
+   "bytes": 280,
+   "sha256": "5f60346d205aaccd9637c75e4b11a4a31b3f972b71b84051414e115a2f4b4fb9"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/profile.json",
+   "bytes": 10478,
+   "sha256": "690792ed0685fe409ff4e733d954486319fe93486b387328251d9d32a969d261"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/work.json",
+   "bytes": 1646,
+   "sha256": "0000a8b7478aef371f3d9826a6a8073429947d2367727d62616879014dc81ad5"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/b0ad1927ad512455/attempt-1-epoch-2/completion.json",
+   "bytes": 280,
+   "sha256": "6d0c6b8660d2c738b9d5010978a1d2ff7e91a5a16ef47d6565bec6c2f0fc2c6f"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/b0ad1927ad512455/attempt-1-epoch-2/profile.json",
+   "bytes": 10495,
+   "sha256": "866da299e33a1bbe92f1ed07fc4f40a4f0046adb5b02a9c2810276fa3f8ddfa5"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/b0ad1927ad512455/attempt-1-epoch-2/work.json",
+   "bytes": 1641,
+   "sha256": "6531d560d1b84388dc65e4aa995f09083766230082bde3aa0366276b004b998e"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/bc8638b37185529a/attempt-1-epoch-2/completion.json",
+   "bytes": 280,
+   "sha256": "8e3e5e8704147afdd9713d4ecf56e65484c83faefa6d6783b804cba9e9a80b06"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/bc8638b37185529a/attempt-1-epoch-2/profile.json",
+   "bytes": 6643,
+   "sha256": "ee78f662e2727f76fc541de171250a177b1ab13a99ab98b5a1aceed26764f5be"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/bc8638b37185529a/attempt-1-epoch-2/work.json",
+   "bytes": 1139,
+   "sha256": "76f3c37140c4c2fa4128c26f0dd21aebb03e40041de3621ea9ea49834e7137b1"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/df035bf2dd6c108c/attempt-1-epoch-2/completion.json",
+   "bytes": 280,
+   "sha256": "7f4884fa87c52f343dcabd55c11656f0f7a0138698ee88c833b398fef7db3791"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/df035bf2dd6c108c/attempt-1-epoch-2/profile.json",
+   "bytes": 10488,
+   "sha256": "8312c2a871753bc9fa17a7bc83475b893c5a401d22f152ca5e1d58386b796950"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/executions/df035bf2dd6c108c/attempt-1-epoch-2/work.json",
+   "bytes": 1641,
+   "sha256": "c1b39243543db14058e589dbe03ef44b66e015c49dd5af3fc84a82333d1fce1c"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/lot_state_mix-m6/work-0.json",
+   "bytes": 595,
+   "sha256": "12247ae8e8bb3c4c71e69d0472d3f1ddea4452404d8a0a5348ee8407f4419d77"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/lot_state_mix-m6/work-1.json",
+   "bytes": 595,
+   "sha256": "12247ae8e8bb3c4c71e69d0472d3f1ddea4452404d8a0a5348ee8407f4419d77"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/lot_state_mix-m6/work-2.json",
+   "bytes": 595,
+   "sha256": "12247ae8e8bb3c4c71e69d0472d3f1ddea4452404d8a0a5348ee8407f4419d77"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/lot_trace-m3/work-0.json",
+   "bytes": 1568,
+   "sha256": "b17396a3ffe32d029c4c6098841f69fe1d82310e5bd1290906ea0c921bfd198c"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/lot_trace-m3/work-1.json",
+   "bytes": 1568,
+   "sha256": "b17396a3ffe32d029c4c6098841f69fe1d82310e5bd1290906ea0c921bfd198c"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/lot_trace-m3/work-2.json",
+   "bytes": 1568,
+   "sha256": "b17396a3ffe32d029c4c6098841f69fe1d82310e5bd1290906ea0c921bfd198c"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/lot_trace-m6/work-0.json",
+   "bytes": 1568,
+   "sha256": "718bf300946994e615879c4bfd4a778e9f2df8e9bb21799c548a25df5290aeef"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/lot_trace-m6/work-1.json",
+   "bytes": 1568,
+   "sha256": "718bf300946994e615879c4bfd4a778e9f2df8e9bb21799c548a25df5290aeef"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/lot_trace-m6/work-2.json",
+   "bytes": 1568,
+   "sha256": "718bf300946994e615879c4bfd4a778e9f2df8e9bb21799c548a25df5290aeef"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/lot_trace-worker-kill/work-0.json",
+   "bytes": 1599,
+   "sha256": "d75c791d32cc86b97634f7002a75e7c9299333e4a33ad05a3509baa57a2f8d29"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/lot_trace-worker-kill/work-1.json",
+   "bytes": 1599,
+   "sha256": "d75c791d32cc86b97634f7002a75e7c9299333e4a33ad05a3509baa57a2f8d29"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/station_yield-m6/work-0.json",
+   "bytes": 683,
+   "sha256": "469dc3a2a54db6976b41e1c76702649cd7008f84aabde894afa81c3efa4ef7d1"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/station_yield-m6/work-1.json",
+   "bytes": 683,
+   "sha256": "469dc3a2a54db6976b41e1c76702649cd7008f84aabde894afa81c3efa4ef7d1"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/station_yield-m6/work-2.json",
+   "bytes": 683,
+   "sha256": "469dc3a2a54db6976b41e1c76702649cd7008f84aabde894afa81c3efa4ef7d1"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/yield-controller-kill/work-0.json",
+   "bytes": 1104,
+   "sha256": "555204d08faef4f9ee8d11f967eac261a45b60a859e97e429f2619f5bd4ecbac"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/yield-controller-kill/work-1.json",
+   "bytes": 1104,
+   "sha256": "555204d08faef4f9ee8d11f967eac261a45b60a859e97e429f2619f5bd4ecbac"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/yield-m1/work-0.json",
+   "bytes": 1073,
+   "sha256": "905d4940726867ba9a7ae842cf30423c9e62f24da89d31e8ebc92c6a0414f7b8"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/yield-m3/work-0.json",
+   "bytes": 1073,
+   "sha256": "549ce15af55f178ebd80543db2880a89c4e2b3d427e6e0c15887b69e7a4fbc9d"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/control/yield-m6/work-0.json",
+   "bytes": 1073,
+   "sha256": "a9a4bbad908674384fc938a4b900960696e13b6137e0efc3f0b7d90a4fdc9568"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/details.json",
+   "bytes": 5693,
+   "sha256": "77f6233182bda5bd886fc9c79ed04f4570be4492de234ea26dbf3a455ff3922a"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/result.json",
+   "bytes": 1077,
+   "sha256": "811025b2a52d0916e4bd076a2077a9011d7d08493d7f55de9963c2d2a7e55660"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/steps.json",
+   "bytes": 10030,
+   "sha256": "8201e866de37d347c74fc2c6eeaf67754d6687a9e71c1f5f8c6a86ea146e44a9"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/store/snapshots/00000000017e2b37-ff40e63a/manifest.json",
+   "bytes": 1844,
+   "sha256": "f06fd26603ce517138eb3097b1b60dffa304ef2ab9abe35079d247684ef0160c"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery/store/snapshots/00000000017ec7a0-ff40e63a/manifest.json",
+   "bytes": 1844,
+   "sha256": "55896dfd47c591fff3e7239a0c25627263c34d19dc4912b214dccaeaee85fb75"
+  },
+  {
+   "path": "core371/core371-oraclemes/recovery.log",
+   "bytes": 8675,
+   "sha256": "e3f843eb363b92ee6c1191f3cad29946787d5a54a9385715f5f35929e74a77a3"
+  },
+  {
+   "path": "core371/core371-oraclemes/unit/result.json",
+   "bytes": 546,
+   "sha256": "154e4710e7842130bede7e5c00dafa46118a3dcd3a612e71d2aaae2a38f6d1d7"
+  },
+  {
+   "path": "core371/core371-oraclemes.log",
+   "bytes": 2353,
+   "sha256": "3972c29a3de64bf5ec912635975196817c091321753e1656508be8272ea8dda2"
+  },
+  {
+   "path": "core371/core371-pgmes/budget/collector.err",
+   "bytes": 90137,
+   "sha256": "3d1110effb6009031e0a1c1d5c5e7b9eef0d833d3af8a1ca9f370a5f049c0e6d"
+  },
+  {
+   "path": "core371/core371-pgmes/budget/collector.jsonl",
+   "bytes": 10672,
+   "sha256": "727cd74cc3c6adaa6f391bff99d3dc17f4f43f8bd0be8445390991b02f2e25e6"
+  },
+  {
+   "path": "core371/core371-pgmes/budget/control/admission.jsonl",
+   "bytes": 2706,
+   "sha256": "f526d5809516fde72a0660d3c19e372d78fb786d93512997d1754a7a4544ecb6"
+  },
+  {
+   "path": "core371/core371-pgmes/budget/control/controller-events.jsonl",
+   "bytes": 671,
+   "sha256": "a052e631a136b869e46e3a07a4c17045c89a7450768775497fc7471e2ceeee81"
+  },
+  {
+   "path": "core371/core371-pgmes/budget/control/controller-owner.json",
+   "bytes": 166,
+   "sha256": "d9ec25a653ef274fa6ba86aa84bf747f382db12aaf6ad5bb3a9b4a8906ad058d"
+  },
+  {
+   "path": "core371/core371-pgmes/budget/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "core371/core371-pgmes/budget/intake-10000.properties",
+   "bytes": 726,
+   "sha256": "2df681f3300c4bcf8e9024642036d90315aa0a17dcf4d7cb4d0c5abcfb1dc99e"
+  },
+  {
+   "path": "core371/core371-pgmes/budget/intake-20000.properties",
+   "bytes": 726,
+   "sha256": "a4658ec7ad9874c95655c956049dde030a5f5c8a5bdc9df94e882b904829314c"
+  },
+  {
+   "path": "core371/core371-pgmes/budget/intake-None.properties",
+   "bytes": 703,
+   "sha256": "70ff59749c6f7cea6afe54a8608e146dc172908adaaea896aea79e88ad4fea68"
+  },
+  {
+   "path": "core371/core371-pgmes/budget/result.json",
+   "bytes": 1676,
+   "sha256": "1b85ba20b99b7838c1822ab3a30b4e59b2d91322a96ae8d181915a6eaa036bf0"
+  },
+  {
+   "path": "core371/core371-pgmes/budget/samples-C.json",
+   "bytes": 6831,
+   "sha256": "5355443daa1f90ff7a143d77fd13aa7a78123520368f7c4e028923508f6fb6e7"
+  },
+  {
+   "path": "core371/core371-pgmes/budget/samples-L.json",
+   "bytes": 5687,
+   "sha256": "e98c5a141a12488905b7955a31200f545da5e7f82e2f2efd9876ebeb8c2ca1bc"
+  },
+  {
+   "path": "core371/core371-pgmes/budget/samples-U.json",
+   "bytes": 2587,
+   "sha256": "91b75c18ce3d7096aea5902e6844d6eda285db95678a603671b32650059859c5"
+  },
+  {
+   "path": "core371/core371-pgmes/budget/steps.json",
+   "bytes": 1855,
+   "sha256": "5dc615cc384c45d901ba38e3cd1ea93c470659505bc97d10cb2b2c734ce630ad"
+  },
+  {
+   "path": "core371/core371-pgmes/budget.log",
+   "bytes": 1673,
+   "sha256": "f9cc6e30b8d336e1fb1894523d9be7c238dcad4b2312d7a0564cbec44c36c994"
+  },
+  {
+   "path": "core371/core371-pgmes/core-check.json",
+   "bytes": 6099,
+   "sha256": "3cce6a6003ad6faecc9c919202ae0b48beb3e7445d3a99e478f48c0e4a7dc98d"
+  },
+  {
+   "path": "core371/core371-pgmes/core-check.md",
+   "bytes": 2101,
+   "sha256": "d3cc4b5150d0b261381fa183765932a23eb23a2d410482539520bf4df64530bc"
+  },
+  {
+   "path": "core371/core371-pgmes/cut/catchup.jsonl",
+   "bytes": 1432,
+   "sha256": "5031c2e51a806880c1a434d490924f55aafd81de893526cdb17330cc1729bc00"
+  },
+  {
+   "path": "core371/core371-pgmes/cut/collector.err",
+   "bytes": 87907,
+   "sha256": "60cccd3e46a3b92bdc115c1de5cf26d8d420ef3c37bf046a2b6713ac10a6b267"
+  },
+  {
+   "path": "core371/core371-pgmes/cut/collector.jsonl",
+   "bytes": 7368,
+   "sha256": "05d76e9629b80792e268aaf86fc286dd6012569993a6a311aec6ece161837bc9"
+  },
+  {
+   "path": "core371/core371-pgmes/cut/result.json",
+   "bytes": 259,
+   "sha256": "479bce3e1f4eae0c90d2c2c6fe2b6c847eb925abeb20235ac4acdfe18f850193"
+  },
+  {
+   "path": "core371/core371-pgmes/cut/steps.json",
+   "bytes": 10441,
+   "sha256": "2d3de7988a5f8d8828492badd0bcd5706047ee85afd97b8e1e73baacf1d4746a"
+  },
+  {
+   "path": "core371/core371-pgmes/cut/store/snapshots/00000004f1d1bd80-7dd93100/manifest.json",
+   "bytes": 1775,
+   "sha256": "198f9c4e9f13fb301eb5bcea1c7638d416366cf13f97ed8ce9971f8122866fac"
+  },
+  {
+   "path": "core371/core371-pgmes/cut/store/snapshots/00000004f487df38-7dd93100/manifest.json",
+   "bytes": 1776,
+   "sha256": "6973d1599bb03bcf5aea7e2fca1fcba6a57e7aa2ccd76e927d0410baeedd4c18"
+  },
+  {
+   "path": "core371/core371-pgmes/cut/store/snapshots/00000004f5adb820-7dd93100/manifest.json",
+   "bytes": 1776,
+   "sha256": "512b4fb04330222e6d11612934392ca5e952d057b3bb288b7983f8450bae3ef6"
+  },
+  {
+   "path": "core371/core371-pgmes/cut/store/snapshots/00000004f5be8c50-7dd93100/manifest.json",
+   "bytes": 1776,
+   "sha256": "52df961487bea184d3f7b0e2c3816fb363cc670ab71044a676d901b149e665d8"
+  },
+  {
+   "path": "core371/core371-pgmes/cut/store/snapshots/00000005071387f8-7dd93100/manifest.json",
+   "bytes": 1771,
+   "sha256": "da04aa5b190a06ed05ce95f4449bcc4b3e3de280432f86df8cbe45474a6e1e04"
+  },
+  {
+   "path": "core371/core371-pgmes/cut.log",
+   "bytes": 9100,
+   "sha256": "482463e2702e89d99840e4e48e71cbe2c98fc2aff0165b8cd209a5f8f4d4ec3b"
+  },
+  {
+   "path": "core371/core371-pgmes/inventory/catchup.jsonl",
+   "bytes": 358,
+   "sha256": "19ef712ef91261e939b43409ebb64e6a274efe7efa585ef3f5421a72da0ec53c"
+  },
+  {
+   "path": "core371/core371-pgmes/inventory/collector.err",
+   "bytes": 30937,
+   "sha256": "1b5693649c484248083d25a82ef4817caad38b151208ffdce1dd9387f41a97ad"
+  },
+  {
+   "path": "core371/core371-pgmes/inventory/collector.jsonl",
+   "bytes": 21060,
+   "sha256": "5f4ffb06c1f1db01a8fe20e87958ef5c7037cbd0dc2b45000fa29d9644c9e481"
+  },
+  {
+   "path": "core371/core371-pgmes/inventory/control/admission.jsonl",
+   "bytes": 48231,
+   "sha256": "41cfc4d05f72754935127933f65b7306378e0534693783bb3e770ac4483db9b2"
+  },
+  {
+   "path": "core371/core371-pgmes/inventory/control/controller-events.jsonl",
+   "bytes": 902,
+   "sha256": "a579ba5c09db8284c8954ce41391dda487681ae9e5b950b515ee1c61d33c4a5f"
+  },
+  {
+   "path": "core371/core371-pgmes/inventory/control/controller-owner.json",
+   "bytes": 169,
+   "sha256": "2d3c8b94608b236978b0c4fd9e21a522ed6e8edbb1c04c9434d7b26abfffcd30"
+  },
+  {
+   "path": "core371/core371-pgmes/inventory/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "core371/core371-pgmes/inventory/intake.properties",
+   "bytes": 1027,
+   "sha256": "8c76ccc06c94739e2ecc84815a5c944de775fae740bf1ace8b2f5a4fff339c2c"
+  },
+  {
+   "path": "core371/core371-pgmes/inventory/inventory.md",
+   "bytes": 8931,
+   "sha256": "c52f9f859d013e23285ea71479694dd4aa8c5d37e0472b08e501226d5afa1e21"
+  },
+  {
+   "path": "core371/core371-pgmes/inventory/reconcile.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "core371/core371-pgmes/inventory/reconcile.jsonl",
+   "bytes": 72425,
+   "sha256": "4edb6be5ccc828e60d8e61925444bd2da1cddabf6fcca1afc07efc725253e8e3"
+  },
+  {
+   "path": "core371/core371-pgmes/inventory/result.json",
+   "bytes": 15134,
+   "sha256": "98e9991e636b599aff58daf4d0c5d0ad4a621cf8788b9cfec5906ab590a24435"
+  },
+  {
+   "path": "core371/core371-pgmes/inventory/steps.json",
+   "bytes": 908,
+   "sha256": "ec5be6ccdbd0fd099c3e49e026ccb99c0c91aff20650626bdd3fcacbc846e181"
+  },
+  {
+   "path": "core371/core371-pgmes/inventory.log",
+   "bytes": 1454,
+   "sha256": "b1103345c340a6a7e41b2b0b0b078c42cbf54236922d96d0860ea6cf006a3c7f"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/catchup.jsonl",
+   "bytes": 358,
+   "sha256": "3210a59ac65602cf46643878ccec39b50e5245175244b023b957e99a85fe5829"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/collector.err",
+   "bytes": 104548,
+   "sha256": "07436fef8cf6b21e1d2caa13bfa8f0da878ed8050574e50b9a83aaa6204a72c0"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/collector.jsonl",
+   "bytes": 10548,
+   "sha256": "234e1a7df0a9cd31ffd8e3acb94698c5dd1032e1294f861a8e13cc5095cc766e"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/admission.jsonl",
+   "bytes": 18002,
+   "sha256": "3995871f0f80df14435db830e0c68233d1040089450e97b21ce72ac4440f5c53"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/controller-events.jsonl",
+   "bytes": 26496,
+   "sha256": "7e1f8d0eee199a30607891da966bad2b8cc0374038a76249e201e9856e9e3bda"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/controller-owner.json",
+   "bytes": 168,
+   "sha256": "91abb70626e0fc83b0e15e13e529e83952e8d2a566cfd435f7c5f8b2f5d770ee"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/defect_by_product-m6/work-0.json",
+   "bytes": 980,
+   "sha256": "2acb91f4160fd60994fdf1583f8b37a0b090e4ef19720c6e25dad1b447f3f239"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/defect_by_product-m6/work-1.json",
+   "bytes": 980,
+   "sha256": "2acb91f4160fd60994fdf1583f8b37a0b090e4ef19720c6e25dad1b447f3f239"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/defect_by_product-m6/work-2.json",
+   "bytes": 980,
+   "sha256": "2acb91f4160fd60994fdf1583f8b37a0b090e4ef19720c6e25dad1b447f3f239"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/defect_pareto-m3/work-0.json",
+   "bytes": 623,
+   "sha256": "38eb89bdef9cae75aedb9fbf44f9396bed78f1a5cfe7768c2a8b328e8a43adf3"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/defect_pareto-m3/work-1.json",
+   "bytes": 623,
+   "sha256": "38eb89bdef9cae75aedb9fbf44f9396bed78f1a5cfe7768c2a8b328e8a43adf3"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/defect_pareto-m3/work-2.json",
+   "bytes": 623,
+   "sha256": "38eb89bdef9cae75aedb9fbf44f9396bed78f1a5cfe7768c2a8b328e8a43adf3"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/defect_pareto-m6/work-0.json",
+   "bytes": 623,
+   "sha256": "978a9f5319e41b7d682171c5fec224b14a4e739495ef89d736c4a1fbdfc8c2e3"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/defect_pareto-m6/work-1.json",
+   "bytes": 623,
+   "sha256": "978a9f5319e41b7d682171c5fec224b14a4e739495ef89d736c4a1fbdfc8c2e3"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/defect_pareto-m6/work-2.json",
+   "bytes": 623,
+   "sha256": "978a9f5319e41b7d682171c5fec224b14a4e739495ef89d736c4a1fbdfc8c2e3"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/defect_pareto-offline/work-0.json",
+   "bytes": 683,
+   "sha256": "29f998217dc2fd4a44d5d684fcba7a8061fe5a5232a01a50af59a446d6641a51"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/defect_pareto-offline-newer/work-0.json",
+   "bytes": 689,
+   "sha256": "e31ba4d4b7ad467ae184406cd1a873142221b9332957aa9c463bba3730450c29"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/defect_pareto-offline-older/work-0.json",
+   "bytes": 689,
+   "sha256": "003148543288853b8cf1f3fbf46f489739e77f4a59946cd41c8f1658f8d904d1"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/076efb3c29a32ed8/attempt-1-epoch-1/work.json",
+   "bytes": 2212,
+   "sha256": "41d4a27ebac538b8431b07189e478c1af0e91238d2a74fcd996e3748b69084b7"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/completion.json",
+   "bytes": 277,
+   "sha256": "b73356fbd1ddbf2927e0cb921eecae9b5433665cb6185e16e7102dcb2105c9bb"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/profile.json",
+   "bytes": 28146,
+   "sha256": "b7ff87b208e5667f93c95e324c01bacf872b0c7e104ab1d0ce144faf9bbb4197"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/work.json",
+   "bytes": 2212,
+   "sha256": "ed6391c1b1a1a3375f85a18770e3d63f288ef3e338795481e093b1fc05c16337"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/087ce1def7bdb63f/attempt-1-epoch-2/completion.json",
+   "bytes": 276,
+   "sha256": "cbd7eae635da3140ac63a09a0aac0cb63e569b4cf093950c86d17b0555575e61"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/087ce1def7bdb63f/attempt-1-epoch-2/profile.json",
+   "bytes": 10463,
+   "sha256": "b9e9815bddfc0cecdd9a2c3188cc5b64f896a33f5af002141a8e9dc2d877a061"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/087ce1def7bdb63f/attempt-1-epoch-2/work.json",
+   "bytes": 1617,
+   "sha256": "271ad6ce4c8ede0156ec9968ca5b1c8a1a31d2e723daac207975b77e144b6cac"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/12e3cbe216d9be63/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "f277d63de65bb4982231ff57e3d8a5711391c95d446793b7cc5ac62b8b4e66b3"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/12e3cbe216d9be63/attempt-1-epoch-2/profile.json",
+   "bytes": 6865,
+   "sha256": "4366d1754c53efaa75fa0225c7729996b270bc3ed26efe879a115ff96aae30de"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/12e3cbe216d9be63/attempt-1-epoch-2/work.json",
+   "bytes": 1067,
+   "sha256": "0905a9c9b147612754930607b1ca9ced0e290f1e92ea9e6fbc66d8730297301f"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/152543d3b774e1ae/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "9247f72e1b5af4ddadbbe5d0f3d8c9de8ccceb265238d1098fe20570d67a6679"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/152543d3b774e1ae/attempt-1-epoch-2/profile.json",
+   "bytes": 28210,
+   "sha256": "c57458b3d7e1f0deccddd357ccbe57b5e0f41bd3a12bf50ff4f149907056479d"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/152543d3b774e1ae/attempt-1-epoch-2/work.json",
+   "bytes": 2203,
+   "sha256": "a0ac930c5c0079309de51f6279d332946c8fc9f4819c1241d785975e173f2c0e"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/15b19c20fd888de3/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "9c54f0c0edd57a54f82284465266edc2e769e1436ce5bddd650288e9fb55ff9f"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/15b19c20fd888de3/attempt-1-epoch-2/profile.json",
+   "bytes": 6952,
+   "sha256": "82107aa9eb1d62ba3af7c2f2fd121d0356fa0c62bd39a433d30c26394538a21a"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/15b19c20fd888de3/attempt-1-epoch-2/work.json",
+   "bytes": 1067,
+   "sha256": "725c1dc9a4de76164deb5c6fc4f5eb088a6e23f71b0bf86a8a8fe07eedb14549"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/28a74a61eae78399/attempt-1-epoch-2/completion.json",
+   "bytes": 276,
+   "sha256": "6589b40479fc9c1be68580d957833635698519c0f0805988523c670b0c50cb20"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/28a74a61eae78399/attempt-1-epoch-2/profile.json",
+   "bytes": 6594,
+   "sha256": "3150fb48191351f65d9c0a925896a5380b70bd26ade05e125888a0a5a4c01e87"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/28a74a61eae78399/attempt-1-epoch-2/work.json",
+   "bytes": 1027,
+   "sha256": "710623c5e58c5e775a20423c59edd6549d9ae99fc2f7eca4d4be7e0f6345b7b9"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/3cd13ecf83331531/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "5bbae8d8a95ed8243bc07872f1d34571006c601ef7aae752f6bf7a553c7b06bf"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/3cd13ecf83331531/attempt-1-epoch-2/profile.json",
+   "bytes": 28232,
+   "sha256": "3b6b6a9f9c755cba79336fe7d27c37de3f0ea030e9951528a0d9595bb99561bf"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/3cd13ecf83331531/attempt-1-epoch-2/work.json",
+   "bytes": 2203,
+   "sha256": "d303ae7d65d38689d74538925f8c64ae1cd98c2197d19e2d2db144caaade6b41"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/431630ff32b8d941/attempt-1-epoch-2/completion.json",
+   "bytes": 276,
+   "sha256": "4134b1a7cbb54cb370ff49a06a8cfc713498d47d0dfa447b48bf90097c8226f3"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/431630ff32b8d941/attempt-1-epoch-2/profile.json",
+   "bytes": 10208,
+   "sha256": "836f51cd867060999cb6f0b31e87e6fdbf8076d1964a5c2dddd00ed0c5f769d4"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/431630ff32b8d941/attempt-1-epoch-2/work.json",
+   "bytes": 1524,
+   "sha256": "4c101a75de922399ec3a53d70b5aba912c50d9832fd860827f25457e5f6ff940"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/79c7f0d780a9155d/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "f555cbc9196a7e789d845c5ad3e107706b029e5c02ad2d065bb2d585c4e36a86"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/79c7f0d780a9155d/attempt-1-epoch-2/profile.json",
+   "bytes": 6911,
+   "sha256": "078a1c5de03fc7a6c47ddaae55c62244416206b80763f93eb58839ccf3ccbccf"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/79c7f0d780a9155d/attempt-1-epoch-2/work.json",
+   "bytes": 1126,
+   "sha256": "7f824c37639e51ce6b5a659514bcdfb028df0af7dc57de56722cf44e0a729196"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/a216bfc25f95dbe4/attempt-1-epoch-1/work.json",
+   "bytes": 1622,
+   "sha256": "6f759fda4322b21127d3b639b15e392949a39879a83deed49abe9ca3a25cb0b0"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/completion.json",
+   "bytes": 276,
+   "sha256": "9a3f77761213c9ee2123e162f804d15640a1433195a2ac250da9b87ae62b29c7"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/profile.json",
+   "bytes": 10462,
+   "sha256": "66d2318aa8d3c817f60114959bc17cd3f256dd6c0ca2c5b9582d95a518fc0856"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/work.json",
+   "bytes": 1622,
+   "sha256": "9b123c564456ee6e29f15ffec4a335940d22cae45f844866e17ce4fc6ac68644"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/b0ad1927ad512455/attempt-1-epoch-2/completion.json",
+   "bytes": 276,
+   "sha256": "bd6650d3efb7a922f3a19795e1e84db7ee864d8a52704884861850dffa6c371b"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/b0ad1927ad512455/attempt-1-epoch-2/profile.json",
+   "bytes": 10478,
+   "sha256": "be482094b9fb75111b88837c0e3e4cac732a1cb2d6ded048aac4173aa956019b"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/b0ad1927ad512455/attempt-1-epoch-2/work.json",
+   "bytes": 1617,
+   "sha256": "cc2c90e9fc479857659204261bb78e116a528a3b3367779303cb5308d8a6c62a"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/bc8638b37185529a/attempt-1-epoch-2/completion.json",
+   "bytes": 276,
+   "sha256": "4bf60154e64eabeb595db63cccd332b12b2f2bc252225b1db4426a32b7c0504f"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/bc8638b37185529a/attempt-1-epoch-2/profile.json",
+   "bytes": 6628,
+   "sha256": "06407a4a010287ddcb3fb85451d75b5eeed2ebc4d78b4a0666d026d12c033038"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/bc8638b37185529a/attempt-1-epoch-2/work.json",
+   "bytes": 1123,
+   "sha256": "765d83dc0c6ffe814be857c1ac70962c93cd79323fed12311ab9628065380eb2"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/df035bf2dd6c108c/attempt-1-epoch-2/completion.json",
+   "bytes": 276,
+   "sha256": "fa7ad407b5eb2fca89246a13805c01ae7f83149b7db4165753b45caa42da56eb"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/df035bf2dd6c108c/attempt-1-epoch-2/profile.json",
+   "bytes": 10464,
+   "sha256": "b9c8bd3bab206e5046b3dd1624b1db408c1422b495387260d8677e17afd82586"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/executions/df035bf2dd6c108c/attempt-1-epoch-2/work.json",
+   "bytes": 1617,
+   "sha256": "76dbd2f2bea3e8c8a480d4414cd4d3a4f2418f1c82a97e1532161816da29a407"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/lot_state_mix-m6/work-0.json",
+   "bytes": 583,
+   "sha256": "e6da568c63f433525c1b0266d126874e76cfffe390016ddbf016d52999d9b587"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/lot_state_mix-m6/work-1.json",
+   "bytes": 583,
+   "sha256": "e6da568c63f433525c1b0266d126874e76cfffe390016ddbf016d52999d9b587"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/lot_state_mix-m6/work-2.json",
+   "bytes": 583,
+   "sha256": "e6da568c63f433525c1b0266d126874e76cfffe390016ddbf016d52999d9b587"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/lot_trace-m3/work-0.json",
+   "bytes": 1539,
+   "sha256": "e3173728871a3d4ed20eb46dd273247f15031d142365a0f89055e88eba45cbb7"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/lot_trace-m3/work-1.json",
+   "bytes": 1539,
+   "sha256": "e3173728871a3d4ed20eb46dd273247f15031d142365a0f89055e88eba45cbb7"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/lot_trace-m3/work-2.json",
+   "bytes": 1539,
+   "sha256": "e3173728871a3d4ed20eb46dd273247f15031d142365a0f89055e88eba45cbb7"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/lot_trace-m6/work-0.json",
+   "bytes": 1539,
+   "sha256": "79203822fced3bd41a42288ae4216a5ddde84c7c589e00f475e512ef7da6c954"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/lot_trace-m6/work-1.json",
+   "bytes": 1539,
+   "sha256": "79203822fced3bd41a42288ae4216a5ddde84c7c589e00f475e512ef7da6c954"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/lot_trace-m6/work-2.json",
+   "bytes": 1539,
+   "sha256": "79203822fced3bd41a42288ae4216a5ddde84c7c589e00f475e512ef7da6c954"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/lot_trace-worker-kill/work-0.json",
+   "bytes": 1570,
+   "sha256": "76811a2933a18f5c3e48236764871a2de0415334ccfeeffa0b6138b9bd5f3478"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/station_yield-m6/work-0.json",
+   "bytes": 671,
+   "sha256": "47fbaf6902fff768a514eb7887eb39e4464219845b5a2a190ed664dabaa537fc"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/station_yield-m6/work-1.json",
+   "bytes": 671,
+   "sha256": "47fbaf6902fff768a514eb7887eb39e4464219845b5a2a190ed664dabaa537fc"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/station_yield-m6/work-2.json",
+   "bytes": 671,
+   "sha256": "47fbaf6902fff768a514eb7887eb39e4464219845b5a2a190ed664dabaa537fc"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/yield-controller-kill/work-0.json",
+   "bytes": 1084,
+   "sha256": "438bffd9c9efd67b20991cf9a18bf017103d84a15329c17d69a8c67f567f281a"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/yield-controller-kill/work-1.json",
+   "bytes": 1084,
+   "sha256": "438bffd9c9efd67b20991cf9a18bf017103d84a15329c17d69a8c67f567f281a"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/yield-m1/work-0.json",
+   "bytes": 1053,
+   "sha256": "7cbe1a91d5a3303f3d5757ea17cdcc916237edc1f6bb53d434d422766d2a0221"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/yield-m3/work-0.json",
+   "bytes": 1053,
+   "sha256": "00e5c4a02a7cee586d1218fb19595d3d61092be420fcdd9c62f96dc6e839727f"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/control/yield-m6/work-0.json",
+   "bytes": 1053,
+   "sha256": "a877aa32ea5c1f16c4b7c3819aa9d9036e834fbc0d93470ef2473dbec2862f10"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/details.json",
+   "bytes": 12431,
+   "sha256": "f83898dbd5d44483ed27072d681bbfc230ed8bc6da237463c389ea71bff669cd"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/result.json",
+   "bytes": 1208,
+   "sha256": "f93d175a2ba1121afd76f10bdc51aafaf58b7e95012ffd79034d1d12f1d0ed9c"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/steps.json",
+   "bytes": 16763,
+   "sha256": "7bedc8caaa7e90aa736ba6bf5a73718595afaf0428527b5901d525c79582d53e"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/store/snapshots/00000005083d70e0-7dd93100/manifest.json",
+   "bytes": 1790,
+   "sha256": "73e710b3b065ff9ff1527fabefb2dadf6d3a87d8b7a04028d9cf5419e43b9a82"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery/store/snapshots/000000050aed4b98-7dd93100/manifest.json",
+   "bytes": 1790,
+   "sha256": "225c96b3b65464dd5b98f84d2f8bb7ce849964d12f16d711085b3d7b04ecf6cc"
+  },
+  {
+   "path": "core371/core371-pgmes/recovery.log",
+   "bytes": 14626,
+   "sha256": "3480aa9ec8a6a764942901ae9191e68e196d068ea45c2cb8f0ef77b0627158e8"
+  },
+  {
+   "path": "core371/core371-pgmes/unit/result.json",
+   "bytes": 374,
+   "sha256": "427b8fde94d565da7f3afd4fe8ecc3af95c587745c281d11383feb0a300cf31b"
+  },
+  {
+   "path": "core371/core371-pgmes.log",
+   "bytes": 2358,
+   "sha256": "e80db6d49121240626b3231f57694171a4a845463427478e53d1ece94a3bf715"
+  },
+  {
+   "path": "core371/core371.log",
+   "bytes": 862,
+   "sha256": "a0ea29421b591249356eef093990668ae7f847cc2684c1acab3e6de2e4ea9ea4"
+  },
+  {
+   "path": "core371/mysql-rerun.log",
+   "bytes": 282,
+   "sha256": "2903613f31c228892c44985d940a4f21298f71f46c0f881dcf9666ff9e36672d"
+  },
+  {
+   "path": "observations/comparator-3.7.0-vs-3.7.1.txt",
+   "bytes": 6216,
+   "sha256": "823623014a8deeb41cdaed0f6e59f3e697a50380d4c15a68088bc070bae710bf"
+  },
+  {
+   "path": "observations/mysql-first-run.txt",
+   "bytes": 1686,
+   "sha256": "57617297bc47ac5c4c65ad1054f457d4f6e1d38589532d8d915f421c371f236a"
+  },
+  {
+   "path": "observations/target-lib-diff.txt",
+   "bytes": 1573,
+   "sha256": "9b623676246df8955ff74016a680eb3ee703ca22d137b5e3f0975b58b3074002"
+  },
+  {
+   "path": "README.md",
+   "bytes": 2646,
+   "sha256": "62dcecfc51fb6a769b2492be44eeca55ff7511508759263b4a552c5875da286c"
+  },
+  {
+   "path": "runs/mssql-i18-1/collector.err",
+   "bytes": 43763,
+   "sha256": "1c0f1e787cc583538f0bb1db6ec84f68325d67098343103dbc2168517cff20db"
+  },
+  {
+   "path": "runs/mssql-i18-1/collector.jsonl",
+   "bytes": 1893,
+   "sha256": "f7533142c3a5f9061df7c38c68009437cd096ee667b686d3e0f2aef20a73af2f"
+  },
+  {
+   "path": "runs/mssql-i18-1/i18.properties",
+   "bytes": 225,
+   "sha256": "28c5369a49769ab8d8fc9f7d16a0117a9de607e9a95ecb8b82557c43a7cd7c5d"
+  },
+  {
+   "path": "runs/mssql-i18-1/result.json",
+   "bytes": 12587,
+   "sha256": "e10f2070eabe27d042fa645d405dbf12bd6faddf12b8f051c168ba14b8280162"
+  },
+  {
+   "path": "runs/mssql-i18-1/schema-history.jsonl",
+   "bytes": 2070,
+   "sha256": "6fd5d37367b7fa171274bb6c438c46733a4de08d0bdf03ae0a9d0784ae8f605c"
+  },
+  {
+   "path": "runs/mssql-i18-10/collector.err",
+   "bytes": 38675,
+   "sha256": "e36709a9f1f6c09bfd50379c345b4cf78649cbe2ea9af94d26142845a50b9619"
+  },
+  {
+   "path": "runs/mssql-i18-10/collector.jsonl",
+   "bytes": 1468,
+   "sha256": "3052f160c30b53826d9ef5e010e8d906c9db27623d10ac7dcd286c7b3ecb5f21"
+  },
+  {
+   "path": "runs/mssql-i18-10/i18.properties",
+   "bytes": 225,
+   "sha256": "28c5369a49769ab8d8fc9f7d16a0117a9de607e9a95ecb8b82557c43a7cd7c5d"
+  },
+  {
+   "path": "runs/mssql-i18-10/result.json",
+   "bytes": 12861,
+   "sha256": "340435efad99012f1dc8cb824052bb1c8a03911797b230f2536848828307535c"
+  },
+  {
+   "path": "runs/mssql-i18-10/schema-history.jsonl",
+   "bytes": 2187,
+   "sha256": "c4ac4c11983fbd647ce9ae6664e1a2738c5e1f9ba34ffcb293e88fb11825e055"
+  },
+  {
+   "path": "runs/mssql-i18-10/stdout.log",
+   "bytes": 9421,
+   "sha256": "20353ade77055763a1c6967f37e32e81c234847f043fc3688c00b0356a64ad6f"
+  },
+  {
+   "path": "runs/mssql-i18-11/collector.err",
+   "bytes": 38675,
+   "sha256": "2128f7aa74efe467697d84bab0d6e42f6c19377bd3153d0885964e9224c89da4"
+  },
+  {
+   "path": "runs/mssql-i18-11/collector.jsonl",
+   "bytes": 1468,
+   "sha256": "afa8647ed4b980cf61294657ff013d12719e45c315856f0e2dbfe5a094a2c300"
+  },
+  {
+   "path": "runs/mssql-i18-11/i18.properties",
+   "bytes": 225,
+   "sha256": "28c5369a49769ab8d8fc9f7d16a0117a9de607e9a95ecb8b82557c43a7cd7c5d"
+  },
+  {
+   "path": "runs/mssql-i18-11/result.json",
+   "bytes": 12886,
+   "sha256": "672ebb1a408dbc47fa401543041fb41109fef111825a034d03e098205d224a3d"
+  },
+  {
+   "path": "runs/mssql-i18-11/schema-history.jsonl",
+   "bytes": 2187,
+   "sha256": "31176e9a1a5cf535944e9a43962784654e018fc2863ebbd534e50d4e30fdeae8"
+  },
+  {
+   "path": "runs/mssql-i18-11/stdout.log",
+   "bytes": 9416,
+   "sha256": "83da26ff6dbbe9fc86ee92e059f68cad637faf5c98961c79f9daaf5a5f08170a"
+  },
+  {
+   "path": "runs/mssql-i18-2/collector.err",
+   "bytes": 38665,
+   "sha256": "8f3664f365eacaf815a2ba906cb5d5f2b595a245d6aada29b9abb0168032de58"
+  },
+  {
+   "path": "runs/mssql-i18-2/collector.jsonl",
+   "bytes": 1468,
+   "sha256": "80d3f37eadb050be82aba7638d33e617675aa8fa6afc7127e14c07837746b2e8"
+  },
+  {
+   "path": "runs/mssql-i18-2/i18.properties",
+   "bytes": 225,
+   "sha256": "28c5369a49769ab8d8fc9f7d16a0117a9de607e9a95ecb8b82557c43a7cd7c5d"
+  },
+  {
+   "path": "runs/mssql-i18-2/result.json",
+   "bytes": 12817,
+   "sha256": "f405a2746aae3f0ad4827daa8a79510393e0596637a64d8094d8b284f2aa5dbd"
+  },
+  {
+   "path": "runs/mssql-i18-2/schema-history.jsonl",
+   "bytes": 2187,
+   "sha256": "8caec0f3d0ed45d1ab09e7092dee035c6e0b03768d2b0345b6840b4fe0383183"
+  },
+  {
+   "path": "runs/mssql-i18-3/collector.err",
+   "bytes": 38665,
+   "sha256": "4e8bf11ed05beb84dfd4fee823a4c55b96ae53e462ecb5313ef2c7a750bf782e"
+  },
+  {
+   "path": "runs/mssql-i18-3/collector.jsonl",
+   "bytes": 1468,
+   "sha256": "5aacb4e0fd09b5b0f2ff50b7c8c0b5d382c64f0789f53191a043234826c562f1"
+  },
+  {
+   "path": "runs/mssql-i18-3/i18.properties",
+   "bytes": 225,
+   "sha256": "28c5369a49769ab8d8fc9f7d16a0117a9de607e9a95ecb8b82557c43a7cd7c5d"
+  },
+  {
+   "path": "runs/mssql-i18-3/result.json",
+   "bytes": 12842,
+   "sha256": "45c7c837f6834e39e6f3c7fe0a4616db9059e639d018f1b46c96bb2cc1673533"
+  },
+  {
+   "path": "runs/mssql-i18-3/schema-history.jsonl",
+   "bytes": 2187,
+   "sha256": "841f258f72c6de438b5ffd64843cd5646a277ce10307f9c763394b2ce6534135"
+  },
+  {
+   "path": "runs/mssql-i18-4/collector.err",
+   "bytes": 38665,
+   "sha256": "aa7ec03c6c52f3a0eab28090e289fa2fe9eb59fa5361be42bab675a2005a98e1"
+  },
+  {
+   "path": "runs/mssql-i18-4/collector.jsonl",
+   "bytes": 1468,
+   "sha256": "2cd81c4c8c12d5d3511369ab7f866d33c0602914859939d22a57521a7be8bd7a"
+  },
+  {
+   "path": "runs/mssql-i18-4/i18.properties",
+   "bytes": 225,
+   "sha256": "28c5369a49769ab8d8fc9f7d16a0117a9de607e9a95ecb8b82557c43a7cd7c5d"
+  },
+  {
+   "path": "runs/mssql-i18-4/result.json",
+   "bytes": 12817,
+   "sha256": "ab41920f991b740afb2f6ccc3eba831bf328941170b4123b5dd2985a337bdd80"
+  },
+  {
+   "path": "runs/mssql-i18-4/schema-history.jsonl",
+   "bytes": 2187,
+   "sha256": "d2b806f210064b10708576ff59caaf346dbcd4d23dd302997ce5cafbe5196e67"
+  },
+  {
+   "path": "runs/mssql-i18-5/collector.err",
+   "bytes": 38664,
+   "sha256": "cf9247e785fd34b6ee33b319c6bd2f35770bfc23ee62ff409af6f19e354a695e"
+  },
+  {
+   "path": "runs/mssql-i18-5/collector.jsonl",
+   "bytes": 1468,
+   "sha256": "bdd3fbf97c5e80a34a578ce0a5f71adb4b47ea5777c337d2af8b52b2e9dde66a"
+  },
+  {
+   "path": "runs/mssql-i18-5/i18.properties",
+   "bytes": 225,
+   "sha256": "28c5369a49769ab8d8fc9f7d16a0117a9de607e9a95ecb8b82557c43a7cd7c5d"
+  },
+  {
+   "path": "runs/mssql-i18-5/result.json",
+   "bytes": 12842,
+   "sha256": "2c2bbf1a85d26caab70e4537bd38366279e32226fd3b1737b928e3e59e9e42a5"
+  },
+  {
+   "path": "runs/mssql-i18-5/schema-history.jsonl",
+   "bytes": 2187,
+   "sha256": "b0dfd6040f372c672ea13e31f55e62b88ae3ab78947f9e1a65ebe8c8ba97cf82"
+  },
+  {
+   "path": "runs/mssql-i18-6/collector.err",
+   "bytes": 38665,
+   "sha256": "bc0b9b2f0de5fa1298d042d415e3d7b4f37446978184956d394603902fc680eb"
+  },
+  {
+   "path": "runs/mssql-i18-6/collector.jsonl",
+   "bytes": 1468,
+   "sha256": "d72a8010d588d9373834ee4a5c5ee85319c10c9f74184aac4bd8923e04c04b0f"
+  },
+  {
+   "path": "runs/mssql-i18-6/i18.properties",
+   "bytes": 225,
+   "sha256": "28c5369a49769ab8d8fc9f7d16a0117a9de607e9a95ecb8b82557c43a7cd7c5d"
+  },
+  {
+   "path": "runs/mssql-i18-6/result.json",
+   "bytes": 12817,
+   "sha256": "324165bd15336d9c72a31ca1f27bd1e4fd01f917ab59bb202c8c3d94fe187959"
+  },
+  {
+   "path": "runs/mssql-i18-6/schema-history.jsonl",
+   "bytes": 2187,
+   "sha256": "f948fc095f569dd34dbe4d5d5b4c9076f2af0ac8cf4c423faf0a3f11bf973fe5"
+  },
+  {
+   "path": "runs/mssql-i18-6/stdout.log",
+   "bytes": 9421,
+   "sha256": "6835f080bf28e14b8bebf54f922f04c5489af24b4fe6d7067569a97c5c206a32"
+  },
+  {
+   "path": "runs/mssql-i18-7/collector.err",
+   "bytes": 38664,
+   "sha256": "24f4fbb57cd1379de730d7dfeba18f7e0ae4d62932fd6d1806471ab20b77bd39"
+  },
+  {
+   "path": "runs/mssql-i18-7/collector.jsonl",
+   "bytes": 1468,
+   "sha256": "feb2aeb3b7e391a1359a64f3ddb652999d7cc9f206cd30d3cb4bb42954f66811"
+  },
+  {
+   "path": "runs/mssql-i18-7/i18.properties",
+   "bytes": 225,
+   "sha256": "28c5369a49769ab8d8fc9f7d16a0117a9de607e9a95ecb8b82557c43a7cd7c5d"
+  },
+  {
+   "path": "runs/mssql-i18-7/result.json",
+   "bytes": 12842,
+   "sha256": "3bc8428ecd3a282d7218ebec1358c810b9ff99aaa689c3cbf79abbc7c0cdef69"
+  },
+  {
+   "path": "runs/mssql-i18-7/schema-history.jsonl",
+   "bytes": 2187,
+   "sha256": "8ddfaebbf0052267b4b77a72b9b3186676c9feafed621cfb1fbdbabb054ac5ac"
+  },
+  {
+   "path": "runs/mssql-i18-7/stdout.log",
+   "bytes": 9416,
+   "sha256": "290f5459d0fa293f5b7eace72c4882d4694610460c64066d06997a4b0f95bfe9"
+  },
+  {
+   "path": "runs/mssql-i18-8/collector.err",
+   "bytes": 38758,
+   "sha256": "f1e152e9484de02b86bf08bf881eef75b4508eb162f4443a5fcb41d1884ae243"
+  },
+  {
+   "path": "runs/mssql-i18-8/collector.jsonl",
+   "bytes": 1383,
+   "sha256": "5fa392f7a2e0cc2415b1e8586bc9b4591f60420da66e0b92d89a73d7f52553f6"
+  },
+  {
+   "path": "runs/mssql-i18-8/i18.properties",
+   "bytes": 225,
+   "sha256": "28c5369a49769ab8d8fc9f7d16a0117a9de607e9a95ecb8b82557c43a7cd7c5d"
+  },
+  {
+   "path": "runs/mssql-i18-8/result.json",
+   "bytes": 12858,
+   "sha256": "c3a4e3ddd0ba17dfc20ccf488f07b5e5faf4313510b06f723b426af2d1a35df6"
+  },
+  {
+   "path": "runs/mssql-i18-8/schema-history.jsonl",
+   "bytes": 2187,
+   "sha256": "c8018001481a48578036a4d51e83c5093176fd7237cf1e3dd8fbcd904ca67abe"
+  },
+  {
+   "path": "runs/mssql-i18-8/stdout.log",
+   "bytes": 9418,
+   "sha256": "98683cf6f664ded0c62aff24605819909b7f5f6c23ac248e6621fee716fa698c"
+  },
+  {
+   "path": "runs/mssql-i18-9/collector.err",
+   "bytes": 38665,
+   "sha256": "782815ff20542884ec480724d71bc0a23a2c180c7ac23eb02952259875d0f711"
+  },
+  {
+   "path": "runs/mssql-i18-9/collector.jsonl",
+   "bytes": 1468,
+   "sha256": "9ea888d400c2464b1852cafe1f52900542cef77ba9adec0bacbc877df0e58687"
+  },
+  {
+   "path": "runs/mssql-i18-9/i18.properties",
+   "bytes": 225,
+   "sha256": "28c5369a49769ab8d8fc9f7d16a0117a9de607e9a95ecb8b82557c43a7cd7c5d"
+  },
+  {
+   "path": "runs/mssql-i18-9/result.json",
+   "bytes": 12886,
+   "sha256": "a78d44c616c2e43092d881494b4671002330b2663230f38d58fd74bb61d19923"
+  },
+  {
+   "path": "runs/mssql-i18-9/schema-history.jsonl",
+   "bytes": 2187,
+   "sha256": "05fc4e6d9a983ef1063d47968bad7189f567ba731dca1d6ae03156c80221ad1f"
+  },
+  {
+   "path": "runs/mssql-i18-9/stdout.log",
+   "bytes": 9416,
+   "sha256": "0d8f16d7f7a7db2ea74ffc378e7736593f0f2a59575ff090ccf20a3bd68dc25b"
+  },
+  {
+   "path": "scripts/manifest.py",
+   "bytes": 1649,
+   "sha256": "0693cc0465773b642f97740b504561bbe08a8a6c6b05928d9b93dc6000934d8e"
+  }
+ ],
+ "code": [
+  {
+   "path": "src/intake-pg/pom.xml",
+   "bytes": 4015,
+   "sha256": "3c5b7bb5f20bd70613e3801be95a3cefbf134ba549b0e4d5f70cb9cc0097cc79"
+  },
+  {
+   "path": "experiments/vslice/v1_schema_restart_mssql.py",
+   "bytes": 15606,
+   "sha256": "f34aa6efcfc991d7276f384abceae1b6d5f99b7ddc35ca15c71e2dea09495ad5"
+  },
+  {
+   "path": "experiments/vslice/s2_cut.py",
+   "bytes": 6536,
+   "sha256": "8fe133c421ff5a695617b2fce16ebf5a6a3c78f9ad7a2b6a1192f257f1eb2db6"
+  }
+ ]
+}

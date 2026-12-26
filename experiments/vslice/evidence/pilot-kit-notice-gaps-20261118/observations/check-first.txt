@@ -1,0 +1,16 @@
+ok    166 jars in collector/lib
+ok    no Linux-only netty-transport-native-epoll jar
+ok    no MySQL Connector/J
+ok    THIRD-PARTY.txt has one entry per jar (166)
+ok    THIRD-PARTY.txt has one entry per Go module (29)
+ok    entries for duckdb.exe and sqlite3.dll
+ok    142 texts referenced, all in the kit
+ok    142 files under licenses/, all referenced
+ok    licenses/* texts equal to pilot/third-party/texts/
+ok    licenses/jars/ files equal to the entries inside their jars
+FAIL  zstd-jni entry has the copyright line of its project
+ok    javassist entry refers to the MPL-1.1 text in the kit
+ok    MANIFEST.json lists every other file (340)
+ok    MANIFEST.json hashes match
+kit verdandi-0.1.0-pilot.9ccf005-windows-amd64.zip sha256 ccce5d21a6a70ed8406808cee3b25326b5838632fcab96f65c63c0286296f5f6
+FAILED

@@ -1,0 +1,17 @@
+2026-11-15T17:54:08Z lock taken D:/vs/measure.lock
+2026-11-15T17:54:08Z code: preflight.py sha256=df68c8fe05494b1b53a293c466214f7b0c4a77a4db7095a61f26903ef8a9986d (MANIFEST.json code entry of the commit that carries this log)
+2026-11-15T17:54:09Z live-check this-worktree-before-build exit=0
+2026-11-15T17:54:13Z fresh worktree added at <scratch>/fresh-wt from origin/main 62b9814 exit=0
+2026-11-15T17:54:13Z live-check fresh-worktree-of-main exit=0
+2026-11-15T17:54:26Z mvn -o -DskipTests package in fresh worktree exit=0
+2026-11-15T17:54:27Z live-check fresh-worktree-after-build-no-truststore exit=0
+2026-11-15T17:54:27Z trust store copied sha256=c5635cadb52413c8
+2026-11-15T17:54:28Z live-check fresh-worktree-after-build-and-truststore exit=0
+2026-11-15T17:54:36Z mvn -o -DskipTests package in this checkout exit=0
+2026-11-15T17:54:36Z live-check this-worktree-after-build exit=0
+2026-11-15T17:55:02Z preflight CLI --oracle --no-cleanup --collector exit=0
+2026-11-15T17:55:03Z trust store moved away
+2026-11-15T17:55:29Z preflight CLI --oracle --collector (cleanup enabled) exit=78
+2026-11-15T17:55:29Z trust store put back sha256=c5635cadb52413c8
+2026-11-15T17:55:29Z fresh worktree removed exit=0 (still listed: 0)
+2026-11-15T17:55:29Z lock released exit=0

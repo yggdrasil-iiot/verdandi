@@ -1,0 +1,15 @@
+{
+ "cuts": 7,
+ "live_cuts": 5,
+ "all_cuts_equal": true,
+ "source_checked": [
+  "quiesced",
+  "after_resync"
+ ],
+ "repeat_returns_registered": true,
+ "open_gap_refused": true,
+ "gap_resynced": 1,
+ "recheck_equal": true,
+ "catalog_snapshots": 7,
+ "pass": true
+}

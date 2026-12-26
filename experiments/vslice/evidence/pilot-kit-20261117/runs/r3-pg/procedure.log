@@ -1,0 +1,54 @@
+﻿## 2026-11-17T03:12:26Z verdandi.ps1 approve
+{"approver":"pilot","engine":"postgres","fences_lifted":0,"fingerprint":"49c008964cc09bb7309fe125599f7c4164f85bdc8b67daa752a73ec1ebe01997","head":"5/D4D3078","source":"127.0.0.1:58110/verdandimes","tables":["public.defect","public.inspection","public.lot"],"type":"schema_approved","unapproved_published":1,"utc":1794885147502303200,"version":1,"wal_head":"5/D4D3078"}
+ok    approval recorded in <rehearsal3>\pg\state\catalog.sqlite
+## exit 0 after 0.6 s
+## 2026-11-17T03:12:27Z verdandi.ps1 start
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    ports 58100, 58102 free
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal3>/pg/state
+ok    controller PID 18488
+ok    collector PID 6040 (capture_started)
+ok    reconciler PID 20052
+ok    started; logs in <rehearsal3>\pg\state\logs
+## exit 0 after 167.8 s
+## 2026-11-17T03:15:15Z verdandi.ps1 check
+FAIL  secrets_file not found: <rehearsal3>/pg/secrets.json
+## exit 1 after 0.4 s
+## 2026-11-17T03:15:15Z verdandi.ps1 status
+controller  PID 18488   running
+collector   PID 6040    running
+reconciler  PID 20052   running
+controller  mode=PAUSED capture="NORMAL" streaming=
+collector last event: {"wait_pos":"000000050d4d3110","write_lsn":"5/D4D3110","reply_us":1794885311860000,"heartbeat_ms":1794885313266,"type":"reconcile_quiet","utc":1794885313365000000}
+reconciler last event: {"batch":1,"behind":96,"judge_ms":195,"paced_ms":0,"pass":1,"read_ms":28,"rows":5000,"table":"public.defect","type":"reconcile_chunk","utc":1794885315797613600,"via":"quiet","wait_ms":0}
+## exit 0 after 0.5 s
+## 2026-11-17T03:15:16Z verdandi.ps1 stop
+ok    reconciler PID 20052 stopped
+ok    collector PID 6040 stopped
+ok    controller PID 18488 stopped
+## exit 0 after 0.8 s
+## 2026-11-17T03:15:22Z verdandi.ps1 start
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    ports 58100, 58102 free
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal3>/pg/state
+ok    controller PID 6008
+ok    collector PID 24980 (capture_started)
+ok    reconciler PID 23012
+ok    started; logs in <rehearsal3>\pg\state\logs
+## exit 0 after 7 s
+## 2026-11-17T03:15:29Z verdandi.ps1 check
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    ports 58100, 58102 (held by this kit's controller)
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal3>/pg/state
+## exit 0 after 1.1 s
+## 2026-11-17T03:15:31Z verdandi.ps1 stop
+ok    reconciler PID 23012 stopped
+ok    collector PID 24980 stopped
+ok    controller PID 6008 stopped
+## exit 0 after 0.7 s

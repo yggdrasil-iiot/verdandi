@@ -1,0 +1,378 @@
+{
+ "bundle": "experiments/vslice/evidence/preflight-collector-build-20261116",
+ "note": "code paths are relative to the repository root",
+ "files": [
+  {
+   "path": "observations/live-check-0ff7134.ndjson",
+   "bytes": 9539,
+   "sha256": "a5cef54935dee94cc61d8a598eeb6d92f6d7f639f53be256da68b81bdd7c3db1"
+  },
+  {
+   "path": "observations/live-check-15fa261.ndjson",
+   "bytes": 1605,
+   "sha256": "cba53c16e2be478ea30823d9ab3be1b4e6a5e4e3e650122cac6bf665f2aadae3"
+  },
+  {
+   "path": "observations/live-check-380f15e.ndjson",
+   "bytes": 9539,
+   "sha256": "a5cef54935dee94cc61d8a598eeb6d92f6d7f639f53be256da68b81bdd7c3db1"
+  },
+  {
+   "path": "observations/live-check-3de0b6d.ndjson",
+   "bytes": 9539,
+   "sha256": "a5cef54935dee94cc61d8a598eeb6d92f6d7f639f53be256da68b81bdd7c3db1"
+  },
+  {
+   "path": "observations/live-check-9d9104e.ndjson",
+   "bytes": 9679,
+   "sha256": "3ba3a07357bf9abc7c8493fe6419d486fb125823c9b897d273df8d07d0cee02e"
+  },
+  {
+   "path": "observations/live-check-e570abc.ndjson",
+   "bytes": 9539,
+   "sha256": "a5cef54935dee94cc61d8a598eeb6d92f6d7f639f53be256da68b81bdd7c3db1"
+  },
+  {
+   "path": "observations/live-check-faf9802.ndjson",
+   "bytes": 9539,
+   "sha256": "a5cef54935dee94cc61d8a598eeb6d92f6d7f639f53be256da68b81bdd7c3db1"
+  },
+  {
+   "path": "observations/live-check.ndjson",
+   "bytes": 9539,
+   "sha256": "a5cef54935dee94cc61d8a598eeb6d92f6d7f639f53be256da68b81bdd7c3db1"
+  },
+  {
+   "path": "observations/mock-failures-now.txt",
+   "bytes": 1931,
+   "sha256": "9dbf0adf3c5fb6b38339e89a2ce5f55285b17548c395a9d5cf83e5a0000302ee"
+  },
+  {
+   "path": "observations/procedure-0ff7134.log",
+   "bytes": 1089,
+   "sha256": "bd72ae3dce46d8862d6504b4905225d8522fd4c19899930d3fc251a8ebfe25c1"
+  },
+  {
+   "path": "observations/procedure-380f15e.log",
+   "bytes": 1264,
+   "sha256": "4307b8ed3845f0ed8de565a2b5062223c94b7f209dd283c03e6c4690136bf42e"
+  },
+  {
+   "path": "observations/procedure-3de0b6d.log",
+   "bytes": 1264,
+   "sha256": "3f0d6d7f8d9ec95f114dde8daa8f5f0ca0901bf8e57ddf4cecfa729df9c8ddb3"
+  },
+  {
+   "path": "observations/procedure-e570abc.log",
+   "bytes": 1264,
+   "sha256": "c08ed2325d9b7adf6b0c616fc92e8291371c49761187cf87a54194475cfd3ade"
+  },
+  {
+   "path": "observations/procedure-faf9802.log",
+   "bytes": 1264,
+   "sha256": "b3d560774ee372874ab52e15a31bc89f720e47aefc5c6077b491643f3b8e141f"
+  },
+  {
+   "path": "observations/procedure.log",
+   "bytes": 1264,
+   "sha256": "568c1d5d3c3db0f5a77959c4dfc33b6038602de72c0800f93883ab17a65c707c"
+  },
+  {
+   "path": "observations/props-compat-15fa261.txt",
+   "bytes": 7518,
+   "sha256": "229b935f6ea28fe950e597b6f1109554c4861b27af93063facc8f16a0ba77bba"
+  },
+  {
+   "path": "observations/props-compat-380f15e-classified.txt",
+   "bytes": 68,
+   "sha256": "e195861b24d8cded14ee85293a3745fadd43c7686f292e77480d5a533111d506"
+  },
+  {
+   "path": "observations/props-compat-380f15e.txt",
+   "bytes": 4274322,
+   "sha256": "41338266383f2755ef37a8befed32d2c36409493ef0fd33915cd679b44178cf6"
+  },
+  {
+   "path": "observations/props-compat.txt",
+   "bytes": 5296,
+   "sha256": "1cc86d1ea5a3939d427d5a1674a6ee5f37385d4a1aa4173f1727cb59d06902b9"
+  },
+  {
+   "path": "observations/test-preflight.txt",
+   "bytes": 4500,
+   "sha256": "7456005cc47e5e30de9dbc361a312fa23d92bfac2e8e8ff98c0e34fc284a7de6"
+  },
+  {
+   "path": "README.md",
+   "bytes": 7074,
+   "sha256": "86a5ee590ddb1612891c46d1d7a558e9f703771a27e55022adcaebd5a74e25c0"
+  },
+  {
+   "path": "runs/0ff7134/cli-oracle-collector/preflight.json",
+   "bytes": 6034,
+   "sha256": "27cbd323b7b20fffe0890cd9a308cbd40da7769ddbe1fc96c69fb6e5c2bc0f4a"
+  },
+  {
+   "path": "runs/0ff7134/cli-oracle-collector-exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/0ff7134/cli-oracle-collector.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/0ff7134/cli-oracle-no-truststore/preflight.json",
+   "bytes": 6137,
+   "sha256": "7344fae8555826028c69f23434c34ebce6f62a0efb19af62346298489636f784"
+  },
+  {
+   "path": "runs/0ff7134/cli-oracle-no-truststore-exit.txt",
+   "bytes": 8,
+   "sha256": "9af989f6cd46e6487f2be58d2b94b06cbfde5e956a0cbb7e582b4f8851f680fd"
+  },
+  {
+   "path": "runs/0ff7134/cli-oracle-no-truststore.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/380f15e/cli-oracle-collector/preflight.json",
+   "bytes": 6046,
+   "sha256": "b31d70179dd880f06cec6105da1d80f7a5e14632cb4adade1ec5e5d955116d5b"
+  },
+  {
+   "path": "runs/380f15e/cli-oracle-collector-exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/380f15e/cli-oracle-collector.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/380f15e/cli-oracle-no-truststore/preflight.json",
+   "bytes": 6145,
+   "sha256": "443622c3669aa2f6c2d8c80c151c9769fc560443d52bad36e606b496df2ec562"
+  },
+  {
+   "path": "runs/380f15e/cli-oracle-no-truststore-exit.txt",
+   "bytes": 8,
+   "sha256": "9af989f6cd46e6487f2be58d2b94b06cbfde5e956a0cbb7e582b4f8851f680fd"
+  },
+  {
+   "path": "runs/380f15e/cli-oracle-no-truststore.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/3de0b6d/cli-oracle-collector/preflight.json",
+   "bytes": 6042,
+   "sha256": "7e225e076388cbca8a1bc79a56584cdbd031b488dd21f029906e6b6cd8084f7b"
+  },
+  {
+   "path": "runs/3de0b6d/cli-oracle-collector-exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/3de0b6d/cli-oracle-collector.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/3de0b6d/cli-oracle-no-truststore/preflight.json",
+   "bytes": 6141,
+   "sha256": "60faaa2c11475711e0cd29fdf75a67f8b6ec4d5f299c9ff835e3e4f637fcdfb7"
+  },
+  {
+   "path": "runs/3de0b6d/cli-oracle-no-truststore-exit.txt",
+   "bytes": 8,
+   "sha256": "9af989f6cd46e6487f2be58d2b94b06cbfde5e956a0cbb7e582b4f8851f680fd"
+  },
+  {
+   "path": "runs/3de0b6d/cli-oracle-no-truststore.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/cli-oracle-collector/preflight.json",
+   "bytes": 6043,
+   "sha256": "07ada28d024ade40d029ce6df12f55ca8e5668aa31f83c40741e2b0df4e6b5ee"
+  },
+  {
+   "path": "runs/cli-oracle-collector-exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/cli-oracle-collector.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/cli-oracle-no-truststore/preflight.json",
+   "bytes": 6148,
+   "sha256": "197ca44132d29bd4bad2c8300f025b3e311c9acad172f0dd185b6c94363c4560"
+  },
+  {
+   "path": "runs/cli-oracle-no-truststore-exit.txt",
+   "bytes": 8,
+   "sha256": "9af989f6cd46e6487f2be58d2b94b06cbfde5e956a0cbb7e582b4f8851f680fd"
+  },
+  {
+   "path": "runs/cli-oracle-no-truststore.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/e570abc/cli-oracle-collector/preflight.json",
+   "bytes": 6050,
+   "sha256": "201fcc54b91980c4bc6e1ca083d869ce42ff5aeb05005e466f33f14b1943cde7"
+  },
+  {
+   "path": "runs/e570abc/cli-oracle-collector-exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/e570abc/cli-oracle-collector.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/e570abc/cli-oracle-no-truststore/preflight.json",
+   "bytes": 6148,
+   "sha256": "44ed8c7e7b69760c417ffd177db8c973ab3cf78dffac7a797a52b1cc90e84abf"
+  },
+  {
+   "path": "runs/e570abc/cli-oracle-no-truststore-exit.txt",
+   "bytes": 8,
+   "sha256": "9af989f6cd46e6487f2be58d2b94b06cbfde5e956a0cbb7e582b4f8851f680fd"
+  },
+  {
+   "path": "runs/e570abc/cli-oracle-no-truststore.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/faf9802/cli-oracle-collector/preflight.json",
+   "bytes": 6053,
+   "sha256": "1977ab51fb311ce930f5d025d2394ed77c8f3fb4ff433106d8ed43cd517dc3d4"
+  },
+  {
+   "path": "runs/faf9802/cli-oracle-collector-exit.txt",
+   "bytes": 7,
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061"
+  },
+  {
+   "path": "runs/faf9802/cli-oracle-collector.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/faf9802/cli-oracle-no-truststore/preflight.json",
+   "bytes": 6133,
+   "sha256": "fb09e284acf8e60c6ba5bffc34702c12f5240375f583b779cc575a86dcc81cd3"
+  },
+  {
+   "path": "runs/faf9802/cli-oracle-no-truststore-exit.txt",
+   "bytes": 8,
+   "sha256": "9af989f6cd46e6487f2be58d2b94b06cbfde5e956a0cbb7e582b4f8851f680fd"
+  },
+  {
+   "path": "runs/faf9802/cli-oracle-no-truststore.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "scripts/classify-supervised.py",
+   "bytes": 1153,
+   "sha256": "3a60ad255b639f1ce3ef085895c13cb03aa938f82e9e224919db9dc7d93d7638"
+  },
+  {
+   "path": "scripts/live-check.py",
+   "bytes": 1715,
+   "sha256": "e521c6e64e4e27029728fde6130e2358cbb169f7da29909dccb9319a2fe22b1e"
+  },
+  {
+   "path": "scripts/manifest.py",
+   "bytes": 2078,
+   "sha256": "c737eccb04ec0933971c616bf0e80755e70c16bed7af25a5b35b22b87a5ba59a"
+  },
+  {
+   "path": "scripts/props-compat.py",
+   "bytes": 12103,
+   "sha256": "720ef5e992c8773cb0c16826853e2dae7f57689a2279cb14a483cee8ee866eb9"
+  },
+  {
+   "path": "scripts/PropsProbe.java",
+   "bytes": 1458,
+   "sha256": "8f86e9c146cb2ce56d887afaf9a2f63a3cdb525a1805a4955ad9aa231e7fcb74"
+  },
+  {
+   "path": "scripts/run-live.sh",
+   "bytes": 3786,
+   "sha256": "eb848aed9a5c0647f48af690eac76e9a9eecf9e46a071d2738e2070be7a72f09"
+  }
+ ],
+ "code": [
+  {
+   "path": "experiments/vslice/preflight.py",
+   "bytes": 51824,
+   "sha256": "25c8ba5a00c98abacf2fd6bb9994676039bf181917134b8f490d888d38518a9e"
+  },
+  {
+   "path": "experiments/vslice/test_preflight.py",
+   "bytes": 44559,
+   "sha256": "8a79a5765977b991fba3c5c67bdbc5de25d11a6f46a8438343d25bae488fed5f"
+  },
+  {
+   "path": "experiments/vslice/v1_reconcile.py",
+   "bytes": 19419,
+   "sha256": "4f6da0692e6ff39ffc7cb142211b7f91a08dcc0ff423e886e66743c0e6fe0580"
+  },
+  {
+   "path": "experiments/vslice/v1_reconcile_mysql.py",
+   "bytes": 28387,
+   "sha256": "dba0e87b22f0398f8ddcce820285c6585d7c3745701f1b81e1952a2128e7dfde"
+  },
+  {
+   "path": "experiments/vslice/v1_reconcile_mssql.py",
+   "bytes": 17739,
+   "sha256": "f979d5a54579cb17fd57e2e06ba5e0ca238d76a549fc690ba2d10546b7a730b7"
+  },
+  {
+   "path": "experiments/vslice/v1_reconcile_oracle.py",
+   "bytes": 23848,
+   "sha256": "209a1df5255d2a70bd9e89d5f919a3a52703986c44a3a16431b6305eec37e044"
+  },
+  {
+   "path": "experiments/vslice/v1_approval_apply_oracle.py",
+   "bytes": 13185,
+   "sha256": "38c5df0bf6907bc40147296391341ef0b3e119874dff266ff9fc9471502d14b3"
+  },
+  {
+   "path": "experiments/vslice/v1_resync_lifecycle_oracle.py",
+   "bytes": 10771,
+   "sha256": "7877921d77580522ceedd0be22f76dd20b4101400a2671b5d29e2e0640ade4a1"
+  },
+  {
+   "path": "experiments/vslice/v1_supervise_oracle.py",
+   "bytes": 9244,
+   "sha256": "21c643d8b38f44464c82440c64e15b7d4afcd1fd7b0eb8060643ee52de1ebf5e"
+  },
+  {
+   "path": "experiments/vslice/v2_inventory_withdraw_oracle.py",
+   "bytes": 24979,
+   "sha256": "755d285bbc043e74e744fdd28ff93e3f73023d0aefb3a4db19387259fa0bd176"
+  },
+  {
+   "path": "experiments/vslice/v2_source_budget.py",
+   "bytes": 15056,
+   "sha256": "76702d992e5ab7cfd401898a4f0825951bab9352ba052888c789ff2f6348ad0f"
+  }
+ ]
+}

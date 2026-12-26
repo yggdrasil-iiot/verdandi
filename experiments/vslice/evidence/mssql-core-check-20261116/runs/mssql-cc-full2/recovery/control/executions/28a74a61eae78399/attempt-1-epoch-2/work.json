@@ -1,0 +1,32 @@
+{
+  "Mode": "ref",
+  "Name": "lot_state_mix",
+  "Root": "<runs>\\mssql-cc-full2\\recovery\\control\\executions\\28a74a61eae783992e3a37e88f3b30b1da485b2c9be6b6e20315a8a02b8958af\\attempt-1-epoch-2",
+  "URL": "",
+  "SQL": "SELECT line, state, count(*) AS lots FROM lot GROUP BY line, state ORDER BY line, state",
+  "Output": "<runs>\\mssql-cc-full2\\recovery\\control\\executions\\28a74a61eae783992e3a37e88f3b30b1da485b2c9be6b6e20315a8a02b8958af\\attempt-1-epoch-2\\output.part.csv",
+  "Fault": "",
+  "Attempt": 1,
+  "Managed": true,
+  "Barrier": false,
+  "Inputs": [
+    {
+      "Path": "<runs>\\mssql-cc-full2\\recovery\\store\\snapshots\\000001020001c3700006-a5a859c6\\dbo.lot.csv",
+      "SHA": "63108020cc47189f2f1fec29338efa4176856139115809c14ab87ef08727f694",
+      "Bytes": 7490043,
+      "Rows": 140187
+    }
+  ],
+  "Views": [
+    {
+      "Name": "lot",
+      "Columns": [
+        "lot_id VARCHAR",
+        "product VARCHAR",
+        "line VARCHAR",
+        "started_at VARCHAR",
+        "state VARCHAR"
+      ]
+    }
+  ]
+}

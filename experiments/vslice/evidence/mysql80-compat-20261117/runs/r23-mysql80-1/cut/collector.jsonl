@@ -1,0 +1,29 @@
+{"holder":"intake-vs_s2","reason":"initial sync","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794876405748000000}
+{"rate":20000.0,"reason":"LOCAL_BUDGET","governor_mode":"","after":"","type":"snapshot_permit_granted","utc":1794876405748000000}
+{"rows":93925,"rate":20000.0,"rows_per_s":18765,"type":"snapshot_progress","utc":1794876412197000000}
+{"rows":193947,"rate":20000.0,"rows_per_s":19996,"type":"snapshot_progress","utc":1794876417199000000}
+{"rows":293985,"rate":20000.0,"rows_per_s":19998,"type":"snapshot_progress","utc":1794876422201000000}
+{"rows":394001,"rate":20000.0,"rows_per_s":19951,"type":"snapshot_progress","utc":1794876427215000000}
+{"state":"INITIAL_SNAPSHOT","point":"0000000000000024","rows":487960,"tombstoned":0,"reason":"initial sync","type":"resync","utc":1794876441371000000}
+{"holder":"intake-vs_s2","type":"snapshot_permit_released","utc":1794876441373000000}
+{"slot":"vs_s2","start":"c4642896-e21f-11f1-bea1-0242c0a81005:1-36","type":"capture_started","utc":1794876441373000000}
+{"from":"0000000000001b03","reason":"binlog purged: gtid_purged c4642896-e21f-11f1-bea1-0242c0a81005:1-6915 not within the restart set c4642896-e21f-11f1-bea1-0242c0a81005:1-6914 (cursor c4642896-e21f-11f1-bea1-0242c0a81005:1-6915)","type":"gap_detected","utc":1794876629002000000}
+{"holder":"intake-vs_s2","reason":"binlog purged: gtid_purged c4642896-e21f-11f1-bea1-0242c0a81005:1-6915 not within the restart set c4642896-e21f-11f1-bea1-0242c0a81005:1-6914 (cursor c4642896-e21f-11f1-bea1-0242c0a81005:1-6915)","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794876629005000000}
+{"rate":20000.0,"reason":"LOCAL_BUDGET","governor_mode":"","after":"","type":"snapshot_permit_granted","utc":1794876629005000000}
+{"rows":92867,"rate":20000.0,"rows_per_s":18558,"type":"snapshot_progress","utc":1794876635195000000}
+{"rows":192898,"rate":20000.0,"rows_per_s":19998,"type":"snapshot_progress","utc":1794876640198000000}
+{"rows":292968,"rate":20000.0,"rows_per_s":20003,"type":"snapshot_progress","utc":1794876645200000000}
+{"rows":393001,"rate":20000.0,"rows_per_s":19970,"type":"snapshot_progress","utc":1794876650209000000}
+{"rows":493001,"rate":20000.0,"rows_per_s":19989,"type":"snapshot_progress","utc":1794876655212000000}
+{"point":"during_resync","n":1,"type":"fault_exit","utc":1794876670481000000}
+{"slot":"vs_s2","type":"unfinished_resync_restarted","utc":1794876672332000000}
+{"holder":"intake-vs_s2","reason":"resync restarted after crash","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794876672333000000}
+{"rate":20000.0,"reason":"LOCAL_BUDGET","governor_mode":"","after":"","type":"snapshot_permit_granted","utc":1794876672334000000}
+{"rows":92808,"rate":20000.0,"rows_per_s":18561,"type":"snapshot_progress","utc":1794876678858000000}
+{"rows":192809,"rate":20000.0,"rows_per_s":19999,"type":"snapshot_progress","utc":1794876683859000000}
+{"rows":292852,"rate":20000.0,"rows_per_s":19999,"type":"snapshot_progress","utc":1794876688861000000}
+{"rows":392908,"rate":20000.0,"rows_per_s":20001,"type":"snapshot_progress","utc":1794876693864000000}
+{"rows":492001,"rate":20000.0,"rows_per_s":19770,"type":"snapshot_progress","utc":1794876698876000000}
+{"state":"GAP_RESYNCED","point":"0000000000001b03","rows":503894,"tombstoned":0,"reason":"resync restarted after crash","type":"resync","utc":1794876723695000000}
+{"holder":"intake-vs_s2","type":"snapshot_permit_released","utc":1794876723695000000}
+{"slot":"vs_s2","start":"c4642896-e21f-11f1-bea1-0242c0a81005:1-6915","type":"capture_started","utc":1794876723695000000}

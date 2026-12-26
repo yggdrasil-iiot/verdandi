@@ -1,0 +1,59 @@
+{
+ "inventory": {
+  "verdandi_monitor": {
+   "statements": 352,
+   "pooled_resets": 352,
+   "pooled_logouts": 352,
+   "kinds": {
+    "cdc": 352
+   }
+  },
+  "verdandi_capture": {
+   "statements": 30630,
+   "pooled_resets": 0,
+   "pooled_logouts": 0,
+   "kinds": {
+    "other": 16591,
+    "read": 7752,
+    "session": 167,
+    "cdc": 6117,
+    "session_temp_write": 3
+   }
+  },
+  "verdandi_reconcile": {
+   "statements": 1407,
+   "pooled_resets": 1,
+   "pooled_logouts": 1,
+   "kinds": {
+    "other": 233,
+    "read": 706,
+    "session": 2,
+    "cdc": 466
+   }
+  }
+ },
+ "recovery_kills_monitor": {
+  "statements": 204,
+  "connections": 1,
+  "pooled_resets": 204,
+  "disconnects": 1,
+  "table_reads": 0,
+  "examples": [
+   "logout_cached: ",
+   "sql_statement_completed: SELECT CONVERT(varchar(22), MAX(start_lsn), 1), COUNT(*) FROM cdc.change_tables"
+  ],
+  "pooled_logouts": 204
+ },
+ "recovery_windows_monitor": {
+  "1": 39,
+  "3": 39,
+  "6": 39
+ },
+ "reconciler": {
+  "rows_saved": 1146656,
+  "rows": 1150302,
+  "budget": 20000,
+  "min_pass_s_at_budget": 57.5,
+  "pass_s": 144.4
+ }
+}

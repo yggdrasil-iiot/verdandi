@@ -1,0 +1,7 @@
+# Upstream pages read on 2026-11-17 (WebFetch; page text not copied)
+https://raw.githubusercontent.com/duckdb/duckdb/v1.5.6/LICENSE	MIT permission text; holder line "Stichting DuckDB Foundation"
+https://www.sqlite.org/copyright.html	code and documentation dedicated to the public domain; no notice requirement stated
+https://oss.oracle.com/licenses/universal-foss-exception/	license text only (no FAQ on the page); permission limited to "Other FOSS" (OSI-approved or FSF-free, with complete corresponding source)
+# Read from the kit (verdandi-0.1.0-pilot.9d30a11-windows-amd64), see embedded-licenses.txt for hashes
+collector/lib/ojdbc11-23.26.1.0.0.jar!META-INF/license.txt	Oracle Free Distribution, Hosting, and Use Terms and Conditions, Version 1.0, last updated 28 June 2022
+collector/lib/mysql-connector-j-26.10.0.jar!LICENSE	GPLv2 + additional permission for separately licensed software + Universal FOSS Exception 1.0

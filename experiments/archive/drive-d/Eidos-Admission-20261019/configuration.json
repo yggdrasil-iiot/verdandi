@@ -1,0 +1,97 @@
+{
+  "platform": "Windows-11-10.0.26200-SP0",
+  "total_private_commit_mib": 1024,
+  "job_cpu_rate": 1000,
+  "affinity": [
+    16,
+    17
+  ],
+  "task_concurrency": 2,
+  "compute_reservations_total_mib": 384,
+  "join_worker_and_engine_job_mib": 192,
+  "unary_worker_and_engine_job_mib": 96,
+  "background_job_mib": 384,
+  "remaining_core_headroom_mib": 256,
+  "snapshot_rows_each": 600000,
+  "operational_tps_each_db": {
+    "linux": 180,
+    "windows": 20
+  },
+  "capture_rows_per_trial": 60000,
+  "live_rows": 48000,
+  "backfill_rows": 12000,
+  "compaction_rounds": 3,
+  "compaction_input": "pg-raw/B.csv shared with DAG",
+  "dag_rounds": 3,
+  "governor": "same frozen thresholds; heavy SQL starts only NORMAL; active native engine suspension on non-NORMAL; fail closed on health errors",
+  "evidence": {
+    "main.go": {
+      "bytes": 11209,
+      "sha256": "7c48633e4a83a56dabd59a8ae77af9c26a298be84fcce0f8017f148a009c9bc4"
+    },
+    "policies.go": {
+      "bytes": 5154,
+      "sha256": "219443a2f6172bec0690015f4e942b81e32972fb68a97fe16a45b5e692a79a68"
+    },
+    "pgseed.go": {
+      "bytes": 2501,
+      "sha256": "9595638d0e7796e76ea7537ae87639a051cf6504cb2e28c2ced9f2dac8a3b7f8"
+    },
+    "pgengine/main.go": {
+      "bytes": 16197,
+      "sha256": "69524f8722f58cbf66b3b20c86adc1ba6df5cc1bedc1aeed893703ad76830336"
+    },
+    "native.go": {
+      "bytes": 4545,
+      "sha256": "c72da3b092c1e7d2f83089afd26eca954f81b9afadde8a6047f87da5ab5545f7"
+    },
+    "mixed.py": {
+      "bytes": 12417,
+      "sha256": "aeda2673f8ad1713c5877db27b20e5a72c97d5eec594dc570613e9b1fbabb8f9"
+    },
+    "eidos-fanout.exe": {
+      "bytes": 15824896,
+      "sha256": "72bdfd536f5b8bf2789e96cfbc8a11123d2f696b8fe6d69406bc6fc07a375027"
+    },
+    "eidos-bg.exe": {
+      "bytes": 15862784,
+      "sha256": "1e4f02efd2805a53a5634f85a57845eb2dd6f92c1888a8e7c437d982d310dcaa"
+    },
+    "eidos-causal.exe": {
+      "bytes": 15824384,
+      "sha256": "46516488fdf75f3e601db23ab7356ac670319b8f4793882d92c1046183d74b20"
+    },
+    "mixed_recovery.py": {
+      "bytes": 12438,
+      "sha256": "5e20bcfb9d44e93eb4e93b27cc1387fc995f6200ef3392da069a11acf022461f"
+    },
+    "mixed_validated.py": {
+      "bytes": 12859,
+      "sha256": "92b8e3c49ed5f0230c5ba08cca4ca8a6907eff3823ab34ca9f5e416117a0df0e"
+    }
+  },
+  "governor_recovery_update": "Soft warning -> DEGRADED without resetting hard-violation recovery timer; unchanged hard thresholds, six-second hard recovery, workload, resource budgets and420s job deadline.",
+  "baseline_gate_update": "Do not admit Eidos unless unchanged baseline gates pass. Preserve up to three60s attempts; aborted prior unqualified baseline remains in mixed-recovery.",
+  "postgres_settings": {
+    "58080": {
+      "server_version": "16.15 (Debian 16.15-1.pgdg13+2)",
+      "autovacuum": "on",
+      "checkpoint_timeout": "5min",
+      "checkpoint_completion_target": "0.9",
+      "max_wal_size": "1GB",
+      "shared_buffers": "128MB",
+      "synchronous_commit": "on",
+      "fsync": "on"
+    },
+    "58081": {
+      "server_version": "16.15 (Debian 16.15-1.pgdg13+2)",
+      "autovacuum": "on",
+      "checkpoint_timeout": "5min",
+      "checkpoint_completion_target": "0.9",
+      "max_wal_size": "1GB",
+      "shared_buffers": "128MB",
+      "synchronous_commit": "on",
+      "fsync": "on"
+    }
+  }
+}

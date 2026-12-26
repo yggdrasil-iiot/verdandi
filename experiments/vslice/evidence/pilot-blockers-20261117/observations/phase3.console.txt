@@ -1,0 +1,26 @@
+﻿ok    reconciler PID 26728 stopped
+ok    collector PID 31600 stopped
+ok    controller PID 12384 stopped
+exit 0
+ok    reconciler PID 25160 stopped
+ok    collector PID 27664 stopped
+ok    controller PID 13388 stopped
+exit 0
+cmdlines both kits stopped processes=0 password_hits=0 refs=0
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58102 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal4>/pg/state
+ok    controller PID 4100
+ok    collector PID 24872 (capture_started)
+ok    reconciler PID 34096
+ok    started; logs in <rehearsal4>\pg\state\logs
+exit 0
+cmdlines pg restarted processes=4 password_hits=0 refs=8
+ok    reconciler PID 34096 stopped
+ok    collector PID 24872 stopped
+ok    controller PID 4100 stopped
+exit 0
+cmdlines all stopped processes=0 password_hits=0 refs=0

@@ -1,0 +1,27 @@
+{"ssl_mode":"disabled","truststore":"","type":"source_tls","utc":1794800799133000000}
+{"running":"1","type":"agent_status","utc":1794800799602000000}
+{"from":"000000fc000066f80005","reason":"collector state missing (offsets)","type":"gap_detected","utc":1794800799827000000}
+{"holder":"intake-vs_inventory","reason":"collector state missing (offsets)","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794800799828000000}
+{"reason":"CONTROLLER_STARTING","governor_mode":"DEGRADED","type":"snapshot_permit_denied","utc":1794800799971000000}
+{"rate":20000.0,"reason":"GRANTED","governor_mode":"NORMAL","after":"CONTROLLER_STARTING","type":"snapshot_permit_granted","utc":1794800806029000000}
+{"rows":99001,"rate":20000.0,"rows_per_s":19742,"type":"snapshot_progress","utc":1794800811704000000}
+{"rows":199354,"rate":20000.0,"rows_per_s":20068,"type":"snapshot_progress","utc":1794800816705000000}
+{"rows":299369,"rate":20000.0,"rows_per_s":20002,"type":"snapshot_progress","utc":1794800821705000000}
+{"rows":399464,"rate":20000.0,"rows_per_s":20001,"type":"snapshot_progress","utc":1794800826709000000}
+{"rows":499509,"rate":20000.0,"rows_per_s":19999,"type":"snapshot_progress","utc":1794800831712000000}
+{"rows":599609,"rate":20000.0,"rows_per_s":20001,"type":"snapshot_progress","utc":1794800836717000000}
+{"rows":699703,"rate":20000.0,"rows_per_s":20002,"type":"snapshot_progress","utc":1794800841721000000}
+{"rows":799760,"rate":20000.0,"rows_per_s":19995,"type":"snapshot_progress","utc":1794800846725000000}
+{"rows":899886,"rate":20000.0,"rows_per_s":20002,"type":"snapshot_progress","utc":1794800851731000000}
+{"rows":999944,"rate":20000.0,"rows_per_s":19999,"type":"snapshot_progress","utc":1794800856734000000}
+{"lsn":"000000fc:000066f8:0005","offset":"{event_serial_no=1, command_id=null, commit_lsn=000000fc:000066f8:0005, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=true}","type":"snapshot_point","utc":1794800860152000000}
+{"state":"GAP_RESYNCED","point":"000000fc000066f80005","rows":1066174,"tombstoned":0,"reason":"collector state missing (offsets)","type":"resync","utc":1794800901064000000}
+{"holder":"intake-vs_inventory","type":"snapshot_permit_released","utc":1794800901064000000}
+{"slot":"vs_inventory","start":"000000fc:000066f8:0005","type":"capture_started","utc":1794800901107000000}
+{"proven":"000000fc:000066f8:0005","type":"heartbeat_lsn","utc":1794800901128000000}
+{"proven":"000000fc:000078c0:0004","type":"heartbeat_lsn","utc":1794800912665000000}
+{"proven":"000000fc:00009300:0004","type":"heartbeat_lsn","utc":1794800923052000000}
+{"proven":"000000fc:0000acb0:0007","type":"heartbeat_lsn","utc":1794800933540000000}
+{"proven":"000000fc:0000c660:0004","type":"heartbeat_lsn","utc":1794800944047000000}
+{"proven":"000000fc:0000d300:0005","type":"heartbeat_lsn","utc":1794800958441000000}
+{"proven":"000000fc:0000d300:0005","type":"heartbeat_lsn","utc":1794800969125000000}

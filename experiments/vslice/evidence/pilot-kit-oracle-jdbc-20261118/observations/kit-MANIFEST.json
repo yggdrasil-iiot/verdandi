@@ -1,0 +1,1011 @@
+{
+    "name":  "verdandi-0.1.0-pilot.741e46e-windows-amd64",
+    "version":  "0.1.0-pilot.741e46e",
+    "commit":  "741e46e8ee99ff508c55718934f6157d4f1dded2",
+    "dirty":  false,
+    "platform":  "windows/amd64",
+    "built_utc":  "2026-11-17T15:19:00Z",
+    "tools":  {
+                  "go":  "go version go1.26.4 windows/amd64",
+                  "java":  "java version \"25.0.2\" 2026-01-20 LTS",
+                  "maven":  "Apache Maven 3.9.16 (2bdd9fddda4b155ebf8000e807eb73fd829a51d5)"
+              },
+    "prerequisites":  "Java 21 or later (java.exe path in pilot.json), PowerShell 5.1, a PostgreSQL sink database; for a MySQL source, mysql-connector-j-26.10.0.jar in collector/drivers",
+    "files":  [
+                  {
+                      "path":  "bin/duckdb.exe",
+                      "bytes":  37043496,
+                      "sha256":  "2c6a856516a9efb863482a9146242eba5ad919029a082ff773f4770ae0a7816b"
+                  },
+                  {
+                      "path":  "bin/frozen-limits.json",
+                      "bytes":  489,
+                      "sha256":  "77ea5e94d2267f152c5d8a48790ac221d4e7d6eb367db5c5828511b05a6d640f"
+                  },
+                  {
+                      "path":  "bin/sqlite3.dll",
+                      "bytes":  1623344,
+                      "sha256":  "b70b696ed2e198dc338e903df2b7569c4bb732e746af36d74d68687b06ccce68"
+                  },
+                  {
+                      "path":  "bin/verdandi-cdc.exe",
+                      "bytes":  37591552,
+                      "sha256":  "bcaf47324dff16a6fe5747d33b60f418e829b9b567f70cd10ee89650c242bab6"
+                  },
+                  {
+                      "path":  "bin/verdandi-fanout.exe",
+                      "bytes":  33824256,
+                      "sha256":  "1b54b7e81e83ef3ec1bef7b88212a59b68d95a4846b88e103dc179b5814fd8a6"
+                  },
+                  {
+                      "path":  "collector/drivers/README.txt",
+                      "bytes":  218,
+                      "sha256":  "e69742832ba7118e6f9db8945ac89179c533d2a087192d197dae651da80b44e0"
+                  },
+                  {
+                      "path":  "collector/lib/activation-1.1.1.jar",
+                      "bytes":  69409,
+                      "sha256":  "ae475120e9fcd99b4b00b38329bd61cdc5eb754eee03fe66c01f50e137724f99"
+                  },
+                  {
+                      "path":  "collector/lib/antlr4-runtime-4.10.1.jar",
+                      "bytes":  322137,
+                      "sha256":  "da66be0c98acfb29bc708300d05f1a3269c40f9984a4cb9251cf2ba1898d1334"
+                  },
+                  {
+                      "path":  "collector/lib/aopalliance-repackaged-3.0.6.jar",
+                      "bytes":  27419,
+                      "sha256":  "a82b6d1a348324ef88dc807c7cd7aaf633985cbff7b30036fb61a1b86981d840"
+                  },
+                  {
+                      "path":  "collector/lib/cache-api-1.1.0.jar",
+                      "bytes":  51266,
+                      "sha256":  "6c980ad1ae4a6dda3bdb62986c3ef5b41ccf766e12353587ee4e4307e27e155a"
+                  },
+                  {
+                      "path":  "collector/lib/caffeine-3.2.4.jar",
+                      "bytes":  1029147,
+                      "sha256":  "9d9d2cfd681fd9272ded3d27c9930db12f89f732345975aa113ebc223bbf1224"
+                  },
+                  {
+                      "path":  "collector/lib/checker-qual-3.55.1.jar",
+                      "bytes":  241885,
+                      "sha256":  "857658c8bdcbff794949a8d9922f88d63ee3751c203c7cd7d21ea97f9e745288"
+                  },
+                  {
+                      "path":  "collector/lib/classgraph-4.8.179.jar",
+                      "bytes":  576120,
+                      "sha256":  "16558357f234052370109127a45d69a9bd6d8646925594792634486dc48b159d"
+                  },
+                  {
+                      "path":  "collector/lib/connect-api-4.3.1.jar",
+                      "bytes":  113910,
+                      "sha256":  "5ce6158d453d2d84ab3509260fff872c67fb532a51519da6acafc6835bc48cfe"
+                  },
+                  {
+                      "path":  "collector/lib/connect-file-4.3.1.jar",
+                      "bytes":  18408,
+                      "sha256":  "e330c491309d8f839f2abd7260c72a3687d6d82ecf2ba0f7699a46d41a46dcac"
+                  },
+                  {
+                      "path":  "collector/lib/connect-json-4.3.1.jar",
+                      "bytes":  36059,
+                      "sha256":  "ebd6d4900eb6835f30c6ce74b5f6d4a4fdc19e0a4a1de8da2f4463ea3ef20e41"
+                  },
+                  {
+                      "path":  "collector/lib/connect-runtime-4.3.1.jar",
+                      "bytes":  836401,
+                      "sha256":  "9df3d2f78f8a1740af358dd78ccdf1396559223e0cfbf1a697ab9363dead6175"
+                  },
+                  {
+                      "path":  "collector/lib/connect-transforms-4.3.1.jar",
+                      "bytes":  121083,
+                      "sha256":  "060bb300977304b53f9aebe79a3298c06a3d4240cb58b01e06eaa75abf4168eb"
+                  },
+                  {
+                      "path":  "collector/lib/debezium-api-3.7.1.Final.jar",
+                      "bytes":  32781,
+                      "sha256":  "a634063e48dd377c7d99551214507886ce0cdfe20f0e509462079b2dbeb01cfe"
+                  },
+                  {
+                      "path":  "collector/lib/debezium-config-3.7.1.Final.jar",
+                      "bytes":  81206,
+                      "sha256":  "4c9489d34461d8ebe01ad94ef32371bbc17131be80c4d04426e0fc392d9a59e0"
+                  },
+                  {
+                      "path":  "collector/lib/debezium-connector-binlog-3.7.1.Final.jar",
+                      "bytes":  210445,
+                      "sha256":  "0450c51bfd618889d5790453495c46f6473471647ec4379a487ffde38cad6f5f"
+                  },
+                  {
+                      "path":  "collector/lib/debezium-connector-common-3.7.1.Final.jar",
+                      "bytes":  1103476,
+                      "sha256":  "93e0545524e53d8e84f10b53817d1b0c2102177be6762b3d1519acf4fe26928e"
+                  },
+                  {
+                      "path":  "collector/lib/debezium-connector-mysql-3.7.1.Final.jar",
+                      "bytes":  233448,
+                      "sha256":  "f761210e5b8ac37864cdb7ea06a8a45576d5af6d3e0234b54cad22919639e86c"
+                  },
+                  {
+                      "path":  "collector/lib/debezium-connector-oracle-3.7.1.Final.jar",
+                      "bytes":  900435,
+                      "sha256":  "85f3d623099f14c68b764e6e1a5f060b7942a1b4f930aca4c3c1dc29fb33a2b7"
+                  },
+                  {
+                      "path":  "collector/lib/debezium-connector-postgres-3.7.1.Final.jar",
+                      "bytes":  437420,
+                      "sha256":  "f556c54932f32b56db6c3314ff8049f7cd181a3b19ad581fc07deec2be391071"
+                  },
+                  {
+                      "path":  "collector/lib/debezium-connector-sqlserver-3.7.1.Final.jar",
+                      "bytes":  164921,
+                      "sha256":  "b6b955890f0750129614844bd9908b9fd7cdabca1a4aeb303cdfaa9ac3245ef0"
+                  },
+                  {
+                      "path":  "collector/lib/debezium-connect-plugins-3.7.1.Final.jar",
+                      "bytes":  241898,
+                      "sha256":  "9123f855a92ecbea8770c7bcca5cef76fa175b2bbe0d53dcd505e15592ed0826"
+                  },
+                  {
+                      "path":  "collector/lib/debezium-ddl-parser-3.7.1.Final.jar",
+                      "bytes":  6374317,
+                      "sha256":  "ec50fb228b143ec887bd5d50bf2f2cc1f4204b883a70d6e44af329db02f7586d"
+                  },
+                  {
+                      "path":  "collector/lib/debezium-embedded-3.7.1.Final.jar",
+                      "bytes":  109680,
+                      "sha256":  "75cc0b116e4d76f9235a0599af1792842839b891e58423acaa6872c887a49781"
+                  },
+                  {
+                      "path":  "collector/lib/debezium-kafka-adapters-3.7.1.Final.jar",
+                      "bytes":  20491,
+                      "sha256":  "10ea896b9c6779bb78095715ee06a484ad07ba474165d39cba5b28cb40bf56f9"
+                  },
+                  {
+                      "path":  "collector/lib/debezium-openlineage-api-3.7.1.Final.jar",
+                      "bytes":  17139,
+                      "sha256":  "08bcf7641e8d3433b2c27f2ca56272c33395246bd58ab83648420668fc4a808f"
+                  },
+                  {
+                      "path":  "collector/lib/debezium-storage-api-3.7.1.Final.jar",
+                      "bytes":  5361,
+                      "sha256":  "13a9c900ad2d008403e9490b347699d6bc8c378acf0891b41daa0fbb86e3ffd5"
+                  },
+                  {
+                      "path":  "collector/lib/debezium-storage-file-3.7.1.Final.jar",
+                      "bytes":  8129,
+                      "sha256":  "958279e2067b904a0db2960f5b0b9c3ddeb8173619d94cbe0d6d4cf20ac85df2"
+                  },
+                  {
+                      "path":  "collector/lib/debezium-storage-kafka-3.7.1.Final.jar",
+                      "bytes":  25003,
+                      "sha256":  "e2694bd8d8c3da8b1f2e2fee0ad3b6c2e3d664d81726decfb92e18f882f411da"
+                  },
+                  {
+                      "path":  "collector/lib/debezium-util-3.7.1.Final.jar",
+                      "bytes":  191471,
+                      "sha256":  "54277b7eca8f25960aa3bf04c604d722784c1eb40db55adb2ab902a75028f75d"
+                  },
+                  {
+                      "path":  "collector/lib/ehcache-3.11.1.jar",
+                      "bytes":  2435086,
+                      "sha256":  "8fcfc71f6d718a9be0c156ba581cc460b23a33d174ea9577228844a898d9fc00"
+                  },
+                  {
+                      "path":  "collector/lib/error_prone_annotations-2.18.0.jar",
+                      "bytes":  16017,
+                      "sha256":  "9e6814cb71816988a4fd1b07a993a8f21bb7058d522c162b1de849e19bea54ae"
+                  },
+                  {
+                      "path":  "collector/lib/failureaccess-1.0.1.jar",
+                      "bytes":  4617,
+                      "sha256":  "a171ee4c734dd2da837e4b16be9df4661afab72a41adaf31eb84dfdaf936ca26"
+                  },
+                  {
+                      "path":  "collector/lib/FastInfoset-1.2.15.jar",
+                      "bytes":  311876,
+                      "sha256":  "785861db11ca1bd0d1956682b974ad73eb19cd3e01a4b3fa82d62eca97210aec"
+                  },
+                  {
+                      "path":  "collector/lib/gson-2.8.9.jar",
+                      "bytes":  258075,
+                      "sha256":  "d3999291855de495c94c743761b8ab5176cfeabe281a5ab0d8e8d45326fd703e"
+                  },
+                  {
+                      "path":  "collector/lib/guava-32.0.1-jre.jar",
+                      "bytes":  3037368,
+                      "sha256":  "bd7fa227591fb8509677d0d1122cf95158f3b8a9f45653f58281d879f6dc48c5"
+                  },
+                  {
+                      "path":  "collector/lib/hk2-api-3.0.6.jar",
+                      "bytes":  207576,
+                      "sha256":  "c049a21a9fd9316c7e291a2bc28835f70d25affb623dc1599a83b6b84ec83a4f"
+                  },
+                  {
+                      "path":  "collector/lib/hk2-locator-3.0.6.jar",
+                      "bytes":  205288,
+                      "sha256":  "e2664d21b017c3aa1518b913264602bea604edc54d356103c10afba99abd04fc"
+                  },
+                  {
+                      "path":  "collector/lib/hk2-utils-3.0.6.jar",
+                      "bytes":  132025,
+                      "sha256":  "fc84d85a0744b576d9ec7db5845eeb998ed532a9450dd19c8c922c3ee6926206"
+                  },
+                  {
+                      "path":  "collector/lib/infinispan-api-16.2.2.jar",
+                      "bytes":  123075,
+                      "sha256":  "ee2e7e8d7c918c3da1e02e8b2752ce2d0bdfdacdd52291f8a899fc6b55ddbdbd"
+                  },
+                  {
+                      "path":  "collector/lib/infinispan-client-hotrod-16.2.2.jar",
+                      "bytes":  796173,
+                      "sha256":  "f5a6db332098fd09b53a6e68d08845fcf6aa96ca6f234356deb03e8662a426ed"
+                  },
+                  {
+                      "path":  "collector/lib/infinispan-commons-16.2.2.jar",
+                      "bytes":  882196,
+                      "sha256":  "4a1b5053c7b1045e9d336251eebd3fa730ca41b6b0c9d12e449ab37c4f807fe6"
+                  },
+                  {
+                      "path":  "collector/lib/infinispan-core-16.2.2.jar",
+                      "bytes":  6131802,
+                      "sha256":  "993aad146e17b0cdcd9fc78b7f7bb03d1850246def1e48f0dfc880ddd9b704ae"
+                  },
+                  {
+                      "path":  "collector/lib/infinispan-counter-api-16.2.2.jar",
+                      "bytes":  29287,
+                      "sha256":  "a0cc6c5cf94c1b931b46527bf66924ec3a488f4b0c9e0e709c2c6d92d1a8c63f"
+                  },
+                  {
+                      "path":  "collector/lib/istack-commons-runtime-3.0.7.jar",
+                      "bytes":  25523,
+                      "sha256":  "6443e10ba2e259fb821d9b6becf10db5316285fc30c53cec9d7b19a3877e7fdf"
+                  },
+                  {
+                      "path":  "collector/lib/j2objc-annotations-2.8.jar",
+                      "bytes":  9301,
+                      "sha256":  "f02a95fa1a5e95edb3ed859fd0fb7df709d121a35290eff8b74dce2ab7f4d6ed"
+                  },
+                  {
+                      "path":  "collector/lib/jackson-annotations-2.21.jar",
+                      "bytes":  82104,
+                      "sha256":  "53ca085f4a150f703f49e1aabd935bd03b43e1ea3d55d135438292af22cef56b"
+                  },
+                  {
+                      "path":  "collector/lib/jackson-core-2.21.2.jar",
+                      "bytes":  595531,
+                      "sha256":  "12e8655b100267b44d0f14d01b1f5082a5105e616174dc4307be1a761e92407b"
+                  },
+                  {
+                      "path":  "collector/lib/jackson-databind-2.21.2.jar",
+                      "bytes":  1701926,
+                      "sha256":  "8c982f01f148d805f0aaac2339011244757e0df7c6ff8951f2fa3f433b8ed849"
+                  },
+                  {
+                      "path":  "collector/lib/jackson-datatype-jdk8-2.21.2.jar",
+                      "bytes":  36037,
+                      "sha256":  "e581bbf3fc5622d16b57366dd41e10fc56921fb202879de2ef487f87dd9b30e7"
+                  },
+                  {
+                      "path":  "collector/lib/jackson-datatype-jsr310-2.21.2.jar",
+                      "bytes":  136578,
+                      "sha256":  "a083d57cd1c4a28fefcc6bd071740779eb7fc1c22a3c1b40451b5477c443f02f"
+                  },
+                  {
+                      "path":  "collector/lib/jackson-jakarta-rs-base-2.21.2.jar",
+                      "bytes":  32888,
+                      "sha256":  "40f4c57a2e6f34505338da188724e7ace7b343dde3964b76a12c993cdedad1af"
+                  },
+                  {
+                      "path":  "collector/lib/jackson-jakarta-rs-json-provider-2.21.2.jar",
+                      "bytes":  17289,
+                      "sha256":  "ca969ea798efedc4b56589505fab51eb69c11a361b2e7583855593fc8690a666"
+                  },
+                  {
+                      "path":  "collector/lib/jackson-module-blackbird-2.21.2.jar",
+                      "bytes":  64417,
+                      "sha256":  "5ed62cdcd357a24b73de9280e167aa014d7b4c17d04823844d482274cf07097e"
+                  },
+                  {
+                      "path":  "collector/lib/jackson-module-jakarta-xmlbind-annotations-2.21.2.jar",
+                      "bytes":  32333,
+                      "sha256":  "f507551c823b137c8487275fc171652a78a4f083732e349e1d3cb42e568dd7e4"
+                  },
+                  {
+                      "path":  "collector/lib/jakarta.activation-2.0.1.jar",
+                      "bytes":  62154,
+                      "sha256":  "b9e24b7dd6e07495562ea96531be3130c96dba4d78e1dfd88adbbdebf4332871"
+                  },
+                  {
+                      "path":  "collector/lib/jakarta.activation-api-2.1.0.jar",
+                      "bytes":  63473,
+                      "sha256":  "56e8d994095fe49c28138c60291482f66f18d12ac2b720e938697dce6a3135c7"
+                  },
+                  {
+                      "path":  "collector/lib/jakarta.annotation-api-2.1.1.jar",
+                      "bytes":  26141,
+                      "sha256":  "5f65fdaf424eee2b55e1d882ba9bb376be93fb09b37b808be6e22e8851c909fe"
+                  },
+                  {
+                      "path":  "collector/lib/jakarta.inject-api-2.0.1.jar",
+                      "bytes":  10681,
+                      "sha256":  "f7dc98062fccf14126abb751b64fab12c312566e8cbdc8483598bffcea93af7c"
+                  },
+                  {
+                      "path":  "collector/lib/jakarta.servlet-api-6.0.0.jar",
+                      "bytes":  347613,
+                      "sha256":  "c034eb1afb158987dbb53a5fea0cadf611c8dae8daadd59c44d9d5ab70129cef"
+                  },
+                  {
+                      "path":  "collector/lib/jakarta.transaction-api-2.0.1.jar",
+                      "bytes":  28607,
+                      "sha256":  "50c0a7c760c13ae6c042acf182b28f0047413db95b4636fb8879bcffab5ba875"
+                  },
+                  {
+                      "path":  "collector/lib/jakarta.validation-api-3.0.2.jar",
+                      "bytes":  93298,
+                      "sha256":  "291c25e6910cc6a7ebd96d4c6baebf6d7c37676c5482c2d96146e901b62c1fc9"
+                  },
+                  {
+                      "path":  "collector/lib/jakarta.ws.rs-api-3.1.0.jar",
+                      "bytes":  154815,
+                      "sha256":  "6b3b3628b8b4aedda0d24c3354335e985497d8ef3c510b8f3028e920d5b8663d"
+                  },
+                  {
+                      "path":  "collector/lib/jakarta.xml.bind-api-3.0.1.jar",
+                      "bytes":  128941,
+                      "sha256":  "b8fb4bee3ff5b5c1ef77144d8411316018d7bbd41fcf1ede0646f7978546b867"
+                  },
+                  {
+                      "path":  "collector/lib/javassist-3.30.2-GA.jar",
+                      "bytes":  794714,
+                      "sha256":  "eba37290994b5e4868f3af98ff113f6244a6b099385d9ad46881307d3cb01aaf"
+                  },
+                  {
+                      "path":  "collector/lib/javax.activation-api-1.2.0.jar",
+                      "bytes":  56674,
+                      "sha256":  "43fdef0b5b6ceb31b0424b208b930c74ab58fac2ceeb7b3f6fd3aeb8b5ca4393"
+                  },
+                  {
+                      "path":  "collector/lib/jaxb-api-2.3.1.jar",
+                      "bytes":  128076,
+                      "sha256":  "88b955a0df57880a26a74708bc34f74dcaf8ebf4e78843a28b50eae945732b06"
+                  },
+                  {
+                      "path":  "collector/lib/jaxb-runtime-2.3.1.jar",
+                      "bytes":  1093432,
+                      "sha256":  "45fecfa5c8217ce1f3652ab95179790ec8cc0dec0384bca51cbeb94a293d9f2f"
+                  },
+                  {
+                      "path":  "collector/lib/jboss-logging-3.6.3.Final.jar",
+                      "bytes":  62672,
+                      "sha256":  "7c12ee575508f81e22b1db9334b969d0ec54ef0fd1dcba24eeab1a44235fc366"
+                  },
+                  {
+                      "path":  "collector/lib/jboss-threads-3.9.2.jar",
+                      "bytes":  132694,
+                      "sha256":  "ac0fd044686122014143267d3688245852ca07c6c4474320c9172062a5af6634"
+                  },
+                  {
+                      "path":  "collector/lib/jctools-core-4.0.5.jar",
+                      "bytes":  493530,
+                      "sha256":  "d65e5f38bcd0984e26f87187687f1f70dd52740c4d5e046f8d104e01ab5db95f"
+                  },
+                  {
+                      "path":  "collector/lib/jersey-client-3.1.10.jar",
+                      "bytes":  306530,
+                      "sha256":  "96cf86c23b515da20a30a39633a920f12a420d1e5f02c55ef5577ca2694d11c6"
+                  },
+                  {
+                      "path":  "collector/lib/jersey-common-3.1.10.jar",
+                      "bytes":  1247201,
+                      "sha256":  "b8df5de87d48d6abf555f340755a056c8cb29a660af958e959db8a4cb3552b54"
+                  },
+                  {
+                      "path":  "collector/lib/jersey-container-servlet-3.1.10.jar",
+                      "bytes":  31995,
+                      "sha256":  "4aadc66d2d36afb273b3898581d6aa51e0f992308d56fd51b8e3201efa461f67"
+                  },
+                  {
+                      "path":  "collector/lib/jersey-container-servlet-core-3.1.10.jar",
+                      "bytes":  75398,
+                      "sha256":  "fd15e7e37215d772ccdae8d4076c41a11ad3fec9ca88a1f8a8f6dacf4663bb69"
+                  },
+                  {
+                      "path":  "collector/lib/jersey-hk2-3.1.10.jar",
+                      "bytes":  77963,
+                      "sha256":  "00ed71c496a856ac1f73272482a7abe27b5a96b823c29cc08f4b708c8d3e647e"
+                  },
+                  {
+                      "path":  "collector/lib/jersey-server-3.1.10.jar",
+                      "bytes":  982603,
+                      "sha256":  "1b33a9be417b72f7ceef3afe9780781b66122b0f1db78f2f82502988072cfab0"
+                  },
+                  {
+                      "path":  "collector/lib/jetty-alpn-client-12.0.34.jar",
+                      "bytes":  7177,
+                      "sha256":  "dde78ab533961bb853a8ce5a23a90d4dd54cd6522e9e7f90566ca7f44e035ef9"
+                  },
+                  {
+                      "path":  "collector/lib/jetty-client-12.0.34.jar",
+                      "bytes":  355323,
+                      "sha256":  "b77b7535a809c78af71126b90aed0836cc9f9ac80d32e5cbf7a07025ace14401"
+                  },
+                  {
+                      "path":  "collector/lib/jetty-ee10-servlet-12.0.34.jar",
+                      "bytes":  441263,
+                      "sha256":  "08030501c5868ba348e0e349121cb3493586c29d438c725bf76b0559e8d5f5ed"
+                  },
+                  {
+                      "path":  "collector/lib/jetty-ee10-servlets-12.0.34.jar",
+                      "bytes":  50966,
+                      "sha256":  "bf9fe841e09f39d498838965b57e52b79f12e7bd5e259e645cc9e0a6cbe96426"
+                  },
+                  {
+                      "path":  "collector/lib/jetty-http-12.0.34.jar",
+                      "bytes":  440877,
+                      "sha256":  "63890ecc5bb8bf26c4dd0952ef2d0d3dd3f7434b37b21e51f7ea8dfbe96b9dc0"
+                  },
+                  {
+                      "path":  "collector/lib/jetty-io-12.0.34.jar",
+                      "bytes":  340357,
+                      "sha256":  "3704daeb82b39041ee5e6f810636c2fcb9a10476cdbf0fd067e584ed3110d66a"
+                  },
+                  {
+                      "path":  "collector/lib/jetty-security-12.0.34.jar",
+                      "bytes":  145161,
+                      "sha256":  "e9a595eff775859a5461c0ce05e27ace5182ee1fdc1b17016453fa41ca0e1560"
+                  },
+                  {
+                      "path":  "collector/lib/jetty-server-12.0.34.jar",
+                      "bytes":  637195,
+                      "sha256":  "fb7a1401b7b2358e9cb975764c54fac72fcecd7ae5199369041118603cd3fd7d"
+                  },
+                  {
+                      "path":  "collector/lib/jetty-session-12.0.34.jar",
+                      "bytes":  117356,
+                      "sha256":  "a161ae531c5d6a695f17a547fdf90746dcd929f1abac5c60c7061a6fb20d346f"
+                  },
+                  {
+                      "path":  "collector/lib/jetty-util-12.0.34.jar",
+                      "bytes":  698022,
+                      "sha256":  "3f8906cd72428d87dbbc0bd915192ce0f426e9db7805d3b0337588c1b6d7206e"
+                  },
+                  {
+                      "path":  "collector/lib/jgroups-5.5.5.Final.jar",
+                      "bytes":  2473781,
+                      "sha256":  "4a6580b472b71451304d1c522d10d497d36a7e4402ec93fd537b892331a0ae4b"
+                  },
+                  {
+                      "path":  "collector/lib/jose4j-0.9.6.jar",
+                      "bytes":  299502,
+                      "sha256":  "7314af50cde9c99e8eaf43eee617a23edcc6bb43036221064355094999d837ef"
+                  },
+                  {
+                      "path":  "collector/lib/jspecify-1.0.0.jar",
+                      "bytes":  3819,
+                      "sha256":  "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab"
+                  },
+                  {
+                      "path":  "collector/lib/jsr305-3.0.2.jar",
+                      "bytes":  19936,
+                      "sha256":  "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7"
+                  },
+                  {
+                      "path":  "collector/lib/kafka-clients-4.3.1.jar",
+                      "bytes":  10204032,
+                      "sha256":  "52501b7b47510c66f898871adaf6d2968ab7246561d44ced43643a8a587f0b36"
+                  },
+                  {
+                      "path":  "collector/lib/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
+                      "bytes":  2199,
+                      "sha256":  "b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99"
+                  },
+                  {
+                      "path":  "collector/lib/lz4-java-1.10.2.jar",
+                      "bytes":  1002267,
+                      "sha256":  "252dabd586d22149a31661a8afc1a50747714eb1a298bd4a6e780c8c91a13866"
+                  },
+                  {
+                      "path":  "collector/lib/maven-artifact-3.9.15.jar",
+                      "bytes":  58856,
+                      "sha256":  "f154c31f15ac97c37b9cdf9f8d63cde5053c470d2daf54df7dfd3bb3c9e501c6"
+                  },
+                  {
+                      "path":  "collector/lib/mssql-jdbc-12.4.2.jre8.jar",
+                      "bytes":  1438398,
+                      "sha256":  "246b7a4978383a4f9ccccc06a4393dc5d570fd64a434b781c6a82170cdd69911"
+                  },
+                  {
+                      "path":  "collector/lib/mutiny-2.9.5.jar",
+                      "bytes":  912188,
+                      "sha256":  "7e3d1ac6016cfb1526d8e49abf48bb72bf752305e6cd7f5609f9d3f75e04bd90"
+                  },
+                  {
+                      "path":  "collector/lib/mysql-binlog-connector-java-0.41.5.jar",
+                      "bytes":  237435,
+                      "sha256":  "3fcba389e208358460903b73a9944ef826127a6ce49f4f9ee3ad96626d085adc"
+                  },
+                  {
+                      "path":  "collector/lib/netty-buffer-4.1.135.Final.jar",
+                      "bytes":  358893,
+                      "sha256":  "2a194f99fc93d07c4d442d04ac71bd2dc56d3188cd0e4270cdc2a953d1956bf9"
+                  },
+                  {
+                      "path":  "collector/lib/netty-codec-4.1.135.Final.jar",
+                      "bytes":  359425,
+                      "sha256":  "7252171264dbb5bb8ed38e77f89643b31e3cabc96144ec27b6882435d718a61e"
+                  },
+                  {
+                      "path":  "collector/lib/netty-codec-dns-4.1.135.Final.jar",
+                      "bytes":  68313,
+                      "sha256":  "5e996d7ac7597f368ab114fbb91d16788918c7e5bf166345c51e56db54d50fd1"
+                  },
+                  {
+                      "path":  "collector/lib/netty-common-4.1.135.Final.jar",
+                      "bytes":  739261,
+                      "sha256":  "26775ca95820711403cf065fa2ec0134a0a04ff5417c688c0237aee68b55838d"
+                  },
+                  {
+                      "path":  "collector/lib/netty-handler-4.1.135.Final.jar",
+                      "bytes":  587351,
+                      "sha256":  "245e74e04b6f4e8ef98853152412e3bf1499ce6fcf15329b798c8ce36c3537e2"
+                  },
+                  {
+                      "path":  "collector/lib/netty-resolver-4.1.135.Final.jar",
+                      "bytes":  37905,
+                      "sha256":  "77dd03865965b6c12b9e521bddec82f035caeb33156e09c158289c5094318481"
+                  },
+                  {
+                      "path":  "collector/lib/netty-resolver-dns-4.1.135.Final.jar",
+                      "bytes":  188773,
+                      "sha256":  "ca25581e4cebd55797ef3b4d0953b75df32c1af77fe771b96bfaa9e701cdb7c3"
+                  },
+                  {
+                      "path":  "collector/lib/netty-transport-4.1.135.Final.jar",
+                      "bytes":  521725,
+                      "sha256":  "6bde734d1ec073142eed31b1e68cd5d68fbf241e060b37f07a164e5ecb15631c"
+                  },
+                  {
+                      "path":  "collector/lib/netty-transport-classes-epoll-4.1.135.Final.jar",
+                      "bytes":  147746,
+                      "sha256":  "9d9537ab9e15164c9f0dc0748884c148814a18d78ac6dfa65cf4b3d06068ce01"
+                  },
+                  {
+                      "path":  "collector/lib/netty-transport-native-epoll-4.1.135.Final-linux-aarch_64.jar",
+                      "bytes":  42854,
+                      "sha256":  "6f92c8e6c63fa4af4e0f2d2428a1975005c136837c69ddd60e5b5346e57d5db8"
+                  },
+                  {
+                      "path":  "collector/lib/netty-transport-native-epoll-4.1.135.Final-linux-x86_64.jar",
+                      "bytes":  41138,
+                      "sha256":  "18a40063da3364cffff81c6c2097fb6ebcb45c62264dabcce45aade4fdac3125"
+                  },
+                  {
+                      "path":  "collector/lib/netty-transport-native-unix-common-4.1.135.Final.jar",
+                      "bytes":  44327,
+                      "sha256":  "a7895075f112611d1640a596c2678a28aab92d5681c1c14755b109b8998f995e"
+                  },
+                  {
+                      "path":  "collector/lib/ojdbc11-23.26.1.0.0.jar",
+                      "bytes":  7647964,
+                      "sha256":  "94ff71df1cb409bf355b61f2e485994231cda233f918594f63b605a4da92c792"
+                  },
+                  {
+                      "path":  "collector/lib/orai18n-23.26.1.0.0.jar",
+                      "bytes":  1666059,
+                      "sha256":  "6ec548dd6fb544bfed968d4a7fd7764d83ee6e6770ca60a6fac02f15387662d9"
+                  },
+                  {
+                      "path":  "collector/lib/osgi-resource-locator-1.0.3.jar",
+                      "bytes":  19479,
+                      "sha256":  "aab5d7849f7cfcda2cc7c541ba1bd365151d42276f151c825387245dfde3dd74"
+                  },
+                  {
+                      "path":  "collector/lib/plexus-utils-3.6.1.jar",
+                      "bytes":  272101,
+                      "sha256":  "05a63effd67e2d6b9d610cc82e2bd7473289d34802e57a529b28110f28af5679"
+                  },
+                  {
+                      "path":  "collector/lib/postgresql-42.7.13.jar",
+                      "bytes":  1220948,
+                      "sha256":  "6e0e4cc2d8cae902084f8a2b18728b073a6fd9d1f87c9d8bff8f298c18185b93"
+                  },
+                  {
+                      "path":  "collector/lib/protobuf-java-3.25.5.jar",
+                      "bytes":  1875414,
+                      "sha256":  "8540247fad9e06baefa8fb45eb313802d019f485f14300e0f9d6b556ed88e753"
+                  },
+                  {
+                      "path":  "collector/lib/protobuf-java-util-3.25.5.jar",
+                      "bytes":  73140,
+                      "sha256":  "dacc58b2c3d2fa8d4bddc1acb881e78d6cf7c137dd78bc1d67f6aca732436a8d"
+                  },
+                  {
+                      "path":  "collector/lib/protostream-6.0.9.jar",
+                      "bytes":  558275,
+                      "sha256":  "38f153d3748814563a8808d447623390f11110a875cfd9bbf3609c34f2c7856f"
+                  },
+                  {
+                      "path":  "collector/lib/protostream-types-6.0.9.jar",
+                      "bytes":  160091,
+                      "sha256":  "1319f37c5a351b58b9be52d6878515ecba740568f4b27a2fb67470c68fb9e416"
+                  },
+                  {
+                      "path":  "collector/lib/reactive-streams-1.0.4.jar",
+                      "bytes":  11640,
+                      "sha256":  "f75ca597789b3dac58f61857b9ac2e1034a68fa672db35055a8fb4509e325f28"
+                  },
+                  {
+                      "path":  "collector/lib/rxjava-3.1.12.jar",
+                      "bytes":  2665456,
+                      "sha256":  "1808a433ef55dcc2965523e512ab914a5d0d727228a2683ed7559d7cccf44e37"
+                  },
+                  {
+                      "path":  "collector/lib/sketches-java-0.8.2.jar",
+                      "bytes":  128833,
+                      "sha256":  "b24c3d175556eb381ef2b2f0a7dffe7cb1fb7a9f893f41260822b5ec6cb13cca"
+                  },
+                  {
+                      "path":  "collector/lib/slf4j-api-2.0.17.jar",
+                      "bytes":  69908,
+                      "sha256":  "7b751d952061954d5abfed7181c1f645d336091b679891591d63329c622eb832"
+                  },
+                  {
+                      "path":  "collector/lib/slf4j-simple-2.0.17.jar",
+                      "bytes":  15716,
+                      "sha256":  "ddfea59ac074c6d3e24ac2c38622d2d963895e17f70b38ed4bdae4d780be6964"
+                  },
+                  {
+                      "path":  "collector/lib/smallrye-common-annotation-2.14.0.jar",
+                      "bytes":  8694,
+                      "sha256":  "3c7fdeac90ed7acf97b03eb63d8e3286e9f0fa66c8450613d3453645725db010"
+                  },
+                  {
+                      "path":  "collector/lib/smallrye-common-constraint-2.14.0.jar",
+                      "bytes":  13975,
+                      "sha256":  "10bb72443594c780a80e011c7b5a1ca246e13860447cce278b6ebc448baddfce"
+                  },
+                  {
+                      "path":  "collector/lib/smallrye-common-cpu-2.14.0.jar",
+                      "bytes":  16864,
+                      "sha256":  "1ee21c46d9c0b8cbdd1e489683fbd9976c0dce93b8e5a5af0543997577eb9969"
+                  },
+                  {
+                      "path":  "collector/lib/smallrye-common-expression-2.4.0.jar",
+                      "bytes":  21297,
+                      "sha256":  "be71fdb758e7ba5ff3ebbd9ac2df23ec3656ed73484c624192e13c42c1e8e7e8"
+                  },
+                  {
+                      "path":  "collector/lib/smallrye-common-function-2.14.0.jar",
+                      "bytes":  63764,
+                      "sha256":  "f0e0c6c213c40665b3c29cede733f668f37e38aa5f3ab4335c55191fdc0c359d"
+                  },
+                  {
+                      "path":  "collector/lib/smallrye-common-net-2.4.0.jar",
+                      "bytes":  34404,
+                      "sha256":  "c303c14b6f8dcfebbb3bf230c1c294e4c3f990e060b4a2c70e8ffcea3c9a6dee"
+                  },
+                  {
+                      "path":  "collector/lib/smallrye-common-os-2.4.0.jar",
+                      "bytes":  8217,
+                      "sha256":  "cf01ba20b379bd080f01957d7778edf0a802c7e2b58ad6c948b52ee14e755797"
+                  },
+                  {
+                      "path":  "collector/lib/smallrye-common-ref-2.4.0.jar",
+                      "bytes":  16028,
+                      "sha256":  "b9902d99b52a463cc3851105dddd58d40f5807350648b996ae161ab14123427c"
+                  },
+                  {
+                      "path":  "collector/lib/snappy-java-1.1.10.7.jar",
+                      "bytes":  2338496,
+                      "sha256":  "4c766cb3f855415ee734b2392949a0b6f12a60879334a74518deaf6270d32e36"
+                  },
+                  {
+                      "path":  "collector/lib/stax-ex-1.8.jar",
+                      "bytes":  36073,
+                      "sha256":  "95b05d9590af4154c6513b9c5dc1fb2e55b539972ba0a9ef28e9a0c01d83ad77"
+                  },
+                  {
+                      "path":  "collector/lib/swagger-annotations-2.2.39.jar",
+                      "bytes":  49585,
+                      "sha256":  "ea3017076809f8104ff8a130dc4c12db8c67595aa1d978104a9beca8277a7d29"
+                  },
+                  {
+                      "path":  "collector/lib/txw2-2.3.1.jar",
+                      "bytes":  70288,
+                      "sha256":  "34975dde1c6920f1a39791142235689bc3cd357e24d05edd8ff93b885bd68d60"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-common-2.0.1.jar",
+                      "bytes":  263146,
+                      "sha256":  "fa4a710db7ae3e598a5f41639eb54e9f7b09de5fd0f58f56bd6070f21d956374"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-asn1-2.9.2.Final.jar",
+                      "bytes":  37284,
+                      "sha256":  "0966947f11c8ca82dfc98a578df161e137f375294d8ae55038e6c377d8edac2e"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-auth-2.9.2.Final.jar",
+                      "bytes":  13497,
+                      "sha256":  "8fad1c702dabc6e27d324e031e83153f9199427bc6b79b4842bae8f0ea6690ca"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-auth-server-2.9.2.Final.jar",
+                      "bytes":  280172,
+                      "sha256":  "5e0306d854cfeb04a24909d2327c150344e4bb5c20ff89c11d8f85ca455f7162"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-base-2.9.2.Final.jar",
+                      "bytes":  31755,
+                      "sha256":  "5030a749c488271993f106f874c0ded4ebe0b4cb24283b127fce44d7cb39fe5f"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-credential-2.9.2.Final.jar",
+                      "bytes":  138728,
+                      "sha256":  "e46ca5b98318c46ba1964bc288acdac47ae5885651c705d040edf49a8c86ae05"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-http-2.9.2.Final.jar",
+                      "bytes":  34468,
+                      "sha256":  "c8af0b9ef8f8dd34a504b7ccdf0187bc29ad3ead43ac12dab8f354e4f067a006"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-keystore-2.9.2.Final.jar",
+                      "bytes":  48079,
+                      "sha256":  "17554b928db2ae5d6ec7287571c6d36e94f3615401ac7d50110dbe96bbff99d4"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-mechanism-2.9.2.Final.jar",
+                      "bytes":  38659,
+                      "sha256":  "60d9b80ddddc34713528900b047f8f5f0235eb8dd1f499e8b1eaf2734db63f54"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-mechanism-digest-2.9.2.Final.jar",
+                      "bytes":  12503,
+                      "sha256":  "4514468ebd42ec44cc7d61b92d8fa97a6c8dda27ddf9d84a4db58536599f9b90"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-mechanism-gssapi-2.9.2.Final.jar",
+                      "bytes":  17829,
+                      "sha256":  "b23bdfb9696ed646462d2f94af7fdf516bace101049deb3bc8fe22363b1a3b83"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-mechanism-oauth2-2.9.2.Final.jar",
+                      "bytes":  9093,
+                      "sha256":  "8c0275b1e10e8c6235df1ba7919089cb74457c589772fdf9c207ce613ae45fa8"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-mechanism-scram-2.9.2.Final.jar",
+                      "bytes":  25394,
+                      "sha256":  "270573f7fa24099d15cc29837de934b418814abe73317278d1325ffecd14a24b"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-password-impl-2.9.2.Final.jar",
+                      "bytes":  102736,
+                      "sha256":  "2a68d39d744dcc48ac9b0a653ce35adb168a5d20f8c09eb4cd7b8cd3ab6fa308"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-permission-2.9.2.Final.jar",
+                      "bytes":  62898,
+                      "sha256":  "9054e13e3b78650c2e0d025bb56d575bd8a70eb83513ddb88ab4bb1560492c37"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-provider-util-2.9.2.Final.jar",
+                      "bytes":  15218,
+                      "sha256":  "6f8014a4eb53ed4d7a18460df5e6c83cdc4868643826f06bec68eb4216044873"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-sasl-2.9.2.Final.jar",
+                      "bytes":  164110,
+                      "sha256":  "e329246402f619ced9f94d8900e465a29bc5e5fd69de99b424b08ff2d3ada1c3"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-sasl-digest-2.9.2.Final.jar",
+                      "bytes":  36642,
+                      "sha256":  "7616b9d87413e640ea1458e7d2f462548f2a6ca87f86c4181da27e9e75692769"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-sasl-external-2.9.2.Final.jar",
+                      "bytes":  11355,
+                      "sha256":  "8fba63c1b90c4bb22e991e14eacb4f9b0875413065125beb11686facf49b823e"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-sasl-gs2-2.9.2.Final.jar",
+                      "bytes":  24411,
+                      "sha256":  "6ca4a7797d4cac2ea61272a30ee012971747513ace07d92be06f5b777fb56df1"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-sasl-gssapi-2.9.2.Final.jar",
+                      "bytes":  27798,
+                      "sha256":  "741f609ecfc60631b5b0e3dd10973dd034aa342eb30a97a148dcfc69f2823af7"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-sasl-oauth2-2.9.2.Final.jar",
+                      "bytes":  10674,
+                      "sha256":  "dbfe0199942b107023748f61dd02e5ccb4bec9fe3b857f4a57304be190617410"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-sasl-plain-2.9.2.Final.jar",
+                      "bytes":  13323,
+                      "sha256":  "206b41f7f77a73e6079d94db978540217223259209c9410a4da84dfd9d243f71"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-sasl-scram-2.9.2.Final.jar",
+                      "bytes":  16472,
+                      "sha256":  "e5a717edf2a829f238c2d976261da37e6269e7c6d98e86d0264b5612fb2cd5fe"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-security-manager-action-2.9.2.Final.jar",
+                      "bytes":  19439,
+                      "sha256":  "512a756b9a817b75018f1879e6a2b42a750d76ecd22f4d19df7e893c930c3023"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-ssl-2.9.2.Final.jar",
+                      "bytes":  174236,
+                      "sha256":  "1b7e7030c359fd49eee337cb8a23a5c820aa1738c7065b646b354b3919cc1516"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-util-2.9.2.Final.jar",
+                      "bytes":  35480,
+                      "sha256":  "8f88bc48d789f609019d71d7ca33e4797eae99e788ef36eda7fa32f89294c7ef"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-x500-2.9.2.Final.jar",
+                      "bytes":  36779,
+                      "sha256":  "0d2059f503d2bbaf9322c50bcbf1631faabdd3a08f5e93158c3137c1e0cd6f45"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-x500-cert-2.9.2.Final.jar",
+                      "bytes":  68199,
+                      "sha256":  "ae463f53e1a58a4b3fe71e6215d45cd0fb082e4b490c1419a5cb85f5e8915d72"
+                  },
+                  {
+                      "path":  "collector/lib/wildfly-elytron-x500-cert-util-2.9.2.Final.jar",
+                      "bytes":  8035,
+                      "sha256":  "215f98e4494f7e633a4a2ee49192824193cdbee3d6c75568bf4e2f669bcf1349"
+                  },
+                  {
+                      "path":  "collector/lib/xdb-23.26.1.0.0.jar",
+                      "bytes":  131750,
+                      "sha256":  "5b108449ab579065aaa747e31c6e2f486c8eacfad52023f2b906b1d3ed5202d9"
+                  },
+                  {
+                      "path":  "collector/lib/xmlparserv2-23.26.1.0.0.jar",
+                      "bytes":  1949520,
+                      "sha256":  "2718ba7041b26c2d19e9267623b45412707bb4522ae29ea9b82dac671192e3f1"
+                  },
+                  {
+                      "path":  "collector/lib/zstd-jni-1.5.0-2.jar",
+                      "bytes":  6762522,
+                      "sha256":  "b66a7029711976566c921ef255c57192fbbdc42a96c11ad3d879e6ad6001be12"
+                  },
+                  {
+                      "path":  "collector/site-drivers.json",
+                      "bytes":  268,
+                      "sha256":  "d3b680375acf87be3cb7f1ca480617fed911ff813820feb3282ec72e17aacb44"
+                  },
+                  {
+                      "path":  "collector/verdandi-intake-pg.jar",
+                      "bytes":  118135,
+                      "sha256":  "be9599d916d43c8ae93c86cfbb75311ec4874581091aa94d444e70cd3a88f344"
+                  },
+                  {
+                      "path":  "config/intake-mysql.example.properties",
+                      "bytes":  778,
+                      "sha256":  "b43dfcebb886bd8941b059d531e575e7fcaa67d3b86599179f84d0f5f84579c8"
+                  },
+                  {
+                      "path":  "config/intake-oracle.example.properties",
+                      "bytes":  898,
+                      "sha256":  "7e35439d3cde98585c48c290dca4801348788448e039949951f75ead9be5ddc9"
+                  },
+                  {
+                      "path":  "config/intake-postgresql.example.properties",
+                      "bytes":  749,
+                      "sha256":  "afc4984ac47696189936a0bdad814b614fb530244f90e8ec123d33064ff5f2a4"
+                  },
+                  {
+                      "path":  "config/intake-sqlserver.example.properties",
+                      "bytes":  948,
+                      "sha256":  "21f97e247c59d415cc18dfa48fc53f1dcc2a692ac99b77fb50a500d2c278f556"
+                  },
+                  {
+                      "path":  "config/pilot.example.json",
+                      "bytes":  849,
+                      "sha256":  "b8417578b0b60a795c8cadb20061c6875b33846730eda438eabba2e6ffa58506"
+                  },
+                  {
+                      "path":  "config/secrets.example.json",
+                      "bytes":  678,
+                      "sha256":  "945ee5e1b0366bd3910b906633bc6f3a8e818e42094a810ab791065e4bf4ffeb"
+                  },
+                  {
+                      "path":  "docs/CORE-CLAIMS-MATRIX-20261117.md",
+                      "bytes":  12685,
+                      "sha256":  "54876768588b46e1613068b384c202850d91001384473b4695be419a1b154c33"
+                  },
+                  {
+                      "path":  "docs/INTAKE-CONFIG-PROPERTIES-20261116.md",
+                      "bytes":  15576,
+                      "sha256":  "b1d7dc1249ade9f06a6d42f97ea42b37e161a677c0442edfcc73252b432adddb"
+                  },
+                  {
+                      "path":  "docs/PILOT-KIT-GUIDE.md",
+                      "bytes":  16056,
+                      "sha256":  "3cfbc873796e28af5bd96744b2dcf08446a7a691cb56a03ad95c2da0d5f0b105"
+                  },
+                  {
+                      "path":  "docs/PILOT-KIT-REHEARSAL-20261117.md",
+                      "bytes":  17397,
+                      "sha256":  "562426c5ffbff742f9da3e6c270045339b3cf640ad69740aac1995a4d8a4d752"
+                  },
+                  {
+                      "path":  "docs/PILOT-KIT-SETTINGS.md",
+                      "bytes":  9310,
+                      "sha256":  "4050902e2433eeaf7058fb81e79af1b34e0888f47b11691df62438ed73895531"
+                  },
+                  {
+                      "path":  "docs/SOURCE-DBA-CHECKLIST-MSSQL.md",
+                      "bytes":  27897,
+                      "sha256":  "b6aad40320f849a03697109ab4cdbb4afdd4ae4a73018c674b586c35915654ce"
+                  },
+                  {
+                      "path":  "docs/SOURCE-DBA-CHECKLIST-MYSQL.md",
+                      "bytes":  13793,
+                      "sha256":  "fc55ce06271a3de16c857623487c92e0b2df0b2e87e6ffe1cf819f9cab7608ca"
+                  },
+                  {
+                      "path":  "docs/SOURCE-DBA-CHECKLIST-ORACLE.md",
+                      "bytes":  19764,
+                      "sha256":  "5f7481ecc3c87c8a668e32a73090fa4fe51150f902fb8f1798e78ecdd6929049"
+                  },
+                  {
+                      "path":  "docs/SOURCE-DBA-CHECKLIST-PG.md",
+                      "bytes":  23374,
+                      "sha256":  "aee4a9885861ece0dc8247fea6a53775557053a8cc516b6f2c2037779901a5bc"
+                  },
+                  {
+                      "path":  "ORACLE-JDBC-LICENSE.txt",
+                      "bytes":  6551,
+                      "sha256":  "6e2b82bc4990f8dfc8b4c64a802b6c89262e035aefc79672563db36d19b8a839"
+                  },
+                  {
+                      "path":  "sql/mysql/accounts.sql",
+                      "bytes":  1990,
+                      "sha256":  "4155430b2dc95a4d11dbecc9bd5ed550b7884b4ad152157b1a7cadb0862d0022"
+                  },
+                  {
+                      "path":  "sql/oracle/accounts.sql",
+                      "bytes":  7736,
+                      "sha256":  "32a69a5c2033fe762fd5ed18d4ca0f873ec00efa24d186ac28254b4d17d4a308"
+                  },
+                  {
+                      "path":  "sql/postgresql/accounts.sql",
+                      "bytes":  3600,
+                      "sha256":  "4669480dfb9c5cb5afca22647c8100bf4f7610a22850fa53690d311cdec0bd2e"
+                  },
+                  {
+                      "path":  "sql/postgresql/pg_hba.conf.txt",
+                      "bytes":  946,
+                      "sha256":  "4fd5620c5fe04d773c0ba47f91208fc382ff574c451e23d99e62735ad92e1b68"
+                  },
+                  {
+                      "path":  "sql/sqlserver/accounts.sql",
+                      "bytes":  4984,
+                      "sha256":  "3386697543d6ea9508cb31ddc121bacf68bdb586fba676435500515ae2ccd582"
+                  },
+                  {
+                      "path":  "THIRD-PARTY.txt",
+                      "bytes":  6620,
+                      "sha256":  "66f7131eae4923a9f0f4e036927b784fd7593c7b52d1b341061710ae8826c0c7"
+                  },
+                  {
+                      "path":  "verdandi.ps1",
+                      "bytes":  26614,
+                      "sha256":  "b31925b228b40ff990aa05d975118ab3fd57295c486d17f9b88ef6111f278b62"
+                  }
+              ]
+}

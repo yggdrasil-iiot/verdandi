@@ -1,0 +1,21 @@
+=== RUN   TestResetLive
+    reconcile_reset_live_test.go:36: pg: returned 0s after the cut point (timeout: context deadline exceeded)
+    reconcile_reset_live_test.go:65: pg: reset took 12ms
+    reconcile_reset_live_test.go:50: pg: old session gone 19ms after the cut point
+    reconcile_reset_live_test.go:36: pg-setup: returned 0s after the cut point (timeout: context deadline exceeded)
+    reconcile_reset_live_test.go:65: pg-setup: reset took 13ms
+    reconcile_reset_live_test.go:50: pg-setup: old session gone 17ms after the cut point
+    reconcile_reset_live_test.go:36: mysql: returned 0s after the cut point (context deadline exceeded)
+    reconcile_reset_live_test.go:65: mysql: reset took 5ms
+    reconcile_reset_live_test.go:50: mysql: old session gone 9ms after the cut point
+    reconcile_reset_live_test.go:36: mysql-setup: returned 0s after the cut point (context deadline exceeded)
+    reconcile_reset_live_test.go:65: mysql-setup: reset took 5ms
+    reconcile_reset_live_test.go:50: mysql-setup: old session gone 8ms after the cut point
+    reconcile_reset_live_test.go:36: oracle: returned 7ms after the cut point (ORA-01013: User requested cancel of current operation.)
+    reconcile_reset_live_test.go:65: oracle: reset took 55ms
+    reconcile_reset_live_test.go:36: mssql: returned 3ms after the cut point (context deadline exceeded)
+    reconcile_reset_live_test.go:65: mssql: reset took 52ms
+    reconcile_reset_live_test.go:50: mssql: old session gone 57ms after the cut point
+--- PASS: TestResetLive (3.15s)
+PASS
+ok  	verdandicdc	5.701s

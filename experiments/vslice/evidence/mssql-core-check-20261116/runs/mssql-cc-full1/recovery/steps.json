@@ -1,0 +1,153 @@
+[
+ {
+  "counts": "lot=127688 inspection=857132 defect=104167 audit=257907 cdc_tables=4 max_lsn=0x000000FD00005CD80007",
+  "step": "source_before",
+  "t": 1.0
+ },
+ {
+  "seconds": 84.2,
+  "step": "initial_sync_done",
+  "t": 86.0
+ },
+ {
+  "capacity": {
+   "memory_mib": 768,
+   "cpu_milli": 800,
+   "spill_mib": 4096,
+   "slots": 3
+  },
+  "epoch": 1,
+  "slots": 3,
+  "type": "controller_ready",
+  "url": "http://127.0.0.1:58102",
+  "utc": 1794801790956556500,
+  "step": "controller_ready",
+  "t": 86.5
+ },
+ {
+  "at": [
+   98.8,
+   111.0,
+   123.1
+  ],
+  "step": "collector_killed",
+  "t": 123.1
+ },
+ {
+  "coverage": "INITIAL_SNAPSHOT",
+  "id": "000000fd0000b7d00006-a5a859c6",
+  "manifest": "<runs>\\mssql-cc-full1\\recovery\\store\\snapshots\\000000fd0000b7d00006-a5a859c6\\manifest.json",
+  "manifest_sha": "44b571d8c91c2e6442196ce671d6b0a5a9c137011ee475989ce6b5737112e50c",
+  "objects": {
+   "dbo.defect": {
+    "bytes": 2884405,
+    "rows": 104732,
+    "sha": "71e8915eabd18fd2f8381a68b250e7967677ae4d64d2f28314a2b3e58a06e1a8"
+   },
+   "dbo.inspection": {
+    "bytes": 52700888,
+    "rows": 860274,
+    "sha": "f8eea3d456264a53972011f5def7555b50fec1df12b641c405b75b5394b621a8"
+   },
+   "dbo.lot": {
+    "bytes": 6852169,
+    "rows": 128213,
+    "sha": "6dd30726fb0116ef42bf1c71e5d8bef8c2c9314d173e1ce645e7397e63a989c1"
+   }
+  },
+  "position": "000000fd0000b7d00006",
+  "sink_txns": 1761,
+  "source_lsn": "000000fd:0000ad38:0010",
+  "type": "cut",
+  "utc": 1794801837388530200,
+  "exit": 0,
+  "seconds": 9.54,
+  "step": "cut",
+  "t": 132.7
+ },
+ {
+  "id": "lot_trace-worker-kill",
+  "state": "SUCCEEDED",
+  "attempts": 2,
+  "equal_to_python": true,
+  "step": "worker_kill",
+  "t": 137.8
+ },
+ {
+  "id": "yield-controller-kill",
+  "state": "SUCCEEDED",
+  "attempts": 2,
+  "equal_to_python": true,
+  "resubmit": "IDEMPOTENT",
+  "step": "controller_kill",
+  "t": 141.7
+ },
+ {
+  "writer": {
+   "commits": 7501,
+   "failures": 0,
+   "next_id": 129990,
+   "type": "writer_done",
+   "utc": 1794801941381276300
+  },
+  "step": "writer_done",
+  "t": 236.6
+ },
+ {
+  "collector_kills": 3,
+  "verify": {
+   "audit_txns": 7501,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "mssqlmes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 1109912,
+   "sink_live_rows": 1106994,
+   "sink_txns": 7501,
+   "source_rows": 1106994,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794802005575511600
+  },
+  "catch_up_seconds": 64.4,
+  "snapshots_taken_by_collector": 1,
+  "snapshot_states": [
+   "INITIAL_SNAPSHOT"
+  ],
+  "duplicates_skipped": 0,
+  "source_reads_after_initial_sync": {},
+  "source_log": {
+   "-|verdandi_capture|-": {
+    "statements": 80818,
+    "connections": 18,
+    "pooled_resets": 0,
+    "disconnects": 18,
+    "table_reads": 0,
+    "examples": [
+     "sp_statement_completed: SELECT MAX(start_lsn) FROM (SELECT TOP ( @P0 + 1) start_lsn FROM [verdandimes].cdc.lsn_time_mapping WHERE start_lsn >=  @P1 AND tran_id ",
+     "sp_statement_completed: SELECT [verdandimes].sys.fn_cdc_increment_lsn( @P0 )",
+     "sp_statement_completed: SELECT * FROM [verdandimes].cdc.change_tables WHERE start_lsn BETWEEN  @P0 AND  @P1"
+    ],
+    "errors": 3
+   },
+   "-|verdandi_monitor|-": {
+    "statements": 418,
+    "connections": 1,
+    "pooled_resets": 209,
+    "disconnects": 1,
+    "table_reads": 0,
+    "examples": [
+     "logout_cached: ",
+     "sql_statement_completed: SELECT CONVERT(varchar(22), MAX(start_lsn), 1), COUNT(*) FROM cdc.change_tables"
+    ]
+   }
+  },
+  "step": "kills",
+  "t": 377.2
+ }
+]

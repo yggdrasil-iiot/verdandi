@@ -1,0 +1,7 @@
+# Collector build check, taken 2026-11-15 after run oracle-hostrun-attr-prE2-1 (no rebuild since PR #69/#70 runs)
+worktree=serene-zhukovsky-2c7a0a classes_tree_sha256=4eabfa913e44fa620838740e205e0a61b59d7139d7992470ce1d4c74071ee7a2
+# bin.sha: 2d8fc3b991a4e49d
+# after run oracle-hostrun-attr-prE2-2 (taken 2026-11-15 12:23 UTC, no rebuild since run 1): classes_tree_sha256=4eabfa913e44fa620838740e205e0a61b59d7139d7992470ce1d4c74071ee7a2
+# bin.sha of run 2: 2d8fc3b991a4e49d
+# after runs oracle-hostrun-attr-prE2-3..6 (taken 2026-11-15 14:33 UTC, no rebuild since run 1): classes_tree_sha256=4eabfa913e44fa620838740e205e0a61b59d7139d7992470ce1d4c74071ee7a2
+# bin.sha of runs 3-6: 2d8fc3b991a4e49d 

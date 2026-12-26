@@ -1,0 +1,1848 @@
+{
+ "bundle": "experiments/vslice/evidence/mssql-core-check-20261116",
+ "note": "code paths are relative to the repository root",
+ "files": [
+  {
+   "path": "observations/go-test-all.txt",
+   "bytes": 276,
+   "sha256": "23c43fcb747454d1b630086dcfca5b505a7645fcb5bfd74efb4c6ae9980b72d5"
+  },
+  {
+   "path": "observations/go-test-mssql.txt",
+   "bytes": 582,
+   "sha256": "b365ff3184222848f9a177b234eab6e14ab79f95a8bf40ecbf6f3b84d7f05485"
+  },
+  {
+   "path": "observations/jdbc-declare-strings.txt",
+   "bytes": 1515,
+   "sha256": "ed2ea801808b9a7ed4082a0756369f3ef39f9c5c261b90bf255b38d3b46c1bbf"
+  },
+  {
+   "path": "observations/recount.json",
+   "bytes": 1084,
+   "sha256": "626b5f45edb302c0673d87d84c542faf5423f01a914a141da9b5f10535a3c727"
+  },
+  {
+   "path": "README.md",
+   "bytes": 10165,
+   "sha256": "2e74c138f26b61e9ed68a078e5b076e58fd480120b3fb0c279be83cf454ed764"
+  },
+  {
+   "path": "runs/mssql-cc-budget2/budget/collector.err",
+   "bytes": 77839,
+   "sha256": "465ec5ea621772f01e238f2968089de0c431facbbcf1d54153829757251f0b1c"
+  },
+  {
+   "path": "runs/mssql-cc-budget2/budget/collector.jsonl",
+   "bytes": 8724,
+   "sha256": "a5035a6c15283f8f060943fd99952e87ec318bf29ce852c98b1df64cd57dd029"
+  },
+  {
+   "path": "runs/mssql-cc-budget2/budget/control/admission.jsonl",
+   "bytes": 2978,
+   "sha256": "7a73053622eb7ea893192bf45e3269b99b2998b38e96ad656c3863d3ec9436b2"
+  },
+  {
+   "path": "runs/mssql-cc-budget2/budget/control/controller-events.jsonl",
+   "bytes": 671,
+   "sha256": "3fd514ba870ddc905b53bb7f214f4db7ebe689ff3684c83c81d3652300aad9a5"
+  },
+  {
+   "path": "runs/mssql-cc-budget2/budget/control/controller-owner.json",
+   "bytes": 169,
+   "sha256": "e25c26e2cd29519fcbe946b19d8bfbd05e79949e87dffcdc51f5f7c9e32a8f25"
+  },
+  {
+   "path": "runs/mssql-cc-budget2/budget/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mssql-cc-budget2/budget/intake-10000.properties",
+   "bytes": 1007,
+   "sha256": "07b8d72939972a1531ebc7d7b9a51c0f182df3413af2812e7f069908df74b4ca"
+  },
+  {
+   "path": "runs/mssql-cc-budget2/budget/intake-20000.properties",
+   "bytes": 1007,
+   "sha256": "3976a0a6b29016eb1bf2716873b310855c56ab2b53080650fefadff7958360dc"
+  },
+  {
+   "path": "runs/mssql-cc-budget2/budget/intake-None.properties",
+   "bytes": 984,
+   "sha256": "77cae83f9503eeaeb2f88f909c8190fd7ab5f58572b6ed89c152c89894ec0fb4"
+  },
+  {
+   "path": "runs/mssql-cc-budget2/budget/result.json",
+   "bytes": 1757,
+   "sha256": "e8383c8be68c8e6a307d3296a5fc49f71bc9fc7e0d62934c7730e4e0d2074ac5"
+  },
+  {
+   "path": "runs/mssql-cc-budget2/budget/samples-C.json",
+   "bytes": 4005,
+   "sha256": "4342a05f94ff6db0ba1d9a0fd07ad26b2f55b4155c84dc021fd5ba79caca6f97"
+  },
+  {
+   "path": "runs/mssql-cc-budget2/budget/samples-L.json",
+   "bytes": 3377,
+   "sha256": "02d2162d3de199e977f91d6e832c05f7cc83e79423356c44fce650ebd01b59ed"
+  },
+  {
+   "path": "runs/mssql-cc-budget2/budget/samples-U.json",
+   "bytes": 1424,
+   "sha256": "2a4cabb4ee3519c7d3adc6d70fbcee62d167692f5933ce2904a060b69f11e63f"
+  },
+  {
+   "path": "runs/mssql-cc-budget2/budget/steps.json",
+   "bytes": 1934,
+   "sha256": "447d741806e41f2a942cf50ef55c625f174e73cdd532087063e5883ddde74b98"
+  },
+  {
+   "path": "runs/mssql-cc-budget2/budget.log",
+   "bytes": 1750,
+   "sha256": "368a773e39c712429e9f805dbbacc702f53b4993cd5e32881dac57540731239a"
+  },
+  {
+   "path": "runs/mssql-cc-budget2/core-check.json",
+   "bytes": 1736,
+   "sha256": "941a68a527253b741f90ff0c1f636ad7b60268f4b1a6b0686b83c4174bbab0c7"
+  },
+  {
+   "path": "runs/mssql-cc-budget2/core-check.md",
+   "bytes": 878,
+   "sha256": "17fc5cb3f10743bc818659dd58a4ceedcc3fa1f90eb835bacc69eb22af749df8"
+  },
+  {
+   "path": "runs/mssql-cc-full1/budget/collector.err",
+   "bytes": 78454,
+   "sha256": "1defe4f2446093e1486fb6a6e06ad3829acbd22188bf1d54eff131b3d050c71f"
+  },
+  {
+   "path": "runs/mssql-cc-full1/budget/collector.jsonl",
+   "bytes": 8714,
+   "sha256": "3d254a714bc0af3042ef9094292adf50242e576ab27dcadd94132739df980931"
+  },
+  {
+   "path": "runs/mssql-cc-full1/budget/control/admission.jsonl",
+   "bytes": 2978,
+   "sha256": "bd21cbdfde22eacd8bf68f011e86a1241713358c09afdaf376b44bc521e5953d"
+  },
+  {
+   "path": "runs/mssql-cc-full1/budget/control/controller-events.jsonl",
+   "bytes": 671,
+   "sha256": "ea82891569f60527e829aa375da7cae89fbd9baaff01c6dab8e2c2822e072ede"
+  },
+  {
+   "path": "runs/mssql-cc-full1/budget/control/controller-owner.json",
+   "bytes": 167,
+   "sha256": "d6e47bf0e25a92f44521e2041c4db82c042fe7d73fa33802798617f2249507fd"
+  },
+  {
+   "path": "runs/mssql-cc-full1/budget/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mssql-cc-full1/budget/intake-10000.properties",
+   "bytes": 1007,
+   "sha256": "07b8d72939972a1531ebc7d7b9a51c0f182df3413af2812e7f069908df74b4ca"
+  },
+  {
+   "path": "runs/mssql-cc-full1/budget/intake-20000.properties",
+   "bytes": 1007,
+   "sha256": "3976a0a6b29016eb1bf2716873b310855c56ab2b53080650fefadff7958360dc"
+  },
+  {
+   "path": "runs/mssql-cc-full1/budget/intake-None.properties",
+   "bytes": 984,
+   "sha256": "77cae83f9503eeaeb2f88f909c8190fd7ab5f58572b6ed89c152c89894ec0fb4"
+  },
+  {
+   "path": "runs/mssql-cc-full1/budget/result.json",
+   "bytes": 1758,
+   "sha256": "bd31974e11ea3bb12c0325d3bb2d0d90288ddbd5e8b3f736515bde495f77122c"
+  },
+  {
+   "path": "runs/mssql-cc-full1/budget/samples-C.json",
+   "bytes": 3959,
+   "sha256": "b2b1ffae77c9c7248410ff0058e2f97b1f2998084bfe868a2d2901265d8eb4f0"
+  },
+  {
+   "path": "runs/mssql-cc-full1/budget/samples-L.json",
+   "bytes": 3423,
+   "sha256": "4160c21440bd13003d3acfe5248da7c96aa650cafb98e4359594641a1a2097c9"
+  },
+  {
+   "path": "runs/mssql-cc-full1/budget/samples-U.json",
+   "bytes": 1583,
+   "sha256": "4d8b891d3240d6195393d54ce58035a5b1413fe578e7181589844570d5412212"
+  },
+  {
+   "path": "runs/mssql-cc-full1/budget/steps.json",
+   "bytes": 1935,
+   "sha256": "5119470173dab9d2f9072c426f17df72a3a6be4dd9361eb783ccffd27502c34e"
+  },
+  {
+   "path": "runs/mssql-cc-full1/budget.log",
+   "bytes": 1751,
+   "sha256": "36a63b9d9f133eb0c4ca55fe96963579fe7aa9115660c703e5c232aa7a1e9bc9"
+  },
+  {
+   "path": "runs/mssql-cc-full1/core-check.json",
+   "bytes": 5570,
+   "sha256": "6cd13064473a9764bffa614f71c99cba6c752da74d456aa45e7c54fd1ff741e9"
+  },
+  {
+   "path": "runs/mssql-cc-full1/core-check.md",
+   "bytes": 2074,
+   "sha256": "b7ec5642d03f2703c65a68e95dd201e287d096ceba7ad5ae7aa880488c7bec3c"
+  },
+  {
+   "path": "runs/mssql-cc-full1/cut/catchup.jsonl",
+   "bytes": 361,
+   "sha256": "6ee45ebabe8f71b3aa4032a25f50eba9c01d5b7ce727fea4d4dd55f0714713b5"
+  },
+  {
+   "path": "runs/mssql-cc-full1/cut/collector.err",
+   "bytes": 26136,
+   "sha256": "c84a7c8079f62264adf13008c918986ec8a15c970d4d2fc89b3345c69d0b3ceb"
+  },
+  {
+   "path": "runs/mssql-cc-full1/cut/collector.jsonl",
+   "bytes": 3705,
+   "sha256": "529f8fd5420488083479bfc05bc9461dd008cedc6526154135fe1b7a03211eb3"
+  },
+  {
+   "path": "runs/mssql-cc-full1/cut/steps.json",
+   "bytes": 5877,
+   "sha256": "6dffc256417a47194a00aa6d0e4c3b3b2ffcdfd541a27954fa3fdec9c5b6138d"
+  },
+  {
+   "path": "runs/mssql-cc-full1/cut/store/snapshots/000000fc00010a680006-a5a859c6/manifest.json",
+   "bytes": 1781,
+   "sha256": "3cbda7893f6541e4e7a56cd82366c72397cfd86dac5955bbd0654ecefbfd2ea2"
+  },
+  {
+   "path": "runs/mssql-cc-full1/cut/store/snapshots/000000fc00017a200008-a5a859c6/manifest.json",
+   "bytes": 1782,
+   "sha256": "16fc27f249f1ce8e172068211cc63232bcd8e62c965f68277cf1dd3f9c75caa3"
+  },
+  {
+   "path": "runs/mssql-cc-full1/cut/store/snapshots/000000fc0001e6900008-a5a859c6/manifest.json",
+   "bytes": 1782,
+   "sha256": "babc5d60f8d59d043462e66783ca9f409dec1bc56614b49339cc67d5af6d871d"
+  },
+  {
+   "path": "runs/mssql-cc-full1/cut/store/snapshots/000000fd00004f600006-a5a859c6/manifest.json",
+   "bytes": 1782,
+   "sha256": "7dc6fb05cb08d1610cbd0ed9c7c1d84e2818a3194fe88843795a01758983abfd"
+  },
+  {
+   "path": "runs/mssql-cc-full1/cut/store/snapshots/000000fd00005cd80007-a5a859c6/manifest.json",
+   "bytes": 1782,
+   "sha256": "324bef0bfe219abae350507e03bc2f31d73004f118833f4ada88076779f6cbae"
+  },
+  {
+   "path": "runs/mssql-cc-full1/cut.log",
+   "bytes": 6575,
+   "sha256": "3ed20531301b08b436bfefa0375075609fdab2ca13929888445facb30ffc959b"
+  },
+  {
+   "path": "runs/mssql-cc-full1/inventory/catchup.jsonl",
+   "bytes": 723,
+   "sha256": "dafdca40ff6533ea66b45fa279c4354756416db47b384c20aea4f5ee3fec5283"
+  },
+  {
+   "path": "runs/mssql-cc-full1/inventory/collector.err",
+   "bytes": 26688,
+   "sha256": "1dfcbe85f65d3d2f0c2ba2a535db77de68ccefe12da5a371cd66e268c4536cb9"
+  },
+  {
+   "path": "runs/mssql-cc-full1/inventory/collector.jsonl",
+   "bytes": 4648,
+   "sha256": "0db7f066922c1749ab9bd703e5ddd66caada40e9e26ce168d2e9c8ddbdf2a450"
+  },
+  {
+   "path": "runs/mssql-cc-full1/inventory/control/admission.jsonl",
+   "bytes": 3014,
+   "sha256": "7d45444f54ae49257e6df461283bf3d6ea156afb64eb0130cb1ccafa11b28538"
+  },
+  {
+   "path": "runs/mssql-cc-full1/inventory/control/controller-events.jsonl",
+   "bytes": 785,
+   "sha256": "adf09c13f1bff9cbc4507182aafdedf20c879030731c40c4a27f82e85cf3f88c"
+  },
+  {
+   "path": "runs/mssql-cc-full1/inventory/control/controller-owner.json",
+   "bytes": 170,
+   "sha256": "5be472a12de7fe9367d3ecc7b147e7140c04b90a3e26914aa4fa7a274c8fdbed"
+  },
+  {
+   "path": "runs/mssql-cc-full1/inventory/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mssql-cc-full1/inventory/intake-approved.properties",
+   "bytes": 1328,
+   "sha256": "46cba65d18b5fa69069102321f561511d418113d02a613c3a43ff969b56221ba"
+  },
+  {
+   "path": "runs/mssql-cc-full1/inventory/inventory.md",
+   "bytes": 6694,
+   "sha256": "94ecfca5fd5a35a3937c8daa81f0df69677dea1e0d2148c3bac0a999edd3588d"
+  },
+  {
+   "path": "runs/mssql-cc-full1/inventory/reconcile.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mssql-cc-full1/inventory/reconcile.jsonl",
+   "bytes": 42417,
+   "sha256": "3ad3acc73b9353f9e3ce6d9c442e2d2e24504560008bd3b1fcc29fd523b60ec4"
+  },
+  {
+   "path": "runs/mssql-cc-full1/inventory/result.json",
+   "bytes": 24749,
+   "sha256": "2d1c33f22a8d3e11f6e4017a3e25a6cea72676e19539e676ad9b7aeecf7bf744"
+  },
+  {
+   "path": "runs/mssql-cc-full1/inventory/steps.json",
+   "bytes": 1082,
+   "sha256": "687d2e6dd0236d446ba3854ea23c60b95bd40b5b05be86d54a9b23b9a1770be4"
+  },
+  {
+   "path": "runs/mssql-cc-full1/inventory.log",
+   "bytes": 1005,
+   "sha256": "17066342ffa4b10675d12feff1d66c4904383875b78db848c77c91fd29af19e3"
+  },
+  {
+   "path": "runs/mssql-cc-full1/recovery/catchup.jsonl",
+   "bytes": 723,
+   "sha256": "bb3bac9dfac3fff46286764dc4adfc41d1da6de860763bf1409ebdb6e77e0366"
+  },
+  {
+   "path": "runs/mssql-cc-full1/recovery/collector.err",
+   "bytes": 90884,
+   "sha256": "71b96f6a30b75de942dd78c4e4dc2f069a3af5ca165bcd8664af00d566ddeb05"
+  },
+  {
+   "path": "runs/mssql-cc-full1/recovery/collector.jsonl",
+   "bytes": 5405,
+   "sha256": "03c11b663aed5592ed9d2375cfbe22dbbc1727aeb395369fd2c408b01ebc3b64"
+  },
+  {
+   "path": "runs/mssql-cc-full1/recovery/control/admission.jsonl",
+   "bytes": 5630,
+   "sha256": "d39ed8c2b8047483a930d9ae075fa47aa69376d11cd8a2437f83ef45aba773fd"
+  },
+  {
+   "path": "runs/mssql-cc-full1/recovery/control/controller-events.jsonl",
+   "bytes": 6853,
+   "sha256": "39c37fe7754db0178cb677c73990c76b71051c0bc5680b84ae9051eed440e5f3"
+  },
+  {
+   "path": "runs/mssql-cc-full1/recovery/control/controller-owner.json",
+   "bytes": 169,
+   "sha256": "bcff4a235cd2a060b3a4f02740995b6baa0746eb17fa83a243061d3b10c3326f"
+  },
+  {
+   "path": "runs/mssql-cc-full1/recovery/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mssql-cc-full1/recovery/control/executions/076efb3c29a32ed8/attempt-1-epoch-1/work.json",
+   "bytes": 2218,
+   "sha256": "feb2afddc98d20785652de4e22da9f2187eb954b905fd14df3e1ef759a8b773a"
+  },
+  {
+   "path": "runs/mssql-cc-full1/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/completion.json",
+   "bytes": 277,
+   "sha256": "587d16dba61fb09bb1784ba72c0b3122a0cdf4ab985136c17a647428785f74fc"
+  },
+  {
+   "path": "runs/mssql-cc-full1/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/profile.json",
+   "bytes": 28154,
+   "sha256": "c5e6e28754103e6d1277c81d6791ed8494405f579a20bd0f333ce08453a3cdff"
+  },
+  {
+   "path": "runs/mssql-cc-full1/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/work.json",
+   "bytes": 2218,
+   "sha256": "3f2f077859c94c0befb93227533f139ccabca867f8e81a8d9c074032fc3ed072"
+  },
+  {
+   "path": "runs/mssql-cc-full1/recovery/control/executions/a216bfc25f95dbe4/attempt-1-epoch-1/work.json",
+   "bytes": 1626,
+   "sha256": "991d51e64917b9eb3819ce40b5267c607909687061e07d701b84dff5890cc514"
+  },
+  {
+   "path": "runs/mssql-cc-full1/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "4b43053e97b12e59172b171e60793de461fd6e8d5398ac9292cc9d51c39c17f4"
+  },
+  {
+   "path": "runs/mssql-cc-full1/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/profile.json",
+   "bytes": 10450,
+   "sha256": "da30fcf1fbf1c9ac738b5a5f418cebbe053a55d4d1dbe8b6cddf32bfd7ae4fa2"
+  },
+  {
+   "path": "runs/mssql-cc-full1/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/work.json",
+   "bytes": 1626,
+   "sha256": "c8b86edf0e23da23841f512a5e2f6c634d62b8e104f7d089e8d8717415695f80"
+  },
+  {
+   "path": "runs/mssql-cc-full1/recovery/control/lot_trace-worker-kill/work-0.json",
+   "bytes": 1575,
+   "sha256": "c4491754ba7ef9a263624188341ef41f36907899d699ef7eddd0493d2cab7750"
+  },
+  {
+   "path": "runs/mssql-cc-full1/recovery/control/yield-controller-kill/work-0.json",
+   "bytes": 1087,
+   "sha256": "02565ead57fe4dd98994089ab113e64195b01ff68b7a21295c8a94f79921ed8f"
+  },
+  {
+   "path": "runs/mssql-cc-full1/recovery/control/yield-controller-kill/work-1.json",
+   "bytes": 1087,
+   "sha256": "02565ead57fe4dd98994089ab113e64195b01ff68b7a21295c8a94f79921ed8f"
+  },
+  {
+   "path": "runs/mssql-cc-full1/recovery/steps.json",
+   "bytes": 3605,
+   "sha256": "d0c14dcb5fd8c79c8fa07acb448f245c18fff8424c0badcca77b0998b7ca1f9e"
+  },
+  {
+   "path": "runs/mssql-cc-full1/recovery/store/snapshots/000000fd0000b7d00006-a5a859c6/manifest.json",
+   "bytes": 1797,
+   "sha256": "ab6f43c79f48e94aecada5ec3718b7a39c3a4d4b1d2bfeca02341e65de9f1da5"
+  },
+  {
+   "path": "runs/mssql-cc-full1/recovery/store/snapshots/000000fd0001cef00006-a5a859c6/manifest.json",
+   "bytes": 1797,
+   "sha256": "f5456765538155682dbe37e78ab6e7a9542b799482ac447193a98a60fa631e1c"
+  },
+  {
+   "path": "runs/mssql-cc-full1/recovery.log",
+   "bytes": 4540,
+   "sha256": "14fca49a9b55195c82c39753c03d05438993a37fe9d6c2390c56235c6d907680"
+  },
+  {
+   "path": "runs/mssql-cc-full1/unit/result.json",
+   "bytes": 525,
+   "sha256": "bebe7ad04c8add5164f570345c225f17861ad0beb1d841b9e35296bda91d6b9a"
+  },
+  {
+   "path": "runs/mssql-cc-full2/budget/collector.err",
+   "bytes": 77974,
+   "sha256": "bf8d00cc2de1d17240f1fe207895b4607db8f58125ae80947d9a3b9611ac268d"
+  },
+  {
+   "path": "runs/mssql-cc-full2/budget/collector.jsonl",
+   "bytes": 8917,
+   "sha256": "2111e49b779349d4c5605f6f78f3295f576f3385cbb9016d0acbca4c8b94495e"
+  },
+  {
+   "path": "runs/mssql-cc-full2/budget/control/admission.jsonl",
+   "bytes": 2706,
+   "sha256": "3842c57fda515ad5215931c01c2ef541de66a0559497b7ab0ad338f0b3a83f28"
+  },
+  {
+   "path": "runs/mssql-cc-full2/budget/control/controller-events.jsonl",
+   "bytes": 671,
+   "sha256": "22613a833aa484167181b992a874fd8173dfa4b33631bad472d027a69be9b601"
+  },
+  {
+   "path": "runs/mssql-cc-full2/budget/control/controller-owner.json",
+   "bytes": 167,
+   "sha256": "9d37a4885b4e391a6f7d9521573b7f55bbe13c754f37e11117e60f2d721df73e"
+  },
+  {
+   "path": "runs/mssql-cc-full2/budget/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mssql-cc-full2/budget/intake-10000.properties",
+   "bytes": 1007,
+   "sha256": "07b8d72939972a1531ebc7d7b9a51c0f182df3413af2812e7f069908df74b4ca"
+  },
+  {
+   "path": "runs/mssql-cc-full2/budget/intake-20000.properties",
+   "bytes": 1007,
+   "sha256": "3976a0a6b29016eb1bf2716873b310855c56ab2b53080650fefadff7958360dc"
+  },
+  {
+   "path": "runs/mssql-cc-full2/budget/intake-None.properties",
+   "bytes": 984,
+   "sha256": "77cae83f9503eeaeb2f88f909c8190fd7ab5f58572b6ed89c152c89894ec0fb4"
+  },
+  {
+   "path": "runs/mssql-cc-full2/budget/result.json",
+   "bytes": 1755,
+   "sha256": "a269fea6d292a7203e56cf5c2e79bd0011b0fca640c1a3493bc4a11aa85c69c1"
+  },
+  {
+   "path": "runs/mssql-cc-full2/budget/samples-C.json",
+   "bytes": 4065,
+   "sha256": "5afe64dc27bb7647d0cffcc3189e9ba013d8004a78ee4ea5c7d6cc1a226e0d2c"
+  },
+  {
+   "path": "runs/mssql-cc-full2/budget/samples-L.json",
+   "bytes": 3484,
+   "sha256": "83da16ebc6884ac4eb265a8cf7eadc327a6c8570e100e50cb18df2c7530a2ffc"
+  },
+  {
+   "path": "runs/mssql-cc-full2/budget/samples-U.json",
+   "bytes": 1529,
+   "sha256": "8cf9230f76a41b18fe48465317b39000b2284ecf31d44dba81c4e113750a049c"
+  },
+  {
+   "path": "runs/mssql-cc-full2/budget/steps.json",
+   "bytes": 1932,
+   "sha256": "87b9f910d1d95ddb0a4e50956ac3d9ed7fc1abd127c247fa238d31748fb2084f"
+  },
+  {
+   "path": "runs/mssql-cc-full2/budget.log",
+   "bytes": 1748,
+   "sha256": "24f9bb1cf8377fcb63ac3bfa061b88e5c3e794dd86c7682c94a8e8e08f10b801"
+  },
+  {
+   "path": "runs/mssql-cc-full2/core-check.json",
+   "bytes": 6216,
+   "sha256": "527f1a0d6f5fd31d78db568367d02ae2f3a9f4c12e85f8e5071ecd360249e075"
+  },
+  {
+   "path": "runs/mssql-cc-full2/core-check.md",
+   "bytes": 2108,
+   "sha256": "f27382d730eec8f26cf0fdd2fb21c6af9adab2d22aa8e485acf9f072cfeb7c47"
+  },
+  {
+   "path": "runs/mssql-cc-full2/cut/catchup.jsonl",
+   "bytes": 2536,
+   "sha256": "338c88bca5acf4d93dbafeb2c043f7af8461b272ebee8030b18f1d3973422b5b"
+  },
+  {
+   "path": "runs/mssql-cc-full2/cut/collector.err",
+   "bytes": 77646,
+   "sha256": "7212b6c4b6d05eba150f700a6804da2087af996a8bbb556ece4475170fb98576"
+  },
+  {
+   "path": "runs/mssql-cc-full2/cut/collector.jsonl",
+   "bytes": 10677,
+   "sha256": "036d1731b95c98d1743169c5a769d764b2ab2ba63698b2eb497262305ba47ded"
+  },
+  {
+   "path": "runs/mssql-cc-full2/cut/result.json",
+   "bytes": 259,
+   "sha256": "0867fefd5e55c3816418e9cf44323d478102855cb41ff071e0c5fb388abbc793"
+  },
+  {
+   "path": "runs/mssql-cc-full2/cut/steps.json",
+   "bytes": 13092,
+   "sha256": "c1b3406ca55c4d7d5e460728a1ee37857afeaae07b90efb9d502facf9ee66ab7"
+  },
+  {
+   "path": "runs/mssql-cc-full2/cut/store/snapshots/000001000001d4300008-a5a859c6/manifest.json",
+   "bytes": 1781,
+   "sha256": "c4f82a6f55836b84ecab2218114d37b519bc34ef3e05cfa7f71f5cf3d4237e9c"
+  },
+  {
+   "path": "runs/mssql-cc-full2/cut/store/snapshots/00000101000046380005-a5a859c6/manifest.json",
+   "bytes": 1782,
+   "sha256": "62723e10f09c50b51f98971a1f246e97bb57c73eac75d6e669014d823e99086d"
+  },
+  {
+   "path": "runs/mssql-cc-full2/cut/store/snapshots/000001010000ab600008-a5a859c6/manifest.json",
+   "bytes": 1782,
+   "sha256": "558c79a72a1c7420b176da1841f2d60b799ff567289e8760bff72c405d123921"
+  },
+  {
+   "path": "runs/mssql-cc-full2/cut/store/snapshots/00000101000113a00007-a5a859c6/manifest.json",
+   "bytes": 1782,
+   "sha256": "166b66c5ddf66693cfda454c5d7cd378156611caf49fe10371e481c3c5a126ec"
+  },
+  {
+   "path": "runs/mssql-cc-full2/cut/store/snapshots/00000101000121280006-a5a859c6/manifest.json",
+   "bytes": 1782,
+   "sha256": "210fd4fed6aecf9de62cfc2f45fb0c88c747f0fc8d584a4d0d92a36509e71bb5"
+  },
+  {
+   "path": "runs/mssql-cc-full2/cut/store/snapshots/00000102000042580006-a5a859c6/manifest.json",
+   "bytes": 1778,
+   "sha256": "422204a406a260b510417a1cf146fef0d5c9a78606543fb92a59568e4de232cd"
+  },
+  {
+   "path": "runs/mssql-cc-full2/cut.log",
+   "bytes": 11507,
+   "sha256": "53ffe2ba78c1b55457f7145e9cae6a6c964460e09383fc032c109a146d166921"
+  },
+  {
+   "path": "runs/mssql-cc-full2/inventory/catchup.jsonl",
+   "bytes": 723,
+   "sha256": "25430b95d7c263d407f9f983be06d03e1d21d7f1e4ddd6047e72083a67d14c9c"
+  },
+  {
+   "path": "runs/mssql-cc-full2/inventory/collector.err",
+   "bytes": 26841,
+   "sha256": "84758c7929a55a5410a34509a9edce4735f2f7c93ca74e0bce46812976c8bd5d"
+  },
+  {
+   "path": "runs/mssql-cc-full2/inventory/collector.jsonl",
+   "bytes": 4223,
+   "sha256": "04d8f8a37cf3fe9f0e636c7b18cce9ac0f921428ca5eb689369f2a5728e3632b"
+  },
+  {
+   "path": "runs/mssql-cc-full2/inventory/control/admission.jsonl",
+   "bytes": 3014,
+   "sha256": "0508011a51cb305f1c4d8e58cbe78a2c3fb8b7bdeecedccef28f23be3927a468"
+  },
+  {
+   "path": "runs/mssql-cc-full2/inventory/control/controller-events.jsonl",
+   "bytes": 785,
+   "sha256": "0603c80a0ca7fa0ff6b02674045101eae9cb2cbf6f23bdfbecdde75af85069f4"
+  },
+  {
+   "path": "runs/mssql-cc-full2/inventory/control/controller-owner.json",
+   "bytes": 170,
+   "sha256": "677a8781c715f6ec4159e80128c9a2ea1b055d695d6ca904e3d48eba1bfb8105"
+  },
+  {
+   "path": "runs/mssql-cc-full2/inventory/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mssql-cc-full2/inventory/intake-approved.properties",
+   "bytes": 1328,
+   "sha256": "46cba65d18b5fa69069102321f561511d418113d02a613c3a43ff969b56221ba"
+  },
+  {
+   "path": "runs/mssql-cc-full2/inventory/inventory.md",
+   "bytes": 7228,
+   "sha256": "c4c36c48e5f5be2bf5822a28bdb725f8b28936169b9ba7b8a86eae1a727b1aea"
+  },
+  {
+   "path": "runs/mssql-cc-full2/inventory/reconcile.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mssql-cc-full2/inventory/reconcile.jsonl",
+   "bytes": 43725,
+   "sha256": "533e4cb32544c923a8bc455f3fc647985a8e7fd2fbe5d0651183d545d885ab42"
+  },
+  {
+   "path": "runs/mssql-cc-full2/inventory/result.json",
+   "bytes": 24751,
+   "sha256": "fba97f1bf2bbdb7fa73046f966ffec9d5e9e26956d05e23bef8927ff878a656e"
+  },
+  {
+   "path": "runs/mssql-cc-full2/inventory/steps.json",
+   "bytes": 1081,
+   "sha256": "0043045d8f0b4955885656ed5e341b6cb8dbbf973319363ee0b8fc4ec91599e3"
+  },
+  {
+   "path": "runs/mssql-cc-full2/inventory.log",
+   "bytes": 1004,
+   "sha256": "a76869c74d42d76d41b3a116682e289418ef8d7ffd0ad671739d2073b4230218"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/catchup.jsonl",
+   "bytes": 723,
+   "sha256": "9052d445862e0b81fbe090a98ee3563bf4fdc0632c752327f898f2e61140ecb1"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/collector.err",
+   "bytes": 90687,
+   "sha256": "be24ac21ebaa535e0770d7832ac11477059a7a585fe2976b481f48d3282d5009"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/collector.jsonl",
+   "bytes": 14229,
+   "sha256": "befe3ebfd53c173930815be2a4fd91a0a5d767803dd78a27ab8cc41aec48d498"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/admission.jsonl",
+   "bytes": 17283,
+   "sha256": "68c0de3e996e0c72f58e9f242acc8a391ad585acae3fef91122cb214b0e352fb"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/controller-events.jsonl",
+   "bytes": 26152,
+   "sha256": "0548b852a1d6c4910a63a6025a139dc0dfe260500bfd0f7ce748890002fed0b7"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/controller-owner.json",
+   "bytes": 169,
+   "sha256": "b71f7692cdada11ce9ad0839552d970b7ed81d8d6dbdb981235a871c5fd8df31"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/defect_by_product-m6/work-0.json",
+   "bytes": 984,
+   "sha256": "ebe44287fa1e76456415933c7bc00f0b8e4d79c25845f5a6c382ac5a49656661"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/defect_by_product-m6/work-1.json",
+   "bytes": 984,
+   "sha256": "ebe44287fa1e76456415933c7bc00f0b8e4d79c25845f5a6c382ac5a49656661"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/defect_by_product-m6/work-2.json",
+   "bytes": 984,
+   "sha256": "ebe44287fa1e76456415933c7bc00f0b8e4d79c25845f5a6c382ac5a49656661"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/defect_pareto-m3/work-0.json",
+   "bytes": 626,
+   "sha256": "9579075b151d30cbe2e1e944e3899161058fb9b4f2d91465bd25a042864e6560"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/defect_pareto-m3/work-1.json",
+   "bytes": 626,
+   "sha256": "9579075b151d30cbe2e1e944e3899161058fb9b4f2d91465bd25a042864e6560"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/defect_pareto-m3/work-2.json",
+   "bytes": 626,
+   "sha256": "9579075b151d30cbe2e1e944e3899161058fb9b4f2d91465bd25a042864e6560"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/defect_pareto-m6/work-0.json",
+   "bytes": 626,
+   "sha256": "fdccc56521539be3823ad05db73be2d31457b5eb6d54a3dd73acac7f7e922040"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/defect_pareto-m6/work-1.json",
+   "bytes": 626,
+   "sha256": "fdccc56521539be3823ad05db73be2d31457b5eb6d54a3dd73acac7f7e922040"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/defect_pareto-m6/work-2.json",
+   "bytes": 626,
+   "sha256": "fdccc56521539be3823ad05db73be2d31457b5eb6d54a3dd73acac7f7e922040"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/defect_pareto-offline/work-0.json",
+   "bytes": 712,
+   "sha256": "155a98795c5cf79b95067ec0084295ada8eedce0d2d5f09d5d7d2213a8fe9373"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/defect_pareto-offline-newer/work-0.json",
+   "bytes": 718,
+   "sha256": "128ff4fd299310a0054965588266c57ae0d421f2dde0615256269e054d4fa597"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/defect_pareto-offline-older/work-0.json",
+   "bytes": 718,
+   "sha256": "2eb99adbe5104e99f6d7b42273a6ae6303e17ca69073b8733a2bd64f28269653"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/076efb3c29a32ed8/attempt-1-epoch-1/work.json",
+   "bytes": 2218,
+   "sha256": "75eb7e40118895263c0f1de04ab4128f8f514aa175fe29ca35692bc3584257f9"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/completion.json",
+   "bytes": 277,
+   "sha256": "70287dd7fcce76be1fbf0f9da58603025163276045ce0c12b2a378cd0af5877e"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/profile.json",
+   "bytes": 28235,
+   "sha256": "86fa1a86f361cf1b8a0efc28be1add90bad0c17cbb0db5ec3c1fcfb5c1052ba9"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/work.json",
+   "bytes": 2218,
+   "sha256": "f8ce071be8dd7119c8c3c0d9d662e7007c98b78854883fbd59566657d5114630"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/087ce1def7bdb63f/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "2fa53844bfb887c00e17950ea2368a8a43c7cb1918f72e1aacdb2086e53ae7b0"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/087ce1def7bdb63f/attempt-1-epoch-2/profile.json",
+   "bytes": 10452,
+   "sha256": "ffd0fea7888c3fd3b6e48bdb23c77ba8ce6f91a8a86408915d27323f928fb904"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/087ce1def7bdb63f/attempt-1-epoch-2/work.json",
+   "bytes": 1621,
+   "sha256": "040b71462997fbe57a50f786e59fb5580363680910fe978afb741e5f95605146"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/12e3cbe216d9be63/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "bbd6d64589376d1118997427a953306c5db0b4b4f8dacc312567aa303335e47c"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/12e3cbe216d9be63/attempt-1-epoch-2/profile.json",
+   "bytes": 6943,
+   "sha256": "46a63e8c85630943c5b75b6beb4d55619b230e2d4cfc1ca2a0dac3da2668c2fb"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/12e3cbe216d9be63/attempt-1-epoch-2/work.json",
+   "bytes": 1071,
+   "sha256": "8d0403a6d08e227ba57c6ce2c0acf096e8128bc85b8afa403274f1f6b5e6ee85"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/152543d3b774e1ae/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "bc1ba49df492fa3731d9d9cfecfddabdbbdf05ab998074e60cf5a318aabd299c"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/152543d3b774e1ae/attempt-1-epoch-2/profile.json",
+   "bytes": 28202,
+   "sha256": "e96449210c2171c235d01b3fa9fe4401826bd2b079604a8ac68a8abb3d9fbbae"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/152543d3b774e1ae/attempt-1-epoch-2/work.json",
+   "bytes": 2209,
+   "sha256": "4f733879ae94563502e5196c713f635c0bc0508352b7ef4bab4a0103ff51dcf4"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/15b19c20fd888de3/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "5ab01a8d9a757602e9201c97dc4092cb9b02da1c91f76a21bca29af9204545fd"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/15b19c20fd888de3/attempt-1-epoch-2/profile.json",
+   "bytes": 6947,
+   "sha256": "afe3fa8c719d5c0704d47e3fd06176ccd39045f94481887d8a028c5298f82259"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/15b19c20fd888de3/attempt-1-epoch-2/work.json",
+   "bytes": 1071,
+   "sha256": "9c2a5b014fd6bcda1278b2bdc3469d5a71d894e642e292fc5d842bd4372a7619"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/28a74a61eae78399/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "7819b53b595f98c9cdf58cb112d917d87d20c1c8d0fbfeaca6cc365e0a02d790"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/28a74a61eae78399/attempt-1-epoch-2/profile.json",
+   "bytes": 6587,
+   "sha256": "b32150963283f3b15287f77153416605b9df0a436d26b134988b38e6baccf4a9"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/28a74a61eae78399/attempt-1-epoch-2/work.json",
+   "bytes": 1030,
+   "sha256": "99525eab64d03d7cb1f49096ece33616976641643fb2e8c44fa669e6813cc56d"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/3cd13ecf83331531/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "f1fcc24231895874eef79466fa34374d60b02bae40aeda9a2f53176b70a3bf5b"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/3cd13ecf83331531/attempt-1-epoch-2/profile.json",
+   "bytes": 28226,
+   "sha256": "a4a3019d1c3cf023b4b6f2ebbc1b1ecb87767e73c06e444d6722a83d4845e8c6"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/3cd13ecf83331531/attempt-1-epoch-2/work.json",
+   "bytes": 2209,
+   "sha256": "26ea38e9652ab70938573df7928a2fb470b4d2f605778486dd746a61b11b55b0"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/431630ff32b8d941/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "f2d35bc04a5ecdcbbe217ec9b48339fe5ca2cdf03f90a9bb5475d61f986b859d"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/431630ff32b8d941/attempt-1-epoch-2/profile.json",
+   "bytes": 10149,
+   "sha256": "f05941e599a94fddb79bb8affea2df4de4bef238be1e78c16c557ca1d009b1b3"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/431630ff32b8d941/attempt-1-epoch-2/work.json",
+   "bytes": 1529,
+   "sha256": "116047c9cf3fef72b3706e7896548c6adbf04bb19731afd3dca0a750f4333b6c"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/79c7f0d780a9155d/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "12535189629a096b0360eacf7f396b80878b627872c6a92d1581f02bb12250d2"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/79c7f0d780a9155d/attempt-1-epoch-2/profile.json",
+   "bytes": 6926,
+   "sha256": "44ee3de2f4f1054a35eded3202921fb4e47d4d2f8307f54b1075b58f0ff38b9f"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/79c7f0d780a9155d/attempt-1-epoch-2/work.json",
+   "bytes": 1156,
+   "sha256": "fdaddd7b669cf0728a46b69f28373e1c792a3852c65884d72de46ef3cd41b193"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/a216bfc25f95dbe4/attempt-1-epoch-1/work.json",
+   "bytes": 1626,
+   "sha256": "c99dfcc1403ba4c484e07abf731814846e2efedf270ba7f1944c1fb01251b1a6"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "9b31dfece9d80fe66e46dea63345fa77ffb6d8228145e027228fee457272dc08"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/profile.json",
+   "bytes": 10430,
+   "sha256": "a3e05660329df431d00358d75c9210a0e032b75ff6dc41f87ea3c13c95a7bb49"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/work.json",
+   "bytes": 1626,
+   "sha256": "53e0dffe126aba4753205a2b885d179bced50192abcffe5e077c014935391515"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/b0ad1927ad512455/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "b3469e1582db28a0a505efd0259430ef4982ec4e88af3a8c72fd991fd28a2e76"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/b0ad1927ad512455/attempt-1-epoch-2/profile.json",
+   "bytes": 10439,
+   "sha256": "01716b2ada51f8d7b8c627ddc6f62ea94a2a2b7292e4ab7757d2400f99405208"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/b0ad1927ad512455/attempt-1-epoch-2/work.json",
+   "bytes": 1621,
+   "sha256": "ce6f29fc65c3e6d2547d0a3eec8923efca9b38cfd68d7994a4d1067567b29e8d"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/bc8638b37185529a/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "7c4c24887001149feb69a44211d27c2d23f0ec38d8f6867c8b4d597de9657b30"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/bc8638b37185529a/attempt-1-epoch-2/profile.json",
+   "bytes": 6569,
+   "sha256": "da269e51676e0d36c65a278225cee3869aba97b3301d99427db66ab49fdb013f"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/bc8638b37185529a/attempt-1-epoch-2/work.json",
+   "bytes": 1126,
+   "sha256": "d83034e6acc644e023497495cb8d1fe934bf132f0aec91ff5f813f8a6b35d9d8"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/df035bf2dd6c108c/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "52ed3078dffd1fb177fd9088fedfc1ba67d42b8c8ac51a692c70fd8764b14fe2"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/df035bf2dd6c108c/attempt-1-epoch-2/profile.json",
+   "bytes": 10414,
+   "sha256": "b32f63a051e1360070f1eee042de1238141e9011e0c75af7f8183311dc682048"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/executions/df035bf2dd6c108c/attempt-1-epoch-2/work.json",
+   "bytes": 1621,
+   "sha256": "64db12e4a11bfcf0f6c96fbc0fa5b503eacb6b41db3cf81eb2be639b00504d9c"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/lot_state_mix-m6/work-0.json",
+   "bytes": 585,
+   "sha256": "b101cacd093109315dc1ea22f9ac42fd5888b449b36884baa00eb03ff2a8aff1"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/lot_state_mix-m6/work-1.json",
+   "bytes": 585,
+   "sha256": "b101cacd093109315dc1ea22f9ac42fd5888b449b36884baa00eb03ff2a8aff1"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/lot_state_mix-m6/work-2.json",
+   "bytes": 585,
+   "sha256": "b101cacd093109315dc1ea22f9ac42fd5888b449b36884baa00eb03ff2a8aff1"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/lot_trace-m3/work-0.json",
+   "bytes": 1544,
+   "sha256": "974cc6129974e3f2a41542b47551759579bfeff818f4be2c2c56c13506144462"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/lot_trace-m3/work-1.json",
+   "bytes": 1544,
+   "sha256": "974cc6129974e3f2a41542b47551759579bfeff818f4be2c2c56c13506144462"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/lot_trace-m3/work-2.json",
+   "bytes": 1544,
+   "sha256": "974cc6129974e3f2a41542b47551759579bfeff818f4be2c2c56c13506144462"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/lot_trace-m6/work-0.json",
+   "bytes": 1544,
+   "sha256": "6d90271ead50baf9ee445298b2a1257e97c41613c961b8af8ea23d518737d0ac"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/lot_trace-m6/work-1.json",
+   "bytes": 1544,
+   "sha256": "6d90271ead50baf9ee445298b2a1257e97c41613c961b8af8ea23d518737d0ac"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/lot_trace-m6/work-2.json",
+   "bytes": 1544,
+   "sha256": "6d90271ead50baf9ee445298b2a1257e97c41613c961b8af8ea23d518737d0ac"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/lot_trace-worker-kill/work-0.json",
+   "bytes": 1575,
+   "sha256": "4b4597fde777bd64209e261afc3249a74e367532b1fd6227f599ed807f8ea85a"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/station_yield-m6/work-0.json",
+   "bytes": 673,
+   "sha256": "3d06e8869068aab0683686f746a3dd72cfef290d57a8c5465f3956724ef9e2a6"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/station_yield-m6/work-1.json",
+   "bytes": 673,
+   "sha256": "3d06e8869068aab0683686f746a3dd72cfef290d57a8c5465f3956724ef9e2a6"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/station_yield-m6/work-2.json",
+   "bytes": 673,
+   "sha256": "3d06e8869068aab0683686f746a3dd72cfef290d57a8c5465f3956724ef9e2a6"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/yield-controller-kill/work-0.json",
+   "bytes": 1087,
+   "sha256": "7ce78322e69c7afa16e1c74d9f2d23ad4f7f8549ec19f14e172437c2f1936a5a"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/yield-controller-kill/work-1.json",
+   "bytes": 1087,
+   "sha256": "7ce78322e69c7afa16e1c74d9f2d23ad4f7f8549ec19f14e172437c2f1936a5a"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/yield-m1/work-0.json",
+   "bytes": 1056,
+   "sha256": "0e7d499f7bd967a14f1f9d47324789fd156f9177adf397635c3c36170eadf2de"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/yield-m3/work-0.json",
+   "bytes": 1056,
+   "sha256": "f55058cdbcc85f3c664da01a936c0145e51080a2eb776a07cba8b2785fb79a91"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/control/yield-m6/work-0.json",
+   "bytes": 1056,
+   "sha256": "d46e50bdd3faeeab579716dcb9bb93abd2c5792ee65ec5fab89bda32caf46bfd"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/details.json",
+   "bytes": 8518,
+   "sha256": "489f5a2b16dae0cefddeef6518e30eb5f4d23a928939059cd24eeea58676a46a"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/result.json",
+   "bytes": 1085,
+   "sha256": "8cf4aecea656f000ee24e19cd108b569a0e725277a99d1ccebc8c5d2bcd51f52"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/steps.json",
+   "bytes": 12824,
+   "sha256": "d58134ad4b50dfe0dba92196887be7fd0abe4a9c3f8e826aa5e87d054d0d365f"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/store/snapshots/000001020000a4200006-a5a859c6/manifest.json",
+   "bytes": 1797,
+   "sha256": "30028d98c00e806a298d58dafaed943ac0ea5fe4968087c180bbf4620a775359"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery/store/snapshots/000001020001c3700006-a5a859c6/manifest.json",
+   "bytes": 1797,
+   "sha256": "fd4f779c9a26bb52c30bbd35bdcb8fd673076c054ea42b9af73c99d028675cb3"
+  },
+  {
+   "path": "runs/mssql-cc-full2/recovery.log",
+   "bytes": 10963,
+   "sha256": "f5450cf373a67d39ea4f6d785227d06ac352a2fa50dcc22641e5df955cb7d54b"
+  },
+  {
+   "path": "runs/mssql-cc-full2/unit/result.json",
+   "bytes": 537,
+   "sha256": "8ec81ebe0d347768ad263178c6218a4bfb7e325d98c0515908cc2af791a98573"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/cut/catchup.jsonl",
+   "bytes": 723,
+   "sha256": "5b4c0dc815829671391246dcfd6777bfcea7e57ed1936c98d8e4d36994e59b1e"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/cut/collector.err",
+   "bytes": 48273,
+   "sha256": "875f5af868cddf2b9fe92c265bd33e06b881eb6b99c20c7d6f8776e63a925315"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/cut/collector.jsonl",
+   "bytes": 11625,
+   "sha256": "1cd9bc6b8ff981bf78d50a17ee43d184d71918151ca1ea054f2e1564f425223b"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/cut/steps.json",
+   "bytes": 6524,
+   "sha256": "e5956f2f127b5c355bcd601e0b452dbb32c6efe424b655abd1c1475a26557ddd"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/cut/store/snapshots/000000fe00007f880004-a5a859c6/manifest.json",
+   "bytes": 1781,
+   "sha256": "e36a0ba23d88820488f357f9912ebcf290c9351757632b1f2b076d9f18905d99"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/cut/store/snapshots/000000fe0000f7b80004-a5a859c6/manifest.json",
+   "bytes": 1782,
+   "sha256": "9b47f9b25876d12d1de8c42761b54003fd64d8569ff623a4ca8a871e0b7aaee3"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/cut/store/snapshots/000000fe00016f800004-a5a859c6/manifest.json",
+   "bytes": 1782,
+   "sha256": "e73da4d43f44ec2b1d43b5bab53e60d1217e32007df92cc051fd3636c2862593"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/cut/store/snapshots/000000fe0001d1380006-a5a859c6/manifest.json",
+   "bytes": 1782,
+   "sha256": "21f62110e6a981f06835a6ee01756da22005ca73e196c5b4b61de8d4dafd3c7f"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/cut.log",
+   "bytes": 6710,
+   "sha256": "41c976f1215c78a1862467796d2e10357620577d59ef487045f519d7a5959389"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/catchup.jsonl",
+   "bytes": 723,
+   "sha256": "4e906a6ae57caeaddc5c4ed2abc067d04415b8c98de7d0488efd2be533368a1f"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/collector.err",
+   "bytes": 88384,
+   "sha256": "6d71d730ed195b7db11f6819df9d22a4164dfe056806e841580e101d490dac23"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/collector.jsonl",
+   "bytes": 12652,
+   "sha256": "6bc4fc22c3e5afe705cd08e44f5d70322029665385a4cc5521d73e62497131a5"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/admission.jsonl",
+   "bytes": 15797,
+   "sha256": "c0eb5e33ffd1626ce08c9b37584fcb16f4929c3d994ddc8c8553e80a3e88b40b"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/controller-events.jsonl",
+   "bytes": 24467,
+   "sha256": "f93182dc16546d4cba5299041b6370950a86d6c1bebcecfbcf90b345e51b2aec"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/controller-owner.json",
+   "bytes": 169,
+   "sha256": "b71f7692cdada11ce9ad0839552d970b7ed81d8d6dbdb981235a871c5fd8df31"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/defect_by_product-m6/work-0.json",
+   "bytes": 984,
+   "sha256": "76ffdda1e4d1e66b02f7d5c1f8a9f9416b42b6911577e0e7d854ec5ad6d57f62"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/defect_by_product-m6/work-1.json",
+   "bytes": 984,
+   "sha256": "76ffdda1e4d1e66b02f7d5c1f8a9f9416b42b6911577e0e7d854ec5ad6d57f62"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/defect_by_product-m6/work-2.json",
+   "bytes": 984,
+   "sha256": "76ffdda1e4d1e66b02f7d5c1f8a9f9416b42b6911577e0e7d854ec5ad6d57f62"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/defect_pareto-m3/work-0.json",
+   "bytes": 626,
+   "sha256": "a92b55e73618989e36bf1ad1df90a2ec0eb2b2c5e578e8caecdafb6840092061"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/defect_pareto-m3/work-1.json",
+   "bytes": 626,
+   "sha256": "a92b55e73618989e36bf1ad1df90a2ec0eb2b2c5e578e8caecdafb6840092061"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/defect_pareto-m3/work-2.json",
+   "bytes": 626,
+   "sha256": "a92b55e73618989e36bf1ad1df90a2ec0eb2b2c5e578e8caecdafb6840092061"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/defect_pareto-m6/work-0.json",
+   "bytes": 626,
+   "sha256": "0fbdef1c941479248dc367b07ed25ad553346f4e5e09663c90b477412559262d"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/defect_pareto-m6/work-1.json",
+   "bytes": 626,
+   "sha256": "0fbdef1c941479248dc367b07ed25ad553346f4e5e09663c90b477412559262d"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/defect_pareto-m6/work-2.json",
+   "bytes": 626,
+   "sha256": "0fbdef1c941479248dc367b07ed25ad553346f4e5e09663c90b477412559262d"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/defect_pareto-offline/work-0.json",
+   "bytes": 712,
+   "sha256": "a6e429b847e2f1d46125d818183d6e1523dc4f1900080d6c67245b1c4821ce7a"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/076efb3c29a32ed8/attempt-1-epoch-1/work.json",
+   "bytes": 2218,
+   "sha256": "d4425b3964706a62707dc63820d5a981a754fc4c4d73347e1221d384d6068ac6"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/completion.json",
+   "bytes": 277,
+   "sha256": "70287dd7fcce76be1fbf0f9da58603025163276045ce0c12b2a378cd0af5877e"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/profile.json",
+   "bytes": 28230,
+   "sha256": "4ce76231895c29ff3175e499e9af9a3d67bf9fa957a4860a0ad511c786d7d852"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/076efb3c29a32ed8/attempt-2-epoch-1/work.json",
+   "bytes": 2218,
+   "sha256": "495c07a7556fd25b8d4ec4a31ed6d5e1ac1beba2cca2ae40afaa5ff2f413f167"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/087ce1def7bdb63f/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "6aaa2b5adeb90f37e4b32bc33c8be21019c421fd8df7122e92ba62e94aabeabb"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/087ce1def7bdb63f/attempt-1-epoch-2/profile.json",
+   "bytes": 10459,
+   "sha256": "2864403b4c45cf0c09c84207dfe1c3254b8985765dcad32c0830175e41a557b1"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/087ce1def7bdb63f/attempt-1-epoch-2/work.json",
+   "bytes": 1621,
+   "sha256": "584c7359bdb8820065c55dd612eca0fcc9bac012b200d0a481bae30adbe44fc7"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/12e3cbe216d9be63/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "1472289113a4fd8389b4ed9248e640dca915ea7841df7f7e0ad8452f9fc61ac6"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/12e3cbe216d9be63/attempt-1-epoch-2/profile.json",
+   "bytes": 6942,
+   "sha256": "024bf98d1b7625075a4dd00216af255dbd61fd01a1e6fd2ce9b11c29c3229f85"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/12e3cbe216d9be63/attempt-1-epoch-2/work.json",
+   "bytes": 1071,
+   "sha256": "a584099268d084fa37740f233751439fe1ea20ac716f7fc0eea3a197d201ee46"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/152543d3b774e1ae/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "bc1ba49df492fa3731d9d9cfecfddabdbbdf05ab998074e60cf5a318aabd299c"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/152543d3b774e1ae/attempt-1-epoch-2/profile.json",
+   "bytes": 28213,
+   "sha256": "e6b2e277618ad9ff820ac77bad0b37c44cf9eabe6fd3895d98b4a90949e945b3"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/152543d3b774e1ae/attempt-1-epoch-2/work.json",
+   "bytes": 2209,
+   "sha256": "1d1ecfb518e1936eba94f43a535634d401294e292d85c51e4c4fa2f424d3255b"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/15b19c20fd888de3/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "a9a61f2427b7de6155a6517e9fa70bb971819eae213fab2535f1b88d4745d614"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/15b19c20fd888de3/attempt-1-epoch-2/profile.json",
+   "bytes": 6946,
+   "sha256": "95e3d6453eaadb09c03893f11e79ea2fc95c5dae108be2d512c9cbdd69c0cbf3"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/15b19c20fd888de3/attempt-1-epoch-2/work.json",
+   "bytes": 1071,
+   "sha256": "28218930c506d5af44641638bc8b30f1a4331ef3f033ab483c757344a8036309"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/28a74a61eae78399/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "eeef3c011f705c376ed9bb73494d9ce2ee731d835c592452efe903f52ee72e55"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/28a74a61eae78399/attempt-1-epoch-2/profile.json",
+   "bytes": 6517,
+   "sha256": "897279656f0cffb9f014695b261439a90e35298124cb92c141d1070d4f7b4041"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/28a74a61eae78399/attempt-1-epoch-2/work.json",
+   "bytes": 1030,
+   "sha256": "7ad64cbd4d3d452547acfdb2bb2fa5f03f8c9faedb6be2b92ca5772cd9716435"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/3cd13ecf83331531/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "f1fcc24231895874eef79466fa34374d60b02bae40aeda9a2f53176b70a3bf5b"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/3cd13ecf83331531/attempt-1-epoch-2/profile.json",
+   "bytes": 28209,
+   "sha256": "7c004f3885f2c935bde118b5758a8de08efee2df00e7dc5d09497e21387ae4b4"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/3cd13ecf83331531/attempt-1-epoch-2/work.json",
+   "bytes": 2209,
+   "sha256": "e8127f11ffa8fb7041972e4cb25969a6bb2b39e9840c72bca72bb5adb8c1a436"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/431630ff32b8d941/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "ca9987dfd59c0148167f5931928de97be9dbca03cf69da6e9ba416b9976995ab"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/431630ff32b8d941/attempt-1-epoch-2/profile.json",
+   "bytes": 10148,
+   "sha256": "d7f029591e360eeeb6e9b8a034c757389e60a3b7cb1658242249af78b5c115b4"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/431630ff32b8d941/attempt-1-epoch-2/work.json",
+   "bytes": 1529,
+   "sha256": "cde7ea37d1cb2d439593d0ef67dc6c0225521b8e51c564f61b395652f39ca5ab"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/a216bfc25f95dbe4/attempt-1-epoch-1/work.json",
+   "bytes": 1626,
+   "sha256": "e7b790e59bb09d7508588923558342ce4c5a120dbe15825816dfcca4b03311b3"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "ad96a81ce39a2db39ae0efef9107546e3e8895e643cd04d598e157b7b2e015ff"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/profile.json",
+   "bytes": 10468,
+   "sha256": "1ea2f394b782a8c5ae7def0980f3c42ea5db05d0e1f25ee43d305c855b26b996"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/a216bfc25f95dbe4/attempt-2-epoch-2/work.json",
+   "bytes": 1626,
+   "sha256": "4e89906df39ad2a5082c672241ee685fa64b7d37290014c9a1c21eaffd77cdcc"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/b0ad1927ad512455/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "a861d39abc8b30490d4fc7ffb00aea5a378953963a5ed7ecfb13d8d3a0c49f64"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/b0ad1927ad512455/attempt-1-epoch-2/profile.json",
+   "bytes": 10476,
+   "sha256": "357e82688db204153b47fe971d8239e79b98e1bfdff49aacb78aa7a0ba05136b"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/b0ad1927ad512455/attempt-1-epoch-2/work.json",
+   "bytes": 1621,
+   "sha256": "b736ad970b90908b7730e04fc531da4abeff8125605a67e7d3328b1b1e685887"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/bc8638b37185529a/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "1b4d18a4cd2b88d11002075420f1512dfb77cbb3e042d0c63eca854914db0ec6"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/bc8638b37185529a/attempt-1-epoch-2/profile.json",
+   "bytes": 6632,
+   "sha256": "697526f38a13748f34aeed7300165b981664b192dcc09e31017a2c3c94bc832f"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/bc8638b37185529a/attempt-1-epoch-2/work.json",
+   "bytes": 1126,
+   "sha256": "832071c68c9d4ef43151ae83f6073e73b3ed0aaae059b985db402f4c30692204"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/df035bf2dd6c108c/attempt-1-epoch-2/completion.json",
+   "bytes": 277,
+   "sha256": "ef0276d525f0d8f8afc262238022ef616a34a050595bca859f413788f2503751"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/df035bf2dd6c108c/attempt-1-epoch-2/profile.json",
+   "bytes": 10404,
+   "sha256": "ce44e86acec3459793f8e574b49f04c52141bdd966f13d2f9c7b10746f4b6ac1"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/executions/df035bf2dd6c108c/attempt-1-epoch-2/work.json",
+   "bytes": 1621,
+   "sha256": "d718223291b16753ede59ba1fd26cce87e8e1552d77d0792de80da2a95581156"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/lot_state_mix-m6/work-0.json",
+   "bytes": 585,
+   "sha256": "653673eeec97c70f0ee1fe2184a95a81c4afa92fa8ca047e26e5524631c1c6cf"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/lot_state_mix-m6/work-1.json",
+   "bytes": 585,
+   "sha256": "653673eeec97c70f0ee1fe2184a95a81c4afa92fa8ca047e26e5524631c1c6cf"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/lot_state_mix-m6/work-2.json",
+   "bytes": 585,
+   "sha256": "653673eeec97c70f0ee1fe2184a95a81c4afa92fa8ca047e26e5524631c1c6cf"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/lot_trace-m3/work-0.json",
+   "bytes": 1544,
+   "sha256": "1df572445419b8135e7fd048399bc75711016786c13ff2711505c6826b92b084"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/lot_trace-m3/work-1.json",
+   "bytes": 1544,
+   "sha256": "1df572445419b8135e7fd048399bc75711016786c13ff2711505c6826b92b084"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/lot_trace-m3/work-2.json",
+   "bytes": 1544,
+   "sha256": "1df572445419b8135e7fd048399bc75711016786c13ff2711505c6826b92b084"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/lot_trace-m6/work-0.json",
+   "bytes": 1544,
+   "sha256": "51101566af9846de2a37c2f1243dbcec30f76c9436779815c81bddb87f2f92d7"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/lot_trace-m6/work-1.json",
+   "bytes": 1544,
+   "sha256": "51101566af9846de2a37c2f1243dbcec30f76c9436779815c81bddb87f2f92d7"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/lot_trace-m6/work-2.json",
+   "bytes": 1544,
+   "sha256": "51101566af9846de2a37c2f1243dbcec30f76c9436779815c81bddb87f2f92d7"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/lot_trace-worker-kill/work-0.json",
+   "bytes": 1575,
+   "sha256": "596ad6856d7bc39da7af2c4237d003b529c4297290f6c3f5340ca4857c2f5615"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/station_yield-m6/work-0.json",
+   "bytes": 673,
+   "sha256": "09ae0cd1d125f3eb3797f42a1c281ef41604e7749b31957c727c40df17ca9089"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/station_yield-m6/work-1.json",
+   "bytes": 673,
+   "sha256": "09ae0cd1d125f3eb3797f42a1c281ef41604e7749b31957c727c40df17ca9089"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/station_yield-m6/work-2.json",
+   "bytes": 673,
+   "sha256": "09ae0cd1d125f3eb3797f42a1c281ef41604e7749b31957c727c40df17ca9089"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/yield-controller-kill/work-0.json",
+   "bytes": 1087,
+   "sha256": "6bff0345c5ed661bb71e2fc3af7e4201c3f3d2c89661babd36a16b2442b9c323"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/yield-controller-kill/work-1.json",
+   "bytes": 1087,
+   "sha256": "6bff0345c5ed661bb71e2fc3af7e4201c3f3d2c89661babd36a16b2442b9c323"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/yield-m1/work-0.json",
+   "bytes": 1056,
+   "sha256": "519cdc8c21f55e06bb9cdada954f230616ce3754f988905af2368d86636181c1"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/yield-m3/work-0.json",
+   "bytes": 1056,
+   "sha256": "5676c3775d1b1ed2eeeabd2de636d94c3335e1b702fc95b77b642e180aa12306"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/control/yield-m6/work-0.json",
+   "bytes": 1056,
+   "sha256": "8ab08304a0106190f3a58347a1b1894463c91c2e599a44c3e2d6334e0380e6d2"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/steps.json",
+   "bytes": 11014,
+   "sha256": "8993dcbf58faba928624a57ee354ff75d4608a5a8113e4072cf66c773de7ce4c"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/store/snapshots/00000100000011880001-a5a859c6/manifest.json",
+   "bytes": 1797,
+   "sha256": "7dbbbbb3d37c510079a19c7f68da0eaf4971aaa7a1400a9b099c50959465eada"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery/store/snapshots/00000100000133880006-a5a859c6/manifest.json",
+   "bytes": 1797,
+   "sha256": "1266cd6d919a7ff02a6a46578b7477950633b98c06d4d6c083e7e603fb5c82fd"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/recovery.log",
+   "bytes": 9762,
+   "sha256": "b88da46afcdaaf6dcb56846033e4db4a95ab96f222131c203aeae25e21f56c2c"
+  },
+  {
+   "path": "runs/mssql-cc-full2-attempt1/unit/result.json",
+   "bytes": 525,
+   "sha256": "23f278fe5414da4c00dbcfa0e1464c0290516d8b7b01f95fbd5074c0f6fc0b19"
+  },
+  {
+   "path": "runs/mssql-cc-p1/core-check.json",
+   "bytes": 3724,
+   "sha256": "cc16fe2eeafa4243697d016f1a1d5e6e00cfea1b14dc2d206b942a904afc1bec"
+  },
+  {
+   "path": "runs/mssql-cc-p1/core-check.md",
+   "bytes": 1491,
+   "sha256": "fe5ac0f7f13134f64f1d0df97fb9acdc79d0850b481f03d8784d73f9b30ac8f6"
+  },
+  {
+   "path": "runs/mssql-cc-p1/inventory/catchup.jsonl",
+   "bytes": 361,
+   "sha256": "0060110a0fd3fb7258e4bf2b0ec8e7b2ae60a3ae7409155722d284007d4edb7c"
+  },
+  {
+   "path": "runs/mssql-cc-p1/inventory/collector.err",
+   "bytes": 26493,
+   "sha256": "7ad6579023b54ad2d01bd25fcd11d7eb8f4db6f8cea4d1bfb1c452814b8d750f"
+  },
+  {
+   "path": "runs/mssql-cc-p1/inventory/collector.jsonl",
+   "bytes": 4034,
+   "sha256": "e84d4651b536cab1e1eae09fca9d9dcb7fbd5956be11fc7d6e128080697f03f5"
+  },
+  {
+   "path": "runs/mssql-cc-p1/inventory/control/admission.jsonl",
+   "bytes": 3013,
+   "sha256": "243817335d462f827ef7c154f5120b690a01625fe751285bfd3912c8dbdc3003"
+  },
+  {
+   "path": "runs/mssql-cc-p1/inventory/control/controller-events.jsonl",
+   "bytes": 785,
+   "sha256": "7ae9918de1dcdc15de09d6bb334beb284740c35a4b0c0eedc318364a4decafcf"
+  },
+  {
+   "path": "runs/mssql-cc-p1/inventory/control/controller-owner.json",
+   "bytes": 167,
+   "sha256": "f6b667dd8039da29d9d5d9b6e807b65295929fb749c6489d4b5a93bde11e4cf8"
+  },
+  {
+   "path": "runs/mssql-cc-p1/inventory/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mssql-cc-p1/inventory/intake-approved.properties",
+   "bytes": 1328,
+   "sha256": "46cba65d18b5fa69069102321f561511d418113d02a613c3a43ff969b56221ba"
+  },
+  {
+   "path": "runs/mssql-cc-p1/inventory/inventory.md",
+   "bytes": 6947,
+   "sha256": "1173d728805c699297e43dcc37125b05d790605bdb668e00652cc46722b082c2"
+  },
+  {
+   "path": "runs/mssql-cc-p1/inventory/reconcile.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mssql-cc-p1/inventory/reconcile.jsonl",
+   "bytes": 40001,
+   "sha256": "834fe9203f7a8bb69b560c5e99b200f8db8c3ba9ea619e4736712d4fd7182af8"
+  },
+  {
+   "path": "runs/mssql-cc-p1/inventory/result.json",
+   "bytes": 24793,
+   "sha256": "5d4b1bc59287d14e65b27aca770c5a3567ac09dc3217f457c3b60dc674afce22"
+  },
+  {
+   "path": "runs/mssql-cc-p1/inventory/steps.json",
+   "bytes": 1135,
+   "sha256": "cebdb9bce2bdbfa75068b49e1c7fb0b80c6ac94d3c655486d9a7b733e9f246ff"
+  },
+  {
+   "path": "runs/mssql-cc-p1/inventory.log",
+   "bytes": 1056,
+   "sha256": "ff0a27949b8cdbbbd54ebb27b2c2dc9aed5fa2e95e78bdfef86902d6fed51b0c"
+  },
+  {
+   "path": "runs/mssql-conn-probe1/collector.err",
+   "bytes": 25186,
+   "sha256": "b49d9f15aefc093e555cb56c5b99abcb42cd0fa0bbf3c8a07fe2093374bf66e4"
+  },
+  {
+   "path": "runs/mssql-conn-probe1/collector.jsonl",
+   "bytes": 1953,
+   "sha256": "9613b624120cfabd4d91d74aed444813472ad469a2050706ae9e12e4f3034fac"
+  },
+  {
+   "path": "runs/mssql-conn-probe1/control/admission.jsonl",
+   "bytes": 2500,
+   "sha256": "a2e3837e3cf6ca405815f264a58ed3bd16f87a66402b9f714a808af743aa4655"
+  },
+  {
+   "path": "runs/mssql-conn-probe1/control/controller-events.jsonl",
+   "bytes": 785,
+   "sha256": "8f6d1e61fafaaa410904f0eab9a09d38e956a34660a83683532a267e70228f38"
+  },
+  {
+   "path": "runs/mssql-conn-probe1/control/controller-owner.json",
+   "bytes": 162,
+   "sha256": "bc9db0506616dd1887d8d420cdea6fb667fe7c8fa261482769b0137095da70c5"
+  },
+  {
+   "path": "runs/mssql-conn-probe1/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mssql-conn-probe1/result.json",
+   "bytes": 339,
+   "sha256": "e35ac3d88f335841c352787e2ca38fce05683432fa80593faf7435a905abdfe4"
+  },
+  {
+   "path": "runs/mssql-conn-probe2/collector.err",
+   "bytes": 19853,
+   "sha256": "7620c7ee7057fd226c6ed5b7c0b4765c3d1986f3dda3b7099184f13377a84c47"
+  },
+  {
+   "path": "runs/mssql-conn-probe2/collector.jsonl",
+   "bytes": 1444,
+   "sha256": "a1771af967c9386cb08a8b898e49932e6803643bac6796a4feed7dfaa343e18c"
+  },
+  {
+   "path": "runs/mssql-conn-probe2/control/admission.jsonl",
+   "bytes": 1289,
+   "sha256": "dbe10a1b58b97841a456695713c881376fdec1ff5dc720c20ed8ddc13602699a"
+  },
+  {
+   "path": "runs/mssql-conn-probe2/control/controller-events.jsonl",
+   "bytes": 785,
+   "sha256": "88cb8d3d549d49f53d8fc8e188435101d833b6531c49f914a3b827e2946a7b0e"
+  },
+  {
+   "path": "runs/mssql-conn-probe2/control/controller-owner.json",
+   "bytes": 162,
+   "sha256": "297b2279bc27fc73decfc5983b284a753442da77592e5e10ce26247d9e5312b9"
+  },
+  {
+   "path": "runs/mssql-conn-probe2/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mssql-conn-probe2/result.json",
+   "bytes": 487,
+   "sha256": "9d2bdc16902c152f3c4521af71494d0fdaba151057eeaa9afd0c88fd7db21786"
+  },
+  {
+   "path": "runs/mssql-conn-probe3/collector.err",
+   "bytes": 25772,
+   "sha256": "7f32a7437d5d168ad8b23331b69be5f87bbfb64a9c5bf557522fe8297241cd12"
+  },
+  {
+   "path": "runs/mssql-conn-probe3/collector.jsonl",
+   "bytes": 2874,
+   "sha256": "5e9d0c8da9909b3ca7e59e8129aee313897e3ad5694dbf8acb939efc7dfec82e"
+  },
+  {
+   "path": "runs/mssql-conn-probe3/control/admission.jsonl",
+   "bytes": 2092,
+   "sha256": "a693fb7ba3d5fec1bc6d3ca7adda31601e2ad8ae04c031ad020a3416f64c2d4d"
+  },
+  {
+   "path": "runs/mssql-conn-probe3/control/controller-events.jsonl",
+   "bytes": 785,
+   "sha256": "72f5bff1e43fc3b161f4f3a07b666d0137079358d01d00362bfcdf993b6dbe6e"
+  },
+  {
+   "path": "runs/mssql-conn-probe3/control/controller-owner.json",
+   "bytes": 162,
+   "sha256": "7fc42edada58b14f25d94311734075dbb48a902ee56306be6bed1125dd26c971"
+  },
+  {
+   "path": "runs/mssql-conn-probe3/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mssql-conn-probe3/result.json",
+   "bytes": 693,
+   "sha256": "47bae4b67bcc062ca6fb15e57f8a11e3d1da9c85b46f51131ef68ee413d045e8"
+  },
+  {
+   "path": "runs/mssql-conn-probe4/collector.err",
+   "bytes": 25773,
+   "sha256": "7aa0c6aef7d0a15fec1df722745e151f6188c2f109927eeb61f596eee16193a9"
+  },
+  {
+   "path": "runs/mssql-conn-probe4/collector.jsonl",
+   "bytes": 2922,
+   "sha256": "3d7108c8dfeec6f078126f42cd1e2b9c544a0d427639b866bac0a0fe5a139db4"
+  },
+  {
+   "path": "runs/mssql-conn-probe4/control/admission.jsonl",
+   "bytes": 3132,
+   "sha256": "de77866bace7487e7c9a92b802118d79dcd502f27ade231ccaebe8e14d7d6405"
+  },
+  {
+   "path": "runs/mssql-conn-probe4/control/controller-events.jsonl",
+   "bytes": 785,
+   "sha256": "acd301e1449e0eba0c7eff6e257f00eb3af3f4c12742a3a1a76e61d1f5d22bc4"
+  },
+  {
+   "path": "runs/mssql-conn-probe4/control/controller-owner.json",
+   "bytes": 162,
+   "sha256": "66a045e64886ce061b435c45031e63c35f4b043de7c8ca7e2b468b27ec8fc90b"
+  },
+  {
+   "path": "runs/mssql-conn-probe4/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/mssql-conn-probe4/result.json",
+   "bytes": 851,
+   "sha256": "46172077ab11a2cb753f7807490fd00f58748a79b5f3b0edd33fcd7ece774b14"
+  },
+  {
+   "path": "runs/outs/mssql-cc-budget2.out",
+   "bytes": 931,
+   "sha256": "d6db6c96890f019cf67d899060e39f2631604110ec219eb23b74be3363bc3940"
+  },
+  {
+   "path": "runs/outs/mssql-cc-full1.out",
+   "bytes": 2330,
+   "sha256": "6ccc6f2c66ce8fa78139890b6aef8f64e6b093d7c417e301b7e55819bd97ad3f"
+  },
+  {
+   "path": "runs/outs/mssql-cc-full2-rerun.out",
+   "bytes": 2212,
+   "sha256": "2635f8e89a43fa3f2b20b10c11d64a5ee438a1967ca53b8352d452ca5c568055"
+  },
+  {
+   "path": "runs/outs/mssql-cc-full2-unit.out",
+   "bytes": 2156,
+   "sha256": "e3379977809749bf2ff57f625bd9012878bba23ba030eca0745708c13973e4c3"
+  },
+  {
+   "path": "runs/outs/mssql-cc-full2.out",
+   "bytes": 2335,
+   "sha256": "e0f00eda8c4bdc1ec690d0c9657224af37d85e6c8ba1783fcf31135b79eef124"
+  },
+  {
+   "path": "runs/outs/mssql-cc-p1.out",
+   "bytes": 1547,
+   "sha256": "f5defd96427592db912055679dd2aaf9ef1e73b7ac30b04ad50a949ca9d8ca7b"
+  },
+  {
+   "path": "scripts/manifest.py",
+   "bytes": 2141,
+   "sha256": "6da3193d87bea200c76954b2658ea9a78e3c27db9836de46d17979e7cb6ff18b"
+  },
+  {
+   "path": "scripts/recount.py",
+   "bytes": 3656,
+   "sha256": "2b5cc4e8549ae464d26df2ac1051fc4f1ea04982eb7f783f42d7034088b7b61f"
+  }
+ ],
+ "code": [
+  {
+   "path": "src/intake-pg/src/main/java/verdandi/intake/SqlServerMain.java",
+   "bytes": 50781,
+   "sha256": "e25dc36dfb03cb54c6bc27e2d97a3cca31b4f4ffd4004106587635ba1d6bacfe"
+  },
+  {
+   "path": "src/cdc/cutverify.go",
+   "bytes": 6086,
+   "sha256": "8d2ae214eb6faca6eb09c568c0b61b7c80ef8ee3d57c479a35f644effd886bec"
+  },
+  {
+   "path": "src/task_service.go",
+   "bytes": 17720,
+   "sha256": "397589fe6c53554a8250468ba60f2d9fced6dd606bf90ff8aa893f52312bf98c"
+  },
+  {
+   "path": "src/capture_metrics.go",
+   "bytes": 8402,
+   "sha256": "a21bbaa7d63ecbf09d665e99eb45cf834608d5d9c6b9817339cd3c7c9ec32bc5"
+  },
+  {
+   "path": "src/capture_metrics_mssql.go",
+   "bytes": 6216,
+   "sha256": "2a30b62fe5e8c4e71a84f09b46613e0b7a1563db48d9844d8132e67f51887627"
+  },
+  {
+   "path": "src/capture_metrics_mssql_test.go",
+   "bytes": 4342,
+   "sha256": "f1523cb0ef8dbf0507bf012e97e862ac6c6cf7c1f9aa2021dfc272a73113468b"
+  },
+  {
+   "path": "experiments/vslice/vslice.py",
+   "bytes": 51061,
+   "sha256": "396091e21aa96e1013986529c940c85531eacf5398e9fe4edd5d454d2484e37e"
+  },
+  {
+   "path": "experiments/vslice/core_check.py",
+   "bytes": 13005,
+   "sha256": "10defc1bb010fddf5e80d75f284d325f0161c7fd332aed88f5a07a64eeb0f1cd"
+  },
+  {
+   "path": "experiments/vslice/s2_cut.py",
+   "bytes": 6246,
+   "sha256": "57e04275259ac98dd13f7a166123326b71c1d766bfd1936ec9fc8ff08f4e384a"
+  },
+  {
+   "path": "experiments/vslice/s5_recovery.py",
+   "bytes": 15878,
+   "sha256": "82baa1cbadf0e5102b5682c6f5fcc52974229289a6f98480319ea57afd01b478"
+  },
+  {
+   "path": "experiments/vslice/v2_source_budget.py",
+   "bytes": 15792,
+   "sha256": "15fdd27a7499e94fa3f5805a8e8aa0e7e19ad2666b5ea54b86e81fbbccb898b9"
+  },
+  {
+   "path": "experiments/vslice/v2_inventory_withdraw_mssql.py",
+   "bytes": 26927,
+   "sha256": "37ce1a44178c1e6d44ea1a60897de34635b031c46b2442783ab47774d008411b"
+  },
+  {
+   "path": "experiments/vslice/probe_mssql_connections.py",
+   "bytes": 4186,
+   "sha256": "4ac8ee1fc614160aa44cadaa684bbecd0924a9d90ae18f77b4e154e59fe0eaf4"
+  },
+  {
+   "path": "experiments/vslice/mes_env_mssql.py",
+   "bytes": 11138,
+   "sha256": "203532c1be861e3a3e8b694f160114ea6191b45655d701c2026c5d23598ed216"
+  },
+  {
+   "path": "experiments/cdc/engine_mssqlmes.py",
+   "bytes": 3580,
+   "sha256": "49d18a120e571658ed30e9eebda0c4244fe1853503c07a3b357a6e061a8b664e"
+  }
+ ]
+}

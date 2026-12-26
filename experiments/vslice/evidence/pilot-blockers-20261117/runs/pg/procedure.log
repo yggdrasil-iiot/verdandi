@@ -1,0 +1,70 @@
+﻿## 2026-11-17T03:52:47Z verdandi.ps1 check
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58102 free
+WARN  secrets_file can be read by NT AUTHORITY\Authenticated Users, BUILTIN\Users; limit it to the operator, e.g. icacls <file> /inheritance:r /grant:r <user>:F
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal4>/pg/state
+## exit 0 after 1.8 s
+## 2026-11-17T03:52:50Z verdandi.ps1 check
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58102 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal4>/pg/state
+## exit 0 after 1.1 s
+## 2026-11-17T03:52:52Z verdandi.ps1 approve
+{"approver":"pilot","engine":"postgres","fences_lifted":0,"fingerprint":"49c008964cc09bb7309fe125599f7c4164f85bdc8b67daa752a73ec1ebe01997","head":"5/D4D31F8","source":"127.0.0.1:58110/verdandimes","tables":["public.defect","public.inspection","public.lot"],"type":"schema_approved","unapproved_published":1,"utc":1794887575846731200,"version":1,"wal_head":"5/D4D31F8"}
+ok    approval recorded in <rehearsal4>\pg\state\catalog.sqlite
+## exit 0 after 3.4 s
+## 2026-11-17T03:52:56Z verdandi.ps1 start
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58102 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal4>/pg/state
+ok    controller PID 13388
+ok    collector PID 27664 (capture_started)
+ok    reconciler PID 25160
+ok    started; logs in <rehearsal4>\pg\state\logs
+## exit 0 after 193.8 s
+## 2026-11-17T03:58:42Z verdandi.ps1 status
+controller  PID 13388   running
+collector   PID 27664   running
+reconciler  PID 25160   running
+controller  mode=PAUSED capture="NORMAL" streaming=
+collector last event: {"wait_pos":"000000050d4d3378","write_lsn":"5/D4D3378","reply_us":1794887758311000,"heartbeat_ms":1794887767743,"type":"reconcile_quiet","utc":1794887767837000000}
+reconciler last event: {"batch":1,"behind":328,"judge_ms":813,"paced_ms":1,"pass":1,"read_ms":131,"rows":5000,"table":"public.inspection","type":"reconcile_chunk","utc":1794887921538842100,"via":"quiet","wait_ms":2}
+## exit 0 after 0.8 s
+## 2026-11-17T03:58:44Z verdandi.ps1 check
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58102 (held by this kit's controller)
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal4>/pg/state
+## exit 0 after 2.1 s
+## 2026-11-17T04:14:16Z verdandi.ps1 stop
+ok    reconciler PID 25160 stopped
+ok    collector PID 27664 stopped
+ok    controller PID 13388 stopped
+## exit 0 after 1.2 s
+## 2026-11-17T04:14:18Z verdandi.ps1 start
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58102 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal4>/pg/state
+ok    controller PID 4100
+ok    collector PID 24872 (capture_started)
+ok    reconciler PID 34096
+ok    started; logs in <rehearsal4>\pg\state\logs
+## exit 0 after 8.8 s
+## 2026-11-17T04:14:27Z verdandi.ps1 stop
+ok    reconciler PID 34096 stopped
+ok    collector PID 24872 stopped
+ok    controller PID 4100 stopped
+## exit 0 after 0.8 s

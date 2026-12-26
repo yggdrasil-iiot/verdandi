@@ -1,0 +1,9 @@
+2026-11-15T22:24:16Z lock taken D:/vs/measure.lock
+2026-11-15T22:24:16Z code: 1565947 dirty=2
+2026-11-15T22:24:16Z bin verdandi-fanout.exe sha256=01c4e229a4b5881d
+2026-11-15T22:24:16Z bin verdandi-cdc.exe sha256=68d01bc9052337d2
+2026-11-15T22:24:16Z start v1_supervise_oracle
+2026-11-15T22:28:00Z end v1_supervise_oracle exit=0
+2026-11-15T22:28:00Z start v1_resync_approval_mysql
+2026-11-15T22:37:25Z end v1_resync_approval_mysql exit=0
+2026-11-15T22:37:25Z lock released exit=0

@@ -1,0 +1,341 @@
+{
+ "budget": 20000,
+ "baseline": {
+  "approve": {
+   "exit": 0,
+   "event": {
+    "approver": "v1-apply",
+    "engine": "oracle",
+    "fences_lifted": 0,
+    "fingerprint": "eda03a24ae407550fd676374e1667eabd78edeab4a6bd5040029eafa0a2f6eb9",
+    "head": "8364663",
+    "source": "127.0.0.1:58240/FREEPDB1",
+    "tables": [
+     "VERDANDIMES.DEFECT",
+     "VERDANDIMES.INSPECTION",
+     "VERDANDIMES.LOT"
+    ],
+    "type": "schema_approved",
+    "unapproved_readable": 1,
+    "utc": 1794578764517086200,
+    "version": 1
+   },
+   "error": ""
+  },
+  "initial_sync_s": 90.0,
+  "sink_version": "1",
+  "cut": {
+   "coverage": "INITIAL_SNAPSHOT",
+   "id": "00000000007fa2a1-ff40e63a",
+   "manifest": "D:\\Eidos-Reference-Archive\\working\\runtime\\vslice\\oracle-approval-apply-6\\store\\snapshots\\00000000007fa2a1-ff40e63a\\manifest.json",
+   "manifest_sha": "b59ec03e3caa800482f922de42f0ab1a82740f979f191f78e34b222cad59cbeb",
+   "objects": {
+    "VERDANDIMES.DEFECT": {
+     "bytes": 2738796,
+     "rows": 100976,
+     "sha": "d02fa772aa0f69ef526771f89d9b45a6c6ef47e6290aa35dc9bb05d6f4bff1f7"
+    },
+    "VERDANDIMES.INSPECTION": {
+     "bytes": 52089515,
+     "rows": 850310,
+     "sha": "18ef860d8a54b123c4fd793d83573575d395938dac7169258945338183726e24"
+    },
+    "VERDANDIMES.LOT": {
+     "bytes": 6775842,
+     "rows": 126785,
+     "sha": "a48322f748b07a0673de1919832662dddd948b8f49fe85068862765e79e44394"
+    }
+   },
+   "position": "00000000007fa2a1",
+   "sink_txns": 0,
+   "source_lsn": "8364705",
+   "type": "cut",
+   "utc": 1794578876786393000,
+   "exit": 0,
+   "seconds": 11.64
+  }
+ },
+ "added": {
+  "lot_keys": [
+   0,
+   126785
+  ],
+  "supervise_running": true,
+  "job_exits": [],
+  "cursor_moved": true,
+  "errors": []
+ },
+ "approved": {
+  "approve": {
+   "exit": 0,
+   "event": {
+    "approver": "v1-apply",
+    "engine": "oracle",
+    "fences_lifted": 0,
+    "fingerprint": "9881acc14e530531123002adb75eb543ef0abd14c74e860866fc5375bd5e8fdf",
+    "head": "8365731",
+    "source": "127.0.0.1:58240/FREEPDB1",
+    "tables": [
+     "VERDANDIMES.DEFECT",
+     "VERDANDIMES.INSPECTION",
+     "VERDANDIMES.LOT"
+    ],
+    "type": "schema_approved",
+    "unapproved_readable": 1,
+    "utc": 1794578908564007400,
+    "version": 2
+   },
+   "error": ""
+  },
+  "cut_before": {
+   "approval_version": 2,
+   "reason": "approval_not_applied",
+   "sink_version": 1,
+   "slot": "vs_v1apply_ora",
+   "type": "cut_refused",
+   "utc": 1794578908607799800,
+   "exit": 3,
+   "seconds": 0.04
+  },
+  "fault_exit": 77,
+  "requested_1": [
+   {
+    "version": 2,
+    "from_version": 1,
+    "tables": "VERDANDIMES.LOT",
+    "empty": "",
+    "type": "approval_resync_requested",
+    "utc": 1794578910476000000
+   }
+  ],
+  "fault": [
+   {
+    "point": "during_approval_resync",
+    "n": 1,
+    "type": "fault_exit",
+    "utc": 1794578930259000000
+   }
+  ],
+  "sink_version_after_fault": "1",
+  "requested_2": [
+   {
+    "version": 2,
+    "from_version": 1,
+    "tables": "VERDANDIMES.LOT",
+    "empty": "",
+    "type": "approval_resync_requested",
+    "utc": 1794578932865000000
+   }
+  ],
+  "signaled": [
+   {
+    "tables": "VERDANDIMES.LOT",
+    "type": "resync_snapshot_signaled",
+    "utc": 1794578938820000000
+   }
+  ],
+  "applied": [
+   {
+    "version": 2,
+    "snapshot": true,
+    "tables": "VERDANDIMES.LOT",
+    "rows": 126785,
+    "point": "00000000007fa84a",
+    "consistent": "00000000007fa8ea",
+    "type": "approval_applied",
+    "utc": 1794578951094000000
+   }
+  ],
+  "consistent": [],
+  "sink_version": "2",
+  "lot_keys": [
+   126785,
+   126785
+  ],
+  "verify": {
+   "audit_txns": 0,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "oraclemes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 1332121,
+   "sink_live_rows": 1078071,
+   "sink_txns": 493,
+   "source_rows": 1078071,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794579033739124500
+  },
+  "catch_up_s": 33.6,
+  "cut": {
+   "coverage": "APPROVAL_RESYNCED",
+   "id": "00000000007fac21-ff40e63a",
+   "manifest": "D:\\Eidos-Reference-Archive\\working\\runtime\\vslice\\oracle-approval-apply-6\\store\\snapshots\\00000000007fac21-ff40e63a\\manifest.json",
+   "manifest_sha": "0daaa174b89605fc0922c0ca59fa3154fbd901a832fcd36ee6450c16b646e38a",
+   "objects": {
+    "VERDANDIMES.DEFECT": {
+     "bytes": 2738796,
+     "rows": 100976,
+     "sha": "d02fa772aa0f69ef526771f89d9b45a6c6ef47e6290aa35dc9bb05d6f4bff1f7"
+    },
+    "VERDANDIMES.INSPECTION": {
+     "bytes": 52089515,
+     "rows": 850310,
+     "sha": "18ef860d8a54b123c4fd793d83573575d395938dac7169258945338183726e24"
+    },
+    "VERDANDIMES.LOT": {
+     "bytes": 6775842,
+     "rows": 126785,
+     "sha": "a48322f748b07a0673de1919832662dddd948b8f49fe85068862765e79e44394"
+    }
+   },
+   "position": "00000000007fac21",
+   "sink_txns": 493,
+   "source_lsn": "8367179",
+   "type": "cut",
+   "utc": 1794579044739116000,
+   "exit": 0,
+   "seconds": 10.91
+  }
+ },
+ "removed": {
+  "approve": {
+   "exit": 0,
+   "event": {
+    "approver": "v1-apply",
+    "engine": "oracle",
+    "fences_lifted": 0,
+    "fingerprint": "eda03a24ae407550fd676374e1667eabd78edeab4a6bd5040029eafa0a2f6eb9",
+    "head": "8367493",
+    "source": "127.0.0.1:58240/FREEPDB1",
+    "tables": [
+     "VERDANDIMES.DEFECT",
+     "VERDANDIMES.INSPECTION",
+     "VERDANDIMES.LOT"
+    ],
+    "type": "schema_approved",
+    "unapproved_readable": 1,
+    "utc": 1794579045726778100,
+    "version": 3
+   },
+   "error": ""
+  },
+  "changed": [
+   {
+    "from": 2,
+    "to": 3,
+    "type": "approval_changed",
+    "utc": 1794579046093065100
+   }
+  ],
+  "requested": [
+   {
+    "version": 3,
+    "from_version": 2,
+    "tables": "VERDANDIMES.LOT",
+    "empty": "",
+    "type": "approval_resync_requested",
+    "utc": 1794579048264000000
+   }
+  ],
+  "applied": [
+   {
+    "version": 3,
+    "snapshot": true,
+    "tables": "VERDANDIMES.LOT",
+    "rows": 126785,
+    "point": "00000000007fadea",
+    "consistent": "00000000007fae83",
+    "type": "approval_applied",
+    "utc": 1794579067680000000
+   }
+  ],
+  "sink_version": "3",
+  "lot_keys": [
+   0,
+   126785
+  ],
+  "verify": {
+   "audit_txns": 0,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "oraclemes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 1459146,
+   "sink_live_rows": 1078071,
+   "sink_txns": 733,
+   "source_rows": 1078071,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794579138212155400
+  },
+  "catch_up_s": 31.1,
+  "cut": {
+   "coverage": "APPROVAL_RESYNCED",
+   "id": "00000000007fb13a-ff40e63a",
+   "manifest": "D:\\Eidos-Reference-Archive\\working\\runtime\\vslice\\oracle-approval-apply-6\\store\\snapshots\\00000000007fb13a-ff40e63a\\manifest.json",
+   "manifest_sha": "56f03538bb849179c84a97e4bbb6dfbcde3d887b63a171561623611342bb0135",
+   "objects": {
+    "VERDANDIMES.DEFECT": {
+     "bytes": 2738796,
+     "rows": 100976,
+     "sha": "d02fa772aa0f69ef526771f89d9b45a6c6ef47e6290aa35dc9bb05d6f4bff1f7"
+    },
+    "VERDANDIMES.INSPECTION": {
+     "bytes": 52089515,
+     "rows": 850310,
+     "sha": "18ef860d8a54b123c4fd793d83573575d395938dac7169258945338183726e24"
+    },
+    "VERDANDIMES.LOT": {
+     "bytes": 6775842,
+     "rows": 126785,
+     "sha": "a48322f748b07a0673de1919832662dddd948b8f49fe85068862765e79e44394"
+    }
+   },
+   "position": "00000000007fb13a",
+   "sink_txns": 733,
+   "source_lsn": "8368477",
+   "type": "cut",
+   "utc": 1794579149563923600,
+   "exit": 0,
+   "seconds": 11.19
+  }
+ },
+ "gaps": 0,
+ "traffic": {
+  "rounds": 3,
+  "errors": []
+ },
+ "job_exits": [
+  77
+ ],
+ "checks": {
+  "baseline_v1_and_cut": true,
+  "added_filtered": true,
+  "added_collector_kept_streaming": true,
+  "approved_v2_recorded": true,
+  "approved_cut_refused_before_apply": true,
+  "approved_fault_exit_77_kept_v1": true,
+  "approved_snapshot_requested_again": true,
+  "approved_every_lot_row_has_v1new": true,
+  "approved_sink_equals_source": true,
+  "approved_cut_served": true,
+  "removed_v3_applied_by_supervise": true,
+  "removed_no_lot_row_has_v1new": true,
+  "removed_sink_equals_source": true,
+  "removed_cut_served": true,
+  "no_gap": true,
+  "traffic_ran": true
+ },
+ "passed": true
+}

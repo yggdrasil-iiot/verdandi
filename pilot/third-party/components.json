@@ -1,0 +1,1979 @@
+{
+ "about": "Data for tools/third_party.py (ledger I-34, option 6.4). Regenerate with experiments/vslice/evidence/pilot-kit-notice-gaps-20261118/scripts/components.py when pom.xml, go.mod or config/native-dependencies.json change.",
+ "jars": {
+  "FastInfoset-1.2.15.jar": {
+   "coordinate": "com.sun.xml.fastinfoset:FastInfoset:1.2.15",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright (c) 2004-2011 Oracle and/or its affiliates. All rights reserved",
+    "Copyright (c) 2004-2013 Oracle and/or its affiliates. All rights reserved",
+    "Copyright (c) 2004-2012 Oracle and/or its affiliates. All rights reserved"
+   ],
+   "source": "https://repo1.maven.org/maven2/com/sun/xml/fastinfoset/FastInfoset/1.2.15/FastInfoset-1.2.15-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "activation-1.1.1.jar": {
+   "coordinate": "javax.activation:activation:1.1.1",
+   "license": "CDDL-1.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/javax/activation/activation/1.1.1/activation-1.1.1-sources.jar",
+   "texts": [
+    "CDDL-1.0"
+   ]
+  },
+  "antlr4-runtime-4.10.1.jar": {
+   "coordinate": "org.antlr:antlr4-runtime:4.10.1",
+   "license": "BSD-3-Clause",
+   "copyright": [
+    "Copyright (c) 2012-2017 The ANTLR Project. All rights reserved"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/antlr/antlr4-runtime/4.10.1/antlr4-runtime-4.10.1-sources.jar",
+   "texts": [
+    "BSD-3-Clause"
+   ]
+  },
+  "aopalliance-repackaged-3.0.6.jar": {
+   "coordinate": "org.glassfish.hk2.external:aopalliance-repackaged:3.0.6",
+   "license": "EPL-2.0 / GPL-2.0-with-classpath-exception",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/glassfish/hk2/external/aopalliance-repackaged/3.0.6/aopalliance-repackaged-3.0.6-sources.jar",
+   "texts": [
+    "EPL-2.0+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "cache-api-1.1.0.jar": {
+   "coordinate": "javax.cache:cache-api:1.1.0",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2011-2016 Terracotta, Inc",
+    "Copyright 2011-2016 Oracle America Incorporated",
+    "Copyright (c) 2011-2013 Terracotta, Inc"
+   ],
+   "source": "https://repo1.maven.org/maven2/javax/cache/cache-api/1.1.0/cache-api-1.1.0-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "caffeine-3.2.4.jar": {
+   "coordinate": "com.github.ben-manes.caffeine:caffeine:3.2.4",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/com/github/ben-manes/caffeine/caffeine/3.2.4/caffeine-3.2.4-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "checker-qual-3.55.1.jar": {
+   "coordinate": "org.checkerframework:checker-qual:3.55.1",
+   "license": "MIT",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/checkerframework/checker-qual/3.55.1/checker-qual-3.55.1-sources.jar",
+   "texts": [
+    "MIT"
+   ]
+  },
+  "classgraph-4.8.179.jar": {
+   "coordinate": "io.github.classgraph:classgraph:4.8.179",
+   "license": "MIT",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/io/github/classgraph/classgraph/4.8.179/classgraph-4.8.179-sources.jar",
+   "texts": [
+    "MIT"
+   ]
+  },
+  "connect-api-4.3.1.jar": {
+   "coordinate": "org.apache.kafka:connect-api:4.3.1",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/apache/kafka/connect-api/4.3.1/connect-api-4.3.1-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "connect-file-4.3.1.jar": {
+   "coordinate": "org.apache.kafka:connect-file:4.3.1",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/apache/kafka/connect-file/4.3.1/connect-file-4.3.1-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "connect-json-4.3.1.jar": {
+   "coordinate": "org.apache.kafka:connect-json:4.3.1",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/apache/kafka/connect-json/4.3.1/connect-json-4.3.1-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "connect-runtime-4.3.1.jar": {
+   "coordinate": "org.apache.kafka:connect-runtime:4.3.1",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/apache/kafka/connect-runtime/4.3.1/connect-runtime-4.3.1-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "connect-transforms-4.3.1.jar": {
+   "coordinate": "org.apache.kafka:connect-transforms:4.3.1",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/apache/kafka/connect-transforms/4.3.1/connect-transforms-4.3.1-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "debezium-api-3.7.1.Final.jar": {
+   "coordinate": "io.debezium:debezium-api:3.7.1.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright Debezium Authors"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/debezium/debezium-api/3.7.1.Final/debezium-api-3.7.1.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "debezium-config-3.7.1.Final.jar": {
+   "coordinate": "io.debezium:debezium-config:3.7.1.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright Debezium Authors"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/debezium/debezium-config/3.7.1.Final/debezium-config-3.7.1.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "debezium-connect-plugins-3.7.1.Final.jar": {
+   "coordinate": "io.debezium:debezium-connect-plugins:3.7.1.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright Debezium Authors"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/debezium/debezium-connect-plugins/3.7.1.Final/debezium-connect-plugins-3.7.1.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "debezium-connector-binlog-3.7.1.Final.jar": {
+   "coordinate": "io.debezium:debezium-connector-binlog:3.7.1.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright Debezium Authors"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/debezium/debezium-connector-binlog/3.7.1.Final/debezium-connector-binlog-3.7.1.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "debezium-connector-common-3.7.1.Final.jar": {
+   "coordinate": "io.debezium:debezium-connector-common:3.7.1.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright Debezium Authors"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/debezium/debezium-connector-common/3.7.1.Final/debezium-connector-common-3.7.1.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "debezium-connector-mysql-3.7.1.Final.jar": {
+   "coordinate": "io.debezium:debezium-connector-mysql:3.7.1.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright Debezium Authors"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/debezium/debezium-connector-mysql/3.7.1.Final/debezium-connector-mysql-3.7.1.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "debezium-connector-oracle-3.7.1.Final.jar": {
+   "coordinate": "io.debezium:debezium-connector-oracle:3.7.1.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright Debezium Authors"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/debezium/debezium-connector-oracle/3.7.1.Final/debezium-connector-oracle-3.7.1.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "debezium-connector-postgres-3.7.1.Final.jar": {
+   "coordinate": "io.debezium:debezium-connector-postgres:3.7.1.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright Debezium Authors"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/debezium/debezium-connector-postgres/3.7.1.Final/debezium-connector-postgres-3.7.1.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "debezium-connector-sqlserver-3.7.1.Final.jar": {
+   "coordinate": "io.debezium:debezium-connector-sqlserver:3.7.1.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright Debezium Authors"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/debezium/debezium-connector-sqlserver/3.7.1.Final/debezium-connector-sqlserver-3.7.1.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "debezium-ddl-parser-3.7.1.Final.jar": {
+   "coordinate": "io.debezium:debezium-ddl-parser:3.7.1.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright Debezium Authors",
+    "Copyright (c) 2012-2017 The ANTLR Project. All rights reserved"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/debezium/debezium-ddl-parser/3.7.1.Final/debezium-ddl-parser-3.7.1.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "debezium-embedded-3.7.1.Final.jar": {
+   "coordinate": "io.debezium:debezium-embedded:3.7.1.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright Debezium Authors"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/debezium/debezium-embedded/3.7.1.Final/debezium-embedded-3.7.1.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "debezium-kafka-adapters-3.7.1.Final.jar": {
+   "coordinate": "io.debezium:debezium-kafka-adapters:3.7.1.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright Debezium Authors"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/debezium/debezium-kafka-adapters/3.7.1.Final/debezium-kafka-adapters-3.7.1.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "debezium-openlineage-api-3.7.1.Final.jar": {
+   "coordinate": "io.debezium:debezium-openlineage-api:3.7.1.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright Debezium Authors"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/debezium/debezium-openlineage-api/3.7.1.Final/debezium-openlineage-api-3.7.1.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "debezium-storage-api-3.7.1.Final.jar": {
+   "coordinate": "io.debezium:debezium-storage-api:3.7.1.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright Debezium Authors"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/debezium/debezium-storage-api/3.7.1.Final/debezium-storage-api-3.7.1.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "debezium-storage-file-3.7.1.Final.jar": {
+   "coordinate": "io.debezium:debezium-storage-file:3.7.1.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright Debezium Authors"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/debezium/debezium-storage-file/3.7.1.Final/debezium-storage-file-3.7.1.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "debezium-storage-kafka-3.7.1.Final.jar": {
+   "coordinate": "io.debezium:debezium-storage-kafka:3.7.1.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright Debezium Authors"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/debezium/debezium-storage-kafka/3.7.1.Final/debezium-storage-kafka-3.7.1.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "debezium-util-3.7.1.Final.jar": {
+   "coordinate": "io.debezium:debezium-util:3.7.1.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright Debezium Authors"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/debezium/debezium-util/3.7.1.Final/debezium-util-3.7.1.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "ehcache-3.11.1.jar": {
+   "coordinate": "org.ehcache:ehcache:3.11.1",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright IBM Corp. 2024, 2025"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/ehcache/ehcache/3.11.1/ehcache-3.11.1-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "error_prone_annotations-2.18.0.jar": {
+   "coordinate": "com.google.errorprone:error_prone_annotations:2.18.0",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2015 The Error Prone Authors",
+    "Copyright 2016 The Error Prone Authors",
+    "Copyright 2021 The Error Prone Authors"
+   ],
+   "source": "https://repo1.maven.org/maven2/com/google/errorprone/error_prone_annotations/2.18.0/error_prone_annotations-2.18.0-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "failureaccess-1.0.1.jar": {
+   "coordinate": "com.google.guava:failureaccess:1.0.1",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright (C) 2018 The Guava Authors"
+   ],
+   "source": "https://repo1.maven.org/maven2/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "gson-2.8.9.jar": {
+   "coordinate": "com.google.code.gson:gson:2.8.9",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright (C) 2008 Google Inc",
+    "Copyright (C) 2011 Google Inc",
+    "Copyright (C) 2010 Google Inc"
+   ],
+   "source": "https://repo1.maven.org/maven2/com/google/code/gson/gson/2.8.9/gson-2.8.9-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "guava-32.0.1-jre.jar": {
+   "coordinate": "com.google.guava:guava:32.0.1-jre",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/com/google/guava/guava/32.0.1-jre/guava-32.0.1-jre-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "hk2-api-3.0.6.jar": {
+   "coordinate": "org.glassfish.hk2:hk2-api:3.0.6",
+   "license": "EPL-2.0 / GPL-2.0-with-classpath-exception",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/glassfish/hk2/hk2-api/3.0.6/hk2-api-3.0.6-sources.jar",
+   "texts": [
+    "EPL-2.0+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "hk2-locator-3.0.6.jar": {
+   "coordinate": "org.glassfish.hk2:hk2-locator:3.0.6",
+   "license": "EPL-2.0 / GPL-2.0-with-classpath-exception",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/glassfish/hk2/hk2-locator/3.0.6/hk2-locator-3.0.6-sources.jar",
+   "texts": [
+    "EPL-2.0+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "hk2-utils-3.0.6.jar": {
+   "coordinate": "org.glassfish.hk2:hk2-utils:3.0.6",
+   "license": "EPL-2.0 / GPL-2.0-with-classpath-exception",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/glassfish/hk2/hk2-utils/3.0.6/hk2-utils-3.0.6-sources.jar",
+   "texts": [
+    "EPL-2.0+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "infinispan-api-16.2.2.jar": {
+   "coordinate": "org.infinispan:infinispan-api:16.2.2",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/infinispan/infinispan-api/16.2.2/infinispan-api-16.2.2-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "infinispan-client-hotrod-16.2.2.jar": {
+   "coordinate": "org.infinispan:infinispan-client-hotrod:16.2.2",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/infinispan/infinispan-client-hotrod/16.2.2/infinispan-client-hotrod-16.2.2-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "infinispan-commons-16.2.2.jar": {
+   "coordinate": "org.infinispan:infinispan-commons:16.2.2",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/infinispan/infinispan-commons/16.2.2/infinispan-commons-16.2.2-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "infinispan-core-16.2.2.jar": {
+   "coordinate": "org.infinispan:infinispan-core:16.2.2",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/infinispan/infinispan-core/16.2.2/infinispan-core-16.2.2-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "infinispan-counter-api-16.2.2.jar": {
+   "coordinate": "org.infinispan:infinispan-counter-api:16.2.2",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/infinispan/infinispan-counter-api/16.2.2/infinispan-counter-api-16.2.2-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "istack-commons-runtime-3.0.7.jar": {
+   "coordinate": "com.sun.istack:istack-commons-runtime:3.0.7",
+   "license": "CDDL-1.1 / GPL-2.0-with-classpath-exception",
+   "copyright": [
+    "Copyright (c) 1997-2012 Oracle and/or its affiliates. All rights reserved",
+    "Copyright (c) 1997-2017 Oracle and/or its affiliates. All rights reserved",
+    "Copyright (c) 1997-2016 Oracle and/or its affiliates. All rights reserved"
+   ],
+   "source": "https://repo1.maven.org/maven2/com/sun/istack/istack-commons-runtime/3.0.7/istack-commons-runtime-3.0.7-sources.jar",
+   "texts": [
+    "CDDL-1.1+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "j2objc-annotations-2.8.jar": {
+   "coordinate": "com.google.j2objc:j2objc-annotations:2.8",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2012 Google Inc. All Rights Reserved"
+   ],
+   "source": "https://repo1.maven.org/maven2/com/google/j2objc/j2objc-annotations/2.8/j2objc-annotations-2.8-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "jackson-annotations-2.21.jar": {
+   "coordinate": "com.fasterxml.jackson.core:jackson-annotations:2.21",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "jackson-core-2.21.2.jar": {
+   "coordinate": "com.fasterxml.jackson.core:jackson-core:2.21.2",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.21.2/jackson-core-2.21.2-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "jackson-databind-2.21.2.jar": {
+   "coordinate": "com.fasterxml.jackson.core:jackson-databind:2.21.2",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.21.2/jackson-databind-2.21.2-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "jackson-datatype-jdk8-2.21.2.jar": {
+   "coordinate": "com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.21.2",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.21.2/jackson-datatype-jdk8-2.21.2-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "jackson-datatype-jsr310-2.21.2.jar": {
+   "coordinate": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.21.2",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.21.2/jackson-datatype-jsr310-2.21.2-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "jackson-jakarta-rs-base-2.21.2.jar": {
+   "coordinate": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-base:2.21.2",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-base/2.21.2/jackson-jakarta-rs-base-2.21.2-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "jackson-jakarta-rs-json-provider-2.21.2.jar": {
+   "coordinate": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-json-provider:2.21.2",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-json-provider/2.21.2/jackson-jakarta-rs-json-provider-2.21.2-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "jackson-module-blackbird-2.21.2.jar": {
+   "coordinate": "com.fasterxml.jackson.module:jackson-module-blackbird:2.21.2",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-blackbird/2.21.2/jackson-module-blackbird-2.21.2-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "jackson-module-jakarta-xmlbind-annotations-2.21.2.jar": {
+   "coordinate": "com.fasterxml.jackson.module:jackson-module-jakarta-xmlbind-annotations:2.21.2",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jakarta-xmlbind-annotations/2.21.2/jackson-module-jakarta-xmlbind-annotations-2.21.2-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ],
+   "note": "No copyright line in the file headers of its -sources.jar."
+  },
+  "jakarta.activation-2.0.1.jar": {
+   "coordinate": "com.sun.activation:jakarta.activation:2.0.1",
+   "license": "BSD-3-Clause (EDL-1.0)",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/com/sun/activation/jakarta.activation/2.0.1/jakarta.activation-2.0.1-sources.jar",
+   "texts": []
+  },
+  "jakarta.activation-api-2.1.0.jar": {
+   "coordinate": "jakarta.activation:jakarta.activation-api:2.1.0",
+   "license": "BSD-3-Clause (EDL-1.0)",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/jakarta/activation/jakarta.activation-api/2.1.0/jakarta.activation-api-2.1.0-sources.jar",
+   "texts": []
+  },
+  "jakarta.annotation-api-2.1.1.jar": {
+   "coordinate": "jakarta.annotation:jakarta.annotation-api:2.1.1",
+   "license": "EPL-2.0 / GPL-2.0-with-classpath-exception",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1-sources.jar",
+   "texts": [
+    "EPL-2.0+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "jakarta.inject-api-2.0.1.jar": {
+   "coordinate": "jakarta.inject:jakarta.inject-api:2.0.1",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "jakarta.servlet-api-6.0.0.jar": {
+   "coordinate": "jakarta.servlet:jakarta.servlet-api:6.0.0",
+   "license": "EPL-2.0 / GPL-2.0-with-classpath-exception",
+   "copyright": [
+    "Copyright 2004 The Apache Software Foundation",
+    "Copyright (c) 2017, 2020 Oracle and/or its affiliates and others",
+    "Copyright (c) 1997, 2020 Oracle and/or its affiliates and others"
+   ],
+   "source": "https://repo1.maven.org/maven2/jakarta/servlet/jakarta.servlet-api/6.0.0/jakarta.servlet-api-6.0.0-sources.jar",
+   "texts": [
+    "EPL-2.0+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "jakarta.transaction-api-2.0.1.jar": {
+   "coordinate": "jakarta.transaction:jakarta.transaction-api:2.0.1",
+   "license": "EPL-2.0 / GPL-2.0-with-classpath-exception",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1-sources.jar",
+   "texts": [
+    "EPL-2.0+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "jakarta.validation-api-3.0.2.jar": {
+   "coordinate": "jakarta.validation:jakarta.validation-api:3.0.2",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/jakarta/validation/jakarta.validation-api/3.0.2/jakarta.validation-api-3.0.2-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ],
+   "note": "No copyright line in the file headers of its -sources.jar."
+  },
+  "jakarta.ws.rs-api-3.1.0.jar": {
+   "coordinate": "jakarta.ws.rs:jakarta.ws.rs-api:3.1.0",
+   "license": "EPL-2.0 / GPL-2.0-with-classpath-exception",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/jakarta/ws/rs/jakarta.ws.rs-api/3.1.0/jakarta.ws.rs-api-3.1.0-sources.jar",
+   "texts": [
+    "EPL-2.0+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "jakarta.xml.bind-api-3.0.1.jar": {
+   "coordinate": "jakarta.xml.bind:jakarta.xml.bind-api:3.0.1",
+   "license": "BSD-3-Clause (EDL-1.0)",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/jakarta/xml/bind/jakarta.xml.bind-api/3.0.1/jakarta.xml.bind-api-3.0.1-sources.jar",
+   "texts": []
+  },
+  "javassist-3.30.2-GA.jar": {
+   "coordinate": "org.javassist:javassist:3.30.2-GA",
+   "license": "Apache-2.0 / LGPL-2.1 / MPL-1.1",
+   "copyright": [
+    "Copyright (C) 1999- Shigeru Chiba. All Rights Reserved",
+    "Copyright (C) 2004 Bill Burke. All Rights Reserved",
+    "Copyright (C) 1999-2023 Shigeru Chiba"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/javassist/javassist/3.30.2-GA/javassist-3.30.2-GA-sources.jar",
+   "texts": [
+    "Apache-2.0",
+    "Javassist-License.html",
+    "LGPL-2.1"
+   ],
+   "note": "Offered under any one of MPL-1.1, LGPL-2.1 or Apache-2.0; licenses/Javassist-License.html is the License.html of its project at tag rel_3_30_2_ga (https://github.com/jboss-javassist/javassist/blob/rel_3_30_2_ga/License.html): the MPL-1.1 text and the three-license terms."
+  },
+  "javax.activation-api-1.2.0.jar": {
+   "coordinate": "javax.activation:javax.activation-api:1.2.0",
+   "license": "CDDL-1.1 OR GPL-2.0-with-classpath-exception",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/javax/activation/javax.activation-api/1.2.0/javax.activation-api-1.2.0-sources.jar",
+   "texts": [
+    "CDDL-1.1+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "jaxb-api-2.3.1.jar": {
+   "coordinate": "javax.xml.bind:jaxb-api:2.3.1",
+   "license": "CDDL-1.1 / GPL-2.0-with-classpath-exception",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/javax/xml/bind/jaxb-api/2.3.1/jaxb-api-2.3.1-sources.jar",
+   "texts": [
+    "CDDL-1.1+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "jaxb-runtime-2.3.1.jar": {
+   "coordinate": "org.glassfish.jaxb:jaxb-runtime:2.3.1",
+   "license": "CDDL-1.1 OR GPL-2.0-with-classpath-exception",
+   "copyright": [
+    "Copyright (c) 1997-2017 Oracle and/or its affiliates. All rights reserved",
+    "Copyright (c) 2017 Oracle and/or its affiliates. All rights reserved",
+    "Copyright (c) 2013-2017 Oracle and/or its affiliates. All rights reserved"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/glassfish/jaxb/jaxb-runtime/2.3.1/jaxb-runtime-2.3.1-sources.jar",
+   "texts": [
+    "CDDL-1.1+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "jboss-logging-3.6.3.Final.jar": {
+   "coordinate": "org.jboss.logging:jboss-logging:3.6.3.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2023 Red Hat, Inc"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/jboss/logging/jboss-logging/3.6.3.Final/jboss-logging-3.6.3.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "jboss-threads-3.9.2.jar": {
+   "coordinate": "org.jboss.threads:jboss-threads:3.9.2",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/jboss/threads/jboss-threads/3.9.2/jboss-threads-3.9.2-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "jctools-core-4.0.5.jar": {
+   "coordinate": "org.jctools:jctools-core:4.0.5",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/jctools/jctools-core/4.0.5/jctools-core-4.0.5-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ],
+   "note": "No copyright line in the file headers of its -sources.jar."
+  },
+  "jersey-client-3.1.10.jar": {
+   "coordinate": "org.glassfish.jersey.core:jersey-client:3.1.10",
+   "license": "Apache-2.0 / BSD-2-Clause / BSD-3-Clause / BSD-3-Clause (EDL-1.0) / CC0-1.0 / EPL-2.0 / GPL-2.0-with-classpath-exception / LicenseRef-W3C-Document-19990405 / MIT",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/glassfish/jersey/core/jersey-client/3.1.10/jersey-client-3.1.10-sources.jar",
+   "texts": [
+    "Apache-2.0",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "EPL-2.0+GPL-2.0-with-classpath-exception",
+    "MIT"
+   ]
+  },
+  "jersey-common-3.1.10.jar": {
+   "coordinate": "org.glassfish.jersey.core:jersey-common:3.1.10",
+   "license": "Apache-2.0 / CC0-1.0 / EPL-2.0 / GPL-2.0-with-classpath-exception",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/glassfish/jersey/core/jersey-common/3.1.10/jersey-common-3.1.10-sources.jar",
+   "texts": [
+    "Apache-2.0",
+    "EPL-2.0+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "jersey-container-servlet-3.1.10.jar": {
+   "coordinate": "org.glassfish.jersey.containers:jersey-container-servlet:3.1.10",
+   "license": "Apache-2.0 / BSD-2-Clause / BSD-3-Clause / BSD-3-Clause (EDL-1.0) / CC0-1.0 / EPL-2.0 / GPL-2.0-with-classpath-exception / LicenseRef-W3C-Document-19990405 / MIT",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/glassfish/jersey/containers/jersey-container-servlet/3.1.10/jersey-container-servlet-3.1.10-sources.jar",
+   "texts": [
+    "Apache-2.0",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "EPL-2.0+GPL-2.0-with-classpath-exception",
+    "MIT"
+   ]
+  },
+  "jersey-container-servlet-core-3.1.10.jar": {
+   "coordinate": "org.glassfish.jersey.containers:jersey-container-servlet-core:3.1.10",
+   "license": "Apache-2.0 / BSD-2-Clause / BSD-3-Clause / BSD-3-Clause (EDL-1.0) / CC0-1.0 / EPL-2.0 / GPL-2.0-with-classpath-exception / LicenseRef-W3C-Document-19990405 / MIT",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/glassfish/jersey/containers/jersey-container-servlet-core/3.1.10/jersey-container-servlet-core-3.1.10-sources.jar",
+   "texts": [
+    "Apache-2.0",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "EPL-2.0+GPL-2.0-with-classpath-exception",
+    "MIT"
+   ]
+  },
+  "jersey-hk2-3.1.10.jar": {
+   "coordinate": "org.glassfish.jersey.inject:jersey-hk2:3.1.10",
+   "license": "Apache-2.0 / BSD-2-Clause / BSD-3-Clause / BSD-3-Clause (EDL-1.0) / CC0-1.0 / EPL-2.0 / GPL-2.0-with-classpath-exception / LicenseRef-W3C-Document-19990405 / MIT",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/glassfish/jersey/inject/jersey-hk2/3.1.10/jersey-hk2-3.1.10-sources.jar",
+   "texts": [
+    "Apache-2.0",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "EPL-2.0+GPL-2.0-with-classpath-exception",
+    "MIT"
+   ]
+  },
+  "jersey-server-3.1.10.jar": {
+   "coordinate": "org.glassfish.jersey.core:jersey-server:3.1.10",
+   "license": "Apache-2.0 / BSD-3-Clause / EPL-2.0 / GPL-2.0-with-classpath-exception",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/glassfish/jersey/core/jersey-server/3.1.10/jersey-server-3.1.10-sources.jar",
+   "texts": [
+    "Apache-2.0",
+    "BSD-3-Clause",
+    "EPL-2.0+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "jetty-alpn-client-12.0.34.jar": {
+   "coordinate": "org.eclipse.jetty:jetty-alpn-client:12.0.34",
+   "license": "Apache-2.0 / EPL-2.0",
+   "copyright": [
+    "Copyright (c) 1995 Mort Bay Consulting Pty Ltd and others"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/eclipse/jetty/jetty-alpn-client/12.0.34/jetty-alpn-client-12.0.34-sources.jar",
+   "texts": [
+    "Apache-2.0",
+    "EPL-2.0+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "jetty-client-12.0.34.jar": {
+   "coordinate": "org.eclipse.jetty:jetty-client:12.0.34",
+   "license": "Apache-2.0 / EPL-2.0",
+   "copyright": [
+    "Copyright (c) 1995 Mort Bay Consulting Pty Ltd and others"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/eclipse/jetty/jetty-client/12.0.34/jetty-client-12.0.34-sources.jar",
+   "texts": [
+    "Apache-2.0",
+    "EPL-2.0+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "jetty-ee10-servlet-12.0.34.jar": {
+   "coordinate": "org.eclipse.jetty.ee10:jetty-ee10-servlet:12.0.34",
+   "license": "Apache-2.0 / EPL-2.0",
+   "copyright": [
+    "Copyright (c) 1995 Mort Bay Consulting Pty Ltd and others"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/eclipse/jetty/ee10/jetty-ee10-servlet/12.0.34/jetty-ee10-servlet-12.0.34-sources.jar",
+   "texts": [
+    "Apache-2.0",
+    "EPL-2.0+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "jetty-ee10-servlets-12.0.34.jar": {
+   "coordinate": "org.eclipse.jetty.ee10:jetty-ee10-servlets:12.0.34",
+   "license": "Apache-2.0 / EPL-2.0",
+   "copyright": [
+    "Copyright (c) 1995 Mort Bay Consulting Pty Ltd and others"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/eclipse/jetty/ee10/jetty-ee10-servlets/12.0.34/jetty-ee10-servlets-12.0.34-sources.jar",
+   "texts": [
+    "Apache-2.0",
+    "EPL-2.0+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "jetty-http-12.0.34.jar": {
+   "coordinate": "org.eclipse.jetty:jetty-http:12.0.34",
+   "license": "Apache-2.0 / EPL-2.0",
+   "copyright": [
+    "Copyright (c) 1995 Mort Bay Consulting Pty Ltd and others"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/eclipse/jetty/jetty-http/12.0.34/jetty-http-12.0.34-sources.jar",
+   "texts": [
+    "Apache-2.0",
+    "EPL-2.0+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "jetty-io-12.0.34.jar": {
+   "coordinate": "org.eclipse.jetty:jetty-io:12.0.34",
+   "license": "Apache-2.0 / EPL-2.0",
+   "copyright": [
+    "Copyright (c) 1995 Mort Bay Consulting Pty Ltd and others"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/eclipse/jetty/jetty-io/12.0.34/jetty-io-12.0.34-sources.jar",
+   "texts": [
+    "Apache-2.0",
+    "EPL-2.0+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "jetty-security-12.0.34.jar": {
+   "coordinate": "org.eclipse.jetty:jetty-security:12.0.34",
+   "license": "Apache-2.0 / EPL-2.0",
+   "copyright": [
+    "Copyright (c) 1995 Mort Bay Consulting Pty Ltd and others"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/eclipse/jetty/jetty-security/12.0.34/jetty-security-12.0.34-sources.jar",
+   "texts": [
+    "Apache-2.0",
+    "EPL-2.0+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "jetty-server-12.0.34.jar": {
+   "coordinate": "org.eclipse.jetty:jetty-server:12.0.34",
+   "license": "Apache-2.0 / EPL-2.0",
+   "copyright": [
+    "Copyright (c) 1995 Mort Bay Consulting Pty Ltd and others"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/eclipse/jetty/jetty-server/12.0.34/jetty-server-12.0.34-sources.jar",
+   "texts": [
+    "Apache-2.0",
+    "EPL-2.0+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "jetty-session-12.0.34.jar": {
+   "coordinate": "org.eclipse.jetty:jetty-session:12.0.34",
+   "license": "Apache-2.0 / EPL-2.0",
+   "copyright": [
+    "Copyright (c) 1995 Mort Bay Consulting Pty Ltd and others"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/eclipse/jetty/jetty-session/12.0.34/jetty-session-12.0.34-sources.jar",
+   "texts": [
+    "Apache-2.0",
+    "EPL-2.0+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "jetty-util-12.0.34.jar": {
+   "coordinate": "org.eclipse.jetty:jetty-util:12.0.34",
+   "license": "Apache-2.0 / EPL-2.0",
+   "copyright": [
+    "Copyright (c) 1995 Mort Bay Consulting Pty Ltd and others",
+    "Copyright (c) 1996 Aki Yoshida. All rights reserved"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/eclipse/jetty/jetty-util/12.0.34/jetty-util-12.0.34-sources.jar",
+   "texts": [
+    "Apache-2.0",
+    "EPL-2.0+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "jgroups-5.5.5.Final.jar": {
+   "coordinate": "org.jgroups:jgroups:5.5.5.Final",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/jgroups/jgroups/5.5.5.Final/jgroups-5.5.5.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "jose4j-0.9.6.jar": {
+   "coordinate": "org.bitbucket.b_c:jose4j:0.9.6",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2012-2017 Brian Campbell",
+    "Copyright 2012-2021 Brian Campbell",
+    "Copyright 2012-2018 Brian Campbell"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/bitbucket/b_c/jose4j/0.9.6/jose4j-0.9.6-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "jspecify-1.0.0.jar": {
+   "coordinate": "org.jspecify:jspecify:1.0.0",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2022 The JSpecify Authors",
+    "Copyright 2018-2020 The JSpecify Authors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "jsr305-3.0.2.jar": {
+   "coordinate": "com.google.code.findbugs:jsr305:3.0.2",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright (c) 2005 Brian Goetz"
+   ],
+   "source": "https://repo1.maven.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "kafka-clients-4.3.1.jar": {
+   "coordinate": "org.apache.kafka:kafka-clients:4.3.1",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/apache/kafka/kafka-clients/4.3.1/kafka-clients-4.3.1-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar": {
+   "coordinate": "com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ],
+   "note": "No -sources.jar is published for this artifact (an empty placeholder jar)."
+  },
+  "lz4-java-1.10.2.jar": {
+   "coordinate": "at.yawk.lz4:lz4-java:1.10.2",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2020 Adrien Grand and the lz4-java contributors",
+    "Copyright 2020 Linnaea Von Lavia and the lz4-java contributors",
+    "Copyright 2020 Rei Odaira and the lz4-java contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/at/yawk/lz4/lz4-java/1.10.2/lz4-java-1.10.2-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "maven-artifact-3.9.15.jar": {
+   "coordinate": "org.apache.maven:maven-artifact:3.9.15",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/apache/maven/maven-artifact/3.9.15/maven-artifact-3.9.15-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "mssql-jdbc-12.4.2.jre8.jar": {
+   "coordinate": "com.microsoft.sqlserver:mssql-jdbc:12.4.2.jre8",
+   "license": "MIT",
+   "copyright": [
+    "Copyright(c) Microsoft Corporation All rights reserved. This program is made",
+    "Copyright 2010 Google Inc. All Rights Reserved",
+    "Copyright (C) 2012 tamtam180"
+   ],
+   "source": "https://repo1.maven.org/maven2/com/microsoft/sqlserver/mssql-jdbc/12.4.2.jre8/mssql-jdbc-12.4.2.jre8-sources.jar",
+   "texts": [
+    "MIT"
+   ]
+  },
+  "mutiny-2.9.5.jar": {
+   "coordinate": "io.smallrye.reactive:mutiny:2.9.5",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright (c) 2011-2018 Pivotal Software Inc, All Rights Reserved",
+    "Copyright (c) 2011-2017 Pivotal Software Inc, All Rights Reserved"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/smallrye/reactive/mutiny/2.9.5/mutiny-2.9.5-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "mysql-binlog-connector-java-0.41.5.jar": {
+   "coordinate": "io.debezium:mysql-binlog-connector-java:0.41.5",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2013 Stanley Shyiko",
+    "Copyright 2016 Stanley Shyiko",
+    "Copyright 2015 Stanley Shyiko"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/debezium/mysql-binlog-connector-java/0.41.5/mysql-binlog-connector-java-0.41.5-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "netty-buffer-4.1.135.Final.jar": {
+   "coordinate": "io.netty:netty-buffer:4.1.135.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2012 The Netty Project",
+    "Copyright 2013 The Netty Project",
+    "Copyright 2020 The Netty Project"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/netty/netty-buffer/4.1.135.Final/netty-buffer-4.1.135.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "netty-codec-4.1.135.Final.jar": {
+   "coordinate": "io.netty:netty-codec:4.1.135.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2012 The Netty Project",
+    "Copyright 2014 The Netty Project",
+    "Copyright 2015 The Netty Project"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/netty/netty-codec/4.1.135.Final/netty-codec-4.1.135.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "netty-codec-dns-4.1.135.Final.jar": {
+   "coordinate": "io.netty:netty-codec-dns:4.1.135.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2015 The Netty Project",
+    "Copyright 2016 The Netty Project",
+    "Copyright 2019 The Netty Project"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/netty/netty-codec-dns/4.1.135.Final/netty-codec-dns-4.1.135.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "netty-common-4.1.135.Final.jar": {
+   "coordinate": "io.netty:netty-common:4.1.135.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2013 The Netty Project",
+    "Copyright 2012 The Netty Project",
+    "Copyright 2014 The Netty Project"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/netty/netty-common/4.1.135.Final/netty-common-4.1.135.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "netty-handler-4.1.135.Final.jar": {
+   "coordinate": "io.netty:netty-handler:4.1.135.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2014 The Netty Project",
+    "Copyright 2012 The Netty Project",
+    "Copyright 2016 The Netty Project"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/netty/netty-handler/4.1.135.Final/netty-handler-4.1.135.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "netty-resolver-4.1.135.Final.jar": {
+   "coordinate": "io.netty:netty-resolver:4.1.135.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2015 The Netty Project",
+    "Copyright 2014 The Netty Project",
+    "Copyright 2017 The Netty Project"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/netty/netty-resolver/4.1.135.Final/netty-resolver-4.1.135.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "netty-resolver-dns-4.1.135.Final.jar": {
+   "coordinate": "io.netty:netty-resolver-dns:4.1.135.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2017 The Netty Project",
+    "Copyright 2018 The Netty Project",
+    "Copyright 2015 The Netty Project"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/netty/netty-resolver-dns/4.1.135.Final/netty-resolver-dns-4.1.135.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "netty-transport-4.1.135.Final.jar": {
+   "coordinate": "io.netty:netty-transport:4.1.135.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2012 The Netty Project",
+    "Copyright 2013 The Netty Project",
+    "Copyright 2015 The Netty Project"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/netty/netty-transport/4.1.135.Final/netty-transport-4.1.135.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "netty-transport-classes-epoll-4.1.135.Final.jar": {
+   "coordinate": "io.netty:netty-transport-classes-epoll:4.1.135.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2014 The Netty Project",
+    "Copyright 2015 The Netty Project",
+    "Copyright 2021 The Netty Project"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/netty/netty-transport-classes-epoll/4.1.135.Final/netty-transport-classes-epoll-4.1.135.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "netty-transport-native-unix-common-4.1.135.Final.jar": {
+   "coordinate": "io.netty:netty-transport-native-unix-common:4.1.135.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2015 The Netty Project",
+    "Copyright 2021 The Netty Project",
+    "Copyright 2016 The Netty Project"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/netty/netty-transport-native-unix-common/4.1.135.Final/netty-transport-native-unix-common-4.1.135.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "ojdbc11-23.26.1.0.0.jar": {
+   "coordinate": "com.oracle.database.jdbc:ojdbc11:23.26.1.0.0",
+   "license": "Oracle-FUTC",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/com/oracle/database/jdbc/ojdbc11/23.26.1.0.0/ojdbc11-23.26.1.0.0-sources.jar",
+   "texts": [],
+   "note": "Terms: ORACLE-JDBC-LICENSE.txt."
+  },
+  "orai18n-23.26.1.0.0.jar": {
+   "coordinate": "com.oracle.database.nls:orai18n:23.26.1.0.0",
+   "license": "Oracle-FUTC",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/com/oracle/database/nls/orai18n/23.26.1.0.0/orai18n-23.26.1.0.0-sources.jar",
+   "texts": [],
+   "note": "Terms: ORACLE-JDBC-LICENSE.txt."
+  },
+  "osgi-resource-locator-1.0.3.jar": {
+   "coordinate": "org.glassfish.hk2:osgi-resource-locator:1.0.3",
+   "license": "EPL-2.0 / GPL-2.0-with-classpath-exception",
+   "copyright": [
+    "Copyright (c) 2009, 2018 Oracle and/or its affiliates. All rights reserved"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/glassfish/hk2/osgi-resource-locator/1.0.3/osgi-resource-locator-1.0.3-sources.jar",
+   "texts": [
+    "EPL-2.0+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "plexus-utils-3.6.1.jar": {
+   "coordinate": "org.codehaus.plexus:plexus-utils:3.6.1",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/codehaus/plexus/plexus-utils/3.6.1/plexus-utils-3.6.1-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "postgresql-42.7.13.jar": {
+   "coordinate": "org.postgresql:postgresql:42.7.13",
+   "license": "BSD-2-Clause",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/postgresql/postgresql/42.7.13/postgresql-42.7.13-sources.jar",
+   "texts": [
+    "BSD-2-Clause"
+   ]
+  },
+  "protobuf-java-3.25.5.jar": {
+   "coordinate": "com.google.protobuf:protobuf-java:3.25.5",
+   "license": "BSD-3-Clause",
+   "copyright": [
+    "Copyright 2008 Google Inc. All rights reserved"
+   ],
+   "source": "https://repo1.maven.org/maven2/com/google/protobuf/protobuf-java/3.25.5/protobuf-java-3.25.5-sources.jar",
+   "texts": [
+    "BSD-3-Clause"
+   ]
+  },
+  "protobuf-java-util-3.25.5.jar": {
+   "coordinate": "com.google.protobuf:protobuf-java-util:3.25.5",
+   "license": "BSD-3-Clause",
+   "copyright": [
+    "Copyright 2008 Google Inc. All rights reserved"
+   ],
+   "source": "https://repo1.maven.org/maven2/com/google/protobuf/protobuf-java-util/3.25.5/protobuf-java-util-3.25.5-sources.jar",
+   "texts": [
+    "BSD-3-Clause"
+   ]
+  },
+  "protostream-6.0.9.jar": {
+   "coordinate": "org.infinispan.protostream:protostream:6.0.9",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2016 Daniel Skogquist Åborg"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/infinispan/protostream/protostream/6.0.9/protostream-6.0.9-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "protostream-types-6.0.9.jar": {
+   "coordinate": "org.infinispan.protostream:protostream-types:6.0.9",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/infinispan/protostream/protostream-types/6.0.9/protostream-types-6.0.9-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ],
+   "note": "No copyright line in the file headers of its -sources.jar."
+  },
+  "reactive-streams-1.0.4.jar": {
+   "coordinate": "org.reactivestreams:reactive-streams:1.0.4",
+   "license": "MIT-0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4-sources.jar",
+   "texts": [],
+   "note": "MIT-0 requires no copyright or license notice."
+  },
+  "rxjava-3.1.12.jar": {
+   "coordinate": "io.reactivex.rxjava3:rxjava:3.1.12",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/io/reactivex/rxjava3/rxjava/3.1.12/rxjava-3.1.12-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "sketches-java-0.8.2.jar": {
+   "coordinate": "com.datadoghq:sketches-java:0.8.2",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2021 Datadog, Inc"
+   ],
+   "source": "https://repo1.maven.org/maven2/com/datadoghq/sketches-java/0.8.2/sketches-java-0.8.2-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "slf4j-api-2.0.17.jar": {
+   "coordinate": "org.slf4j:slf4j-api:2.0.17",
+   "license": "MIT",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17-sources.jar",
+   "texts": [
+    "MIT"
+   ]
+  },
+  "slf4j-simple-2.0.17.jar": {
+   "coordinate": "org.slf4j:slf4j-simple:2.0.17",
+   "license": "MIT",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/org/slf4j/slf4j-simple/2.0.17/slf4j-simple-2.0.17-sources.jar",
+   "texts": [
+    "MIT"
+   ]
+  },
+  "smallrye-common-annotation-2.14.0.jar": {
+   "coordinate": "io.smallrye.common:smallrye-common-annotation:2.14.0",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/io/smallrye/common/smallrye-common-annotation/2.14.0/smallrye-common-annotation-2.14.0-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ],
+   "note": "No copyright line in the file headers of its -sources.jar."
+  },
+  "smallrye-common-constraint-2.14.0.jar": {
+   "coordinate": "io.smallrye.common:smallrye-common-constraint:2.14.0",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/io/smallrye/common/smallrye-common-constraint/2.14.0/smallrye-common-constraint-2.14.0-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ],
+   "note": "No copyright line in the file headers of its -sources.jar."
+  },
+  "smallrye-common-cpu-2.14.0.jar": {
+   "coordinate": "io.smallrye.common:smallrye-common-cpu:2.14.0",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/io/smallrye/common/smallrye-common-cpu/2.14.0/smallrye-common-cpu-2.14.0-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ],
+   "note": "No copyright line in the file headers of its -sources.jar."
+  },
+  "smallrye-common-expression-2.4.0.jar": {
+   "coordinate": "io.smallrye.common:smallrye-common-expression:2.4.0",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/io/smallrye/common/smallrye-common-expression/2.4.0/smallrye-common-expression-2.4.0-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ],
+   "note": "No copyright line in the file headers of its -sources.jar."
+  },
+  "smallrye-common-function-2.14.0.jar": {
+   "coordinate": "io.smallrye.common:smallrye-common-function:2.14.0",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/io/smallrye/common/smallrye-common-function/2.14.0/smallrye-common-function-2.14.0-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ],
+   "note": "No copyright line in the file headers of its -sources.jar."
+  },
+  "smallrye-common-net-2.4.0.jar": {
+   "coordinate": "io.smallrye.common:smallrye-common-net:2.4.0",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/io/smallrye/common/smallrye-common-net/2.4.0/smallrye-common-net-2.4.0-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ],
+   "note": "No copyright line in the file headers of its -sources.jar."
+  },
+  "smallrye-common-os-2.4.0.jar": {
+   "coordinate": "io.smallrye.common:smallrye-common-os:2.4.0",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2017 Red Hat, Inc., and individual contributors",
+    "Copyright 2018 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/io/smallrye/common/smallrye-common-os/2.4.0/smallrye-common-os-2.4.0-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "smallrye-common-ref-2.4.0.jar": {
+   "coordinate": "io.smallrye.common:smallrye-common-ref:2.4.0",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/io/smallrye/common/smallrye-common-ref/2.4.0/smallrye-common-ref-2.4.0-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ],
+   "note": "No copyright line in the file headers of its -sources.jar."
+  },
+  "snappy-java-1.1.10.7.jar": {
+   "coordinate": "org.xerial.snappy:snappy-java:1.1.10.7",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2011 Taro L. Saito",
+    "Copyright 2008 Taro L. Saito",
+    "Copyright (c) 2004-2006 Intel Corportation"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/xerial/snappy/snappy-java/1.1.10.7/snappy-java-1.1.10.7-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "stax-ex-1.8.jar": {
+   "coordinate": "org.jvnet.staxex:stax-ex:1.8",
+   "license": "CDDL-1.1 OR GPL-2.0-with-classpath-exception",
+   "copyright": [
+    "Copyright (c) 1997-2013 Oracle and/or its affiliates. All rights reserved",
+    "Copyright (c) 1997-2012 Oracle and/or its affiliates. All rights reserved",
+    "Copyright (c) 2013-2014 Oracle and/or its affiliates. All rights reserved"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/jvnet/staxex/stax-ex/1.8/stax-ex-1.8-sources.jar",
+   "texts": [
+    "CDDL-1.1+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "swagger-annotations-2.2.39.jar": {
+   "coordinate": "io.swagger.core.v3:swagger-annotations:2.2.39",
+   "license": "Apache-2.0",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/io/swagger/core/v3/swagger-annotations/2.2.39/swagger-annotations-2.2.39-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "txw2-2.3.1.jar": {
+   "coordinate": "org.glassfish.jaxb:txw2:2.3.1",
+   "license": "CDDL-1.1 OR GPL-2.0-with-classpath-exception",
+   "copyright": [
+    "Copyright (c) 2005-2017 Oracle and/or its affiliates. All rights reserved",
+    "Copyright (c) 2017 Oracle and/or its affiliates. All rights reserved"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/glassfish/jaxb/txw2/2.3.1/txw2-2.3.1-sources.jar",
+   "texts": [
+    "CDDL-1.1+GPL-2.0-with-classpath-exception"
+   ]
+  },
+  "wildfly-common-2.0.1.jar": {
+   "coordinate": "org.wildfly.common:wildfly-common:2.0.1",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2017 Red Hat, Inc., and individual contributors",
+    "Copyright 2016 Red Hat, Inc., and individual contributors",
+    "Copyright 2014 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/common/wildfly-common/2.0.1/wildfly-common-2.0.1-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-asn1-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-asn1:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2014 Red Hat, Inc., and individual contributors",
+    "Copyright 2015 Red Hat, Inc., and individual contributors",
+    "Copyright 2016 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-asn1/2.9.2.Final/wildfly-elytron-asn1-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-auth-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-auth:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2016 Red Hat, Inc., and individual contributors",
+    "Copyright 2014 Red Hat, Inc., and individual contributors",
+    "Copyright 2015 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-auth/2.9.2.Final/wildfly-elytron-auth-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-auth-server-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-auth-server:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2015 Red Hat, Inc., and individual contributors",
+    "Copyright 2017 Red Hat, Inc., and individual contributors",
+    "Copyright 2016 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-auth-server/2.9.2.Final/wildfly-elytron-auth-server-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-base-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-base:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2014 Red Hat, Inc., and individual contributors",
+    "Copyright 2018 Red Hat, Inc., and individual contributors",
+    "Copyright 2013 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-base/2.9.2.Final/wildfly-elytron-base-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-credential-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-credential:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2015 Red Hat, Inc., and individual contributors",
+    "Copyright 2014 Red Hat, Inc., and individual contributors",
+    "Copyright 2016 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-credential/2.9.2.Final/wildfly-elytron-credential-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-http-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-http:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2015 Red Hat, Inc., and individual contributors",
+    "Copyright 2016 Red Hat, Inc., and individual contributors",
+    "Copyright 2021 Red Hat, Inc"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-http/2.9.2.Final/wildfly-elytron-http-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-keystore-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-keystore:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2015 Red Hat, Inc., and individual contributors",
+    "Copyright 2016 Red Hat, Inc., and individual contributors",
+    "Copyright 2018 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-keystore/2.9.2.Final/wildfly-elytron-keystore-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-mechanism-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-mechanism:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2015 Red Hat, Inc., and individual contributors",
+    "Copyright 2014 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-mechanism/2.9.2.Final/wildfly-elytron-mechanism-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-mechanism-digest-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-mechanism-digest:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2014 Red Hat, Inc., and individual contributors",
+    "Copyright 2016 Red Hat, Inc., and individual contributors",
+    "Copyright 2017 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-mechanism-digest/2.9.2.Final/wildfly-elytron-mechanism-digest-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-mechanism-gssapi-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-mechanism-gssapi:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2014 Red Hat, Inc., and individual contributors",
+    "Copyright 2016 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-mechanism-gssapi/2.9.2.Final/wildfly-elytron-mechanism-gssapi-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-mechanism-oauth2-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-mechanism-oauth2:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2016 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-mechanism-oauth2/2.9.2.Final/wildfly-elytron-mechanism-oauth2-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-mechanism-scram-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-mechanism-scram:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2015 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-mechanism-scram/2.9.2.Final/wildfly-elytron-mechanism-scram-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-password-impl-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-password-impl:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2014 Red Hat, Inc., and individual contributors",
+    "Copyright 2016 Red Hat, Inc., and individual contributors",
+    "Copyright 2013 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-password-impl/2.9.2.Final/wildfly-elytron-password-impl-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-permission-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-permission:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2016 Red Hat, Inc., and individual contributors",
+    "Copyright 2014 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-permission/2.9.2.Final/wildfly-elytron-permission-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-provider-util-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-provider-util:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2015 Red Hat, Inc., and individual contributors",
+    "Copyright 2019 Red Hat, Inc., and individual contributors",
+    "Copyright 2018 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-provider-util/2.9.2.Final/wildfly-elytron-provider-util-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-sasl-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-sasl:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2014 Red Hat, Inc., and individual contributors",
+    "Copyright 2015 Red Hat, Inc., and individual contributors",
+    "Copyright 2016 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-sasl/2.9.2.Final/wildfly-elytron-sasl-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-sasl-digest-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-sasl-digest:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2014 Red Hat, Inc., and individual contributors",
+    "Copyright 2018 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-sasl-digest/2.9.2.Final/wildfly-elytron-sasl-digest-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-sasl-external-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-sasl-external:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2014 Red Hat, Inc., and individual contributors",
+    "Copyright 2018 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-sasl-external/2.9.2.Final/wildfly-elytron-sasl-external-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-sasl-gs2-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-sasl-gs2:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2015 Red Hat, Inc., and individual contributors",
+    "Copyright 2018 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-sasl-gs2/2.9.2.Final/wildfly-elytron-sasl-gs2-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-sasl-gssapi-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-sasl-gssapi:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2014 Red Hat, Inc., and individual contributors",
+    "Copyright 2018 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-sasl-gssapi/2.9.2.Final/wildfly-elytron-sasl-gssapi-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-sasl-oauth2-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-sasl-oauth2:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2016 Red Hat, Inc., and individual contributors",
+    "Copyright 2018 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-sasl-oauth2/2.9.2.Final/wildfly-elytron-sasl-oauth2-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-sasl-plain-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-sasl-plain:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2014 Red Hat, Inc., and individual contributors",
+    "Copyright 2018 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-sasl-plain/2.9.2.Final/wildfly-elytron-sasl-plain-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-sasl-scram-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-sasl-scram:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2014 Red Hat, Inc., and individual contributors",
+    "Copyright 2018 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-sasl-scram/2.9.2.Final/wildfly-elytron-sasl-scram-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-security-manager-action-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-security-manager-action:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2016 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-security-manager-action/2.9.2.Final/wildfly-elytron-security-manager-action-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-ssl-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-ssl:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2014 Red Hat, Inc., and individual contributors",
+    "Copyright 2015 Red Hat, Inc., and individual contributors",
+    "Copyright 2018 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-ssl/2.9.2.Final/wildfly-elytron-ssl-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-util-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-util:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2016 Red Hat, Inc., and individual contributors",
+    "Copyright 2014 Red Hat, Inc., and individual contributors",
+    "Copyright 2018 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-util/2.9.2.Final/wildfly-elytron-util-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-x500-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-x500:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2016 Red Hat, Inc., and individual contributors",
+    "Copyright 2015 Red Hat, Inc., and individual contributors",
+    "Copyright 2017 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-x500/2.9.2.Final/wildfly-elytron-x500-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-x500-cert-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-x500-cert:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2016 Red Hat, Inc., and individual contributors",
+    "Copyright 2017 Red Hat, Inc., and individual contributors",
+    "Copyright 2015 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-x500-cert/2.9.2.Final/wildfly-elytron-x500-cert-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "wildfly-elytron-x500-cert-util-2.9.2.Final.jar": {
+   "coordinate": "org.wildfly.security:wildfly-elytron-x500-cert-util:2.9.2.Final",
+   "license": "Apache-2.0",
+   "copyright": [
+    "Copyright 2018 Red Hat, Inc., and individual contributors",
+    "Copyright 2014 Red Hat, Inc., and individual contributors"
+   ],
+   "source": "https://repo1.maven.org/maven2/org/wildfly/security/wildfly-elytron-x500-cert-util/2.9.2.Final/wildfly-elytron-x500-cert-util-2.9.2.Final-sources.jar",
+   "texts": [
+    "Apache-2.0"
+   ]
+  },
+  "xdb-23.26.1.0.0.jar": {
+   "coordinate": "com.oracle.database.xml:xdb:23.26.1.0.0",
+   "license": "Oracle-FUTC",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/com/oracle/database/xml/xdb/23.26.1.0.0/xdb-23.26.1.0.0-sources.jar",
+   "texts": [],
+   "note": "Terms: ORACLE-JDBC-LICENSE.txt."
+  },
+  "xmlparserv2-23.26.1.0.0.jar": {
+   "coordinate": "com.oracle.database.xml:xmlparserv2:23.26.1.0.0",
+   "license": "Oracle-FUTC",
+   "copyright": [],
+   "source": "https://repo1.maven.org/maven2/com/oracle/database/xml/xmlparserv2/23.26.1.0.0/xmlparserv2-23.26.1.0.0-sources.jar",
+   "texts": [],
+   "note": "Terms: ORACLE-JDBC-LICENSE.txt."
+  },
+  "zstd-jni-1.5.0-2.jar": {
+   "coordinate": "com.github.luben:zstd-jni:1.5.0-2",
+   "license": "BSD-2-Clause",
+   "copyright": [
+    "Copyright (c) 2015-present, Luben Karavelov/ All rights reserved"
+   ],
+   "source": "https://repo1.maven.org/maven2/com/github/luben/zstd-jni/1.5.0-2/zstd-jni-1.5.0-2-sources.jar",
+   "texts": [
+    "BSD-2-Clause"
+   ],
+   "note": "Copyright line from the LICENSE of its project (https://github.com/luben/zstd-jni/blob/v1.5.0-2/LICENSE). Its Windows amd64 native library defines the Zstandard functions itself (the Zstandard library is compiled in); the copyright notice of the Zstandard project is not included."
+  }
+ },
+ "go_modules": {
+  "filippo.io/edwards25519@v1.2.0": {
+   "license": "BSD-style (see its LICENSE)",
+   "source": "https://proxy.golang.org/filippo.io/edwards25519/@v/v1.2.0.zip"
+  },
+  "github.com/coreos/go-semver@v0.3.1": {
+   "license": "Apache-2.0",
+   "source": "https://proxy.golang.org/github.com/coreos/go-semver/@v/v0.3.1.zip"
+  },
+  "github.com/go-mysql-org/go-mysql@v1.16.0": {
+   "license": "MIT",
+   "source": "https://proxy.golang.org/github.com/go-mysql-org/go-mysql/@v/v1.16.0.zip"
+  },
+  "github.com/go-sql-driver/mysql@v1.10.1": {
+   "license": "MPL-2.0",
+   "source": "https://proxy.golang.org/github.com/go-sql-driver/mysql/@v/v1.10.1.zip"
+  },
+  "github.com/goccy/go-json@v0.10.6": {
+   "license": "MIT",
+   "source": "https://proxy.golang.org/github.com/goccy/go-json/@v/v0.10.6.zip"
+  },
+  "github.com/golang-sql/civil@v0.0.0-20220223132316-b832511892a9": {
+   "license": "Apache-2.0",
+   "source": "https://proxy.golang.org/github.com/golang-sql/civil/@v/v0.0.0-20220223132316-b832511892a9.zip"
+  },
+  "github.com/golang-sql/sqlexp@v0.1.0": {
+   "license": "BSD-style (see its LICENSE)",
+   "source": "https://proxy.golang.org/github.com/golang-sql/sqlexp/@v/v0.1.0.zip"
+  },
+  "github.com/google/uuid@v1.6.0": {
+   "license": "BSD-style (see its LICENSE)",
+   "source": "https://proxy.golang.org/github.com/google/uuid/@v/v1.6.0.zip"
+  },
+  "github.com/jackc/pgio@v1.0.0": {
+   "license": "MIT",
+   "source": "https://proxy.golang.org/github.com/jackc/pgio/@v/v1.0.0.zip"
+  },
+  "github.com/jackc/pglogrepl@v0.0.0-20261003132456-662581bb6bb6": {
+   "license": "MIT",
+   "source": "https://proxy.golang.org/github.com/jackc/pglogrepl/@v/v0.0.0-20261003132456-662581bb6bb6.zip"
+  },
+  "github.com/jackc/pgpassfile@v1.0.0": {
+   "license": "MIT",
+   "source": "https://proxy.golang.org/github.com/jackc/pgpassfile/@v/v1.0.0.zip"
+  },
+  "github.com/jackc/pgservicefile@v0.0.0-20240606120523-5a60cdf6a761": {
+   "license": "MIT",
+   "source": "https://proxy.golang.org/github.com/jackc/pgservicefile/@v/v0.0.0-20240606120523-5a60cdf6a761.zip"
+  },
+  "github.com/jackc/pgx/v5@v5.9.1": {
+   "license": "MIT",
+   "source": "https://proxy.golang.org/github.com/jackc/pgx/v5/@v/v5.9.1.zip"
+  },
+  "github.com/jackc/puddle/v2@v2.2.2": {
+   "license": "MIT",
+   "source": "https://proxy.golang.org/github.com/jackc/puddle/v2/@v/v2.2.2.zip"
+  },
+  "github.com/klauspost/compress@v1.18.6": {
+   "license": "BSD-style (see its LICENSE)",
+   "source": "https://proxy.golang.org/github.com/klauspost/compress/@v/v1.18.6.zip"
+  },
+  "github.com/microsoft/go-mssqldb@v1.11.2": {
+   "license": "BSD-style (see its LICENSE)",
+   "source": "https://proxy.golang.org/github.com/microsoft/go-mssqldb/@v/v1.11.2.zip"
+  },
+  "github.com/pingcap/errors@v0.11.5-0.20260310054046-9c8b3586e4b2": {
+   "license": "BSD-style (see its LICENSE)",
+   "source": "https://proxy.golang.org/github.com/pingcap/errors/@v/v0.11.5-0.20260310054046-9c8b3586e4b2.zip"
+  },
+  "github.com/pingcap/log@v1.1.1-0.20260227082333-572e590d08f1": {
+   "license": "Apache-2.0",
+   "source": "https://proxy.golang.org/github.com/pingcap/log/@v/v1.1.1-0.20260227082333-572e590d08f1.zip"
+  },
+  "github.com/pingcap/tidb/pkg/parser@v0.0.0-20260504140133-511dba1dbe17": {
+   "license": "Apache-2.0",
+   "source": "https://proxy.golang.org/github.com/pingcap/tidb/pkg/parser/@v/v0.0.0-20260504140133-511dba1dbe17.zip"
+  },
+  "github.com/shopspring/decimal@v1.4.0": {
+   "license": "MIT",
+   "source": "https://proxy.golang.org/github.com/shopspring/decimal/@v/v1.4.0.zip"
+  },
+  "github.com/sijms/go-ora/v2@v2.9.0": {
+   "license": "MIT",
+   "source": "https://proxy.golang.org/github.com/sijms/go-ora/v2/@v/v2.9.0.zip"
+  },
+  "go.uber.org/atomic@v1.11.0": {
+   "license": "MIT",
+   "source": "https://proxy.golang.org/go.uber.org/atomic/@v/v1.11.0.zip"
+  },
+  "go.uber.org/multierr@v1.11.0": {
+   "license": "MIT",
+   "source": "https://proxy.golang.org/go.uber.org/multierr/@v/v1.11.0.zip"
+  },
+  "go.uber.org/zap@v1.28.0": {
+   "license": "MIT",
+   "source": "https://proxy.golang.org/go.uber.org/zap/@v/v1.28.0.zip"
+  },
+  "golang.org/x/crypto@v0.55.0": {
+   "license": "BSD-style (see its LICENSE)",
+   "source": "https://proxy.golang.org/golang.org/x/crypto/@v/v0.55.0.zip"
+  },
+  "golang.org/x/sync@v0.22.0": {
+   "license": "BSD-style (see its LICENSE)",
+   "source": "https://proxy.golang.org/golang.org/x/sync/@v/v0.22.0.zip"
+  },
+  "golang.org/x/text@v0.41.0": {
+   "license": "BSD-style (see its LICENSE)",
+   "source": "https://proxy.golang.org/golang.org/x/text/@v/v0.41.0.zip"
+  },
+  "gopkg.in/natefinch/lumberjack.v2@v2.2.1": {
+   "license": "MIT",
+   "source": "https://proxy.golang.org/gopkg.in/natefinch/lumberjack.v2/@v/v2.2.1.zip"
+  },
+  "github.com/jackc/pgx/v5@v5.7.6": {
+   "license": "MIT",
+   "source": "https://proxy.golang.org/github.com/jackc/pgx/v5/@v/v5.7.6.zip"
+  }
+ },
+ "go_toolchain": {
+  "component": "Go standard library and runtime",
+  "license": "BSD-3-Clause",
+  "files": [
+   "LICENSE",
+   "PATENTS"
+  ]
+ },
+ "native": {
+  "duckdb.exe": {
+   "component": "DuckDB v1.5.6",
+   "license": "MIT",
+   "copyright": [
+    "Copyright 2018-2025 Stichting DuckDB Foundation"
+   ],
+   "source": "https://github.com/duckdb/duckdb/tree/v1.5.6",
+   "texts": [
+    "DuckDB-MIT"
+   ],
+   "pinned": {
+    "version": "v1.5.6 (Variegata) 069cc9f9b5",
+    "sha256": "2c6a856516a9efb863482a9146242eba5ad919029a082ff773f4770ae0a7816b"
+   }
+  },
+  "sqlite3.dll": {
+   "component": "SQLite 3.53.1",
+   "license": "Public domain",
+   "copyright": [],
+   "source": "https://sqlite.org/copyright.html",
+   "texts": [],
+   "note": "SQLite is in the public domain; no notice is required.",
+   "pinned": {
+    "version": "3.53.1",
+    "sha256": "b70b696ed2e198dc338e903df2b7569c4bb732e746af36d74d68687b06ccce68"
+   }
+  }
+ }
+}

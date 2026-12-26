@@ -1,0 +1,4071 @@
+{
+ "kit": "verdandi-0.1.0-pilot.9d30a11-windows-amd64",
+ "jars": [
+  {
+   "kind": "jar",
+   "file": "collector/lib/activation-1.1.1.jar",
+   "bytes": 69409,
+   "license_files": [
+    "META-INF/LICENSE.txt"
+   ],
+   "bundle_license": null,
+   "vendor": "Sun Microsystems, Inc.",
+   "gav": "javax.activation:activation:1.1.1",
+   "pom_licenses": [
+    {
+     "name": "COMMON DEVELOPMENT AND DISTRIBUTION LICENSE (CDDL) Version 1.0",
+     "url": "https://glassfish.dev.java.net/public/CDDLv1.0.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/antlr4-runtime-4.10.1.jar",
+   "bytes": 322137,
+   "license_files": [],
+   "bundle_license": "http://www.antlr.org/license.html",
+   "vendor": "ANTLR",
+   "gav": "org.antlr:antlr4-runtime:4.10.1",
+   "pom_licenses": [
+    {
+     "name": "The BSD License",
+     "url": "http://www.antlr.org/license.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.antlr:antlr4-master:4.10.1"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/aopalliance-repackaged-3.0.6.jar",
+   "bytes": 27419,
+   "license_files": [
+    "META-INF/LICENSE.md",
+    "META-INF/NOTICE.md"
+   ],
+   "bundle_license": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html",
+   "vendor": "Oracle Corporation",
+   "gav": "org.glassfish.hk2.external:aopalliance-repackaged:3.0.6",
+   "pom_licenses": [
+    {
+     "name": "EPL 2.0",
+     "url": "http://www.eclipse.org/legal/epl-2.0"
+    },
+    {
+     "name": "GPL2 w/ CPE",
+     "url": "https://www.gnu.org/software/classpath/license.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.glassfish.hk2:external:3.0.6",
+    "org.glassfish.hk2:hk2-parent:3.0.6"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/cache-api-1.1.0.jar",
+   "bytes": 51266,
+   "license_files": [],
+   "bundle_license": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": null,
+   "gav": "javax.cache:cache-api:1.1.0",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/caffeine-3.2.4.jar",
+   "bytes": 1029147,
+   "license_files": [
+    "META-INF/LICENSE"
+   ],
+   "bundle_license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "vendor": null,
+   "gav": "com.github.ben-manes.caffeine:caffeine:3.2.4",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/checker-qual-3.55.1.jar",
+   "bytes": 241885,
+   "license_files": [
+    "META-INF/LICENSE.txt"
+   ],
+   "bundle_license": "MIT",
+   "vendor": null,
+   "gav": "org.checkerframework:checker-qual:3.55.1",
+   "pom_licenses": [
+    {
+     "name": "The MIT License",
+     "url": "https://opensource.org/licenses/MIT"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/classgraph-4.8.179.jar",
+   "bytes": 576120,
+   "license_files": [
+    "LICENSE-ClassGraph.txt"
+   ],
+   "bundle_license": "http://opensource.org/licenses/MIT",
+   "vendor": "Luke Hutchison",
+   "gav": "io.github.classgraph:classgraph:4.8.179",
+   "pom_licenses": [
+    {
+     "name": "The MIT License (MIT)",
+     "url": "http://opensource.org/licenses/MIT"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/connect-api-4.3.1.jar",
+   "bytes": 113910,
+   "license_files": [
+    "LICENSE",
+    "NOTICE"
+   ],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "org.apache.kafka:connect-api:4.3.1",
+   "pom_licenses": [
+    {
+     "name": "The Apache License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/connect-file-4.3.1.jar",
+   "bytes": 18408,
+   "license_files": [
+    "LICENSE",
+    "NOTICE"
+   ],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "org.apache.kafka:connect-file:4.3.1",
+   "pom_licenses": [
+    {
+     "name": "The Apache License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/connect-json-4.3.1.jar",
+   "bytes": 36059,
+   "license_files": [
+    "LICENSE",
+    "NOTICE"
+   ],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "org.apache.kafka:connect-json:4.3.1",
+   "pom_licenses": [
+    {
+     "name": "The Apache License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/connect-runtime-4.3.1.jar",
+   "bytes": 836401,
+   "license_files": [
+    "LICENSE",
+    "NOTICE"
+   ],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "org.apache.kafka:connect-runtime:4.3.1",
+   "pom_licenses": [
+    {
+     "name": "The Apache License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/connect-transforms-4.3.1.jar",
+   "bytes": 121083,
+   "license_files": [
+    "LICENSE",
+    "NOTICE"
+   ],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "org.apache.kafka:connect-transforms:4.3.1",
+   "pom_licenses": [
+    {
+     "name": "The Apache License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/debezium-api-3.7.1.Final.jar",
+   "bytes": 32781,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "io.debezium:debezium-api:3.7.1.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache Software License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.debezium:debezium-parent:3.7.1.Final",
+    "io.debezium:debezium-build-parent:3.7.1.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/debezium-config-3.7.1.Final.jar",
+   "bytes": 81206,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "io.debezium:debezium-config:3.7.1.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache Software License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.debezium:debezium-parent:3.7.1.Final",
+    "io.debezium:debezium-build-parent:3.7.1.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/debezium-connect-plugins-3.7.1.Final.jar",
+   "bytes": 241898,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "io.debezium:debezium-connect-plugins:3.7.1.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache Software License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.debezium:debezium-parent:3.7.1.Final",
+    "io.debezium:debezium-build-parent:3.7.1.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/debezium-connector-binlog-3.7.1.Final.jar",
+   "bytes": 210445,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "io.debezium:debezium-connector-binlog:3.7.1.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache Software License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.debezium:debezium-parent:3.7.1.Final",
+    "io.debezium:debezium-build-parent:3.7.1.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/debezium-connector-common-3.7.1.Final.jar",
+   "bytes": 1103476,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "io.debezium:debezium-connector-common:3.7.1.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache Software License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.debezium:debezium-parent:3.7.1.Final",
+    "io.debezium:debezium-build-parent:3.7.1.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/debezium-connector-mysql-3.7.1.Final.jar",
+   "bytes": 233448,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "io.debezium:debezium-connector-mysql:3.7.1.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache Software License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.debezium:debezium-parent:3.7.1.Final",
+    "io.debezium:debezium-build-parent:3.7.1.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/debezium-connector-oracle-3.7.1.Final.jar",
+   "bytes": 900435,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "io.debezium:debezium-connector-oracle:3.7.1.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache Software License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.debezium:debezium-parent:3.7.1.Final",
+    "io.debezium:debezium-build-parent:3.7.1.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/debezium-connector-postgres-3.7.1.Final.jar",
+   "bytes": 437420,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "io.debezium:debezium-connector-postgres:3.7.1.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache Software License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.debezium:debezium-parent:3.7.1.Final",
+    "io.debezium:debezium-build-parent:3.7.1.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/debezium-connector-sqlserver-3.7.1.Final.jar",
+   "bytes": 164921,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "io.debezium:debezium-connector-sqlserver:3.7.1.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache Software License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.debezium:debezium-parent:3.7.1.Final",
+    "io.debezium:debezium-build-parent:3.7.1.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/debezium-ddl-parser-3.7.1.Final.jar",
+   "bytes": 6374317,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "io.debezium:debezium-ddl-parser:3.7.1.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache Software License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.debezium:debezium-parent:3.7.1.Final",
+    "io.debezium:debezium-build-parent:3.7.1.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/debezium-embedded-3.7.1.Final.jar",
+   "bytes": 109680,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "io.debezium:debezium-embedded:3.7.1.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache Software License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.debezium:debezium-parent:3.7.1.Final",
+    "io.debezium:debezium-build-parent:3.7.1.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/debezium-kafka-adapters-3.7.1.Final.jar",
+   "bytes": 20491,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "io.debezium:debezium-kafka-adapters:3.7.1.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache Software License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.debezium:debezium-parent:3.7.1.Final",
+    "io.debezium:debezium-build-parent:3.7.1.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/debezium-openlineage-api-3.7.1.Final.jar",
+   "bytes": 17139,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "io.debezium:debezium-openlineage-api:3.7.1.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache Software License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.debezium:debezium-openlineage:3.7.1.Final",
+    "io.debezium:debezium-parent:3.7.1.Final",
+    "io.debezium:debezium-build-parent:3.7.1.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/debezium-storage-api-3.7.1.Final.jar",
+   "bytes": 5361,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "io.debezium:debezium-storage-api:3.7.1.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache Software License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.debezium:debezium-storage:3.7.1.Final",
+    "io.debezium:debezium-parent:3.7.1.Final",
+    "io.debezium:debezium-build-parent:3.7.1.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/debezium-storage-file-3.7.1.Final.jar",
+   "bytes": 8129,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "io.debezium:debezium-storage-file:3.7.1.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache Software License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.debezium:debezium-storage:3.7.1.Final",
+    "io.debezium:debezium-parent:3.7.1.Final",
+    "io.debezium:debezium-build-parent:3.7.1.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/debezium-storage-kafka-3.7.1.Final.jar",
+   "bytes": 25003,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "io.debezium:debezium-storage-kafka:3.7.1.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache Software License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.debezium:debezium-storage:3.7.1.Final",
+    "io.debezium:debezium-parent:3.7.1.Final",
+    "io.debezium:debezium-build-parent:3.7.1.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/debezium-util-3.7.1.Final.jar",
+   "bytes": 191471,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "io.debezium:debezium-util:3.7.1.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache Software License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.debezium:debezium-parent:3.7.1.Final",
+    "io.debezium:debezium-build-parent:3.7.1.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/ehcache-3.11.1.jar",
+   "bytes": 2435086,
+   "license_files": [],
+   "bundle_license": "LICENSE",
+   "vendor": "IBM Corp.",
+   "gav": "org.ehcache:ehcache:3.11.1",
+   "pom_licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/error_prone_annotations-2.18.0.jar",
+   "bytes": 16017,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "com.google.errorprone:error_prone_annotations:2.18.0",
+   "pom_licenses": [
+    {
+     "name": "Apache 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/failureaccess-1.0.1.jar",
+   "bytes": 4617,
+   "license_files": [],
+   "bundle_license": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": null,
+   "gav": "com.google.guava:failureaccess:1.0.1",
+   "pom_licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "com.google.guava:guava-parent:26.0-android"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/FastInfoset-1.2.15.jar",
+   "bytes": 311876,
+   "license_files": [],
+   "bundle_license": "http://www.opensource.org/licenses/apache2.0.php",
+   "vendor": "Oracle",
+   "gav": "com.sun.xml.fastinfoset:FastInfoset:1.2.15",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "http://www.opensource.org/licenses/apache2.0.php"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "com.sun.xml.fastinfoset:fastinfoset-project:1.2.15"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/gson-2.8.9.jar",
+   "bytes": 258075,
+   "license_files": [],
+   "bundle_license": "\"Apache-2.0\";link=\"https://www.apache.org/licenses/LICENSE-2.0.txt\"",
+   "vendor": "Google Gson Project",
+   "gav": "com.google.code.gson:gson:2.8.9",
+   "pom_licenses": [
+    {
+     "name": "Apache-2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/guava-32.0.1-jre.jar",
+   "bytes": 3037368,
+   "license_files": [
+    "META-INF/LICENSE"
+   ],
+   "bundle_license": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": null,
+   "gav": "com.google.guava:guava:32.0.1-jre",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "com.google.guava:guava-parent:32.0.1-jre"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/hk2-api-3.0.6.jar",
+   "bytes": 207576,
+   "license_files": [
+    "META-INF/LICENSE.md",
+    "META-INF/NOTICE.md"
+   ],
+   "bundle_license": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html",
+   "vendor": "Oracle Corporation",
+   "gav": "org.glassfish.hk2:hk2-api:3.0.6",
+   "pom_licenses": [
+    {
+     "name": "EPL 2.0",
+     "url": "http://www.eclipse.org/legal/epl-2.0"
+    },
+    {
+     "name": "GPL2 w/ CPE",
+     "url": "https://www.gnu.org/software/classpath/license.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.glassfish.hk2:hk2-parent:3.0.6"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/hk2-locator-3.0.6.jar",
+   "bytes": 205288,
+   "license_files": [
+    "META-INF/LICENSE.md",
+    "META-INF/NOTICE.md"
+   ],
+   "bundle_license": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html",
+   "vendor": "Oracle Corporation",
+   "gav": "org.glassfish.hk2:hk2-locator:3.0.6",
+   "pom_licenses": [
+    {
+     "name": "EPL 2.0",
+     "url": "http://www.eclipse.org/legal/epl-2.0"
+    },
+    {
+     "name": "GPL2 w/ CPE",
+     "url": "https://www.gnu.org/software/classpath/license.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.glassfish.hk2:hk2-parent:3.0.6"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/hk2-utils-3.0.6.jar",
+   "bytes": 132025,
+   "license_files": [
+    "META-INF/LICENSE.md",
+    "META-INF/NOTICE.md"
+   ],
+   "bundle_license": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html",
+   "vendor": "Oracle Corporation",
+   "gav": "org.glassfish.hk2:hk2-utils:3.0.6",
+   "pom_licenses": [
+    {
+     "name": "EPL 2.0",
+     "url": "http://www.eclipse.org/legal/epl-2.0"
+    },
+    {
+     "name": "GPL2 w/ CPE",
+     "url": "https://www.gnu.org/software/classpath/license.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.glassfish.hk2:hk2-parent:3.0.6"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/infinispan-api-16.2.2.jar",
+   "bytes": 123075,
+   "license_files": [
+    "META-INF/licenses.xml"
+   ],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "org.infinispan:infinispan-api:16.2.2",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.infinispan:infinispan-parent:16.2.2"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/infinispan-client-hotrod-16.2.2.jar",
+   "bytes": 796173,
+   "license_files": [
+    "META-INF/licenses.xml"
+   ],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "org.infinispan:infinispan-client-hotrod:16.2.2",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.infinispan:infinispan-parent:16.2.2"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/infinispan-commons-16.2.2.jar",
+   "bytes": 882196,
+   "license_files": [
+    "META-INF/licenses.xml"
+   ],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "org.infinispan:infinispan-commons:16.2.2",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.infinispan:infinispan-commons-parent:16.2.2",
+    "org.infinispan:infinispan-parent:16.2.2"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/infinispan-core-16.2.2.jar",
+   "bytes": 6131802,
+   "license_files": [
+    "META-INF/licenses.xml"
+   ],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "org.infinispan:infinispan-core:16.2.2",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.infinispan:infinispan-parent:16.2.2"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/infinispan-counter-api-16.2.2.jar",
+   "bytes": 29287,
+   "license_files": [
+    "META-INF/licenses.xml"
+   ],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "org.infinispan:infinispan-counter-api:16.2.2",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.infinispan:infinispan-parent:16.2.2"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/istack-commons-runtime-3.0.7.jar",
+   "bytes": 25523,
+   "license_files": [],
+   "bundle_license": "https://glassfish.java.net/public/CDDL+GPL_1_1.html, https://glassfish.java.net/public/CDDL+GPL_1_1.html",
+   "vendor": "Oracle Corporation",
+   "gav": "com.sun.istack:istack-commons-runtime:3.0.7",
+   "pom_licenses": [
+    {
+     "name": "CDDL 1.1",
+     "url": "https://glassfish.java.net/public/CDDL+GPL_1_1.html"
+    },
+    {
+     "name": "GPL2 w/ CPE",
+     "url": "https://glassfish.java.net/public/CDDL+GPL_1_1.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "com.sun.istack:istack-commons:3.0.7"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/j2objc-annotations-2.8.jar",
+   "bytes": 9301,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "com.google.j2objc:j2objc-annotations:2.8",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jackson-annotations-2.21.jar",
+   "bytes": 82104,
+   "license_files": [
+    "META-INF/LICENSE",
+    "META-INF/NOTICE"
+   ],
+   "bundle_license": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": "FasterXML",
+   "gav": "com.fasterxml.jackson.core:jackson-annotations:2.21",
+   "pom_licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jackson-core-2.21.2.jar",
+   "bytes": 595531,
+   "license_files": [
+    "META-INF/LICENSE",
+    "META-INF/NOTICE",
+    "META-INF/thirdparty-LICENSE"
+   ],
+   "bundle_license": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": "FasterXML",
+   "gav": "com.fasterxml.jackson.core:jackson-core:2.21.2",
+   "pom_licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jackson-databind-2.21.2.jar",
+   "bytes": 1701926,
+   "license_files": [
+    "META-INF/LICENSE",
+    "META-INF/NOTICE"
+   ],
+   "bundle_license": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": "FasterXML",
+   "gav": "com.fasterxml.jackson.core:jackson-databind:2.21.2",
+   "pom_licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jackson-datatype-jdk8-2.21.2.jar",
+   "bytes": 36037,
+   "license_files": [
+    "META-INF/LICENSE",
+    "META-INF/NOTICE"
+   ],
+   "bundle_license": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": "FasterXML",
+   "gav": "com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.21.2",
+   "pom_licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "com.fasterxml.jackson.module:jackson-modules-java8:2.21.2",
+    "com.fasterxml.jackson:jackson-base:2.21.2"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jackson-datatype-jsr310-2.21.2.jar",
+   "bytes": 136578,
+   "license_files": [
+    "META-INF/LICENSE",
+    "META-INF/NOTICE"
+   ],
+   "bundle_license": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": "FasterXML",
+   "gav": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.21.2",
+   "pom_licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "com.fasterxml.jackson.module:jackson-modules-java8:2.21.2",
+    "com.fasterxml.jackson:jackson-base:2.21.2"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jackson-jakarta-rs-base-2.21.2.jar",
+   "bytes": 32888,
+   "license_files": [
+    "META-INF/LICENSE"
+   ],
+   "bundle_license": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": "FasterXML",
+   "gav": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-base:2.21.2",
+   "pom_licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jackson-jakarta-rs-json-provider-2.21.2.jar",
+   "bytes": 17289,
+   "license_files": [
+    "META-INF/LICENSE",
+    "META-INF/NOTICE"
+   ],
+   "bundle_license": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": "FasterXML",
+   "gav": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-json-provider:2.21.2",
+   "pom_licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jackson-module-blackbird-2.21.2.jar",
+   "bytes": 64417,
+   "license_files": [
+    "META-INF/LICENSE",
+    "META-INF/NOTICE"
+   ],
+   "bundle_license": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": "FasterXML",
+   "gav": "com.fasterxml.jackson.module:jackson-module-blackbird:2.21.2",
+   "pom_licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jackson-module-jakarta-xmlbind-annotations-2.21.2.jar",
+   "bytes": 32333,
+   "license_files": [],
+   "bundle_license": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": "FasterXML",
+   "gav": "com.fasterxml.jackson.module:jackson-module-jakarta-xmlbind-annotations:2.21.2",
+   "pom_licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jakarta.activation-2.0.1.jar",
+   "bytes": 62154,
+   "license_files": [
+    "META-INF/LICENSE.md",
+    "META-INF/NOTICE.md"
+   ],
+   "bundle_license": "http://www.eclipse.org/org/documents/edl-v10.php",
+   "vendor": "Eclipse Foundation",
+   "gav": "com.sun.activation:jakarta.activation:2.0.1",
+   "pom_licenses": [
+    {
+     "name": "EDL 1.0",
+     "url": "http://www.eclipse.org/org/documents/edl-v10.php"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "com.sun.activation:all:2.0.1"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jakarta.activation-api-2.1.0.jar",
+   "bytes": 63473,
+   "license_files": [
+    "META-INF/LICENSE.md",
+    "META-INF/NOTICE.md"
+   ],
+   "bundle_license": "http://www.eclipse.org/org/documents/edl-v10.php",
+   "vendor": "Eclipse Foundation",
+   "gav": "jakarta.activation:jakarta.activation-api:2.1.0",
+   "pom_licenses": [
+    {
+     "name": "EDL 1.0",
+     "url": "http://www.eclipse.org/org/documents/edl-v10.php"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jakarta.annotation-api-2.1.1.jar",
+   "bytes": 26141,
+   "license_files": [
+    "META-INF/LICENSE.md",
+    "META-INF/NOTICE.md"
+   ],
+   "bundle_license": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html",
+   "vendor": "Eclipse Foundation",
+   "gav": "jakarta.annotation:jakarta.annotation-api:2.1.1",
+   "pom_licenses": [
+    {
+     "name": "EPL 2.0",
+     "url": "http://www.eclipse.org/legal/epl-2.0"
+    },
+    {
+     "name": "GPL2 w/ CPE",
+     "url": "https://www.gnu.org/software/classpath/license.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jakarta.inject-api-2.0.1.jar",
+   "bytes": 10681,
+   "license_files": [
+    "META-INF/LICENSE.txt",
+    "META-INF/NOTICE.md"
+   ],
+   "bundle_license": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": "Eclipse Foundation",
+   "gav": "jakarta.inject:jakarta.inject-api:2.0.1",
+   "pom_licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jakarta.servlet-api-6.0.0.jar",
+   "bytes": 347613,
+   "license_files": [],
+   "bundle_license": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html",
+   "vendor": "Eclipse Foundation",
+   "gav": "jakarta.servlet:jakarta.servlet-api:6.0.0",
+   "pom_licenses": [
+    {
+     "name": "EPL 2.0",
+     "url": "http://www.eclipse.org/legal/epl-2.0"
+    },
+    {
+     "name": "GPL2 w/ CPE",
+     "url": "https://www.gnu.org/software/classpath/license.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jakarta.transaction-api-2.0.1.jar",
+   "bytes": 28607,
+   "license_files": [
+    "META-INF/LICENSE.md",
+    "META-INF/NOTICE.md"
+   ],
+   "bundle_license": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html",
+   "vendor": "EE4J Community",
+   "gav": "jakarta.transaction:jakarta.transaction-api:2.0.1",
+   "pom_licenses": [
+    {
+     "name": "EPL 2.0",
+     "url": "http://www.eclipse.org/legal/epl-2.0"
+    },
+    {
+     "name": "GPL2 w/ CPE",
+     "url": "https://www.gnu.org/software/classpath/license.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jakarta.validation-api-3.0.2.jar",
+   "bytes": 93298,
+   "license_files": [],
+   "bundle_license": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": "Eclipse Foundation",
+   "gav": "jakarta.validation:jakarta.validation-api:3.0.2",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jakarta.ws.rs-api-3.1.0.jar",
+   "bytes": 154815,
+   "license_files": [
+    "META-INF/LICENSE.md",
+    "META-INF/NOTICE.md"
+   ],
+   "bundle_license": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html",
+   "vendor": "Eclipse Foundation",
+   "gav": "jakarta.ws.rs:jakarta.ws.rs-api:3.1.0",
+   "pom_licenses": [
+    {
+     "name": "EPL-2.0",
+     "url": "http://www.eclipse.org/legal/epl-2.0"
+    },
+    {
+     "name": "GPL-2.0-with-classpath-exception",
+     "url": "https://www.gnu.org/software/classpath/license.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jakarta.xml.bind-api-3.0.1.jar",
+   "bytes": 128941,
+   "license_files": [
+    "META-INF/LICENSE.md",
+    "META-INF/NOTICE.md"
+   ],
+   "bundle_license": "http://www.eclipse.org/org/documents/edl-v10.php",
+   "vendor": "Eclipse Foundation",
+   "gav": "jakarta.xml.bind:jakarta.xml.bind-api:3.0.1",
+   "pom_licenses": [
+    {
+     "name": "Eclipse Distribution License - v 1.0",
+     "url": "http://www.eclipse.org/org/documents/edl-v10.php"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "jakarta.xml.bind:jakarta.xml.bind-api-parent:3.0.1"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/javassist-3.30.2-GA.jar",
+   "bytes": 794714,
+   "license_files": [],
+   "bundle_license": "https://www.mozilla.org/en-US/MPL/1.1/, https://www.gnu.org/licenses/lgpl-2.1.html, https://www.apache.org/licenses/LICENSE-2.0",
+   "vendor": "Shigeru Chiba, www.javassist.org",
+   "gav": "org.javassist:javassist:3.30.2-GA",
+   "pom_licenses": [
+    {
+     "name": "MPL 1.1",
+     "url": "https://www.mozilla.org/en-US/MPL/1.1/"
+    },
+    {
+     "name": "LGPL 2.1",
+     "url": "https://www.gnu.org/licenses/lgpl-2.1.html"
+    },
+    {
+     "name": "Apache License 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/javax.activation-api-1.2.0.jar",
+   "bytes": 56674,
+   "license_files": [
+    "META-INF/LICENSE.txt"
+   ],
+   "bundle_license": "https://github.com/javaee/activation/blob/master/LICENSE.txt",
+   "vendor": "Oracle",
+   "gav": "javax.activation:javax.activation-api:1.2.0",
+   "pom_licenses": [
+    {
+     "name": "CDDL/GPLv2+CE",
+     "url": "https://github.com/javaee/activation/blob/master/LICENSE.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "com.sun.activation:all:1.2.0"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jaxb-api-2.3.1.jar",
+   "bytes": 128076,
+   "license_files": [
+    "META-INF/LICENSE.txt"
+   ],
+   "bundle_license": "https://oss.oracle.com/licenses/CDDL+GPL-1.1, https://oss.oracle.com/licenses/CDDL+GPL-1.1",
+   "vendor": "Oracle Corporation",
+   "gav": "javax.xml.bind:jaxb-api:2.3.1",
+   "pom_licenses": [
+    {
+     "name": "CDDL 1.1",
+     "url": "https://oss.oracle.com/licenses/CDDL+GPL-1.1"
+    },
+    {
+     "name": "GPL2 w/ CPE",
+     "url": "https://oss.oracle.com/licenses/CDDL+GPL-1.1"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "javax.xml.bind:jaxb-api-parent:2.3.1"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jaxb-runtime-2.3.1.jar",
+   "bytes": 1093432,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "Oracle",
+   "gav": "org.glassfish.jaxb:jaxb-runtime:2.3.1",
+   "pom_licenses": [
+    {
+     "name": "CDDL+GPL License",
+     "url": "http://glassfish.java.net/public/CDDL+GPL_1_1.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "com.sun.xml.bind.mvn:jaxb-runtime-parent:2.3.1",
+    "com.sun.xml.bind.mvn:jaxb-parent:2.3.1"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jboss-logging-3.6.3.Final.jar",
+   "bytes": 62672,
+   "license_files": [],
+   "bundle_license": "https://repository.jboss.org/licenses/apache-2.0.txt",
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.jboss.logging:jboss-logging:3.6.3.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "https://repository.jboss.org/licenses/apache-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jboss-threads-3.9.2.jar",
+   "bytes": 132694,
+   "license_files": [
+    "META-INF/LICENSE.txt"
+   ],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.jboss.threads:jboss-threads:3.9.2",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jctools-core-4.0.5.jar",
+   "bytes": 493530,
+   "license_files": [],
+   "bundle_license": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": null,
+   "gav": "org.jctools:jctools-core:4.0.5",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jersey-client-3.1.10.jar",
+   "bytes": 306530,
+   "license_files": [
+    "META-INF/LICENSE.md",
+    "META-INF/NOTICE.md"
+   ],
+   "bundle_license": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html, http://www.eclipse.org/org/documents/edl-v10.php, https://opensource.org/licenses/BSD-2-Clause, http://www.apache.org/licenses/LICENSE-2.0.html, https://creativecommons.org/publicdomain/zero/1.0/, https://asm.ow2.io/license.html, jquery.org/license, http://www.opensource.org/licenses/mit-license.php, https://www.w3.org/Consortium/Legal/copyright-documents-19990405",
+   "vendor": "Eclipse Foundation",
+   "gav": "org.glassfish.jersey.core:jersey-client:3.1.10",
+   "pom_licenses": [
+    {
+     "name": "EPL 2.0",
+     "url": "http://www.eclipse.org/legal/epl-2.0"
+    },
+    {
+     "name": "GPL2 w/ CPE",
+     "url": "https://www.gnu.org/software/classpath/license.html"
+    },
+    {
+     "name": "EDL 1.0",
+     "url": "http://www.eclipse.org/org/documents/edl-v10.php"
+    },
+    {
+     "name": "BSD 2-Clause",
+     "url": "https://opensource.org/licenses/BSD-2-Clause"
+    },
+    {
+     "name": "Apache License, 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+    },
+    {
+     "name": "Public Domain",
+     "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "Modified BSD",
+     "url": "https://asm.ow2.io/license.html"
+    },
+    {
+     "name": "jQuery license",
+     "url": "jquery.org/license"
+    },
+    {
+     "name": "MIT license",
+     "url": "http://www.opensource.org/licenses/mit-license.php"
+    },
+    {
+     "name": "W3C license",
+     "url": "https://www.w3.org/Consortium/Legal/copyright-documents-19990405"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.glassfish.jersey:project:3.1.10"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jersey-common-3.1.10.jar",
+   "bytes": 1247201,
+   "license_files": [
+    "META-INF/LICENSE.md",
+    "META-INF/NOTICE.markdown",
+    "META-INF/NOTICE.md"
+   ],
+   "bundle_license": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html, http://www.apache.org/licenses/LICENSE-2.0.html, https://creativecommons.org/publicdomain/zero/1.0/",
+   "vendor": "Eclipse Foundation",
+   "gav": "org.glassfish.jersey.core:jersey-common:3.1.10",
+   "pom_licenses": [
+    {
+     "name": "EPL 2.0",
+     "url": "http://www.eclipse.org/legal/epl-2.0"
+    },
+    {
+     "name": "The GNU General Public License (GPL), Version 2, With Classpath Exception",
+     "url": "https://www.gnu.org/software/classpath/license.html"
+    },
+    {
+     "name": "Apache License, 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+    },
+    {
+     "name": "Public Domain",
+     "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jersey-container-servlet-3.1.10.jar",
+   "bytes": 31995,
+   "license_files": [
+    "META-INF/LICENSE.md",
+    "META-INF/NOTICE.md"
+   ],
+   "bundle_license": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html, http://www.eclipse.org/org/documents/edl-v10.php, https://opensource.org/licenses/BSD-2-Clause, http://www.apache.org/licenses/LICENSE-2.0.html, https://creativecommons.org/publicdomain/zero/1.0/, https://asm.ow2.io/license.html, jquery.org/license, http://www.opensource.org/licenses/mit-license.php, https://www.w3.org/Consortium/Legal/copyright-documents-19990405",
+   "vendor": "Eclipse Foundation",
+   "gav": "org.glassfish.jersey.containers:jersey-container-servlet:3.1.10",
+   "pom_licenses": [
+    {
+     "name": "EPL 2.0",
+     "url": "http://www.eclipse.org/legal/epl-2.0"
+    },
+    {
+     "name": "GPL2 w/ CPE",
+     "url": "https://www.gnu.org/software/classpath/license.html"
+    },
+    {
+     "name": "EDL 1.0",
+     "url": "http://www.eclipse.org/org/documents/edl-v10.php"
+    },
+    {
+     "name": "BSD 2-Clause",
+     "url": "https://opensource.org/licenses/BSD-2-Clause"
+    },
+    {
+     "name": "Apache License, 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+    },
+    {
+     "name": "Public Domain",
+     "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "Modified BSD",
+     "url": "https://asm.ow2.io/license.html"
+    },
+    {
+     "name": "jQuery license",
+     "url": "jquery.org/license"
+    },
+    {
+     "name": "MIT license",
+     "url": "http://www.opensource.org/licenses/mit-license.php"
+    },
+    {
+     "name": "W3C license",
+     "url": "https://www.w3.org/Consortium/Legal/copyright-documents-19990405"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.glassfish.jersey.containers:project:3.1.10",
+    "org.glassfish.jersey:project:3.1.10"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jersey-container-servlet-core-3.1.10.jar",
+   "bytes": 75398,
+   "license_files": [
+    "META-INF/LICENSE.md",
+    "META-INF/NOTICE.md"
+   ],
+   "bundle_license": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html, http://www.eclipse.org/org/documents/edl-v10.php, https://opensource.org/licenses/BSD-2-Clause, http://www.apache.org/licenses/LICENSE-2.0.html, https://creativecommons.org/publicdomain/zero/1.0/, https://asm.ow2.io/license.html, jquery.org/license, http://www.opensource.org/licenses/mit-license.php, https://www.w3.org/Consortium/Legal/copyright-documents-19990405",
+   "vendor": "Eclipse Foundation",
+   "gav": "org.glassfish.jersey.containers:jersey-container-servlet-core:3.1.10",
+   "pom_licenses": [
+    {
+     "name": "EPL 2.0",
+     "url": "http://www.eclipse.org/legal/epl-2.0"
+    },
+    {
+     "name": "GPL2 w/ CPE",
+     "url": "https://www.gnu.org/software/classpath/license.html"
+    },
+    {
+     "name": "EDL 1.0",
+     "url": "http://www.eclipse.org/org/documents/edl-v10.php"
+    },
+    {
+     "name": "BSD 2-Clause",
+     "url": "https://opensource.org/licenses/BSD-2-Clause"
+    },
+    {
+     "name": "Apache License, 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+    },
+    {
+     "name": "Public Domain",
+     "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "Modified BSD",
+     "url": "https://asm.ow2.io/license.html"
+    },
+    {
+     "name": "jQuery license",
+     "url": "jquery.org/license"
+    },
+    {
+     "name": "MIT license",
+     "url": "http://www.opensource.org/licenses/mit-license.php"
+    },
+    {
+     "name": "W3C license",
+     "url": "https://www.w3.org/Consortium/Legal/copyright-documents-19990405"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.glassfish.jersey.containers:project:3.1.10",
+    "org.glassfish.jersey:project:3.1.10"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jersey-hk2-3.1.10.jar",
+   "bytes": 77963,
+   "license_files": [
+    "META-INF/LICENSE.md",
+    "META-INF/NOTICE.md"
+   ],
+   "bundle_license": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html, http://www.eclipse.org/org/documents/edl-v10.php, https://opensource.org/licenses/BSD-2-Clause, http://www.apache.org/licenses/LICENSE-2.0.html, https://creativecommons.org/publicdomain/zero/1.0/, https://asm.ow2.io/license.html, jquery.org/license, http://www.opensource.org/licenses/mit-license.php, https://www.w3.org/Consortium/Legal/copyright-documents-19990405",
+   "vendor": "Eclipse Foundation",
+   "gav": "org.glassfish.jersey.inject:jersey-hk2:3.1.10",
+   "pom_licenses": [
+    {
+     "name": "EPL 2.0",
+     "url": "http://www.eclipse.org/legal/epl-2.0"
+    },
+    {
+     "name": "GPL2 w/ CPE",
+     "url": "https://www.gnu.org/software/classpath/license.html"
+    },
+    {
+     "name": "EDL 1.0",
+     "url": "http://www.eclipse.org/org/documents/edl-v10.php"
+    },
+    {
+     "name": "BSD 2-Clause",
+     "url": "https://opensource.org/licenses/BSD-2-Clause"
+    },
+    {
+     "name": "Apache License, 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+    },
+    {
+     "name": "Public Domain",
+     "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "Modified BSD",
+     "url": "https://asm.ow2.io/license.html"
+    },
+    {
+     "name": "jQuery license",
+     "url": "jquery.org/license"
+    },
+    {
+     "name": "MIT license",
+     "url": "http://www.opensource.org/licenses/mit-license.php"
+    },
+    {
+     "name": "W3C license",
+     "url": "https://www.w3.org/Consortium/Legal/copyright-documents-19990405"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.glassfish.jersey.inject:project:3.1.10",
+    "org.glassfish.jersey:project:3.1.10"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jersey-server-3.1.10.jar",
+   "bytes": 982603,
+   "license_files": [
+    "META-INF/LICENSE.md",
+    "META-INF/NOTICE.markdown",
+    "META-INF/NOTICE.md"
+   ],
+   "bundle_license": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html, http://www.apache.org/licenses/LICENSE-2.0.html, https://asm.ow2.io/license.html",
+   "vendor": "Eclipse Foundation",
+   "gav": "org.glassfish.jersey.core:jersey-server:3.1.10",
+   "pom_licenses": [
+    {
+     "name": "EPL 2.0",
+     "url": "http://www.eclipse.org/legal/epl-2.0"
+    },
+    {
+     "name": "The GNU General Public License (GPL), Version 2, With Classpath Exception",
+     "url": "https://www.gnu.org/software/classpath/license.html"
+    },
+    {
+     "name": "Apache License, 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+    },
+    {
+     "name": "Modified BSD",
+     "url": "https://asm.ow2.io/license.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jetty-alpn-client-12.0.34.jar",
+   "bytes": 7177,
+   "license_files": [],
+   "bundle_license": "https://www.eclipse.org/legal/epl-2.0/, https://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": "Eclipse Jetty Project",
+   "gav": "org.eclipse.jetty:jetty-alpn-client:12.0.34",
+   "pom_licenses": [
+    {
+     "name": "EPL-2.0",
+     "url": "https://www.eclipse.org/legal/epl-2.0/"
+    },
+    {
+     "name": "Apache-2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.eclipse.jetty:jetty-alpn:12.0.34",
+    "org.eclipse.jetty:jetty-core:12.0.34",
+    "org.eclipse.jetty:jetty-project:12.0.34"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jetty-client-12.0.34.jar",
+   "bytes": 355323,
+   "license_files": [],
+   "bundle_license": "https://www.eclipse.org/legal/epl-2.0/, https://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": "Eclipse Jetty Project",
+   "gav": "org.eclipse.jetty:jetty-client:12.0.34",
+   "pom_licenses": [
+    {
+     "name": "EPL-2.0",
+     "url": "https://www.eclipse.org/legal/epl-2.0/"
+    },
+    {
+     "name": "Apache-2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.eclipse.jetty:jetty-core:12.0.34",
+    "org.eclipse.jetty:jetty-project:12.0.34"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jetty-ee10-servlet-12.0.34.jar",
+   "bytes": 441263,
+   "license_files": [],
+   "bundle_license": "https://www.eclipse.org/legal/epl-2.0/, https://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": "Eclipse Jetty Project",
+   "gav": "org.eclipse.jetty.ee10:jetty-ee10-servlet:12.0.34",
+   "pom_licenses": [
+    {
+     "name": "EPL-2.0",
+     "url": "https://www.eclipse.org/legal/epl-2.0/"
+    },
+    {
+     "name": "Apache-2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.eclipse.jetty.ee10:jetty-ee10:12.0.34",
+    "org.eclipse.jetty:jetty-project:12.0.34"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jetty-ee10-servlets-12.0.34.jar",
+   "bytes": 50966,
+   "license_files": [],
+   "bundle_license": "https://www.eclipse.org/legal/epl-2.0/, https://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": "Eclipse Jetty Project",
+   "gav": "org.eclipse.jetty.ee10:jetty-ee10-servlets:12.0.34",
+   "pom_licenses": [
+    {
+     "name": "EPL-2.0",
+     "url": "https://www.eclipse.org/legal/epl-2.0/"
+    },
+    {
+     "name": "Apache-2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.eclipse.jetty.ee10:jetty-ee10:12.0.34",
+    "org.eclipse.jetty:jetty-project:12.0.34"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jetty-http-12.0.34.jar",
+   "bytes": 440877,
+   "license_files": [],
+   "bundle_license": "https://www.eclipse.org/legal/epl-2.0/, https://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": "Eclipse Jetty Project",
+   "gav": "org.eclipse.jetty:jetty-http:12.0.34",
+   "pom_licenses": [
+    {
+     "name": "EPL-2.0",
+     "url": "https://www.eclipse.org/legal/epl-2.0/"
+    },
+    {
+     "name": "Apache-2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.eclipse.jetty:jetty-core:12.0.34",
+    "org.eclipse.jetty:jetty-project:12.0.34"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jetty-io-12.0.34.jar",
+   "bytes": 340357,
+   "license_files": [],
+   "bundle_license": "https://www.eclipse.org/legal/epl-2.0/, https://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": "Eclipse Jetty Project",
+   "gav": "org.eclipse.jetty:jetty-io:12.0.34",
+   "pom_licenses": [
+    {
+     "name": "EPL-2.0",
+     "url": "https://www.eclipse.org/legal/epl-2.0/"
+    },
+    {
+     "name": "Apache-2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.eclipse.jetty:jetty-core:12.0.34",
+    "org.eclipse.jetty:jetty-project:12.0.34"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jetty-security-12.0.34.jar",
+   "bytes": 145161,
+   "license_files": [],
+   "bundle_license": "https://www.eclipse.org/legal/epl-2.0/, https://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": "Eclipse Jetty Project",
+   "gav": "org.eclipse.jetty:jetty-security:12.0.34",
+   "pom_licenses": [
+    {
+     "name": "EPL-2.0",
+     "url": "https://www.eclipse.org/legal/epl-2.0/"
+    },
+    {
+     "name": "Apache-2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.eclipse.jetty:jetty-core:12.0.34",
+    "org.eclipse.jetty:jetty-project:12.0.34"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jetty-server-12.0.34.jar",
+   "bytes": 637195,
+   "license_files": [],
+   "bundle_license": "https://www.eclipse.org/legal/epl-2.0/, https://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": "Eclipse Jetty Project",
+   "gav": "org.eclipse.jetty:jetty-server:12.0.34",
+   "pom_licenses": [
+    {
+     "name": "EPL-2.0",
+     "url": "https://www.eclipse.org/legal/epl-2.0/"
+    },
+    {
+     "name": "Apache-2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.eclipse.jetty:jetty-core:12.0.34",
+    "org.eclipse.jetty:jetty-project:12.0.34"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jetty-session-12.0.34.jar",
+   "bytes": 117356,
+   "license_files": [],
+   "bundle_license": "https://www.eclipse.org/legal/epl-2.0/, https://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": "Eclipse Jetty Project",
+   "gav": "org.eclipse.jetty:jetty-session:12.0.34",
+   "pom_licenses": [
+    {
+     "name": "EPL-2.0",
+     "url": "https://www.eclipse.org/legal/epl-2.0/"
+    },
+    {
+     "name": "Apache-2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.eclipse.jetty:jetty-core:12.0.34",
+    "org.eclipse.jetty:jetty-project:12.0.34"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jetty-util-12.0.34.jar",
+   "bytes": 698022,
+   "license_files": [],
+   "bundle_license": "https://www.eclipse.org/legal/epl-2.0/, https://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": "Eclipse Jetty Project",
+   "gav": "org.eclipse.jetty:jetty-util:12.0.34",
+   "pom_licenses": [
+    {
+     "name": "EPL-2.0",
+     "url": "https://www.eclipse.org/legal/epl-2.0/"
+    },
+    {
+     "name": "Apache-2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.eclipse.jetty:jetty-core:12.0.34",
+    "org.eclipse.jetty:jetty-project:12.0.34"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jgroups-5.5.5.Final.jar",
+   "bytes": 2473781,
+   "license_files": [
+    "LICENSE"
+   ],
+   "bundle_license": null,
+   "vendor": "JBoss, IBM",
+   "gav": "org.jgroups:jgroups:5.5.5.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jose4j-0.9.6.jar",
+   "bytes": 299502,
+   "license_files": [],
+   "bundle_license": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": null,
+   "gav": "org.bitbucket.b_c:jose4j:0.9.6",
+   "pom_licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jspecify-1.0.0.jar",
+   "bytes": 3819,
+   "license_files": [],
+   "bundle_license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "vendor": "The JSpecify Authors",
+   "gav": "org.jspecify:jspecify:1.0.0",
+   "pom_licenses": [
+    {
+     "name": "The Apache License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/jsr305-3.0.2.jar",
+   "bytes": 19936,
+   "license_files": [],
+   "bundle_license": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": null,
+   "gav": "com.google.code.findbugs:jsr305:3.0.2",
+   "pom_licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/kafka-clients-4.3.1.jar",
+   "bytes": 10204032,
+   "license_files": [
+    "LICENSE",
+    "NOTICE"
+   ],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "org.apache.kafka:kafka-clients:4.3.1",
+   "pom_licenses": [
+    {
+     "name": "The Apache License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
+   "bytes": 2199,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava",
+   "pom_licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "com.google.guava:guava-parent:26.0-android"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/lz4-java-1.10.2.jar",
+   "bytes": 1002267,
+   "license_files": [],
+   "bundle_license": "\"Apache License, Version 2.0\";link=\"https://www.apache.org/licenses/LICENSE-2.0\"",
+   "vendor": null,
+   "gav": "at.yawk.lz4:lz4-java:1.10.2",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/maven-artifact-3.9.15.jar",
+   "bytes": 58856,
+   "license_files": [
+    "META-INF/LICENSE",
+    "META-INF/NOTICE"
+   ],
+   "bundle_license": null,
+   "vendor": "The Apache Software Foundation",
+   "gav": "org.apache.maven:maven-artifact:3.9.15",
+   "pom_licenses": [
+    {
+     "name": "Apache-2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.apache.maven:maven:3.9.15",
+    "org.apache.maven:maven-parent:47",
+    "org.apache:apache:37"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/mssql-jdbc-12.4.2.jre8.jar",
+   "bytes": 1438398,
+   "license_files": [],
+   "bundle_license": "http://www.opensource.org/licenses/mit-license.php",
+   "vendor": "Microsoft Corporation",
+   "gav": "com.microsoft.sqlserver:mssql-jdbc:12.4.2",
+   "pom_licenses": [
+    {
+     "name": "MIT License",
+     "url": "http://www.opensource.org/licenses/mit-license.php"
+    }
+   ],
+   "pom_source": "embedded pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/mutiny-2.9.5.jar",
+   "bytes": 912188,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "SmallRye",
+   "gav": "io.smallrye.reactive:mutiny:2.9.5",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.smallrye.reactive:mutiny-project:2.9.5"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/mysql-binlog-connector-java-0.41.5.jar",
+   "bytes": 237435,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "io.debezium:mysql-binlog-connector-java:0.41.5",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/mysql-connector-j-26.10.0.jar",
+   "bytes": 2618793,
+   "license_files": [
+    "LICENSE",
+    "com/mysql/cj/LicenseConfiguration.class"
+   ],
+   "bundle_license": null,
+   "vendor": "Oracle",
+   "gav": "com.mysql:mysql-connector-j:26.10.0",
+   "pom_licenses": [
+    {
+     "name": "The GNU General Public License, v2 with Universal FOSS Exception, v1.0",
+     "url": null
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/netty-buffer-4.1.135.Final.jar",
+   "bytes": 358893,
+   "license_files": [],
+   "bundle_license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "vendor": "The Netty Project",
+   "gav": "io.netty:netty-buffer:4.1.135.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.netty:netty-parent:4.1.135.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/netty-codec-4.1.135.Final.jar",
+   "bytes": 359425,
+   "license_files": [],
+   "bundle_license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "vendor": "The Netty Project",
+   "gav": "io.netty:netty-codec:4.1.135.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.netty:netty-parent:4.1.135.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/netty-codec-dns-4.1.135.Final.jar",
+   "bytes": 68313,
+   "license_files": [],
+   "bundle_license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "vendor": "The Netty Project",
+   "gav": "io.netty:netty-codec-dns:4.1.135.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.netty:netty-parent:4.1.135.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/netty-common-4.1.135.Final.jar",
+   "bytes": 739261,
+   "license_files": [],
+   "bundle_license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "vendor": "The Netty Project",
+   "gav": "io.netty:netty-common:4.1.135.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.netty:netty-parent:4.1.135.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/netty-handler-4.1.135.Final.jar",
+   "bytes": 587351,
+   "license_files": [],
+   "bundle_license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "vendor": "The Netty Project",
+   "gav": "io.netty:netty-handler:4.1.135.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.netty:netty-parent:4.1.135.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/netty-resolver-4.1.135.Final.jar",
+   "bytes": 37905,
+   "license_files": [],
+   "bundle_license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "vendor": "The Netty Project",
+   "gav": "io.netty:netty-resolver:4.1.135.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.netty:netty-parent:4.1.135.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/netty-resolver-dns-4.1.135.Final.jar",
+   "bytes": 188773,
+   "license_files": [],
+   "bundle_license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "vendor": "The Netty Project",
+   "gav": "io.netty:netty-resolver-dns:4.1.135.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.netty:netty-parent:4.1.135.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/netty-transport-4.1.135.Final.jar",
+   "bytes": 521725,
+   "license_files": [],
+   "bundle_license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "vendor": "The Netty Project",
+   "gav": "io.netty:netty-transport:4.1.135.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.netty:netty-parent:4.1.135.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/netty-transport-classes-epoll-4.1.135.Final.jar",
+   "bytes": 147746,
+   "license_files": [],
+   "bundle_license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "vendor": "The Netty Project",
+   "gav": "io.netty:netty-transport-classes-epoll:4.1.135.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.netty:netty-parent:4.1.135.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/netty-transport-native-epoll-4.1.135.Final-linux-aarch_64.jar",
+   "bytes": 42854,
+   "license_files": [],
+   "bundle_license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "vendor": "The Netty Project",
+   "gav": "io.netty:netty-transport-native-epoll:4.1.135.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.netty:netty-parent:4.1.135.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/netty-transport-native-epoll-4.1.135.Final-linux-x86_64.jar",
+   "bytes": 41138,
+   "license_files": [],
+   "bundle_license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "vendor": "The Netty Project",
+   "gav": "io.netty:netty-transport-native-epoll:4.1.135.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.netty:netty-parent:4.1.135.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/netty-transport-native-unix-common-4.1.135.Final.jar",
+   "bytes": 44327,
+   "license_files": [],
+   "bundle_license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "vendor": "The Netty Project",
+   "gav": "io.netty:netty-transport-native-unix-common:4.1.135.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.netty:netty-parent:4.1.135.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/ojdbc11-23.26.1.0.0.jar",
+   "bytes": 7647964,
+   "license_files": [
+    "META-INF/license.txt"
+   ],
+   "bundle_license": null,
+   "vendor": "Oracle Corporation",
+   "gav": "com.oracle.database.jdbc:ojdbc11:23.26.1.0.0",
+   "pom_licenses": [
+    {
+     "name": "Oracle Free Use Terms and Conditions (FUTC)",
+     "url": "https://www.oracle.com/downloads/licenses/oracle-free-license.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/orai18n-23.26.1.0.0.jar",
+   "bytes": 1666059,
+   "license_files": [
+    "META-INF/license.txt"
+   ],
+   "bundle_license": null,
+   "vendor": "Oracle Corporation",
+   "gav": "com.oracle.database.nls:orai18n:23.26.1.0.0",
+   "pom_licenses": [
+    {
+     "name": "Oracle Free Use Terms and Conditions (FUTC)",
+     "url": "https://www.oracle.com/downloads/licenses/oracle-free-license.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/osgi-resource-locator-1.0.3.jar",
+   "bytes": 19479,
+   "license_files": [],
+   "bundle_license": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html",
+   "vendor": "Eclipse Foundation",
+   "gav": "org.glassfish.hk2:osgi-resource-locator:1.0.3",
+   "pom_licenses": [
+    {
+     "name": "EPL 2.0",
+     "url": "http://www.eclipse.org/legal/epl-2.0"
+    },
+    {
+     "name": "GPL2 w/ CPE",
+     "url": "https://www.gnu.org/software/classpath/license.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/plexus-utils-3.6.1.jar",
+   "bytes": 272101,
+   "license_files": [
+    "META-INF/LICENSE",
+    "META-INF/NOTICE"
+   ],
+   "bundle_license": null,
+   "vendor": "Codehaus Plexus",
+   "gav": "org.codehaus.plexus:plexus-utils:3.6.1",
+   "pom_licenses": [
+    {
+     "name": "Apache-2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/postgresql-42.7.13.jar",
+   "bytes": 1220948,
+   "license_files": [
+    "META-INF/LICENSE"
+   ],
+   "bundle_license": "BSD-2-Clause",
+   "vendor": "PostgreSQL Global Development Group",
+   "gav": "org.postgresql:postgresql:42.7.13",
+   "pom_licenses": [
+    {
+     "name": "BSD-2-Clause",
+     "url": "https://jdbc.postgresql.org/about/license.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/protobuf-java-3.25.5.jar",
+   "bytes": 1875414,
+   "license_files": [],
+   "bundle_license": "https://opensource.org/licenses/BSD-3-Clause",
+   "vendor": null,
+   "gav": "com.google.protobuf:protobuf-java:3.25.5",
+   "pom_licenses": [
+    {
+     "name": "BSD-3-Clause",
+     "url": "https://opensource.org/licenses/BSD-3-Clause"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "com.google.protobuf:protobuf-parent:3.25.5"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/protobuf-java-util-3.25.5.jar",
+   "bytes": 73140,
+   "license_files": [],
+   "bundle_license": "https://opensource.org/licenses/BSD-3-Clause",
+   "vendor": null,
+   "gav": "com.google.protobuf:protobuf-java-util:3.25.5",
+   "pom_licenses": [
+    {
+     "name": "BSD-3-Clause",
+     "url": "https://opensource.org/licenses/BSD-3-Clause"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "com.google.protobuf:protobuf-parent:3.25.5"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/protostream-6.0.9.jar",
+   "bytes": 558275,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "org.infinispan.protostream:protostream:6.0.9",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "https://apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.infinispan.protostream:parent:6.0.9"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/protostream-types-6.0.9.jar",
+   "bytes": 160091,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "org.infinispan.protostream:protostream-types:6.0.9",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "https://apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.infinispan.protostream:parent:6.0.9"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/reactive-streams-1.0.4.jar",
+   "bytes": 11640,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "Reactive Streams SIG",
+   "gav": "org.reactivestreams:reactive-streams:1.0.4",
+   "pom_licenses": [
+    {
+     "name": "MIT-0",
+     "url": "https://spdx.org/licenses/MIT-0.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/rxjava-3.1.12.jar",
+   "bytes": 2665456,
+   "license_files": [
+    "META-INF/LICENSE"
+   ],
+   "bundle_license": null,
+   "vendor": "RxJava Contributors",
+   "gav": "io.reactivex.rxjava3:rxjava:3.1.12",
+   "pom_licenses": [
+    {
+     "name": "The Apache Software License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/sketches-java-0.8.2.jar",
+   "bytes": 128833,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "com.datadoghq:sketches-java:0.8.2",
+   "pom_licenses": [
+    {
+     "name": "The Apache License, Version 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/slf4j-api-2.0.17.jar",
+   "bytes": 69908,
+   "license_files": [
+    "META-INF/LICENSE.txt"
+   ],
+   "bundle_license": "https://opensource.org/license/mit",
+   "vendor": "SLF4J.ORG",
+   "gav": "org.slf4j:slf4j-api:2.0.17",
+   "pom_licenses": [
+    {
+     "name": "MIT",
+     "url": "https://opensource.org/license/mit"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.slf4j:slf4j-parent:2.0.17",
+    "org.slf4j:slf4j-bom:2.0.17"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/slf4j-simple-2.0.17.jar",
+   "bytes": 15716,
+   "license_files": [
+    "META-INF/LICENSE.txt"
+   ],
+   "bundle_license": "https://opensource.org/license/mit",
+   "vendor": "SLF4J.ORG",
+   "gav": "org.slf4j:slf4j-simple:2.0.17",
+   "pom_licenses": [
+    {
+     "name": "MIT",
+     "url": "https://opensource.org/license/mit"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.slf4j:slf4j-parent:2.0.17",
+    "org.slf4j:slf4j-bom:2.0.17"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/smallrye-common-annotation-2.14.0.jar",
+   "bytes": 8694,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "io.smallrye.common:smallrye-common-annotation:2.14.0",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.smallrye.common:smallrye-common-parent:2.14.0"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/smallrye-common-constraint-2.14.0.jar",
+   "bytes": 13975,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "io.smallrye.common:smallrye-common-constraint:2.14.0",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.smallrye.common:smallrye-common-parent:2.14.0"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/smallrye-common-cpu-2.14.0.jar",
+   "bytes": 16864,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "io.smallrye.common:smallrye-common-cpu:2.14.0",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.smallrye.common:smallrye-common-parent:2.14.0"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/smallrye-common-expression-2.4.0.jar",
+   "bytes": 21297,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "io.smallrye.common:smallrye-common-expression:2.4.0",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.smallrye.common:smallrye-common-parent:2.4.0"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/smallrye-common-function-2.14.0.jar",
+   "bytes": 63764,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "io.smallrye.common:smallrye-common-function:2.14.0",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.smallrye.common:smallrye-common-parent:2.14.0"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/smallrye-common-net-2.4.0.jar",
+   "bytes": 34404,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "io.smallrye.common:smallrye-common-net:2.4.0",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.smallrye.common:smallrye-common-parent:2.4.0"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/smallrye-common-os-2.4.0.jar",
+   "bytes": 8217,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "io.smallrye.common:smallrye-common-os:2.4.0",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.smallrye.common:smallrye-common-parent:2.4.0"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/smallrye-common-ref-2.4.0.jar",
+   "bytes": 16028,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "io.smallrye.common:smallrye-common-ref:2.4.0",
+   "pom_licenses": [
+    {
+     "name": "Apache License, Version 2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.smallrye.common:smallrye-common-parent:2.4.0"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/snappy-java-1.1.10.7.jar",
+   "bytes": 2338496,
+   "license_files": [],
+   "bundle_license": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+   "vendor": "xerial.org",
+   "gav": "org.xerial.snappy:snappy-java:1.1.10.7",
+   "pom_licenses": [
+    {
+     "name": "Apache-2.0",
+     "url": "https://www.apache.org/licenses/LICENSE-2.0.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/stax-ex-1.8.jar",
+   "bytes": 36073,
+   "license_files": [],
+   "bundle_license": "https://glassfish.dev.java.net/public/CDDL+GPL_1_1.html",
+   "vendor": null,
+   "gav": "org.jvnet.staxex:stax-ex:1.8",
+   "pom_licenses": [
+    {
+     "name": "Dual license consisting of the CDDL v1.1 and GPL v2",
+     "url": "https://glassfish.dev.java.net/public/CDDL+GPL_1_1.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/swagger-annotations-2.2.39.jar",
+   "bytes": 49585,
+   "license_files": [
+    "META-INF/LICENSE",
+    "META-INF/NOTICE"
+   ],
+   "bundle_license": "\"Apache License 2.0\";link=\"http://www.apache.org/licenses/LICENSE-2.0.html\"",
+   "vendor": null,
+   "gav": "io.swagger.core.v3:swagger-annotations:2.2.39",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "io.swagger.core.v3:swagger-project:2.2.39"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/txw2-2.3.1.jar",
+   "bytes": 70288,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "Oracle",
+   "gav": "org.glassfish.jaxb:txw2:2.3.1",
+   "pom_licenses": [
+    {
+     "name": "CDDL+GPL License",
+     "url": "http://glassfish.java.net/public/CDDL+GPL_1_1.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "com.sun.xml.bind.mvn:jaxb-txw-parent:2.3.1",
+    "com.sun.xml.bind.mvn:jaxb-parent:2.3.1"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-common-2.0.1.jar",
+   "bytes": 263146,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.common:wildfly-common:2.0.1",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://repository.jboss.org/licenses/apache-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-asn1-2.9.2.Final.jar",
+   "bytes": 37284,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-asn1:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-auth-2.9.2.Final.jar",
+   "bytes": 13497,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-auth:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-auth-server-2.9.2.Final.jar",
+   "bytes": 280172,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-auth-server:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-base-2.9.2.Final.jar",
+   "bytes": 31755,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-base:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-credential-2.9.2.Final.jar",
+   "bytes": 138728,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-credential:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-http-2.9.2.Final.jar",
+   "bytes": 34468,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-http:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-keystore-2.9.2.Final.jar",
+   "bytes": 48079,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-keystore:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-mechanism-2.9.2.Final.jar",
+   "bytes": 38659,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-mechanism:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-mechanism-digest-2.9.2.Final.jar",
+   "bytes": 12503,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-mechanism-digest:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-mechanism-gssapi-2.9.2.Final.jar",
+   "bytes": 17829,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-mechanism-gssapi:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-mechanism-oauth2-2.9.2.Final.jar",
+   "bytes": 9093,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-mechanism-oauth2:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-mechanism-scram-2.9.2.Final.jar",
+   "bytes": 25394,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-mechanism-scram:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-password-impl-2.9.2.Final.jar",
+   "bytes": 102736,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-password-impl:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-permission-2.9.2.Final.jar",
+   "bytes": 62898,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-permission:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-provider-util-2.9.2.Final.jar",
+   "bytes": 15218,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-provider-util:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-sasl-2.9.2.Final.jar",
+   "bytes": 164110,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-sasl:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-sasl-digest-2.9.2.Final.jar",
+   "bytes": 36642,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-sasl-digest:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-sasl-external-2.9.2.Final.jar",
+   "bytes": 11355,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-sasl-external:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-sasl-gs2-2.9.2.Final.jar",
+   "bytes": 24411,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-sasl-gs2:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-sasl-gssapi-2.9.2.Final.jar",
+   "bytes": 27798,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-sasl-gssapi:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-sasl-oauth2-2.9.2.Final.jar",
+   "bytes": 10674,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-sasl-oauth2:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-sasl-plain-2.9.2.Final.jar",
+   "bytes": 13323,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-sasl-plain:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-sasl-scram-2.9.2.Final.jar",
+   "bytes": 16472,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-sasl-scram:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-security-manager-action-2.9.2.Final.jar",
+   "bytes": 19439,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-security-manager-action:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-ssl-2.9.2.Final.jar",
+   "bytes": 174236,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-ssl:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-util-2.9.2.Final.jar",
+   "bytes": 35480,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-util:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-x500-2.9.2.Final.jar",
+   "bytes": 36779,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-x500:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-x500-cert-2.9.2.Final.jar",
+   "bytes": 68199,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-x500-cert:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/wildfly-elytron-x500-cert-util-2.9.2.Final.jar",
+   "bytes": 8035,
+   "license_files": [],
+   "bundle_license": null,
+   "vendor": "JBoss by Red Hat",
+   "gav": "org.wildfly.security:wildfly-elytron-x500-cert-util:2.9.2.Final",
+   "pom_licenses": [
+    {
+     "name": "Apache License 2.0",
+     "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": [
+    "org.wildfly.security:wildfly-elytron-parent:2.9.2.Final"
+   ]
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/xdb-23.26.1.0.0.jar",
+   "bytes": 131750,
+   "license_files": [
+    "META-INF/license.txt"
+   ],
+   "bundle_license": null,
+   "vendor": null,
+   "gav": "com.oracle.database.xml:xdb:23.26.1.0.0",
+   "pom_licenses": [
+    {
+     "name": "Oracle Free Use Terms and Conditions (FUTC)",
+     "url": "https://www.oracle.com/downloads/licenses/oracle-free-license.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/xmlparserv2-23.26.1.0.0.jar",
+   "bytes": 1949520,
+   "license_files": [
+    "META-INF/license.txt"
+   ],
+   "bundle_license": null,
+   "vendor": "Oracle",
+   "gav": "com.oracle.database.xml:xmlparserv2:23.26.1.0.0",
+   "pom_licenses": [
+    {
+     "name": "Oracle Free Use Terms and Conditions (FUTC)",
+     "url": "https://www.oracle.com/downloads/licenses/oracle-free-license.html"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  },
+  {
+   "kind": "jar",
+   "file": "collector/lib/zstd-jni-1.5.0-2.jar",
+   "bytes": 6762522,
+   "license_files": [],
+   "bundle_license": "https://opensource.org/licenses/BSD-2-Clause;description=BSD 2-Clause License",
+   "vendor": "com.github.luben",
+   "gav": "com.github.luben:zstd-jni:1.5.0-2",
+   "pom_licenses": [
+    {
+     "name": "BSD 2-Clause License",
+     "url": "https://opensource.org/licenses/BSD-2-Clause"
+    }
+   ],
+   "pom_source": "local-repo pom",
+   "pom_parent_chain": []
+  }
+ ],
+ "go": [
+  {
+   "kind": "go",
+   "module": "filippo.io/edwards25519",
+   "version": "v1.2.0",
+   "in": [
+    "verdandi-cdc.exe",
+    "verdandi-fanout.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "Copyright (c) 2009 The Go Authors. All rights reserved.",
+     "Redistribution and use in source and binary forms, with or without",
+     "modification, are permitted provided that the following conditions are",
+     "met:"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "github.com/coreos/go-semver",
+   "version": "v0.3.1",
+   "in": [
+    "verdandi-cdc.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "Apache License",
+     "Version 2.0, January 2004",
+     "http://www.apache.org/licenses/",
+     "TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION"
+    ],
+    "NOTICE": [
+     "CoreOS Project",
+     "Copyright 2018 CoreOS, Inc",
+     "This product includes software developed at CoreOS, Inc.",
+     "(http://www.coreos.com/)."
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "github.com/go-mysql-org/go-mysql",
+   "version": "v1.16.0",
+   "in": [
+    "verdandi-cdc.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "The MIT License (MIT)",
+     "Copyright (c) 2014 siddontang",
+     "Permission is hereby granted, free of charge, to any person obtaining a copy of",
+     "this software and associated documentation files (the \"Software\"), to deal in"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "github.com/go-sql-driver/mysql",
+   "version": "v1.10.1",
+   "in": [
+    "verdandi-cdc.exe",
+    "verdandi-fanout.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "Mozilla Public License Version 2.0",
+     "==================================",
+     "1. Definitions",
+     "--------------"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "github.com/goccy/go-json",
+   "version": "v0.10.6",
+   "in": [
+    "verdandi-cdc.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "MIT License",
+     "Copyright (c) 2020 Masaaki Goshima",
+     "Permission is hereby granted, free of charge, to any person obtaining a copy",
+     "of this software and associated documentation files (the \"Software\"), to deal"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "github.com/golang-sql/civil",
+   "version": "v0.0.0-20220223132316-b832511892a9",
+   "in": [
+    "verdandi-cdc.exe",
+    "verdandi-fanout.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "Apache License",
+     "Version 2.0, January 2004",
+     "http://www.apache.org/licenses/",
+     "TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "github.com/golang-sql/sqlexp",
+   "version": "v0.1.0",
+   "in": [
+    "verdandi-cdc.exe",
+    "verdandi-fanout.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "Copyright (c) 2017 The Go Authors. All rights reserved.",
+     "Redistribution and use in source and binary forms, with or without",
+     "modification, are permitted provided that the following conditions are",
+     "met:"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "github.com/google/uuid",
+   "version": "v1.6.0",
+   "in": [
+    "verdandi-cdc.exe",
+    "verdandi-fanout.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "Copyright (c) 2009,2014 Google Inc. All rights reserved.",
+     "Redistribution and use in source and binary forms, with or without",
+     "modification, are permitted provided that the following conditions are",
+     "met:"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "github.com/jackc/pgio",
+   "version": "v1.0.0",
+   "in": [
+    "verdandi-cdc.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "Copyright (c) 2019 Jack Christensen",
+     "MIT License",
+     "Permission is hereby granted, free of charge, to any person obtaining",
+     "a copy of this software and associated documentation files (the"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "github.com/jackc/pglogrepl",
+   "version": "v0.0.0-20261003132456-662581bb6bb6",
+   "in": [
+    "verdandi-cdc.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "Copyright (c) 2019 Jack Christensen",
+     "MIT License",
+     "Permission is hereby granted, free of charge, to any person obtaining",
+     "a copy of this software and associated documentation files (the"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "github.com/jackc/pgpassfile",
+   "version": "v1.0.0",
+   "in": [
+    "verdandi-cdc.exe",
+    "verdandi-fanout.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "Copyright (c) 2019 Jack Christensen",
+     "MIT License",
+     "Permission is hereby granted, free of charge, to any person obtaining",
+     "a copy of this software and associated documentation files (the"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "github.com/jackc/pgservicefile",
+   "version": "v0.0.0-20240606120523-5a60cdf6a761",
+   "in": [
+    "verdandi-cdc.exe",
+    "verdandi-fanout.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "Copyright (c) 2020 Jack Christensen",
+     "MIT License",
+     "Permission is hereby granted, free of charge, to any person obtaining",
+     "a copy of this software and associated documentation files (the"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "github.com/jackc/pgx/v5",
+   "version": "v5.7.6",
+   "in": [
+    "verdandi-fanout.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "Copyright (c) 2013-2021 Jack Christensen",
+     "MIT License",
+     "Permission is hereby granted, free of charge, to any person obtaining",
+     "a copy of this software and associated documentation files (the"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "github.com/jackc/pgx/v5",
+   "version": "v5.9.1",
+   "in": [
+    "verdandi-cdc.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "Copyright (c) 2013-2021 Jack Christensen",
+     "MIT License",
+     "Permission is hereby granted, free of charge, to any person obtaining",
+     "a copy of this software and associated documentation files (the"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "github.com/jackc/puddle/v2",
+   "version": "v2.2.2",
+   "in": [
+    "verdandi-cdc.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "Copyright (c) 2018 Jack Christensen",
+     "MIT License",
+     "Permission is hereby granted, free of charge, to any person obtaining",
+     "a copy of this software and associated documentation files (the"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "github.com/klauspost/compress",
+   "version": "v1.18.6",
+   "in": [
+    "verdandi-cdc.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "Copyright (c) 2012 The Go Authors. All rights reserved.",
+     "Copyright (c) 2019 Klaus Post. All rights reserved.",
+     "Redistribution and use in source and binary forms, with or without",
+     "modification, are permitted provided that the following conditions are"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "github.com/microsoft/go-mssqldb",
+   "version": "v1.11.2",
+   "in": [
+    "verdandi-cdc.exe",
+    "verdandi-fanout.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE.txt": [
+     "Copyright (c) 2012 The Go Authors. All rights reserved.",
+     "Copyright (c) Microsoft Corporation.",
+     "Redistribution and use in source and binary forms, with or without",
+     "modification, are permitted provided that the following conditions are"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "github.com/pingcap/errors",
+   "version": "v0.11.5-0.20260310054046-9c8b3586e4b2",
+   "in": [
+    "verdandi-cdc.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "Copyright (c) 2015, Dave Cheney <dave@cheney.net>",
+     "All rights reserved.",
+     "Redistribution and use in source and binary forms, with or without",
+     "modification, are permitted provided that the following conditions are met:"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "github.com/pingcap/log",
+   "version": "v1.1.1-0.20260227082333-572e590d08f1",
+   "in": [
+    "verdandi-cdc.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "Apache License",
+     "Version 2.0, January 2004",
+     "http://www.apache.org/licenses/",
+     "TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "github.com/pingcap/tidb/pkg/parser",
+   "version": "v0.0.0-20260504140133-511dba1dbe17",
+   "in": [
+    "verdandi-cdc.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "Apache License",
+     "Version 2.0, January 2004",
+     "http://www.apache.org/licenses/",
+     "TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "github.com/shopspring/decimal",
+   "version": "v1.4.0",
+   "in": [
+    "verdandi-cdc.exe",
+    "verdandi-fanout.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "The MIT License (MIT)",
+     "Copyright (c) 2015 Spring, Inc.",
+     "Permission is hereby granted, free of charge, to any person obtaining a copy",
+     "of this software and associated documentation files (the \"Software\"), to deal"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "github.com/sijms/go-ora/v2",
+   "version": "v2.9.0",
+   "in": [
+    "verdandi-cdc.exe",
+    "verdandi-fanout.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "MIT License",
+     "Copyright (c) 2020 Samy Sultan",
+     "Permission is hereby granted, free of charge, to any person obtaining a copy",
+     "of this software and associated documentation files (the \"Software\"), to deal"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "go.uber.org/atomic",
+   "version": "v1.11.0",
+   "in": [
+    "verdandi-cdc.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE.txt": [
+     "Copyright (c) 2016 Uber Technologies, Inc.",
+     "Permission is hereby granted, free of charge, to any person obtaining a copy",
+     "of this software and associated documentation files (the \"Software\"), to deal",
+     "in the Software without restriction, including without limitation the rights"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "go.uber.org/multierr",
+   "version": "v1.11.0",
+   "in": [
+    "verdandi-cdc.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE.txt": [
+     "Copyright (c) 2017-2021 Uber Technologies, Inc.",
+     "Permission is hereby granted, free of charge, to any person obtaining a copy",
+     "of this software and associated documentation files (the \"Software\"), to deal",
+     "in the Software without restriction, including without limitation the rights"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "go.uber.org/zap",
+   "version": "v1.28.0",
+   "in": [
+    "verdandi-cdc.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "Copyright (c) 2016-2024 Uber Technologies, Inc.",
+     "Permission is hereby granted, free of charge, to any person obtaining a copy",
+     "of this software and associated documentation files (the \"Software\"), to deal",
+     "in the Software without restriction, including without limitation the rights"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "golang.org/x/crypto",
+   "version": "v0.55.0",
+   "in": [
+    "verdandi-cdc.exe",
+    "verdandi-fanout.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "Copyright 2009 The Go Authors.",
+     "Redistribution and use in source and binary forms, with or without",
+     "modification, are permitted provided that the following conditions are",
+     "met:"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "golang.org/x/sync",
+   "version": "v0.22.0",
+   "in": [
+    "verdandi-cdc.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "Copyright 2009 The Go Authors.",
+     "Redistribution and use in source and binary forms, with or without",
+     "modification, are permitted provided that the following conditions are",
+     "met:"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "golang.org/x/text",
+   "version": "v0.41.0",
+   "in": [
+    "verdandi-cdc.exe",
+    "verdandi-fanout.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "Copyright 2009 The Go Authors.",
+     "Redistribution and use in source and binary forms, with or without",
+     "modification, are permitted provided that the following conditions are",
+     "met:"
+    ]
+   }
+  },
+  {
+   "kind": "go",
+   "module": "gopkg.in/natefinch/lumberjack.v2",
+   "version": "v2.2.1",
+   "in": [
+    "verdandi-cdc.exe"
+   ],
+   "module_dir_found": true,
+   "license_heads": {
+    "LICENSE": [
+     "The MIT License (MIT)",
+     "Copyright (c) 2014 Nate Finch",
+     "Permission is hereby granted, free of charge, to any person obtaining a copy",
+     "of this software and associated documentation files (the \"Software\"), to deal"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1732 @@
+{
+ "mode": "post-hoc descriptive, not registered; no verdict",
+ "units": 12,
+ "mechanism_by_condition": {
+  "C1": {
+   "primary_cores": {
+    "n": 12,
+    "median": 0.142,
+    "min": 0.14,
+    "max": 0.145
+   },
+   "backend_reads": {
+    "n": 12,
+    "median": 179784,
+    "min": 171723,
+    "max": 181065
+   },
+   "backend_evictions": {
+    "n": 12,
+    "median": 182053,
+    "min": 174048,
+    "max": 183390
+   },
+   "backend_writes": {
+    "n": 12,
+    "median": 29,
+    "min": 13,
+    "max": 76
+   },
+   "backend_hits": {
+    "n": 12,
+    "median": 4058719,
+    "min": 4041131,
+    "max": 4067181
+   },
+   "bgwriter_buffers_backend": {
+    "n": 12,
+    "median": 52391,
+    "min": 46031,
+    "max": 57498
+   },
+   "bgwriter_buffers_clean": {
+    "n": 12,
+    "median": 164429,
+    "min": 155166,
+    "max": 165306
+   },
+   "bgwriter_maxwritten_clean": {
+    "n": 12,
+    "median": 65,
+    "min": 47,
+    "max": 77
+   },
+   "bgwriter_buffers_checkpoint": {
+    "n": 12,
+    "median": 38137,
+    "min": 37750,
+    "max": 39188
+   },
+   "wal_MB": {
+    "n": 12,
+    "median": 793.9,
+    "min": 792.4,
+    "max": 795.7
+   },
+   "disk_write_MBps": {
+    "n": 12,
+    "median": 12.462,
+    "min": 11.862,
+    "max": 12.658
+   },
+   "disk_w_await_ms": {
+    "n": 12,
+    "median": 3.921,
+    "min": 3.411,
+    "max": 5.786
+   }
+  },
+  "C2D": {
+   "primary_cores": {
+    "n": 12,
+    "median": 0.173,
+    "min": 0.163,
+    "max": 0.18
+   },
+   "backend_reads": {
+    "n": 12,
+    "median": 180467,
+    "min": 172004,
+    "max": 181833
+   },
+   "backend_evictions": {
+    "n": 12,
+    "median": 182736,
+    "min": 174296,
+    "max": 184121
+   },
+   "backend_writes": {
+    "n": 12,
+    "median": 42,
+    "min": 10,
+    "max": 66
+   },
+   "backend_hits": {
+    "n": 12,
+    "median": 4057126,
+    "min": 4046335,
+    "max": 4063504
+   },
+   "bgwriter_buffers_backend": {
+    "n": 12,
+    "median": 52666,
+    "min": 51362,
+    "max": 61868
+   },
+   "bgwriter_buffers_clean": {
+    "n": 12,
+    "median": 164933,
+    "min": 155874,
+    "max": 167205
+   },
+   "bgwriter_maxwritten_clean": {
+    "n": 12,
+    "median": 64,
+    "min": 37,
+    "max": 92
+   },
+   "bgwriter_buffers_checkpoint": {
+    "n": 12,
+    "median": 40741,
+    "min": 40600,
+    "max": 41413
+   },
+   "wal_MB": {
+    "n": 12,
+    "median": 793.0,
+    "min": 791.7,
+    "max": 794.3
+   },
+   "disk_write_MBps": {
+    "n": 12,
+    "median": 12.259,
+    "min": 11.842,
+    "max": 12.527
+   },
+   "disk_w_await_ms": {
+    "n": 12,
+    "median": 3.087,
+    "min": 2.822,
+    "max": 6.183
+   }
+  },
+  "C2DR": {
+   "primary_cores": {
+    "n": 12,
+    "median": 0.286,
+    "min": 0.274,
+    "max": 0.313
+   },
+   "backend_reads": {
+    "n": 12,
+    "median": 3206586,
+    "min": 3156862,
+    "max": 3242346
+   },
+   "backend_evictions": {
+    "n": 12,
+    "median": 3208869,
+    "min": 3159168,
+    "max": 3244610
+   },
+   "backend_writes": {
+    "n": 12,
+    "median": 511469,
+    "min": 507104,
+    "max": 515464
+   },
+   "backend_hits": {
+    "n": 12,
+    "median": 14119306,
+    "min": 14049419,
+    "max": 14155619
+   },
+   "bgwriter_buffers_backend": {
+    "n": 12,
+    "median": 541738,
+    "min": 532511,
+    "max": 545198
+   },
+   "bgwriter_buffers_clean": {
+    "n": 12,
+    "median": 296200,
+    "min": 296200,
+    "max": 296300
+   },
+   "bgwriter_maxwritten_clean": {
+    "n": 12,
+    "median": 2962,
+    "min": 2962,
+    "max": 2963
+   },
+   "bgwriter_buffers_checkpoint": {
+    "n": 12,
+    "median": 1965,
+    "min": 1847,
+    "max": 2218
+   },
+   "wal_MB": {
+    "n": 12,
+    "median": 802.1,
+    "min": 800.1,
+    "max": 803.1
+   },
+   "disk_write_MBps": {
+    "n": 12,
+    "median": 17.655,
+    "min": 17.426,
+    "max": 17.984
+   },
+   "disk_w_await_ms": {
+    "n": 12,
+    "median": 9.894,
+    "min": 8.494,
+    "max": 12.666
+   }
+  }
+ },
+ "latency_by_condition": {
+  "C1": {
+   "p50_ms": {
+    "n": 12,
+    "median": 4.026,
+    "min": 3.896,
+    "max": 4.277
+   },
+   "p99_ms": {
+    "n": 12,
+    "median": 12.355,
+    "min": 11.067,
+    "max": 14.053
+   },
+   "p999_ms": {
+    "n": 12,
+    "median": 116.422,
+    "min": 102.531,
+    "max": 147.546
+   }
+  },
+  "C2D": {
+   "p50_ms": {
+    "n": 12,
+    "median": 4.176,
+    "min": 3.972,
+    "max": 4.423
+   },
+   "p99_ms": {
+    "n": 12,
+    "median": 12.289,
+    "min": 10.784,
+    "max": 17.845
+   },
+   "p999_ms": {
+    "n": 12,
+    "median": 122.966,
+    "min": 108.862,
+    "max": 346.478
+   }
+  },
+  "C2DR": {
+   "p50_ms": {
+    "n": 12,
+    "median": 4.252,
+    "min": 3.96,
+    "max": 4.58
+   },
+   "p99_ms": {
+    "n": 12,
+    "median": 23.279,
+    "min": 18.969,
+    "max": 34.071
+   },
+   "p999_ms": {
+    "n": 12,
+    "median": 139.509,
+    "min": 119.774,
+    "max": 252.825
+   }
+  }
+ },
+ "chunk_aligned_C2DR": {
+  "duty": {
+   "n": 12,
+   "median": 0.1304,
+   "min": 0.1284,
+   "max": 0.1389
+  },
+  "chunks": {
+   "n": 12,
+   "median": 2615,
+   "min": 2587,
+   "max": 2619
+  },
+  "during.n": {
+   "n": 12,
+   "median": 18721,
+   "min": 18499,
+   "max": 20081
+  },
+  "during.p50_ms": {
+   "n": 12,
+   "median": 4.591,
+   "min": 4.357,
+   "max": 5.043
+  },
+  "during.p99_ms": {
+   "n": 12,
+   "median": 43.189,
+   "min": 22.74,
+   "max": 56.781
+  },
+  "after_200ms.p99_ms": {
+   "n": 12,
+   "median": 20.203,
+   "min": 17.022,
+   "max": 30.605
+  },
+  "other.n": {
+   "n": 12,
+   "median": 447,
+   "min": 392,
+   "max": 487
+  },
+  "outside.n": {
+   "n": 12,
+   "median": 125172,
+   "min": 124286,
+   "max": 125912
+  },
+  "outside.p50_ms": {
+   "n": 12,
+   "median": 4.199,
+   "min": 3.907,
+   "max": 4.546
+  },
+  "outside.p99_ms": {
+   "n": 12,
+   "median": 20.295,
+   "min": 17.103,
+   "max": 30.605
+  },
+  "top1pct_share_during": {
+   "n": 12,
+   "median": 0.202,
+   "min": 0.151,
+   "max": 0.231
+  }
+ },
+ "paired": {
+  "C2DR-C1 p99.9": {
+   "n": 12,
+   "hl": 24.925,
+   "ci95": [
+    13.838,
+    69.223
+   ],
+   "min": -7.036,
+   "max": 132.253
+  },
+  "C2DR during-chunk p99 - C1 p99": {
+   "n": 12,
+   "hl": 30.812,
+   "ci95": [
+    24.014,
+    37.358
+   ],
+   "min": 11.673,
+   "max": 43.249
+  },
+  "C2DR outside-chunk p99 - C1 p99": {
+   "n": 12,
+   "hl": 7.824,
+   "ci95": [
+    6.511,
+    11.597
+   ],
+   "min": 5.073,
+   "max": 18.25
+  },
+  "C2DR during-chunk p50 - C1 p50": {
+   "n": 12,
+   "hl": 0.573,
+   "ci95": [
+    0.442,
+    0.703
+   ],
+   "min": 0.24,
+   "max": 0.909
+  },
+  "C2DR outside-chunk p50 - C1 p50": {
+   "n": 12,
+   "hl": 0.127,
+   "ci95": [
+    0.014,
+    0.289
+   ],
+   "min": -0.123,
+   "max": 0.626
+  },
+  "C2DR-C1 primary_cores": {
+   "n": 12,
+   "hl": 0.143,
+   "ci95": [
+    0.139,
+    0.149
+   ],
+   "min": 0.13,
+   "max": 0.173
+  },
+  "C2DR-C1 backend_reads": {
+   "n": 12,
+   "hl": 3021278.75,
+   "ci95": [
+    3002855.5,
+    3036792.5
+   ],
+   "min": 2977078,
+   "max": 3062097
+  },
+  "C2DR-C1 backend_evictions": {
+   "n": 12,
+   "hl": 3021297.0,
+   "ci95": [
+    3002858.5,
+    3036789.0
+   ],
+   "min": 2977115,
+   "max": 3062092
+  },
+  "C2DR-C1 backend_writes": {
+   "n": 12,
+   "hl": 511470.0,
+   "ci95": [
+    510266.0,
+    512963.0
+   ],
+   "min": 507064,
+   "max": 515435
+  },
+  "C2DR-C1 backend_hits": {
+   "n": 12,
+   "hl": 10064533.25,
+   "ci95": [
+    10044787.0,
+    10078740.0
+   ],
+   "min": 9998020,
+   "max": 10092974
+  },
+  "C2DR-C1 bgwriter_buffers_backend": {
+   "n": 12,
+   "hl": 488423.0,
+   "ci95": [
+    483255.0,
+    491350.0
+   ],
+   "min": 475837,
+   "max": 495707
+  },
+  "C2DR-C1 bgwriter_buffers_clean": {
+   "n": 12,
+   "hl": 131941.5,
+   "ci95": [
+    131389.5,
+    132722.0
+   ],
+   "min": 130894,
+   "max": 141034
+  },
+  "C2DR-C1 bgwriter_maxwritten_clean": {
+   "n": 12,
+   "hl": 2898.0,
+   "ci95": [
+    2893.0,
+    2904.5
+   ],
+   "min": 2885,
+   "max": 2915
+  },
+  "C2DR-C1 bgwriter_buffers_checkpoint": {
+   "n": 12,
+   "hl": -36101.75,
+   "ci95": [
+    -36356.0,
+    -35963.0
+   ],
+   "min": -37192,
+   "max": -35857
+  },
+  "C2DR-C1 wal_MB": {
+   "n": 12,
+   "hl": 7.85,
+   "ci95": [
+    7.35,
+    8.4
+   ],
+   "min": 6.9,
+   "max": 9.2
+  },
+  "C2DR-C1 disk_write_MBps": {
+   "n": 12,
+   "hl": 5.258,
+   "ci95": [
+    5.057,
+    5.543
+   ],
+   "min": 4.917,
+   "max": 6.122
+  },
+  "C2DR-C1 disk_w_await_ms": {
+   "n": 12,
+   "hl": 5.497,
+   "ci95": [
+    4.86,
+    6.455
+   ],
+   "min": 4.108,
+   "max": 8.885
+  }
+ },
+ "per_unit": {
+  "R00": {
+   "C1": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.141,
+     "backend_reads": 180249,
+     "backend_evictions": 182518,
+     "backend_writes": 29,
+     "backend_hits": 4047736,
+     "bgwriter_buffers_backend": 52917,
+     "bgwriter_buffers_clean": 163798,
+     "bgwriter_maxwritten_clean": 77,
+     "bgwriter_buffers_checkpoint": 37750,
+     "wal_MB": 795.6,
+     "disk": "sdc",
+     "disk_write_MBps": 12.462,
+     "disk_w_await_ms": 4.271
+    },
+    "latency": {
+     "writes": 143769,
+     "p50_ms": 4.196,
+     "p99_ms": 12.97,
+     "p999_ms": 117.318
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R00-s0-try0/0-C1"
+   },
+   "C2DR": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.276,
+     "backend_reads": 3242346,
+     "backend_evictions": 3244610,
+     "backend_writes": 515464,
+     "backend_hits": 14096318,
+     "bgwriter_buffers_backend": 542604,
+     "bgwriter_buffers_clean": 296200,
+     "bgwriter_maxwritten_clean": 2962,
+     "bgwriter_buffers_checkpoint": 1893,
+     "wal_MB": 803.1,
+     "disk": "sdc",
+     "disk_write_MBps": 17.426,
+     "disk_w_await_ms": 9.048
+    },
+    "latency": {
+     "writes": 144170,
+     "p50_ms": 4.26,
+     "p99_ms": 23.279,
+     "p999_ms": 140.47,
+     "chunks": 2619,
+     "duty": 0.1284,
+     "during": {
+      "n": 18671,
+      "p50_ms": 4.693,
+      "p99_ms": 41.279
+     },
+     "after_200ms": {
+      "n": 125072,
+      "p50_ms": 4.203,
+      "p99_ms": 20.957
+     },
+     "other": {
+      "n": 427,
+      "p50_ms": 4.252,
+      "p99_ms": 20.228
+     },
+     "outside": {
+      "n": 125499,
+      "p50_ms": 4.203,
+      "p99_ms": 20.957
+     },
+     "top1pct_share_during": 0.184
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R00-s0-try0/1-C2DR"
+   },
+   "C2D": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.174,
+     "backend_reads": 181746,
+     "backend_evictions": 184058,
+     "backend_writes": 25,
+     "backend_hits": 4058438,
+     "bgwriter_buffers_backend": 53334,
+     "bgwriter_buffers_clean": 165434,
+     "bgwriter_maxwritten_clean": 59,
+     "bgwriter_buffers_checkpoint": 40668,
+     "wal_MB": 794.3,
+     "disk": "sdc",
+     "disk_write_MBps": 12.495,
+     "disk_w_await_ms": 4.007
+    },
+    "latency": {
+     "writes": 144224,
+     "p50_ms": 4.232,
+     "p99_ms": 11.646,
+     "p999_ms": 127.179
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R00-s0-try0/2-C2D"
+   }
+  },
+  "R01": {
+   "C1": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.14,
+     "backend_reads": 179112,
+     "backend_evictions": 181414,
+     "backend_writes": 19,
+     "backend_hits": 4041680,
+     "bgwriter_buffers_backend": 54982,
+     "bgwriter_buffers_clean": 164005,
+     "bgwriter_maxwritten_clean": 75,
+     "bgwriter_buffers_checkpoint": 38137,
+     "wal_MB": 793.4,
+     "disk": "sdc",
+     "disk_write_MBps": 12.594,
+     "disk_w_await_ms": 5.786
+    },
+    "latency": {
+     "writes": 144105,
+     "p50_ms": 4.003,
+     "p99_ms": 12.446,
+     "p999_ms": 147.546
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R01-s0-try0/0-C1"
+   },
+   "C2DR": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.282,
+     "backend_reads": 3207745,
+     "backend_evictions": 3210016,
+     "backend_writes": 510290,
+     "backend_hits": 14115073,
+     "bgwriter_buffers_backend": 532511,
+     "bgwriter_buffers_clean": 296300,
+     "bgwriter_maxwritten_clean": 2963,
+     "bgwriter_buffers_checkpoint": 2214,
+     "wal_MB": 800.3,
+     "disk": "sdc",
+     "disk_write_MBps": 17.511,
+     "disk_w_await_ms": 9.894
+    },
+    "latency": {
+     "writes": 143595,
+     "p50_ms": 4.261,
+     "p99_ms": 24.263,
+     "p999_ms": 140.51,
+     "chunks": 2613,
+     "duty": 0.1304,
+     "during": {
+      "n": 18738,
+      "p50_ms": 4.705,
+      "p99_ms": 51.64
+     },
+     "after_200ms": {
+      "n": 124413,
+      "p50_ms": 4.201,
+      "p99_ms": 20.203
+     },
+     "other": {
+      "n": 444,
+      "p50_ms": 4.371,
+      "p99_ms": 68.285
+     },
+     "outside": {
+      "n": 124857,
+      "p50_ms": 4.201,
+      "p99_ms": 20.395
+     },
+     "top1pct_share_during": 0.211
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R01-s0-try0/1-C2DR"
+   },
+   "C2D": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.166,
+     "backend_reads": 180237,
+     "backend_evictions": 182524,
+     "backend_writes": 62,
+     "backend_hits": 4060519,
+     "bgwriter_buffers_backend": 52666,
+     "bgwriter_buffers_clean": 164662,
+     "bgwriter_maxwritten_clean": 61,
+     "bgwriter_buffers_checkpoint": 41024,
+     "wal_MB": 793.0,
+     "disk": "sdc",
+     "disk_write_MBps": 12.527,
+     "disk_w_await_ms": 3.111
+    },
+    "latency": {
+     "writes": 144364,
+     "p50_ms": 3.972,
+     "p99_ms": 11.539,
+     "p999_ms": 108.862
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R01-s0-try0/2-C2D"
+   }
+  },
+  "R02": {
+   "C2DR": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.274,
+     "backend_reads": 3195687,
+     "backend_evictions": 3198048,
+     "backend_writes": 510289,
+     "backend_hits": 14155619,
+     "bgwriter_buffers_backend": 541557,
+     "bgwriter_buffers_clean": 296200,
+     "bgwriter_maxwritten_clean": 2962,
+     "bgwriter_buffers_checkpoint": 1965,
+     "wal_MB": 802.1,
+     "disk": "sdc",
+     "disk_write_MBps": 17.513,
+     "disk_w_await_ms": 9.258
+    },
+    "latency": {
+     "writes": 144448,
+     "p50_ms": 4.252,
+     "p99_ms": 19.693,
+     "p999_ms": 136.355,
+     "chunks": 2618,
+     "duty": 0.1288,
+     "during": {
+      "n": 18536,
+      "p50_ms": 4.645,
+      "p99_ms": 47.372
+     },
+     "after_200ms": {
+      "n": 125487,
+      "p50_ms": 4.199,
+      "p99_ms": 17.022
+     },
+     "other": {
+      "n": 425,
+      "p50_ms": 4.328,
+      "p99_ms": 64.181
+     },
+     "outside": {
+      "n": 125912,
+      "p50_ms": 4.199,
+      "p99_ms": 17.103
+     },
+     "top1pct_share_during": 0.221
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R02-s0-try0/0-C2DR"
+   },
+   "C1": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.144,
+     "backend_reads": 180374,
+     "backend_evictions": 182697,
+     "backend_writes": 23,
+     "backend_hits": 4064065,
+     "bgwriter_buffers_backend": 52576,
+     "bgwriter_buffers_clean": 164976,
+     "bgwriter_maxwritten_clean": 69,
+     "bgwriter_buffers_checkpoint": 38397,
+     "wal_MB": 794.9,
+     "disk": "sdc",
+     "disk_write_MBps": 12.552,
+     "disk_w_await_ms": 4.125
+    },
+    "latency": {
+     "writes": 144399,
+     "p50_ms": 3.91,
+     "p99_ms": 11.549,
+     "p999_ms": 113.317
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R02-s0-try0/1-C1"
+   },
+   "C2D": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.174,
+     "backend_reads": 180723,
+     "backend_evictions": 183001,
+     "backend_writes": 11,
+     "backend_hits": 4055181,
+     "bgwriter_buffers_backend": 52502,
+     "bgwriter_buffers_clean": 165459,
+     "bgwriter_maxwritten_clean": 92,
+     "bgwriter_buffers_checkpoint": 40710,
+     "wal_MB": 792.8,
+     "disk": "sdc",
+     "disk_write_MBps": 12.142,
+     "disk_w_await_ms": 6.183
+    },
+    "latency": {
+     "writes": 144053,
+     "p50_ms": 4.423,
+     "p99_ms": 17.845,
+     "p999_ms": 346.478
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R02-s0-try0/2-C2D"
+   }
+  },
+  "R03": {
+   "C2D": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.166,
+     "backend_reads": 181833,
+     "backend_evictions": 184121,
+     "backend_writes": 31,
+     "backend_hits": 4057126,
+     "bgwriter_buffers_backend": 61868,
+     "bgwriter_buffers_clean": 167022,
+     "bgwriter_maxwritten_clean": 76,
+     "bgwriter_buffers_checkpoint": 40802,
+     "wal_MB": 793.7,
+     "disk": "sdc",
+     "disk_write_MBps": 12.198,
+     "disk_w_await_ms": 3.087
+    },
+    "latency": {
+     "writes": 143768,
+     "p50_ms": 4.173,
+     "p99_ms": 12.899,
+     "p999_ms": 121.379
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R03-s0-try0/0-C2D"
+   },
+   "C1": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.141,
+     "backend_reads": 179745,
+     "backend_evictions": 182009,
+     "backend_writes": 52,
+     "backend_hits": 4041131,
+     "bgwriter_buffers_backend": 52391,
+     "bgwriter_buffers_clean": 164429,
+     "bgwriter_maxwritten_clean": 63,
+     "bgwriter_buffers_checkpoint": 38216,
+     "wal_MB": 793.4,
+     "disk": "sdc",
+     "disk_write_MBps": 12.409,
+     "disk_w_await_ms": 3.781
+    },
+    "latency": {
+     "writes": 143779,
+     "p50_ms": 3.914,
+     "p99_ms": 12.355,
+     "p999_ms": 120.572
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R03-s0-try0/1-C1"
+   },
+   "C2DR": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.282,
+     "backend_reads": 3207423,
+     "backend_evictions": 3209740,
+     "backend_writes": 511886,
+     "backend_hits": 14134105,
+     "bgwriter_buffers_backend": 542138,
+     "bgwriter_buffers_clean": 296200,
+     "bgwriter_maxwritten_clean": 2962,
+     "bgwriter_buffers_checkpoint": 1936,
+     "wal_MB": 801.8,
+     "disk": "sdc",
+     "disk_write_MBps": 17.563,
+     "disk_w_await_ms": 12.666
+    },
+    "latency": {
+     "writes": 143777,
+     "p50_ms": 4.301,
+     "p99_ms": 34.071,
+     "p999_ms": 252.825,
+     "chunks": 2615,
+     "duty": 0.1298,
+     "during": {
+      "n": 18721,
+      "p50_ms": 4.59,
+      "p99_ms": 48.379
+     },
+     "after_200ms": {
+      "n": 124600,
+      "p50_ms": 4.26,
+      "p99_ms": 30.605
+     },
+     "other": {
+      "n": 456,
+      "p50_ms": 4.292,
+      "p99_ms": 20.985
+     },
+     "outside": {
+      "n": 125056,
+      "p50_ms": 4.261,
+      "p99_ms": 30.605
+     },
+     "top1pct_share_during": 0.166
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R03-s0-try0/2-C2DR"
+   }
+  },
+  "R04": {
+   "C2DR": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.286,
+     "backend_reads": 3166413,
+     "backend_evictions": 3168712,
+     "backend_writes": 509897,
+     "backend_hits": 14133360,
+     "bgwriter_buffers_backend": 536760,
+     "bgwriter_buffers_clean": 296200,
+     "bgwriter_maxwritten_clean": 2962,
+     "bgwriter_buffers_checkpoint": 1937,
+     "wal_MB": 801.7,
+     "disk": "sdc",
+     "disk_write_MBps": 17.773,
+     "disk_w_await_ms": 10.364
+    },
+    "latency": {
+     "writes": 144047,
+     "p50_ms": 4.136,
+     "p99_ms": 25.112,
+     "p999_ms": 130.26,
+     "chunks": 2606,
+     "duty": 0.1328,
+     "during": {
+      "n": 19066,
+      "p50_ms": 4.454,
+      "p99_ms": 36.496
+     },
+     "after_200ms": {
+      "n": 124534,
+      "p50_ms": 4.092,
+      "p99_ms": 23.64
+     },
+     "other": {
+      "n": 447,
+      "p50_ms": 3.974,
+      "p99_ms": 18.821
+     },
+     "outside": {
+      "n": 124981,
+      "p50_ms": 4.091,
+      "p99_ms": 23.619
+     },
+     "top1pct_share_during": 0.157
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R04-s0-try0/0-C2DR"
+   },
+   "C1": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.143,
+     "backend_reads": 178561,
+     "backend_evictions": 180848,
+     "backend_writes": 28,
+     "backend_hits": 4064455,
+     "bgwriter_buffers_backend": 51706,
+     "bgwriter_buffers_clean": 164045,
+     "bgwriter_maxwritten_clean": 47,
+     "bgwriter_buffers_checkpoint": 37900,
+     "wal_MB": 793.1,
+     "disk": "sdc",
+     "disk_write_MBps": 12.592,
+     "disk_w_await_ms": 4.474
+    },
+    "latency": {
+     "writes": 144204,
+     "p50_ms": 4.214,
+     "p99_ms": 14.053,
+     "p999_ms": 116.422
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R04-s0-try0/1-C1"
+   },
+   "C2D": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.173,
+     "backend_reads": 179355,
+     "backend_evictions": 181642,
+     "backend_writes": 52,
+     "backend_hits": 4063504,
+     "bgwriter_buffers_backend": 52071,
+     "bgwriter_buffers_clean": 162748,
+     "bgwriter_maxwritten_clean": 64,
+     "bgwriter_buffers_checkpoint": 40777,
+     "wal_MB": 792.2,
+     "disk": "sdc",
+     "disk_write_MBps": 12.16,
+     "disk_w_await_ms": 2.98
+    },
+    "latency": {
+     "writes": 144360,
+     "p50_ms": 4.111,
+     "p99_ms": 12.289,
+     "p999_ms": 125.691
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R04-s0-try0/2-C2D"
+   }
+  },
+  "R05": {
+   "C2D": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.163,
+     "backend_reads": 179767,
+     "backend_evictions": 182029,
+     "backend_writes": 32,
+     "backend_hits": 4046335,
+     "bgwriter_buffers_backend": 52097,
+     "bgwriter_buffers_clean": 163115,
+     "bgwriter_maxwritten_clean": 64,
+     "bgwriter_buffers_checkpoint": 40661,
+     "wal_MB": 791.9,
+     "disk": "sdc",
+     "disk_write_MBps": 12.16,
+     "disk_w_await_ms": 3.059
+    },
+    "latency": {
+     "writes": 143899,
+     "p50_ms": 4.067,
+     "p99_ms": 11.635,
+     "p999_ms": 122.966
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R05-s0-try0/0-C2D"
+   },
+   "C2DR": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.287,
+     "backend_reads": 3182390,
+     "backend_evictions": 3184702,
+     "backend_writes": 511469,
+     "backend_hits": 14119306,
+     "bgwriter_buffers_backend": 541738,
+     "bgwriter_buffers_clean": 296200,
+     "bgwriter_maxwritten_clean": 2962,
+     "bgwriter_buffers_checkpoint": 1931,
+     "wal_MB": 802.4,
+     "disk": "sdc",
+     "disk_write_MBps": 17.818,
+     "disk_w_await_ms": 8.494
+    },
+    "latency": {
+     "writes": 143948,
+     "p50_ms": 4.079,
+     "p99_ms": 20.477,
+     "p999_ms": 119.774,
+     "chunks": 2613,
+     "duty": 0.1307,
+     "during": {
+      "n": 18988,
+      "p50_ms": 4.376,
+      "p99_ms": 22.74
+     },
+     "after_200ms": {
+      "n": 124568,
+      "p50_ms": 4.04,
+      "p99_ms": 19.835
+     },
+     "other": {
+      "n": 392,
+      "p50_ms": 4.043,
+      "p99_ms": 20.445
+     },
+     "outside": {
+      "n": 124960,
+      "p50_ms": 4.04,
+      "p99_ms": 19.835
+     },
+     "top1pct_share_during": 0.151
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R05-s0-try0/1-C2DR"
+   },
+   "C1": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.14,
+     "backend_reads": 179910,
+     "backend_evictions": 182201,
+     "backend_writes": 60,
+     "backend_hits": 4058719,
+     "bgwriter_buffers_backend": 46031,
+     "bgwriter_buffers_clean": 164096,
+     "bgwriter_maxwritten_clean": 68,
+     "bgwriter_buffers_checkpoint": 38040,
+     "wal_MB": 793.7,
+     "disk": "sdc",
+     "disk_write_MBps": 12.294,
+     "disk_w_await_ms": 3.811
+    },
+    "latency": {
+     "writes": 144241,
+     "p50_ms": 4.026,
+     "p99_ms": 11.067,
+     "p999_ms": 113.581
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R05-s0-try0/2-C1"
+   }
+  },
+  "R06": {
+   "C1": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.145,
+     "backend_reads": 181065,
+     "backend_evictions": 183390,
+     "backend_writes": 13,
+     "backend_hits": 4067181,
+     "bgwriter_buffers_backend": 52336,
+     "bgwriter_buffers_clean": 165292,
+     "bgwriter_maxwritten_clean": 65,
+     "bgwriter_buffers_checkpoint": 37818,
+     "wal_MB": 795.7,
+     "disk": "sdc",
+     "disk_write_MBps": 12.427,
+     "disk_w_await_ms": 3.921
+    },
+    "latency": {
+     "writes": 144373,
+     "p50_ms": 3.92,
+     "p99_ms": 11.679,
+     "p999_ms": 107.271
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R06-s0-try0/0-C1"
+   },
+   "C2D": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.165,
+     "backend_reads": 181390,
+     "backend_evictions": 183699,
+     "backend_writes": 49,
+     "backend_hits": 4047817,
+     "bgwriter_buffers_backend": 52695,
+     "bgwriter_buffers_clean": 165510,
+     "bgwriter_maxwritten_clean": 71,
+     "bgwriter_buffers_checkpoint": 40600,
+     "wal_MB": 794.1,
+     "disk": "sdc",
+     "disk_write_MBps": 12.233,
+     "disk_w_await_ms": 2.945
+    },
+    "latency": {
+     "writes": 144121,
+     "p50_ms": 4.258,
+     "p99_ms": 13.036,
+     "p999_ms": 118.215
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R06-s0-try0/1-C2D"
+   },
+   "C2DR": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.28,
+     "backend_reads": 3220709,
+     "backend_evictions": 3222995,
+     "backend_writes": 512738,
+     "backend_hits": 14113006,
+     "bgwriter_buffers_backend": 533917,
+     "bgwriter_buffers_clean": 296300,
+     "bgwriter_maxwritten_clean": 2963,
+     "bgwriter_buffers_checkpoint": 1847,
+     "wal_MB": 802.7,
+     "disk": "sdc",
+     "disk_write_MBps": 17.58,
+     "disk_w_await_ms": 8.781
+    },
+    "latency": {
+     "writes": 143700,
+     "p50_ms": 4.58,
+     "p99_ms": 21.048,
+     "p999_ms": 129.501,
+     "chunks": 2616,
+     "duty": 0.1297,
+     "during": {
+      "n": 18528,
+      "p50_ms": 4.829,
+      "p99_ms": 43.189
+     },
+     "after_200ms": {
+      "n": 124744,
+      "p50_ms": 4.545,
+      "p99_ms": 18.473
+     },
+     "other": {
+      "n": 428,
+      "p50_ms": 4.859,
+      "p99_ms": 33.168
+     },
+     "outside": {
+      "n": 125172,
+      "p50_ms": 4.546,
+      "p99_ms": 18.593
+     },
+     "top1pct_share_during": 0.207
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R06-s0-try0/2-C2DR"
+   }
+  },
+  "R07": {
+   "C1": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.142,
+     "backend_reads": 171723,
+     "backend_evictions": 174048,
+     "backend_writes": 40,
+     "backend_hits": 4050878,
+     "bgwriter_buffers_backend": 57498,
+     "bgwriter_buffers_clean": 155166,
+     "bgwriter_maxwritten_clean": 55,
+     "bgwriter_buffers_checkpoint": 39188,
+     "wal_MB": 792.4,
+     "disk": "sdc",
+     "disk_write_MBps": 11.862,
+     "disk_w_await_ms": 3.676
+    },
+    "latency": {
+     "writes": 143696,
+     "p50_ms": 4.04,
+     "p99_ms": 13.307,
+     "p999_ms": 110.04
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R07-s0-try1/0-C1"
+   },
+   "C2D": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.172,
+     "backend_reads": 172004,
+     "backend_evictions": 174296,
+     "backend_writes": 10,
+     "backend_hits": 4047635,
+     "bgwriter_buffers_backend": 51362,
+     "bgwriter_buffers_clean": 155874,
+     "bgwriter_maxwritten_clean": 37,
+     "bgwriter_buffers_checkpoint": 41413,
+     "wal_MB": 791.7,
+     "disk": "sdc",
+     "disk_write_MBps": 11.842,
+     "disk_w_await_ms": 3.197
+    },
+    "latency": {
+     "writes": 143941,
+     "p50_ms": 4.197,
+     "p99_ms": 10.784,
+     "p999_ms": 115.15
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R07-s0-try1/1-C2D"
+   },
+   "C2DR": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.29,
+     "backend_reads": 3217630,
+     "backend_evictions": 3219895,
+     "backend_writes": 507104,
+     "backend_hits": 14089874,
+     "bgwriter_buffers_backend": 533335,
+     "bgwriter_buffers_clean": 296200,
+     "bgwriter_maxwritten_clean": 2962,
+     "bgwriter_buffers_checkpoint": 1996,
+     "wal_MB": 800.1,
+     "disk": "sdc",
+     "disk_write_MBps": 17.984,
+     "disk_w_await_ms": 8.601
+    },
+    "latency": {
+     "writes": 144000,
+     "p50_ms": 4.211,
+     "p99_ms": 23.634,
+     "p999_ms": 135.773,
+     "chunks": 2615,
+     "duty": 0.1298,
+     "during": {
+      "n": 18679,
+      "p50_ms": 4.534,
+      "p99_ms": 41.128
+     },
+     "after_200ms": {
+      "n": 124865,
+      "p50_ms": 4.168,
+      "p99_ms": 20.277
+     },
+     "other": {
+      "n": 456,
+      "p50_ms": 4.207,
+      "p99_ms": 48.263
+     },
+     "outside": {
+      "n": 125321,
+      "p50_ms": 4.168,
+      "p99_ms": 20.295
+     },
+     "top1pct_share_during": 0.213
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R07-s0-try1/2-C2DR"
+   }
+  },
+  "R08": {
+   "C2DR": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.291,
+     "backend_reads": 3189936,
+     "backend_evictions": 3192232,
+     "backend_writes": 511131,
+     "backend_hits": 14143956,
+     "bgwriter_buffers_backend": 543442,
+     "bgwriter_buffers_clean": 296300,
+     "bgwriter_maxwritten_clean": 2963,
+     "bgwriter_buffers_checkpoint": 2077,
+     "wal_MB": 801.4,
+     "disk": "sdc",
+     "disk_write_MBps": 17.984,
+     "disk_w_await_ms": 9.965
+    },
+    "latency": {
+     "writes": 144130,
+     "p50_ms": 4.022,
+     "p99_ms": 18.969,
+     "p999_ms": 131.012,
+     "chunks": 2614,
+     "duty": 0.1305,
+     "during": {
+      "n": 18667,
+      "p50_ms": 4.429,
+      "p99_ms": 32.154
+     },
+     "after_200ms": {
+      "n": 125041,
+      "p50_ms": 3.967,
+      "p99_ms": 17.862
+     },
+     "other": {
+      "n": 422,
+      "p50_ms": 4.201,
+      "p99_ms": 40.165
+     },
+     "outside": {
+      "n": 125463,
+      "p50_ms": 3.967,
+      "p99_ms": 17.995
+     },
+     "top1pct_share_during": 0.17
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R08-s0-try0/0-C2DR"
+   },
+   "C2D": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.175,
+     "backend_reads": 178984,
+     "backend_evictions": 181275,
+     "backend_writes": 63,
+     "backend_hits": 4061993,
+     "bgwriter_buffers_backend": 58454,
+     "bgwriter_buffers_clean": 164053,
+     "bgwriter_maxwritten_clean": 62,
+     "bgwriter_buffers_checkpoint": 40739,
+     "wal_MB": 791.9,
+     "disk": "sdc",
+     "disk_write_MBps": 12.372,
+     "disk_w_await_ms": 2.895
+    },
+    "latency": {
+     "writes": 143904,
+     "p50_ms": 4.122,
+     "p99_ms": 11.72,
+     "p999_ms": 123.333
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R08-s0-try0/1-C2D"
+   },
+   "C1": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.14,
+     "backend_reads": 178128,
+     "backend_evictions": 180470,
+     "backend_writes": 76,
+     "backend_hits": 4065216,
+     "bgwriter_buffers_backend": 52092,
+     "bgwriter_buffers_clean": 163258,
+     "bgwriter_maxwritten_clean": 58,
+     "bgwriter_buffers_checkpoint": 38113,
+     "wal_MB": 793.6,
+     "disk": "sdc",
+     "disk_write_MBps": 12.305,
+     "disk_w_await_ms": 3.411
+    },
+    "latency": {
+     "writes": 144167,
+     "p50_ms": 3.896,
+     "p99_ms": 11.948,
+     "p999_ms": 122.025
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R08-s0-try0/2-C1"
+   }
+  },
+  "R09": {
+   "C2DR": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.285,
+     "backend_reads": 3206586,
+     "backend_evictions": 3208869,
+     "backend_writes": 513220,
+     "backend_hits": 14145411,
+     "bgwriter_buffers_backend": 541614,
+     "bgwriter_buffers_clean": 296200,
+     "bgwriter_maxwritten_clean": 2962,
+     "bgwriter_buffers_checkpoint": 1955,
+     "wal_MB": 802.1,
+     "disk": "sdc",
+     "disk_write_MBps": 17.655,
+     "disk_w_await_ms": 10.219
+    },
+    "latency": {
+     "writes": 143820,
+     "p50_ms": 3.96,
+     "p99_ms": 20.587,
+     "p999_ms": 139.509,
+     "chunks": 2619,
+     "duty": 0.1285,
+     "during": {
+      "n": 18499,
+      "p50_ms": 4.357,
+      "p99_ms": 37.544
+     },
+     "after_200ms": {
+      "n": 124834,
+      "p50_ms": 3.907,
+      "p99_ms": 19.182
+     },
+     "other": {
+      "n": 487,
+      "p50_ms": 3.918,
+      "p99_ms": 37.742
+     },
+     "outside": {
+      "n": 125321,
+      "p50_ms": 3.907,
+      "p99_ms": 19.204
+     },
+     "top1pct_share_during": 0.163
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R09-s0-try0/0-C2DR"
+   },
+   "C2D": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.178,
+     "backend_reads": 180467,
+     "backend_evictions": 182736,
+     "backend_writes": 42,
+     "backend_hits": 4062688,
+     "bgwriter_buffers_backend": 52443,
+     "bgwriter_buffers_clean": 164933,
+     "bgwriter_maxwritten_clean": 66,
+     "bgwriter_buffers_checkpoint": 40741,
+     "wal_MB": 793.8,
+     "disk": "sdc",
+     "disk_write_MBps": 12.52,
+     "disk_w_await_ms": 2.822
+    },
+    "latency": {
+     "writes": 144237,
+     "p50_ms": 4.224,
+     "p99_ms": 11.254,
+     "p999_ms": 122.894
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R09-s0-try0/1-C2D"
+   },
+   "C1": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.142,
+     "backend_reads": 180191,
+     "backend_evictions": 182488,
+     "backend_writes": 19,
+     "backend_hits": 4065352,
+     "bgwriter_buffers_backend": 52405,
+     "bgwriter_buffers_clean": 165306,
+     "bgwriter_maxwritten_clean": 65,
+     "bgwriter_buffers_checkpoint": 38188,
+     "wal_MB": 794.8,
+     "disk": "sdc",
+     "disk_write_MBps": 12.658,
+     "disk_w_await_ms": 3.863
+    },
+    "latency": {
+     "writes": 144410,
+     "p50_ms": 3.947,
+     "p99_ms": 11.956,
+     "p999_ms": 102.531
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R09-s0-try0/2-C1"
+   }
+  },
+  "R10": {
+   "C2D": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.165,
+     "backend_reads": 181227,
+     "backend_evictions": 183556,
+     "backend_writes": 12,
+     "backend_hits": 4055631,
+     "bgwriter_buffers_backend": 61355,
+     "bgwriter_buffers_clean": 167205,
+     "bgwriter_maxwritten_clean": 76,
+     "bgwriter_buffers_checkpoint": 40809,
+     "wal_MB": 794.1,
+     "disk": "sdc",
+     "disk_write_MBps": 12.472,
+     "disk_w_await_ms": 4.725
+    },
+    "latency": {
+     "writes": 144014,
+     "p50_ms": 4.176,
+     "p99_ms": 12.722,
+     "p999_ms": 127.692
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R10-s1-try0/0-C2D"
+   },
+   "C2DR": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.288,
+     "backend_reads": 3201033,
+     "backend_evictions": 3203334,
+     "backend_writes": 514358,
+     "backend_hits": 14113917,
+     "bgwriter_buffers_backend": 545198,
+     "bgwriter_buffers_clean": 296200,
+     "bgwriter_maxwritten_clean": 2962,
+     "bgwriter_buffers_checkpoint": 2218,
+     "wal_MB": 802.1,
+     "disk": "sdc",
+     "disk_write_MBps": 17.927,
+     "disk_w_await_ms": 9.959
+    },
+    "latency": {
+     "writes": 144240,
+     "p50_ms": 4.214,
+     "p99_ms": 22.051,
+     "p999_ms": 168.147,
+     "chunks": 2608,
+     "duty": 0.1323,
+     "during": {
+      "n": 19114,
+      "p50_ms": 4.591,
+      "p99_ms": 56.781
+     },
+     "after_200ms": {
+      "n": 124659,
+      "p50_ms": 4.159,
+      "p99_ms": 18.647
+     },
+     "other": {
+      "n": 467,
+      "p50_ms": 4.317,
+      "p99_ms": 20.053
+     },
+     "outside": {
+      "n": 125126,
+      "p50_ms": 4.159,
+      "p99_ms": 18.647
+     },
+     "top1pct_share_during": 0.231
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R10-s1-try0/1-C2DR"
+   },
+   "C1": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.143,
+     "backend_reads": 179256,
+     "backend_evictions": 181569,
+     "backend_writes": 46,
+     "backend_hits": 4051179,
+     "bgwriter_buffers_backend": 52061,
+     "bgwriter_buffers_clean": 164464,
+     "bgwriter_maxwritten_clean": 69,
+     "bgwriter_buffers_checkpoint": 38132,
+     "wal_MB": 793.9,
+     "disk": "sdc",
+     "disk_write_MBps": 12.469,
+     "disk_w_await_ms": 4.309
+    },
+    "latency": {
+     "writes": 143616,
+     "p50_ms": 4.103,
+     "p99_ms": 13.574,
+     "p999_ms": 120.532
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R10-s1-try0/2-C1"
+   }
+  },
+  "R11": {
+   "C2D": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.18,
+     "backend_reads": 179970,
+     "backend_evictions": 182218,
+     "backend_writes": 66,
+     "backend_hits": 4050560,
+     "bgwriter_buffers_backend": 51964,
+     "bgwriter_buffers_clean": 164367,
+     "bgwriter_maxwritten_clean": 59,
+     "bgwriter_buffers_checkpoint": 40658,
+     "wal_MB": 792.4,
+     "disk": "sdc",
+     "disk_write_MBps": 12.259,
+     "disk_w_await_ms": 2.923
+    },
+    "latency": {
+     "writes": 143961,
+     "p50_ms": 4.152,
+     "p99_ms": 12.51,
+     "p999_ms": 120.491
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R11-s1-try0/0-C2D"
+   },
+   "C1": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.14,
+     "backend_reads": 179784,
+     "backend_evictions": 182053,
+     "backend_writes": 15,
+     "backend_hits": 4051399,
+     "bgwriter_buffers_backend": 52298,
+     "bgwriter_buffers_clean": 164871,
+     "bgwriter_maxwritten_clean": 54,
+     "bgwriter_buffers_checkpoint": 38220,
+     "wal_MB": 793.9,
+     "disk": "sdc",
+     "disk_write_MBps": 12.135,
+     "disk_w_await_ms": 3.852
+    },
+    "latency": {
+     "writes": 143935,
+     "p50_ms": 4.277,
+     "p99_ms": 11.961,
+     "p999_ms": 112.545
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R11-s1-try0/1-C1"
+   },
+   "C2DR": {
+    "mechanism": {
+     "seconds": 595.0,
+     "primary_cores": 0.313,
+     "backend_reads": 3156862,
+     "backend_evictions": 3159168,
+     "backend_writes": 510998,
+     "backend_hits": 14049419,
+     "bgwriter_buffers_backend": 541938,
+     "bgwriter_buffers_clean": 296200,
+     "bgwriter_maxwritten_clean": 2962,
+     "bgwriter_buffers_checkpoint": 2012,
+     "wal_MB": 803.1,
+     "disk": "sdc",
+     "disk_write_MBps": 17.65,
+     "disk_w_await_ms": 9.893
+    },
+    "latency": {
+     "writes": 144367,
+     "p50_ms": 4.548,
+     "p99_ms": 31.272,
+     "p999_ms": 222.417,
+     "chunks": 2587,
+     "duty": 0.1389,
+     "during": {
+      "n": 20081,
+      "p50_ms": 5.043,
+      "p99_ms": 55.21
+     },
+     "after_200ms": {
+      "n": 123837,
+      "p50_ms": 4.478,
+      "p99_ms": 25.589
+     },
+     "other": {
+      "n": 449,
+      "p50_ms": 4.586,
+      "p99_ms": 15.353
+     },
+     "outside": {
+      "n": 124286,
+      "p50_ms": 4.478,
+      "p99_ms": 25.589
+     },
+     "top1pct_share_during": 0.202
+    },
+    "dir": "D:\\Eidos-Reference-Archive\\working\\runtime\\protect\\reconcile-main\\run/R11-s1-try0/2-C2DR"
+   }
+  }
+ }
+}

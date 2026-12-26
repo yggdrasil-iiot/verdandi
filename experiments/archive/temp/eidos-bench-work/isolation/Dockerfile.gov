@@ -1,0 +1,3 @@
+FROM eidos-isolation:20261017
+COPY app-gov/ /app/
+RUN chmod +x /app/eidos-cs

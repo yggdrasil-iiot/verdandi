@@ -1,0 +1,677 @@
+{
+ "type": "measurement_preflight_verification",
+ "negative_check": {
+  "preflight-check-1": {
+   "result": [
+    "loaded exit=78",
+    "mysql killed 345",
+    "t",
+    "after exit=0"
+   ],
+   "loaded_passed": false,
+   "loaded_problems": [
+    "verdandi-cdc-sink: statement 8931 (postgres) running 16 s: SELECT pg_sleep(120)",
+    "verdandi-cdc-mysql: statement 345 (root) running 16 s: SELECT count(*) FROM information_schema.columns a, information_schema.columns b, information_schema.",
+    "verdandi-cdc-mysql: CPU over 50 % in every sample (99.24, 99.69, 99)"
+   ],
+   "after_passed": true
+  },
+  "preflight-check-2": {
+   "result": [
+    "loaded exit=78",
+    "mysql killed 350",
+    "t",
+    "after exit=0"
+   ],
+   "loaded_passed": false,
+   "loaded_problems": [
+    "verdandi-cdc-sink: statement 8971 (postgres) running 16 s: SELECT pg_sleep(120)",
+    "verdandi-cdc-mysql: statement 350 (root) running 16 s: SELECT count(*) FROM information_schema.columns a, information_schema.columns b, information_schema.",
+    "verdandi-cdc-mssql: statement 59 (sa) running 16 s: WAITFOR DELAY '00:02:00'",
+    "verdandi-prot-oracle: statement 224 (SYS) running 16 s: BEGIN DBMS_SESSION.SLEEP(120); END;",
+    "verdandi-cdc-mysql: CPU over 50 % in every sample (99.13, 99.02, 99.38)"
+   ],
+   "after_passed": true
+  },
+  "preflight-check-3": {
+   "result": [
+    "loaded exit=78",
+    "mysql killed 429",
+    "mysql killed 430",
+    "t",
+    "after exit=0",
+    "found: MySQL text statement",
+    "found: MySQL prepared statement",
+    "found: PG two-line statement",
+    "found: SQL Server",
+    "found: Oracle",
+    "NEGATIVE CHECK OK (loaded exit 78, after exit 0)",
+    "preflight_check.sh exit=0"
+   ],
+   "loaded_passed": false,
+   "loaded_problems": [
+    "verdandi-cdc-sink: statement 13422 (postgres) running 16 s: SELECT pg_sleep(120)",
+    "verdandi-cdc-mysql: statement 429 (root) running 16 s: SELECT /*+ MAX_EXECUTION_TIME(150000) */ count(*) FROM information_schema.columns a, information_sch",
+    "verdandi-cdc-mysql: statement 430 (root) running 15 s: SELECT /*+ MAX_EXECUTION_TIME(130000) */ SLEEP(120)",
+    "verdandi-cdc-mssql: statement 59 (sa) running 16 s: WAITFOR DELAY '00:02:00'",
+    "verdandi-prot-oracle: statement 224 (SYS) running 17 s: BEGIN DBMS_SESSION.SLEEP(120); END;",
+    "verdandi-cdc-mysql: CPU over 50 % in every sample (100.57, 100.47, 100.07)"
+   ],
+   "after_passed": true
+  },
+  "preflight-check-4": {
+   "result": [
+    "loaded exit=78",
+    "mysql killed 496",
+    "mysql killed 495",
+    "pg cancelled 16708",
+    "after exit=0",
+    "found: MySQL text statement",
+    "found: MySQL prepared statement",
+    "found: PG two-line statement",
+    "found: SQL Server",
+    "found: Oracle",
+    "NEGATIVE CHECK OK (loaded exit 78, after exit 0)",
+    "preflight_check.sh exit=0"
+   ],
+   "loaded_passed": false,
+   "loaded_problems": [
+    "verdandi-cdc-sink: statement 16708 (postgres) running 17 s: SELECT pg_sleep(120)",
+    "verdandi-cdc-mysql: statement 495 (root) running 17 s: SELECT /*+ MAX_EXECUTION_TIME(150000) */ count(*) FROM information_schema.columns a, information_sch",
+    "verdandi-cdc-mysql: statement 496 (root) running 16 s: SELECT /*+ MAX_EXECUTION_TIME(130000) */ SLEEP(120) /* pfcheck-25802-1794673393 */",
+    "verdandi-cdc-mssql: statement 59 (sa) running 17 s: WAITFOR DELAY '00:02:00'",
+    "verdandi-prot-oracle: statement 15 (SYS) running 18 s: BEGIN DBMS_SESSION.SLEEP(120); END;",
+    "verdandi-cdc-mysql: CPU over 50 % in every sample (99.51, 99.95, 99.48)"
+   ],
+   "after_passed": true
+  }
+ },
+ "msys_pathconv": {
+  "mssql.out": [
+   "OCI runtime exec failed: exec failed: unable to start container process: exec: \"C:/Program Files/Git/opt/mssql-tools18/bin/sqlcmd\": stat C:/Program Files/Git/opt/mssql-tools18/bin/sqlcmd: no such file or directory: unknown",
+   "exit=126"
+  ],
+  "oracle.out": [
+   "",
+   "Refer to the SQL*Plus User's Guide and Reference for more information.",
+   "exit=1"
+  ],
+  "mssql-nopathconv.out": [
+   "",
+   "(1 rows affected)",
+   "exit=0"
+  ],
+  "oracle-nopathconv.out": [
+   "\t 1",
+   "",
+   "exit=0"
+  ]
+ },
+ "mock_failures": [
+  "docker ps fails: passed=False problems=['docker: check failed: RuntimeError: docker ps failed: Cannot connect to the Docker daemon']",
+  "no verdandi container: passed=False problems=['docker: no verdandi-* container is up']",
+  "docker stats fails: passed=False problems=['docker stats failed: error during connect', 'docker stats failed: error during connect', 'docker stats failed: error during connect', 'verdandi-cdc-sink: 0 of 3 CPU samples']",
+  "fewer CPU samples: passed=False problems=['verdandi-cdc-sink: 0 of 3 CPU samples']",
+  "two-line statement row: passed=False problems=['verdandi-cdc-sink: check failed: RuntimeError: unparsable row: pg_sleep(120)']",
+  "pg query error: passed=False problems=['verdandi-cdc-sink: check failed: RuntimeError: ERROR: boom']",
+  "all fine: passed=True problems=[]",
+  "oracle FRA limit 0: passed=False problems=['verdandi-prot-oracle FRA: check failed: RuntimeError: FRA limit is 0.0 MB (no recovery area?)'] cleanup=skipped: other checks failed",
+  "oracle consumer positions fail: passed=False problems=['verdandi-prot-oracle consumer positions: check failed: RuntimeError: sink down'] cleanup=skipped: other checks failed",
+  "oracle kept position bounds cleanup: passed=True problems=[] cleanup={'bound_scn': 1234, 'through_sequence': 0, 'deleted': 0}",
+  "oracle restart SCN below commit SCN: passed=True problems=[] cleanup={'bound_scn': 1500, 'through_sequence': 0, 'deleted': 0}",
+  "oracle protect sink stopped: passed=False problems=['verdandi-prot-oracle consumer positions: check failed: RuntimeError: verdandi-prot-sink: position not checkable (running=false)'] cleanup=skipped: other checks failed",
+  "oracle restart SCN not a number: passed=False problems=[\"verdandi-prot-oracle consumer positions: check failed: RuntimeError: verdandi-cdc-sink/verdandivs_oracle slot s: restart SCN 'abc' is not a number\"] cleanup=skipped: other checks failed",
+  "MOCK CHECK OK"
+ ],
+ "refusal": {
+  "preflight-refuse-mysql": {
+   "exit": "exit=78 seconds=14",
+   "run_log": [
+    "PREFLIGHT_FAILED (nothing was started):",
+    "  verdandi-cdc-sink: statement 9060 (postgres) running 11 s: SELECT pg_sleep(120)"
+   ],
+   "files_in_run_directory": [
+    "collector.err",
+    "collector.jsonl",
+    "cut-lot-defect.json",
+    "exit.txt",
+    "files.txt",
+    "preflight.json",
+    "run.log"
+   ]
+  },
+  "preflight-refuse-v1_reconcile": {
+   "exit": "exit=78 seconds=14",
+   "run_log": [
+    "PREFLIGHT_FAILED (the run was not started):",
+    "  verdandi-cdc-sink: statement 13464 (postgres) running 11 s: SELECT pg_sleep(120)"
+   ],
+   "files_in_run_directory": [
+    "exit.txt",
+    "files.txt",
+    "preflight.json",
+    "run.log"
+   ]
+  },
+  "preflight-refuse-v1_reconcile_mysql": {
+   "exit": "exit=78 seconds=14",
+   "run_log": [
+    "PREFLIGHT_FAILED (the run was not started):",
+    "  verdandi-cdc-sink: statement 13464 (postgres) running 25 s: SELECT pg_sleep(120)"
+   ],
+   "files_in_run_directory": [
+    "exit.txt",
+    "files.txt",
+    "preflight.json",
+    "run.log"
+   ]
+  },
+  "preflight-refuse-v1_reconcile_mssql": {
+   "exit": "exit=78 seconds=14",
+   "run_log": [
+    "PREFLIGHT_FAILED (the run was not started):",
+    "  verdandi-cdc-sink: statement 13464 (postgres) running 39 s: SELECT pg_sleep(120)"
+   ],
+   "files_in_run_directory": [
+    "exit.txt",
+    "files.txt",
+    "preflight.json",
+    "run.log"
+   ]
+  },
+  "preflight-refuse-v1_reconcile_oracle": {
+   "exit": "exit=78 seconds=14",
+   "run_log": [
+    "PREFLIGHT_FAILED (the run was not started):",
+    "  verdandi-cdc-sink: statement 13464 (postgres) running 53 s: SELECT pg_sleep(120)"
+   ],
+   "files_in_run_directory": [
+    "exit.txt",
+    "files.txt",
+    "preflight.json",
+    "run.log"
+   ]
+  }
+ },
+ "failed_runs": {
+  "oracle-preflight-prE2-3": {
+   "exit": "exit=1",
+   "error": "FileNotFoundError: [WinError 2]",
+   "preflight": true,
+   "oracle_fra": {
+    "before": {
+     "limit_mb": 8192.0,
+     "used_mb": 1747.8,
+     "reclaimable_mb": 0.0,
+     "files": 11
+    },
+    "other_sessions": [],
+    "cleanup": {
+     "bound_scn": 14792830,
+     "through_sequence": 196,
+     "deleted": 7
+    },
+    "after": {
+     "limit_mb": 8192.0,
+     "used_mb": 536.5,
+     "reclaimable_mb": 0.0,
+     "files": 4
+    }
+   }
+  },
+  "mysql-preflight-prE2-3": {
+   "exit": "exit=1",
+   "error": "FileNotFoundError: [WinError 2]",
+   "preflight": true,
+   "oracle_fra": null
+  }
+ },
+ "harness_runs": [
+  {
+   "run": "oracle-preflight-prE2",
+   "note": "Oracle R2+R3, preflight with RMAN archive cleanup",
+   "source": "lot=131835 inspection=879767 defect=106128 mes_audit=270592",
+   "passed": true,
+   "preflight": {
+    "passed": true,
+    "problems": [],
+    "oracle_fra": {
+     "before": {
+      "limit_mb": 8192.0,
+      "used_mb": 2786.8,
+      "reclaimable_mb": 0.0,
+      "files": 17
+     },
+     "rman_deleted": 11,
+     "after": {
+      "limit_mb": 8192.0,
+      "used_mb": 883.3,
+      "reclaimable_mb": 0.0,
+      "files": 6
+     }
+    }
+   },
+   "R3_s": 815.6,
+   "R3_span_s": 698.1,
+   "R3_chunks": 435,
+   "read_ms_median": 47,
+   "judge_ms_median": 215,
+   "container_cpu_median_pct": {
+    "cdc-mysql": 0.4,
+    "prot-oracle": 18.8,
+    "cdc-sink": 21.2
+   },
+   "host": null
+  },
+  {
+   "run": "mysql-preflight-prE2",
+   "note": "MySQL R2+R3, preflight",
+   "source": "lot=114574 inspection=773149 defect=92068 audit=211594",
+   "passed": true,
+   "preflight": {
+    "passed": true,
+    "problems": []
+   },
+   "R3_s": 453.2,
+   "R3_span_s": 351.9,
+   "R3_chunks": 397,
+   "read_ms_median": 26,
+   "judge_ms_median": 198,
+   "container_cpu_median_pct": {
+    "cdc-mysql": 1.9,
+    "prot-oracle": 1.2,
+    "cdc-sink": 73.1
+   },
+   "host": null
+  },
+  {
+   "run": "mysql-preflight-prE2-2",
+   "note": "MySQL R2+R3, preflight, host counters and process snapshot",
+   "source": "lot=114574 inspection=773149 defect=92068 audit=211594",
+   "passed": true,
+   "preflight": {
+    "passed": true,
+    "problems": []
+   },
+   "R3_s": 465.2,
+   "R3_span_s": 363.2,
+   "R3_chunks": 394,
+   "read_ms_median": 27.0,
+   "judge_ms_median": 202.5,
+   "container_cpu_median_pct": {
+    "cdc-mysql": 1.9,
+    "prot-oracle": 1.6,
+    "cdc-sink": 70.7
+   },
+   "host": {
+    "host_cpu_median_pct": 11.4,
+    "host_cpu_max_pct": 35.0,
+    "samples": 159
+   }
+  },
+  {
+   "run": "oracle-preflight-prE2-4",
+   "note": "Oracle R2+R3, revised preflight before the set-up, guarded cleanup",
+   "source": "lot=131835 inspection=879767 defect=106128 mes_audit=270592",
+   "passed": true,
+   "preflight": {
+    "passed": true,
+    "problems": [],
+    "oracle_fra": {
+     "before": {
+      "limit_mb": 8192.0,
+      "used_mb": 536.5,
+      "reclaimable_mb": 0.0,
+      "files": 4
+     },
+     "other_sessions": [],
+     "cleanup": {
+      "bound_scn": 14810968,
+      "through_sequence": 197,
+      "deleted": 1
+     },
+     "after": {
+      "limit_mb": 8192.0,
+      "used_mb": 363.6,
+      "reclaimable_mb": 0.0,
+      "files": 3
+     }
+    }
+   },
+   "R3_s": 805.7,
+   "R3_span_s": 689.7,
+   "R3_chunks": 436,
+   "read_ms_median": 47.0,
+   "judge_ms_median": 216.0,
+   "container_cpu_median_pct": {
+    "cdc-mysql": 0.4,
+    "prot-oracle": 18.3,
+    "cdc-sink": 23.2
+   },
+   "host": {
+    "host_cpu_median_pct": 9.0,
+    "host_cpu_max_pct": 31.0,
+    "samples": 280
+   }
+  },
+  {
+   "run": "mysql-preflight-prE2-4",
+   "note": "MySQL R2+R3, revised preflight before the set-up",
+   "source": "lot=114574 inspection=773149 defect=92068 audit=211594",
+   "passed": true,
+   "preflight": {
+    "passed": true,
+    "problems": []
+   },
+   "R3_s": 433.9,
+   "R3_span_s": 340.2,
+   "R3_chunks": 402,
+   "read_ms_median": 24.0,
+   "judge_ms_median": 199.0,
+   "container_cpu_median_pct": {
+    "cdc-mysql": 1.8,
+    "prot-oracle": 1.6,
+    "cdc-sink": 68.8
+   },
+   "host": {
+    "host_cpu_median_pct": 10.7,
+    "host_cpu_max_pct": 29.1,
+    "samples": 145
+   }
+  },
+  {
+   "run": "oracle-preflight-prE2-5",
+   "note": "Oracle R2+R3, cleanup bounded by the kept consumer positions too",
+   "source": "lot=131835 inspection=879767 defect=106128 mes_audit=270592",
+   "passed": true,
+   "preflight": {
+    "passed": true,
+    "problems": [],
+    "oracle_fra": {
+     "before": {
+      "limit_mb": 8192.0,
+      "used_mb": 1057.5,
+      "reclaimable_mb": 0.0,
+      "files": 7
+     },
+     "other_sessions": [],
+     "consumer_positions": [
+      {
+       "db": "verdandivs_oracle",
+       "slot": "vs_reconcile",
+       "scn": "14811577"
+      }
+     ],
+     "cleanup": {
+      "bound_scn": 14811577,
+      "through_sequence": 199,
+      "deleted": 2
+     },
+     "after": {
+      "limit_mb": 8192.0,
+      "used_mb": 711.9,
+      "reclaimable_mb": 0.0,
+      "files": 5
+     }
+    }
+   },
+   "R3_s": 816.6,
+   "R3_span_s": 696.7,
+   "R3_chunks": 428,
+   "read_ms_median": 48.0,
+   "judge_ms_median": 214.0,
+   "container_cpu_median_pct": {
+    "cdc-mysql": 0.4,
+    "prot-oracle": 19.1,
+    "cdc-sink": 6.5
+   },
+   "host": {
+    "host_cpu_median_pct": 8.7,
+    "host_cpu_max_pct": 33.3,
+    "samples": 285
+   }
+  },
+  {
+   "run": "oracle-preflight-prE2-6",
+   "note": "Oracle R2+R3, each kept position from its own sink at min(restart, commit SCN)",
+   "source": "lot=131835 inspection=879767 defect=106128 mes_audit=270592",
+   "passed": true,
+   "preflight": {
+    "passed": true,
+    "problems": [],
+    "oracle_fra": {
+     "before": {
+      "limit_mb": 8192.0,
+      "used_mb": 1406.5,
+      "reclaimable_mb": 0.0,
+      "files": 9
+     },
+     "other_sessions": [],
+     "consumer_positions": {
+      "positions": [
+       {
+        "container": "verdandi-cdc-sink",
+        "db": "verdandivs_oracle",
+        "slot": "vs_reconcile",
+        "commit_scn": 15179490,
+        "restart_scn": 15545536,
+        "scn": 15179490
+       }
+      ],
+      "absent": [
+       "verdandi-prot-sink: no container"
+      ]
+     },
+     "cleanup": {
+      "bound_scn": 15179490,
+      "through_sequence": 203,
+      "deleted": 4
+     },
+     "after": {
+      "limit_mb": 8192.0,
+      "used_mb": 712.6,
+      "reclaimable_mb": 0.0,
+      "files": 5
+     }
+    }
+   },
+   "R3_s": 842.9,
+   "R3_span_s": 724.0,
+   "R3_chunks": 435,
+   "read_ms_median": 51,
+   "judge_ms_median": 228,
+   "container_cpu_median_pct": {
+    "cdc-mysql": 0.5,
+    "prot-oracle": 19.1,
+    "cdc-sink": 6.7
+   },
+   "host": {
+    "host_cpu_median_pct": 10.7,
+    "host_cpu_max_pct": 35.3,
+    "samples": 288
+   }
+  }
+ ],
+ "clean_baseline": [
+  {
+   "run": "mysql-afterkill-prE2",
+   "note": "clean run from reconcile-slowdown-20261114",
+   "source": "lot=114574 inspection=773149 defect=92068 audit=211594",
+   "passed": true,
+   "preflight": null,
+   "R3_s": 411.9,
+   "R3_span_s": 317.1,
+   "R3_chunks": 397,
+   "read_ms_median": 22,
+   "judge_ms_median": 182,
+   "container_cpu_median_pct": {
+    "cdc-mysql": 1.6,
+    "prot-oracle": 1.4,
+    "cdc-sink": 69.7
+   },
+   "host": null
+  },
+  {
+   "run": "mysql-afterkill-prC",
+   "note": "clean run from reconcile-slowdown-20261114",
+   "source": "lot=114574 inspection=773149 defect=92068 audit=211594",
+   "passed": true,
+   "preflight": null,
+   "R3_s": 421.9,
+   "R3_span_s": 323.9,
+   "R3_chunks": 394,
+   "read_ms_median": 22.0,
+   "judge_ms_median": 184.0,
+   "container_cpu_median_pct": {
+    "cdc-mysql": 1.6,
+    "prot-oracle": 1.3,
+    "cdc-sink": 67.1
+   },
+   "host": null
+  },
+  {
+   "run": "oracle-afterfra-prE2",
+   "note": "clean run from reconcile-slowdown-20261114",
+   "source": "lot=131835 inspection=879767 defect=106128 mes_audit=270592",
+   "passed": true,
+   "preflight": null,
+   "R3_s": 741.6,
+   "R3_span_s": 631.9,
+   "R3_chunks": 431,
+   "read_ms_median": 40,
+   "judge_ms_median": 191,
+   "container_cpu_median_pct": {
+    "cdc-mysql": 0.3,
+    "prot-oracle": 18.0,
+    "cdc-sink": 7.9
+   },
+   "host": null
+  },
+  {
+   "run": "oracle-afterfra-prE",
+   "note": "clean run from reconcile-slowdown-20261114",
+   "source": "lot=131835 inspection=879767 defect=106128 mes_audit=270592",
+   "passed": true,
+   "preflight": null,
+   "R3_s": 752.6,
+   "R3_span_s": 643.1,
+   "R3_chunks": 428,
+   "read_ms_median": 40.0,
+   "judge_ms_median": 192.0,
+   "container_cpu_median_pct": {
+    "cdc-mysql": 0.3,
+    "prot-oracle": 16.8,
+    "cdc-sink": 17.4
+   },
+   "host": null
+  }
+ ],
+ "loaded_reference": [
+  {
+   "run": "mysql-ab-1-prC",
+   "note": "leftover query running, from reconcile-slowdown-20261114",
+   "source": "lot=114574 inspection=773149 defect=92068 audit=211594",
+   "passed": true,
+   "preflight": null,
+   "R3_s": 548.5,
+   "R3_span_s": 434.5,
+   "R3_chunks": 396,
+   "read_ms_median": 35.5,
+   "judge_ms_median": 249.0,
+   "container_cpu_median_pct": {
+    "cdc-mysql": 99.9,
+    "prot-oracle": 1.9,
+    "cdc-sink": 72.0
+   },
+   "host": {
+    "host_cpu_median_pct": 17.8,
+    "host_cpu_max_pct": 36.8,
+    "samples": 187
+   }
+  },
+  {
+   "run": "mysql-ab-2-prE2",
+   "note": "leftover query running, from reconcile-slowdown-20261114",
+   "source": "lot=114574 inspection=773149 defect=92068 audit=211594",
+   "passed": true,
+   "preflight": null,
+   "R3_s": 567.6,
+   "R3_span_s": 459.3,
+   "R3_chunks": 406,
+   "read_ms_median": 35.0,
+   "judge_ms_median": 254.5,
+   "container_cpu_median_pct": {
+    "cdc-mysql": 100.0,
+    "prot-oracle": 2.0,
+    "cdc-sink": 72.5
+   },
+   "host": {
+    "host_cpu_median_pct": 18.0,
+    "host_cpu_max_pct": 39.7,
+    "samples": 191
+   }
+  },
+  {
+   "run": "mysql-ab-3-prE2",
+   "note": "leftover query running, from reconcile-slowdown-20261114",
+   "source": "lot=114574 inspection=773149 defect=92068 audit=211594",
+   "passed": true,
+   "preflight": null,
+   "R3_s": 545.6,
+   "R3_span_s": 431.0,
+   "R3_chunks": 398,
+   "read_ms_median": 36.0,
+   "judge_ms_median": 246.0,
+   "container_cpu_median_pct": {
+    "cdc-mysql": 100.0,
+    "prot-oracle": 1.9,
+    "cdc-sink": 71.9
+   },
+   "host": {
+    "host_cpu_median_pct": 17.9,
+    "host_cpu_max_pct": 41.5,
+    "samples": 176
+   }
+  },
+  {
+   "run": "mysql-ab-4-prC",
+   "note": "leftover query running, from reconcile-slowdown-20261114",
+   "source": "lot=114574 inspection=773149 defect=92068 audit=211594",
+   "passed": true,
+   "preflight": null,
+   "R3_s": 547.5,
+   "R3_span_s": 441.0,
+   "R3_chunks": 405,
+   "read_ms_median": 35,
+   "judge_ms_median": 249,
+   "container_cpu_median_pct": {
+    "cdc-mysql": 99.8,
+    "prot-oracle": 1.6,
+    "cdc-sink": 73.0
+   },
+   "host": {
+    "host_cpu_median_pct": 17.7,
+    "host_cpu_max_pct": 38.0,
+    "samples": 179
+   }
+  },
+  {
+   "run": "oracle-inject-prE2",
+   "note": "leftover query running, from reconcile-slowdown-20261114",
+   "source": "lot=131835 inspection=879767 defect=106128 mes_audit=270592",
+   "passed": true,
+   "preflight": null,
+   "R3_s": 981.3,
+   "R3_span_s": 866.0,
+   "R3_chunks": 432,
+   "read_ms_median": 60.0,
+   "judge_ms_median": 264.5,
+   "container_cpu_median_pct": {
+    "cdc-mysql": 99.9,
+    "prot-oracle": 21.5,
+    "cdc-sink": 13.1
+   },
+   "host": null
+  }
+ ]
+}

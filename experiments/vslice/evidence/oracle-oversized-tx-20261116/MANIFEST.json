@@ -1,0 +1,268 @@
+{
+ "bundle": "experiments/vslice/evidence/oracle-oversized-tx-20261116",
+ "note": "code paths are relative to the repository root",
+ "files": [
+  {
+   "path": "observations/go-test.txt",
+   "bytes": 461,
+   "sha256": "665f314008dae90a79e64bfa9b88928cd5e5a32968d497d4ceb1cb84de0356e4"
+  },
+  {
+   "path": "observations/oom-probe/blocked.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "observations/oom-probe/blocked.out",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "observations/oom-probe/callback.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "observations/oom-probe/callback.out",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "observations/oom-probe/cycle.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "observations/oom-probe/cycle.out",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "observations/oom-probe/engine.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "observations/oom-probe/engine.out",
+   "bytes": 118,
+   "sha256": "b562ab25fc0d68b35f29150c54c364140b5d0288d66cf6abba24ff671a6c807f"
+  },
+  {
+   "path": "observations/oom-probe/message.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "observations/oom-probe/message.out",
+   "bytes": 150,
+   "sha256": "012acea59f6cbab7d0a6b3b7cae05d4b4c586db7f79298fb9d9a507032231e17"
+  },
+  {
+   "path": "observations/oom-probe/other.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "observations/oom-probe/other.out",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "observations/oom-probe/plain.err",
+   "bytes": 189,
+   "sha256": "8ad991ac19a0161e27827bab9a1f066214516385b89fced552dfa7efc3d0f3e8"
+  },
+  {
+   "path": "observations/oom-probe/plain.out",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "observations/oom-probe/result.json",
+   "bytes": 1001,
+   "sha256": "c016749c0f870daac09d0d469fba3e0735018f62fe4f8be4d1f5cbb64916ff83"
+  },
+  {
+   "path": "observations/oom-probe/thread.err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "observations/oom-probe/thread.out",
+   "bytes": 157,
+   "sha256": "11a44f09a974e2063471180d715093a7b02122627a222982f82d29039ddf8522"
+  },
+  {
+   "path": "README.md",
+   "bytes": 3736,
+   "sha256": "5f680416394681748393b43778dc691afbada5dcb1ac24f58781a5c0575552aa"
+  },
+  {
+   "path": "runs/oracle-oversize-0-nolimits.out",
+   "bytes": 1415,
+   "sha256": "96a4f50f559ca76ce69c03edeac72055e80370e2680a9258571fa81204e3c2ab"
+  },
+  {
+   "path": "runs/oracle-oversize-1/catchup.jsonl",
+   "bytes": 724,
+   "sha256": "7acb79570830ae403e40ba1571b25e3bd3b0d60fedc60ccda541496ac7425c2e"
+  },
+  {
+   "path": "runs/oracle-oversize-1/collector.err",
+   "bytes": 46122,
+   "sha256": "e8233c7f1cf9efd79cc972896837c3a724a93f4b7c96f27179e748ce3a1d4d56"
+  },
+  {
+   "path": "runs/oracle-oversize-1/collector.jsonl",
+   "bytes": 4290,
+   "sha256": "f75d9c3ecab0271153b82075283147e70509892aa15a324a3763298be59bf110"
+  },
+  {
+   "path": "runs/oracle-oversize-1/control/admission.jsonl",
+   "bytes": 2147,
+   "sha256": "46fcab887966117832e0db8e047a4a5e117629ada835000fdc56101b6323c9e6"
+  },
+  {
+   "path": "runs/oracle-oversize-1/control/controller-events.jsonl",
+   "bytes": 671,
+   "sha256": "48958592d32319061a05fe324baf32e761c1bb645082f2ede480e59197e7c637"
+  },
+  {
+   "path": "runs/oracle-oversize-1/control/controller-owner.json",
+   "bytes": 162,
+   "sha256": "d9137dfb934ad7867f55f238ab1ae97114b54f0b0e05915f7b6a730a754dbaf3"
+  },
+  {
+   "path": "runs/oracle-oversize-1/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/oracle-oversize-1/intake-base.properties",
+   "bytes": 1066,
+   "sha256": "4677dfc85ab2416318c0d7fb78ff32a4291f9d6e4f1f79ef3e9c9b364a46ee77"
+  },
+  {
+   "path": "runs/oracle-oversize-1/intake.properties",
+   "bytes": 1570,
+   "sha256": "12c577270a9d4428c7ba394619a5aabd3a31daeb56e0c3e1e40bb34f2de6e103"
+  },
+  {
+   "path": "runs/oracle-oversize-1/steps.json",
+   "bytes": 143,
+   "sha256": "9d17324e7bebfe71c67abe26f1f1197f822600979c79e65e28818f4b7b1825e3"
+  },
+  {
+   "path": "runs/oracle-oversize-1.out",
+   "bytes": 458,
+   "sha256": "4c60b9f257b63d0028686e3cfb0827af06a0102df26c87339eea4e2d0b8811db"
+  },
+  {
+   "path": "runs/oracle-oversize-2/catchup.jsonl",
+   "bytes": 1442,
+   "sha256": "4d7369f22357fe8028d7c2142ba470e10d34b9ba0ca9d01267a80bf57781423f"
+  },
+  {
+   "path": "runs/oracle-oversize-2/collector.err",
+   "bytes": 57366,
+   "sha256": "152d016b99a3fdb2439b612d8f7cd666a7dff3a85fdc6436775f2ad1234c7a98"
+  },
+  {
+   "path": "runs/oracle-oversize-2/collector.jsonl",
+   "bytes": 3960,
+   "sha256": "b245c712b174ebb1f877551c0524a8ee4c54da291aa0baacb9a345b4ed5e39fb"
+  },
+  {
+   "path": "runs/oracle-oversize-2/control/admission.jsonl",
+   "bytes": 2147,
+   "sha256": "6ffd1d01db90d65dcd41351c2ab194af1ad37aa0d2672b203bd853472981cfef"
+  },
+  {
+   "path": "runs/oracle-oversize-2/control/controller-events.jsonl",
+   "bytes": 671,
+   "sha256": "10cad6f3206c81e0659f42e911d70e0a25286e83ca0b95419e2f34b0659943e1"
+  },
+  {
+   "path": "runs/oracle-oversize-2/control/controller-owner.json",
+   "bytes": 162,
+   "sha256": "ff833cdbc2764113d7d924106b780142ea0cc9d339c6d9c3c86b812722e58b61"
+  },
+  {
+   "path": "runs/oracle-oversize-2/control/controller.lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "runs/oracle-oversize-2/intake-base.properties",
+   "bytes": 1066,
+   "sha256": "4677dfc85ab2416318c0d7fb78ff32a4291f9d6e4f1f79ef3e9c9b364a46ee77"
+  },
+  {
+   "path": "runs/oracle-oversize-2/intake.properties",
+   "bytes": 1570,
+   "sha256": "12c577270a9d4428c7ba394619a5aabd3a31daeb56e0c3e1e40bb34f2de6e103"
+  },
+  {
+   "path": "runs/oracle-oversize-2/result.json",
+   "bytes": 2131,
+   "sha256": "0473dea683970708bb89455ee3e279154ef322d77a523203623fe15addd3d7bc"
+  },
+  {
+   "path": "runs/oracle-oversize-2/steps.json",
+   "bytes": 196,
+   "sha256": "6f420521f4c783c6e93a72a7a892e693ea168d01a21c6381f013a70f71e4332c"
+  },
+  {
+   "path": "runs/oracle-oversize-2.out",
+   "bytes": 402,
+   "sha256": "3343f4d5af1d208c980dfb61f192b4fc6964ba3bebe96ae8da1aa180d93603ec"
+  },
+  {
+   "path": "scripts/manifest.py",
+   "bytes": 1971,
+   "sha256": "1e05dce8dd7df515e04cb726c7bb44b7caa7bb2d33cac100b29008f5cd62a7f3"
+  }
+ ],
+ "code": [
+  {
+   "path": "src/intake-pg/src/main/java/verdandi/intake/Main.java",
+   "bytes": 77696,
+   "sha256": "caa5a0b2cc94ea881ee8a0a86dfcf21a51473a5f038481b5c67604b37b2b3a0c"
+  },
+  {
+   "path": "src/intake-pg/src/main/java/verdandi/intake/OracleMain.java",
+   "bytes": 40540,
+   "sha256": "3bf836fd1d68016e626943c319eda8d0f59a46a72cc686ca2e3e546ab3bb50c9"
+  },
+  {
+   "path": "src/intake-pg/src/main/java/verdandi/intake/MySqlMain.java",
+   "bytes": 35836,
+   "sha256": "6664d61c98d958ccf0688ff027ad6e0904fb2881d51c553a74a45a42f4165d23"
+  },
+  {
+   "path": "src/intake-pg/src/main/java/verdandi/intake/SqlServerMain.java",
+   "bytes": 50894,
+   "sha256": "9b9a39fc955eaac7ffbf4c303a611b93e80220de96569107413c3cd963128334"
+  },
+  {
+   "path": "src/collector_supervise.go",
+   "bytes": 6277,
+   "sha256": "d02a192bc2719de511c7ebd81a71038156b10019cbd40f02022792b4e1fc9214"
+  },
+  {
+   "path": "src/collector_supervise_stop_test.go",
+   "bytes": 542,
+   "sha256": "b8bb11034a30854b9483fd1a29d5e34cd402ba5f539f64e9aa84deedf7c3ab3e"
+  },
+  {
+   "path": "experiments/vslice/v1_oversized_tx_oracle.py",
+   "bytes": 7314,
+   "sha256": "da70f88ddaab5336b8be43bba2f4db23287ac67a5c4ba1b0851207542ecd1a88"
+  },
+  {
+   "path": "experiments/vslice/probe_oom_exit.py",
+   "bytes": 6479,
+   "sha256": "f65f8381dd1e3d4f2835b1600cbae2f14777409fb209d94f0c01f6b11c9882fa"
+  }
+ ]
+}

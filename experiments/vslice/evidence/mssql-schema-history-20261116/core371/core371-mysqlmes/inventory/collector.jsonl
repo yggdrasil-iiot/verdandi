@@ -1,0 +1,16 @@
+{"holder":"intake-vs_inventory","reason":"initial sync","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794845919805000000}
+{"reason":"CONTROLLER_STARTING","governor_mode":"DEGRADED","type":"snapshot_permit_denied","utc":1794845919965000000}
+{"rate":20000.0,"reason":"GRANTED","governor_mode":"NORMAL","after":"CONTROLLER_STARTING","type":"snapshot_permit_granted","utc":1794845926020000000}
+{"rows":99473,"rate":20000.0,"rows_per_s":19891,"type":"snapshot_progress","utc":1794845932744000000}
+{"rows":181743,"rate":20000.0,"rows_per_s":16441,"type":"snapshot_progress","utc":1794845937748000000}
+{"rows":281760,"rate":20000.0,"rows_per_s":19998,"type":"snapshot_progress","utc":1794845942749000000}
+{"rows":381798,"rate":20000.0,"rows_per_s":20003,"type":"snapshot_progress","utc":1794845947750000000}
+{"rows":481814,"rate":20000.0,"rows_per_s":19998,"type":"snapshot_progress","utc":1794845952751000000}
+{"rows":581913,"rate":20000.0,"rows_per_s":20000,"type":"snapshot_progress","utc":1794845957756000000}
+{"rows":682001,"rate":20000.0,"rows_per_s":19968,"type":"snapshot_progress","utc":1794845962768000000}
+{"rows":782001,"rate":20000.0,"rows_per_s":19983,"type":"snapshot_progress","utc":1794845967773000000}
+{"rows":882001,"rate":20000.0,"rows_per_s":19992,"type":"snapshot_progress","utc":1794845972775000000}
+{"rows":982001,"rate":20000.0,"rows_per_s":19995,"type":"snapshot_progress","utc":1794845977776000000}
+{"state":"INITIAL_SNAPSHOT","point":"000000000007b3db","rows":1045447,"tombstoned":0,"reason":"initial sync","type":"resync","utc":1794846011085000000}
+{"holder":"intake-vs_inventory","type":"snapshot_permit_released","utc":1794846011085000000}
+{"slot":"vs_inventory","start":"49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-504795","type":"capture_started","utc":1794846011123000000}

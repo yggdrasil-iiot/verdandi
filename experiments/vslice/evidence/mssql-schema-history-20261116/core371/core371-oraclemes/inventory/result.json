@@ -1,0 +1,885 @@
+{
+ "source": "lot=136439 inspection=906507 defect=110801 mes_audit=285594",
+ "budget": 20000,
+ "logminer_sessions_before": 0,
+ "sessions_before": {},
+ "initial_sync_s": 106.2,
+ "logminer_sessions_running": 1,
+ "sessions_running": {
+  "C##VERDANDI_CAPTURE": 2,
+  "VERDANDI_MONITOR": 1
+ },
+ "writer": {
+  "commits": 1500,
+  "failures": 0,
+  "next_id": 136885,
+  "type": "writer_done",
+  "utc": 1794844611143858100
+ },
+ "catch_up": {
+  "audit_txns": 1500,
+  "audit_txns_not_in_stream": 0,
+  "differ": 0,
+  "engine": "oraclemes",
+  "extra": 0,
+  "gap_resynced": 0,
+  "gaps": 0,
+  "history_mismatch": 0,
+  "history_orphans": 0,
+  "missing": 0,
+  "raw_changes": 1158149,
+  "sink_live_rows": 1157393,
+  "sink_txns": 1500,
+  "source_rows": 1157393,
+  "state_equal": true,
+  "type": "verify",
+  "utc": 1794844663215088900
+ },
+ "catch_up_s": 52.1,
+ "reconciler": {
+  "exit": null,
+  "pass_s": 354.5,
+  "pass": {
+   "pass": 1,
+   "tables": 3,
+   "type": "reconcile_pass",
+   "utc": 1794845017710526700,
+   "version": 1
+  },
+  "granted": [
+   {
+    "after": "",
+    "governor_mode": "NORMAL",
+    "rate": 20000,
+    "reason": "GRANTED",
+    "type": "reconcile_permit_granted",
+    "utc": 1794844665153019800
+   }
+  ],
+  "denied": [],
+  "rows": 1153747,
+  "min_pass_s_at_budget": 57.7,
+  "diverged": []
+ },
+ "collector_permit": [
+  {
+   "holder": "intake-vs_inventory",
+   "reason": "initial sync",
+   "local_rate": 20000.0,
+   "type": "snapshot_permit_wait",
+   "utc": 1794844475176000000
+  },
+  {
+   "reason": "CONTROLLER_STARTING",
+   "governor_mode": "DEGRADED",
+   "type": "snapshot_permit_denied",
+   "utc": 1794844475291000000
+  },
+  {
+   "rate": 20000.0,
+   "reason": "GRANTED",
+   "governor_mode": "NORMAL",
+   "after": "CONTROLLER_STARTING",
+   "type": "snapshot_permit_granted",
+   "utc": 1794844481347000000
+  },
+  {
+   "holder": "intake-vs_inventory",
+   "type": "snapshot_permit_released",
+   "utc": 1794844578979000000
+  }
+ ],
+ "inventory_sessions_running": {
+  "C##VERDANDI_CAPTURE": 2,
+  "VERDANDI_MONITOR": 1,
+  "VERDANDI_RECONCILE": 1
+ },
+ "stop": {
+  "reconciler": {
+   "sessions_gone_s": 0.22,
+   "lease_free_s": 9.76,
+   "lease_free_s_after_kill": 9.99
+  },
+  "collector": {
+   "sessions_gone_s": 0.22,
+   "logminer_session_gone_s": 0.24
+  },
+  "controller": {
+   "monitor_sessions_before": 1,
+   "sessions_gone_s": 0.22
+  },
+  "after": {
+   "verdandi_actions_15s": 0,
+   "sessions": {}
+  }
+ },
+ "inventory": {
+  "statements": {
+   "VERDANDI_MONITOR": {
+    "connections": 1,
+    "statements": 556,
+    "kinds": {
+     "session": 3,
+     "read": 553
+    },
+    "shapes": {
+     "SELECT: SELECT current_scn, (SELECT MIN(f) FROM ( SELECT first_change# f FROM v$archived_log WHERE name IS NOT NULL AND deleted = ? AND status = ? UNION ALL SELECT first_change# FROM v$log)) FROM v$database": {
+      "kind": "read",
+      "count": 552
+     },
+     "LOGON: ": {
+      "kind": "session",
+      "count": 1
+     },
+     "ALTER SESSION: ALTER SESSION SET NLS_LANGUAGE=? NLS_TERRITORY=? TIME_ZONE=?": {
+      "kind": "session",
+      "count": 1
+     },
+     "SELECT: SELECT SYSTIMESTAMP FROM DUAL": {
+      "kind": "read",
+      "count": 1
+     },
+     "LOGOFF BY CLEANUP: ": {
+      "kind": "session",
+      "count": 1
+     }
+    },
+    "tables_read": [],
+    "objects_written": {},
+    "sessions": 1,
+    "refused": 0
+   },
+   "C##VERDANDI_CAPTURE": {
+    "connections": 5,
+    "statements": 8487,
+    "kinds": {
+     "session": 36,
+     "read": 8033,
+     "logminer": 406,
+     "session_temp_write": 12
+    },
+    "shapes": {
+     "SELECT: SELECT VALUE FROM v$statname n, v$mystat m WHERE n.name=? AND n.statistic#=m.statistic#": {
+      "kind": "read",
+      "count": 1580
+     },
+     "SELECT: SELECT BO.SPARE2, TP.BO#, T.COLS, T.INTCOLS, T.KERNELCOLS, T.FLAGS, T.TRIGFLAG, BO.FLAGS, TP.TS#, TS.NAME, T.PROPERTY, T.ACDRFLAGS, T.ACDRTSOBJ#, T.ACDRROWTSINTCOL#, T.SPARE7 FROM SYS.TABPART$ TP, S": {
+      "kind": "read",
+      "count": 810
+     },
+     "SELECT: SELECT CURRENT_SCN FROM V$DATABASE": {
+      "kind": "read",
+      "count": 795
+     },
+     "SELECT: SELECT * FROM V$THREAD": {
+      "kind": "read",
+      "count": 794
+     },
+     "SELECT: SELECT T.COLS, T.INTCOLS, T.KERNELCOLS, T.FLAGS, T.TRIGFLAG, T.TS#, TS.NAME, T.PROPERTY, T.ACDRFLAGS, T.ACDRTSOBJ#, T.ACDRROWTSINTCOL#, T.SPARE7 FROM SYS.TAB$ T, TS$ TS WHERE T.OBJ# = :obj#_in A": {
+      "kind": "read",
+      "count": 544
+     },
+     "SELECT: SELECT SYSTIMESTAMP FROM DUAL": {
+      "kind": "read",
+      "count": 401
+     },
+     "SELECT: SELECT SEQUENCE# FROM V$LOG WHERE STATUS = ? ORDER BY SEQUENCE#": {
+      "kind": "read",
+      "count": 397
+     },
+     "SELECT: SELECT MIN(F.MEMBER) AS FILE_NAME, L.FIRST_CHANGE# FIRST_CHANGE, L.NEXT_CHANGE# NEXT_CHANGE, L.ARCHIVED, L.STATUS, ? AS TYPE, L.SEQUENCE# AS SEQ, ? AS DICT_START, ? AS DICT_END, L.THREAD# AS THREAD, L.BYTES AS BYTES, NULL AS DEST_NAME FROM ": {
+      "kind": "read",
+      "count": 396
+     },
+     "SELECT: SELECT F.MEMBER, R.STATUS FROM V$LOGFILE F, V$LOG R WHERE F.GROUP# = R.GROUP# ORDER BY ?": {
+      "kind": "read",
+      "count": 395
+     },
+     "EXECUTE: BEGIN sys.dbms_logmnr.start_logmnr(startScn => ?, endScn => ?, options => DBMS_LOGMNR.DICT_FROM_ONLINE_CATALOG + DBMS_LOGMNR.NO_ROWID_IN_STMT); END;": {
+      "kind": "logminer",
+      "count": 395
+     },
+     "SELECT: SELECT SCN, SQL_REDO, OPERATION_CODE, TIMESTAMP, XID, CSF, TABLE_NAME, SEG_OWNER, OPERATION, ROW_ID, ROLLBACK, STATUS, INFO, SSN, THREAD#, DATA_OBJ#, DATA_OBJV#, DATA_OBJD#, START_SCN, COMMIT_SCN, SEQUENCE#, START_TIMESTAMP, COMMIT_TIMESTAM": {
+      "kind": "read",
+      "count": 395
+     },
+     "SELECT: SELECT O.SPARE2, O.TYPE#, O.OWNER#, U.NAME, O.NAME, O.SUBNAME, O.FLAGS FROM SYS.OBJ$ O, SYS.USER$ U WHERE O.OBJ# = :B1 AND U.USER# = O.OWNER#": {
+      "kind": "read",
+      "count": 272
+     },
+     "SELECT: SELECT SUM (DISTINCT CASE C.TYPE# WHEN ? THEN CASE WHEN (BITAND(C.PROPERTY,? ) = ?) THEN ? ELSE ? END WHEN ? THEN ? WHEN ? THEN ? WHEN ? THEN ? WHEN ? THEN ? WHEN ? THEN ? WHEN ? THEN ? WHEN ? THEN ? WHEN ? THEN CASE WHEN (BITAND(C.PROPERTY": {
+      "kind": "read",
+      "count": 272
+     },
+     "SELECT: SELECT CASE WHEN MAX(LENGTHB(C.NAME)) > ? THEN ? ELSE ? END AS LONG_IDEN FROM SYS.COL$ C WHERE C.OBJ# = :B1": {
+      "kind": "read",
+      "count": 272
+     },
+     "SELECT: SELECT CASE WHEN BITAND(OPQ.FLAGS, ?) = ? THEN ? WHEN BITAND(OPQ.FLAGS, ?) = ? THEN ? WHEN BITAND(OPQ.FLAGS, ?) = ? THEN ? ELSE ? END AS TLOFLAGS FROM SYS.TAB$ T, SYS.COL$ CC, SYS.OPQTYPE$ OPQ WHERE T.OBJ# = :B1 AND BITAND(T.PROPERTY, ?) = ": {
+      "kind": "read",
+      "count": 272
+     },
+     "SELECT: SELECT PARTTYPE, BITAND(SPARE2, ?) FROM SYS.PARTOBJ$ WHERE OBJ# = :B1": {
+      "kind": "read",
+      "count": 270
+     },
+     "SELECT: SELECT /*+all_rows*/ SYS_XMLGEN(VALUE(KU$), XMLFORMAT.createFormat2(?, ?)), KU$.OBJ_NUM FROM SYS.KU$_HTABLE_VIEW KU$ WHERE NOT (BITAND (KU$.PROPERTY,?)=?) AND NOT BITAND(KU$.SCHEMA_OBJ.FLAGS,?)!=? AND KU$.SCHEMA_OBJ.NAME=:NAME1 AND KU$.SCHE": {
+      "kind": "read",
+      "count": 24
+     },
+     "SELECT: SELECT NULL AS table_cat, c.owner AS table_schem, c.table_name, c.column_name, c.position AS key_seq, c.constraint_name AS pk_name FROM all_cons_columns c, all_constraints k WHERE k.constraint_type = ? AND k.table_name = :? AND k.owner like": {
+      "kind": "read",
+      "count": 20
+     },
+     "SELECT: SELECT count(*) FROM SYS.KU$_REFPARTTABPROP_VIEW WHERE schema = :? and name = :? AND rownum < ?": {
+      "kind": "read",
+      "count": 12
+     },
+     "EXECUTE: begin dbms_metadata.set_transform_param(DBMS_METADATA.SESSION_TRANSFORM, ?, false); end;": {
+      "kind": "read",
+      "count": 8
+     },
+     "EXECUTE: BEGIN sys.dbms_logmnr.add_logfile(LOGFILENAME => ?, OPTIONS => DBMS_LOGMNR.ADDFILE); END;": {
+      "kind": "logminer",
+      "count": 7
+     },
+     "SELECT: SELECT (SELECT VALUE FROM V$PARAMETER WHERE NAME = ?), (SELECT TO_CHAR(MAX(TUNED_UNDORETENTION) KEEP (DENSE_RANK LAST ORDER BY END_TIME)) FROM V$UNDOSTAT), (SELECT LISTAGG(DISTINCT RETENTION, ?) FROM DBA_TABLESPACES WHERE CONTENTS = ?) FROM": {
+      "kind": "read",
+      "count": 6
+     },
+     "ALTER SESSION: alter session set container=FREEPDB1": {
+      "kind": "session",
+      "count": 6
+     },
+     "LOGON: ": {
+      "kind": "session",
+      "count": 5
+     },
+     "ALTER SESSION: ALTER SESSION SET TIME_ZONE=? NLS_LANGUAGE=? NLS_TERRITORY=?": {
+      "kind": "session",
+      "count": 5
+     },
+     "ALTER SESSION: alter session set container=cdb$root": {
+      "kind": "session",
+      "count": 5
+     },
+     "SELECT: SELECT NULL AS table_cat, o.owner AS table_schem, o.object_name AS table_name, o.object_type AS table_type, NULL AS remarks FROM all_objects o WHERE o.owner LIKE :? ESCAPE ? AND o.object_name LIKE :? ESCAPE ? AND o.object_type IN (?, ?, ?)": {
+      "kind": "read",
+      "count": 5
+     },
+     "SELECT: SELECT count(*) FROM SYS.KU$_PFHTABPROP_VIEW WHERE schema = :? and name = :? AND bitand(property,?+?+?+?+?)=? and bitand(property,?) not in (?,?+?) and rownum < ?": {
+      "kind": "read",
+      "count": 5
+     },
+     "SELECT: SELECT FILENAME AS NAME FROM V$LOGMNR_LOGS": {
+      "kind": "read",
+      "count": 5
+     },
+     "SELECT: SELECT COUNT(?) FROM ALL_ALL_TABLES WHERE OWNER=:? AND TABLE_NAME=:? AND TABLE_TYPE IS NULL": {
+      "kind": "read",
+      "count": 4
+     },
+     "EXECUTE: begin dbms_metadata.set_transform_param(DBMS_METADATA.SESSION_TRANSFORM, ?, true); end;": {
+      "kind": "read",
+      "count": 4
+     },
+     "SELECT: SELECT dbms_metadata.get_ddl(?,:? ,:? ) FROM DUAL": {
+      "kind": "read",
+      "count": 4
+     },
+     "SELECT: SELECT SYS_CONTEXT(?,?) FROM SYS.DUAL": {
+      "kind": "read",
+      "count": 4
+     },
+     "SELECT: SELECT count(*) FROM SYS.KU$_TABPROP_VIEW WHERE schema = :? and name = :? AND rownum < ?": {
+      "kind": "read",
+      "count": 4
+     },
+     "SELECT: SELECT count(*) FROM SYS.KU$_TABPROP_VIEW WHERE schema = :? and name = :? AND bitand(property,?) in (?,?,?) and rownum < ?": {
+      "kind": "read",
+      "count": 4
+     },
+     "SELECT: SELECT count(*) FROM SYS.KU$_TABPROP_VIEW WHERE schema = :? and name = :? AND bitand(property,?) in (?,?+?) and rownum < ?": {
+      "kind": "read",
+      "count": 4
+     },
+     "SELECT: SELECT count(*) FROM SYS.KU$_TABPROP_VIEW WHERE schema = :? and name = :? AND bitand(property,?+?+?+?+?)=? and bitand(property,?) not in (?,?,?) and rownum < ?": {
+      "kind": "read",
+      "count": 4
+     },
+     "SELECT: SELECT count(*) FROM SYS.KU$_TABPROP_VIEW WHERE schema = :? and name = :? AND bitand(property,?+?+?)=? and rownum < ?": {
+      "kind": "read",
+      "count": 4
+     },
+     "SELECT: SELECT count(*) FROM SYS.KU$_TABPROP_VIEW WHERE schema = :? and name = :? AND bitand(property,?+?+?)=?+? and rownum < ?": {
+      "kind": "read",
+      "count": 4
+     },
+     "EXECUTE: begin dbms_metadata.set_transform_param(DBMS_METADATA.SESSION_TRANSFORM, ?); end;": {
+      "kind": "read",
+      "count": 4
+     }
+    },
+    "tables_read": [
+     "VERDANDIMES.DEFECT",
+     "VERDANDIMES.INSPECTION",
+     "VERDANDIMES.LOT"
+    ],
+    "objects_written": {
+     "SYS.LOGMNR_GT_TAB_INCLUDE$": "session_temporary",
+     "SYS.LOGMNR_GT_USER_INCLUDE$": "session_temporary",
+     "SYS.LOGMNR_GT_XID_INCLUDE$": "session_temporary"
+    },
+    "sessions": 11,
+    "refused": 0
+   },
+   "VERDANDI_RECONCILE": {
+    "connections": 1,
+    "statements": 483,
+    "kinds": {
+     "session": 4,
+     "read": 479
+    },
+    "shapes": {
+     "SELECT: SELECT CURRENT_SCN FROM V$DATABASE": {
+      "kind": "read",
+      "count": 236
+     },
+     "SELECT: SELECT TO_CHAR(\"INSP_ID\"), JSON_OBJECT(? VALUE \"INSP_ID\", ? VALUE \"LOT_ID\", ? VALUE TO_CHAR(CAST(\"MEASURED_AT\" AS TIMESTAMP(?)), ?), ? VALUE \"RESULT\", ? VALUE \"STATION\", ? VALUE \"VALUE\" RETURNING CLOB) FROM \"VERDANDIMES\".": {
+      "kind": "read",
+      "count": 182
+     },
+     "SELECT: SELECT TO_CHAR(\"LOT_ID\"), JSON_OBJECT(? VALUE \"LINE\", ? VALUE \"LOT_ID\", ? VALUE \"PRODUCT\", ? VALUE TO_CHAR(CAST(\"STARTED_AT\" AS TIMESTAMP(?)), ?), ? VALUE \"STATE\" RETURNING CLOB) FROM \"VERDANDIMES\".\"LOT\" AS OF SCN :? WHERE \"LOT_ID\"": {
+      "kind": "read",
+      "count": 27
+     },
+     "SELECT: SELECT TO_CHAR(\"DEFECT_ID\"), JSON_OBJECT(? VALUE \"CODE\", ? VALUE \"DEFECT_ID\", ? VALUE \"LOT_ID\", ? VALUE \"QTY\", ? VALUE \"STATION\" RETURNING CLOB) FROM \"VERDANDIMES\".\"DEFECT\" AS OF SCN :? WHERE \"DEFECT_ID\" > TO_NUMBER(:?) ORDER BY \"DEFECT_ID\"": {
+      "kind": "read",
+      "count": 24
+     },
+     "SELECT: SELECT cc.COLUMN_NAME, tc.DATA_TYPE, NVL(tc.DATA_PRECISION, -?), NVL(tc.DATA_SCALE, ?) FROM ALL_CONSTRAINTS k JOIN ALL_CONS_COLUMNS cc ON cc.OWNER = k.OWNER AND cc.CONSTRAINT_NAME = k.CONSTRAINT_NAME JOIN ALL_TAB_COLUMNS tc ON tc.OWNER = cc": {
+      "kind": "read",
+      "count": 3
+     },
+     "SELECT: SELECT COLUMN_NAME, DATA_TYPE FROM ALL_TAB_COLUMNS WHERE OWNER = :? AND TABLE_NAME = :? AND (DATA_TYPE = ? OR DATA_TYPE LIKE ?)": {
+      "kind": "read",
+      "count": 3
+     },
+     "SELECT: SELECT TO_CHAR(\"DEFECT_ID\"), JSON_OBJECT(? VALUE \"CODE\", ? VALUE \"DEFECT_ID\", ? VALUE \"LOT_ID\", ? VALUE \"QTY\", ? VALUE \"STATION\" RETURNING CLOB) FROM \"VERDANDIMES\".\"DEFECT\" AS OF SCN :? ORDER BY \"DEFECT_ID\" FETCH FIRST ? ROWS ONLY": {
+      "kind": "read",
+      "count": 2
+     },
+     "LOGON: ": {
+      "kind": "session",
+      "count": 1
+     },
+     "ALTER SESSION: ALTER SESSION SET NLS_LANGUAGE=? NLS_TERRITORY=? TIME_ZONE=?": {
+      "kind": "session",
+      "count": 1
+     },
+     "SELECT: SELECT SYSTIMESTAMP FROM DUAL": {
+      "kind": "read",
+      "count": 1
+     },
+     "ALTER SESSION: ALTER SESSION SET NLS_SORT = BINARY NLS_COMP = BINARY TIME_ZONE = ?": {
+      "kind": "session",
+      "count": 1
+     },
+     "SELECT: SELECT TO_CHAR(\"LOT_ID\"), JSON_OBJECT(? VALUE \"LINE\", ? VALUE \"LOT_ID\", ? VALUE \"PRODUCT\", ? VALUE TO_CHAR(CAST(\"STARTED_AT\" AS TIMESTAMP(?)), ?), ? VALUE \"STATE\" RETURNING CLOB) FROM \"VERDANDIMES\".\"LOT\" AS OF SCN :? ORDER BY \"LOT_I": {
+      "kind": "read",
+      "count": 1
+     },
+     "LOGOFF BY CLEANUP: ": {
+      "kind": "session",
+      "count": 1
+     }
+    },
+    "tables_read": [
+     "VERDANDIMES.DEFECT",
+     "VERDANDIMES.INSPECTION",
+     "VERDANDIMES.LOT"
+    ],
+    "objects_written": {},
+    "sessions": 1,
+    "refused": 0
+   }
+  },
+  "catalog": {
+   "accounts": [
+    [
+     "1",
+     "C##VERDANDI_CAPTURE",
+     "YES",
+     "C##VERDANDI_CAPTURE_P",
+     "OPEN"
+    ],
+    [
+     "3",
+     "C##VERDANDI_CAPTURE",
+     "YES",
+     "C##VERDANDI_CAPTURE_P",
+     "OPEN"
+    ],
+    [
+     "3",
+     "VERDANDI_MONITOR",
+     "NO",
+     "VERDANDI_MONITOR_P",
+     "OPEN"
+    ],
+    [
+     "3",
+     "VERDANDI_RECONCILE",
+     "NO",
+     "VERDANDI_RECONCILE_P",
+     "OPEN"
+    ]
+   ],
+   "session_limits": [
+    [
+     "C##VERDANDI_CAPTURE_P",
+     "4"
+    ],
+    [
+     "VERDANDI_MONITOR_P",
+     "1"
+    ],
+    [
+     "VERDANDI_RECONCILE_P",
+     "1"
+    ]
+   ],
+   "grants": [
+    [
+     "C##VERDANDI_CAPTURE",
+     "object",
+     "EXECUTE ON SYS.DBMS_LOGMNR"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "object",
+     "FLASHBACK ON VERDANDIMES.DEFECT"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "object",
+     "FLASHBACK ON VERDANDIMES.INSPECTION"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "object",
+     "FLASHBACK ON VERDANDIMES.LOT"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "object",
+     "FLASHBACK ON VERDANDIMES.MES_AUDIT"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "object",
+     "SELECT ON SYS.V_$ARCHIVED_LOG"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "object",
+     "SELECT ON SYS.V_$ARCHIVE_DEST_STATUS"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "object",
+     "SELECT ON SYS.V_$DATABASE"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "object",
+     "SELECT ON SYS.V_$LOG"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "object",
+     "SELECT ON SYS.V_$LOGFILE"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "object",
+     "SELECT ON SYS.V_$LOGMNR_CONTENTS"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "object",
+     "SELECT ON SYS.V_$LOGMNR_LOGS"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "object",
+     "SELECT ON SYS.V_$LOGMNR_PARAMETERS"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "object",
+     "SELECT ON SYS.V_$LOG_HISTORY"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "object",
+     "SELECT ON SYS.V_$MYSTAT"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "object",
+     "SELECT ON SYS.V_$STATNAME"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "object",
+     "SELECT ON SYS.V_$TRANSACTION"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "object",
+     "SELECT ON VERDANDIMES.DEFECT"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "object",
+     "SELECT ON VERDANDIMES.INSPECTION"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "object",
+     "SELECT ON VERDANDIMES.LOT"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "object",
+     "SELECT ON VERDANDIMES.MES_AUDIT"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "role",
+     "SELECT_CATALOG_ROLE"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "sys",
+     "CREATE SESSION"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "sys",
+     "LOGMINING"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "sys",
+     "SELECT ANY TRANSACTION"
+    ],
+    [
+     "C##VERDANDI_CAPTURE",
+     "sys",
+     "SET CONTAINER"
+    ],
+    [
+     "VERDANDI_MONITOR",
+     "object",
+     "REFERENCES ON VERDANDIMES.DEFECT"
+    ],
+    [
+     "VERDANDI_MONITOR",
+     "object",
+     "REFERENCES ON VERDANDIMES.INSPECTION"
+    ],
+    [
+     "VERDANDI_MONITOR",
+     "object",
+     "REFERENCES ON VERDANDIMES.LOT"
+    ],
+    [
+     "VERDANDI_MONITOR",
+     "object",
+     "SELECT ON SYS.V_$ARCHIVED_LOG"
+    ],
+    [
+     "VERDANDI_MONITOR",
+     "object",
+     "SELECT ON SYS.V_$DATABASE"
+    ],
+    [
+     "VERDANDI_MONITOR",
+     "object",
+     "SELECT ON SYS.V_$LOG"
+    ],
+    [
+     "VERDANDI_MONITOR",
+     "sys",
+     "CREATE SESSION"
+    ],
+    [
+     "VERDANDI_RECONCILE",
+     "object",
+     "FLASHBACK ON VERDANDIMES.DEFECT"
+    ],
+    [
+     "VERDANDI_RECONCILE",
+     "object",
+     "FLASHBACK ON VERDANDIMES.INSPECTION"
+    ],
+    [
+     "VERDANDI_RECONCILE",
+     "object",
+     "FLASHBACK ON VERDANDIMES.LOT"
+    ],
+    [
+     "VERDANDI_RECONCILE",
+     "object",
+     "SELECT ON SYS.V_$DATABASE"
+    ],
+    [
+     "VERDANDI_RECONCILE",
+     "object",
+     "SELECT ON VERDANDIMES.DEFECT"
+    ],
+    [
+     "VERDANDI_RECONCILE",
+     "object",
+     "SELECT ON VERDANDIMES.INSPECTION"
+    ],
+    [
+     "VERDANDI_RECONCILE",
+     "object",
+     "SELECT ON VERDANDIMES.LOT"
+    ],
+    [
+     "VERDANDI_RECONCILE",
+     "sys",
+     "CREATE SESSION"
+    ]
+   ],
+   "owned_objects": 0,
+   "settings": [
+    [
+     "log_mode",
+     "ARCHIVELOG"
+    ],
+    [
+     "supplemental_log_data_min",
+     "YES"
+    ],
+    [
+     "force_logging",
+     "NO"
+    ],
+    [
+     "log_archive_dest_1",
+     ""
+    ],
+    [
+     "db_recovery_file_dest_size",
+     "8589934592"
+    ],
+    [
+     "undo_retention",
+     "900"
+    ],
+    [
+     "redo_groups",
+     "4 x 209715200"
+    ]
+   ],
+   "table_supplemental_logging": [
+    [
+     "3",
+     "VERDANDIMES.DEFECT",
+     "ALL COLUMN LOGGING"
+    ],
+    [
+     "3",
+     "VERDANDIMES.INSPECTION",
+     "ALL COLUMN LOGGING"
+    ],
+    [
+     "3",
+     "VERDANDIMES.LOT",
+     "ALL COLUMN LOGGING"
+    ],
+    [
+     "3",
+     "VERDANDIMES.MES_AUDIT",
+     "ALL COLUMN LOGGING"
+    ]
+   ],
+   "logminer_sessions": 0
+  }
+ },
+ "first_logminer_call": [
+  "EXECUTE",
+  "BEGIN sys.dbms_logmnr.add_logfile(LOGFILENAME => '/opt/oracle/oradata/FREE/redo_p3.log', OPTIONS => DBMS_LOGMNR.ADDFILE); END;"
+ ],
+ "sessions_before_withdrawal": {
+  "C##VERDANDI_CAPTURE": 1,
+  "VERDANDI_RECONCILE": 1,
+  "VERDANDI_MONITOR": 1
+ },
+ "sessions_gone_after_kill_s": 0.23,
+ "withdrawal_as_written": {
+  "steps": [
+   {
+    "container": "CDB$ROOT",
+    "sql": "ALTER SYSTEM KILL SESSION '18,51226' IMMEDIATE",
+    "ok": true,
+    "err": "ORA-00031: session marked for kill"
+   },
+   {
+    "container": "CDB$ROOT",
+    "sql": "ALTER SYSTEM KILL SESSION '162,20612' IMMEDIATE",
+    "ok": true,
+    "err": "ORA-00031: session marked for kill"
+   },
+   {
+    "container": "CDB$ROOT",
+    "sql": "ALTER SYSTEM KILL SESSION '219,8699' IMMEDIATE",
+    "ok": true,
+    "err": "ORA-00031: session marked for kill"
+   },
+   {
+    "container": "FREEPDB1",
+    "sql": "DROP USER verdandi_reconcile CASCADE",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "container": "FREEPDB1",
+    "sql": "DROP USER verdandi_monitor CASCADE",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "container": "FREEPDB1",
+    "sql": "DROP PROFILE verdandi_reconcile_p",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "container": "FREEPDB1",
+    "sql": "DROP PROFILE verdandi_monitor_p",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "container": "CDB$ROOT",
+    "sql": "DROP USER C##VERDANDI_CAPTURE CASCADE",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "container": "CDB$ROOT",
+    "sql": "DROP PROFILE C##VERDANDI_CAPTURE_P",
+    "ok": true,
+    "err": ""
+   }
+  ],
+  "residue": {
+   "accounts": [],
+   "profiles": [],
+   "sessions": {},
+   "owned_objects": 0
+  }
+ },
+ "withdrawal_complete": {
+  "steps": [
+   {
+    "container": "CDB$ROOT",
+    "sql": "ALTER SYSTEM KILL SESSION '18,51226' IMMEDIATE",
+    "ok": true,
+    "err": "ORA-00031: session marked for kill"
+   },
+   {
+    "container": "CDB$ROOT",
+    "sql": "ALTER SYSTEM KILL SESSION '162,20612' IMMEDIATE",
+    "ok": true,
+    "err": "ORA-00031: session marked for kill"
+   },
+   {
+    "container": "CDB$ROOT",
+    "sql": "ALTER SYSTEM KILL SESSION '219,8699' IMMEDIATE",
+    "ok": true,
+    "err": "ORA-00031: session marked for kill"
+   },
+   {
+    "container": "FREEPDB1",
+    "sql": "DROP USER verdandi_reconcile CASCADE",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "container": "FREEPDB1",
+    "sql": "DROP USER verdandi_monitor CASCADE",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "container": "FREEPDB1",
+    "sql": "DROP PROFILE verdandi_reconcile_p",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "container": "FREEPDB1",
+    "sql": "DROP PROFILE verdandi_monitor_p",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "container": "CDB$ROOT",
+    "sql": "DROP USER C##VERDANDI_CAPTURE CASCADE",
+    "ok": true,
+    "err": ""
+   },
+   {
+    "container": "CDB$ROOT",
+    "sql": "DROP PROFILE C##VERDANDI_CAPTURE_P",
+    "ok": true,
+    "err": ""
+   }
+  ],
+  "residue": {
+   "accounts": [],
+   "profiles": [],
+   "sessions": {},
+   "owned_objects": 0
+  }
+ },
+ "restored": {
+  "exit": 0,
+  "out": "accounts: verdandi_reconcile, verdandi_monitor on verdandi-prot-oracle FREEPDB1\ncapture: C##VERDANDI_CAPTURE on verdandi-prot-oracle\n",
+  "accounts": [
+   "C##VERDANDI_CAPTURE",
+   "VERDANDI_MONITOR",
+   "VERDANDI_RECONCILE"
+  ]
+ },
+ "checks": {
+  "inventory_three_accounts_only": true,
+  "inventory_no_write_statement": true,
+  "inventory_temp_writes_logminer_only": true,
+  "inventory_reads_approved_tables_only": true,
+  "inventory_monitor_reads_no_table": true,
+  "inventory_logminer_by_capture_only": true,
+  "inventory_one_logminer_session": true,
+  "inventory_no_owned_objects": true,
+  "snapshot_granted_before_stream": true,
+  "reconciler_granted_controller_budget": true,
+  "reconciler_pass_within_budget": true,
+  "reconciler_no_divergence": true,
+  "stop_reconciler_sessions_10s": true,
+  "stop_reconciler_lease_free_15s": true,
+  "stop_collector_sessions_30s": true,
+  "stop_controller_sessions_10s": true,
+  "stop_no_source_work_after": true,
+  "withdrawal_steps_succeeded": true,
+  "withdrawal_nothing_left": true,
+  "restored": true
+ },
+ "pass": true
+}

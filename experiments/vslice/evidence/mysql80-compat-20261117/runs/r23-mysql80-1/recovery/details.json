@@ -1,0 +1,280 @@
+{
+ "worker_kill": {
+  "id": "lot_trace-worker-kill",
+  "state": "SUCCEEDED",
+  "attempts": 2,
+  "equal_to_python": true
+ },
+ "controller_kill": {
+  "id": "yield-controller-kill",
+  "state": "SUCCEEDED",
+  "attempts": 2,
+  "equal_to_python": true,
+  "resubmit": "IDEMPOTENT"
+ },
+ "kills": {
+  "collector_kills": 3,
+  "verify": {
+   "audit_txns": 7230,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "mysqlmes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 525024,
+   "sink_live_rows": 520938,
+   "sink_txns": 7230,
+   "source_rows": 520938,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794877016147276500
+  },
+  "catch_up_seconds": 14.0,
+  "snapshots_taken_by_collector": 1,
+  "snapshot_states": [
+   "INITIAL_SNAPSHOT"
+  ],
+  "duplicates_skipped": 80,
+  "source_reads_after_initial_sync": {},
+  "source_log": {
+   "-|root|-": {
+    "statements": 72313,
+    "connections": 2,
+    "table_reads": 629,
+    "examples": [
+     "Query: SELECT count(*) FROM lot",
+     "Query: SELECT COALESCE(MAX(insp_id),0) FROM inspection",
+     "Query: SELECT COALESCE(MAX(defect_id),0) FROM defect"
+    ]
+   },
+   "-|verdandi_monitor|-": {
+    "statements": 322,
+    "connections": 1,
+    "table_reads": 0,
+    "examples": [
+     "Prepare: SELECT @@GLOBAL.gtid_executed, GTID_SUBSET(@@GLOBAL.gtid_purged, ?)",
+     "Execute: SELECT @@GLOBAL.gtid_executed, GTID_SUBSET(@@GLOBAL.gtid_purged, 'c4642896-e21f-11f1-bea1-0242c0a81005:1-7066')",
+     "Execute: SELECT @@GLOBAL.gtid_executed, GTID_SUBSET(@@GLOBAL.gtid_purged, 'c4642896-e21f-11f1-bea1-0242c0a81005:1-7118')"
+    ]
+   },
+   "-|verdandi_capture|-": {
+    "statements": 156,
+    "connections": 21,
+    "table_reads": 0,
+    "examples": [
+     "Query: /* mysql-connector-j-26.10.0 (Revision: fac9201148ebe3f84a5754cb86ebbacaf1cdce7f) */SELECT  @@session.auto_increment_increment AS auto_increment_incremen",
+     "Query: SET character_set_results = NULL",
+     "Query: SET autocommit=1"
+    ]
+   }
+  }
+ },
+ "windows": {
+  "1": {
+   "seconds": 40.0,
+   "consumers": 1,
+   "all_succeeded_and_equal": true,
+   "source_log": {
+    "-|verdandi_monitor|-": {
+     "statements": 80,
+     "connections": 0,
+     "table_reads": 0,
+     "examples": [
+      "Prepare: SELECT @@GLOBAL.gtid_executed, GTID_SUBSET(@@GLOBAL.gtid_purged, ?)",
+      "Execute: SELECT @@GLOBAL.gtid_executed, GTID_SUBSET(@@GLOBAL.gtid_purged, 'c4642896-e21f-11f1-bea1-0242c0a81005:1-14264')"
+     ]
+    },
+    "-|root|-": {
+     "statements": 4,
+     "connections": 2,
+     "table_reads": 0,
+     "examples": [
+      "Query: select @@version_comment limit 1",
+      "Query: SELECT '', user, command, count(*) FROM information_schema.PROCESSLIST WHERE id <> CONNECTION_ID() AND user NOT IN ('event_scheduler', 'system user') GRO",
+      "Query: SELECT count(*) FROM information_schema.PROCESSLIST WHERE command LIKE 'Binlog Dump%' AND user LIKE 'verdandi%'"
+     ]
+    }
+   },
+   "source_sessions": [
+    [
+     "",
+     "repl",
+     "Binlog Dump GTID",
+     "1"
+    ],
+    [
+     "",
+     "verdandi_capture",
+     "Binlog Dump GTID",
+     "1"
+    ],
+    [
+     "",
+     "verdandi_capture",
+     "Sleep",
+     "2"
+    ],
+    [
+     "",
+     "verdandi_monitor",
+     "Sleep",
+     "1"
+    ]
+   ],
+   "logical_replication_senders": 1
+  },
+  "3": {
+   "seconds": 40.0,
+   "consumers": 3,
+   "all_succeeded_and_equal": true,
+   "source_log": {
+    "-|verdandi_monitor|-": {
+     "statements": 78,
+     "connections": 0,
+     "table_reads": 0,
+     "examples": [
+      "Prepare: SELECT @@GLOBAL.gtid_executed, GTID_SUBSET(@@GLOBAL.gtid_purged, ?)",
+      "Execute: SELECT @@GLOBAL.gtid_executed, GTID_SUBSET(@@GLOBAL.gtid_purged, 'c4642896-e21f-11f1-bea1-0242c0a81005:1-14264')"
+     ]
+    },
+    "-|root|-": {
+     "statements": 4,
+     "connections": 2,
+     "table_reads": 0,
+     "examples": [
+      "Query: select @@version_comment limit 1",
+      "Query: SELECT '', user, command, count(*) FROM information_schema.PROCESSLIST WHERE id <> CONNECTION_ID() AND user NOT IN ('event_scheduler', 'system user') GRO",
+      "Query: SELECT count(*) FROM information_schema.PROCESSLIST WHERE command LIKE 'Binlog Dump%' AND user LIKE 'verdandi%'"
+     ]
+    }
+   },
+   "source_sessions": [
+    [
+     "",
+     "repl",
+     "Binlog Dump GTID",
+     "1"
+    ],
+    [
+     "",
+     "verdandi_capture",
+     "Binlog Dump GTID",
+     "1"
+    ],
+    [
+     "",
+     "verdandi_capture",
+     "Sleep",
+     "2"
+    ],
+    [
+     "",
+     "verdandi_monitor",
+     "Sleep",
+     "1"
+    ]
+   ],
+   "logical_replication_senders": 1
+  },
+  "6": {
+   "seconds": 40.0,
+   "consumers": 6,
+   "all_succeeded_and_equal": true,
+   "source_log": {
+    "-|verdandi_monitor|-": {
+     "statements": 78,
+     "connections": 0,
+     "table_reads": 0,
+     "examples": [
+      "Prepare: SELECT @@GLOBAL.gtid_executed, GTID_SUBSET(@@GLOBAL.gtid_purged, ?)",
+      "Execute: SELECT @@GLOBAL.gtid_executed, GTID_SUBSET(@@GLOBAL.gtid_purged, 'c4642896-e21f-11f1-bea1-0242c0a81005:1-14264')"
+     ]
+    },
+    "-|root|-": {
+     "statements": 4,
+     "connections": 2,
+     "table_reads": 0,
+     "examples": [
+      "Query: select @@version_comment limit 1",
+      "Query: SELECT '', user, command, count(*) FROM information_schema.PROCESSLIST WHERE id <> CONNECTION_ID() AND user NOT IN ('event_scheduler', 'system user') GRO",
+      "Query: SELECT count(*) FROM information_schema.PROCESSLIST WHERE command LIKE 'Binlog Dump%' AND user LIKE 'verdandi%'"
+     ]
+    }
+   },
+   "source_sessions": [
+    [
+     "",
+     "repl",
+     "Binlog Dump GTID",
+     "1"
+    ],
+    [
+     "",
+     "verdandi_capture",
+     "Binlog Dump GTID",
+     "1"
+    ],
+    [
+     "",
+     "verdandi_capture",
+     "Sleep",
+     "2"
+    ],
+    [
+     "",
+     "verdandi_monitor",
+     "Sleep",
+     "1"
+    ]
+   ],
+   "logical_replication_senders": 1
+  }
+ },
+ "reconciliation": {
+  "final": {
+   "equal": true,
+   "files_bad": 0,
+   "history_differ": 0,
+   "history_extra": 0,
+   "history_missing": 0,
+   "id": "00000000000037b9-e0582312",
+   "position": "00000000000037b9",
+   "rows": 520938,
+   "source_differ": 0,
+   "source_extra": 0,
+   "source_missing": 0,
+   "type": "verify_cut",
+   "utc": 1794877158595498000
+  },
+  "recheck_equal": true,
+  "snapshots": 3
+ },
+ "offline": {
+  "source_ok": false,
+  "mode": "NORMAL",
+  "retained_position": "c4642896-e21f-11f1-bea1-0242c0a81005:1-14265",
+  "consumer": {
+   "id": "defect_pareto-offline",
+   "decision": "WITHIN_BUDGET",
+   "state": "SUCCEEDED",
+   "equal_to_python": true
+  },
+  "newer_than_retained": {
+   "required": "c4642896-e21f-11f1-bea1-0242c0a81005:1-14266",
+   "outcome": "REJECTED",
+   "reason": "NOT_YET_RETAINED",
+   "detail": "required c4642896-e21f-11f1-bea1-0242c0a81005:1-14266, inputs at c4642896-e21f-11f1-bea1-0242c0a81005:1-14265, retained up to c4642896-e21f-11f1-bea1-0242c0a81005:1-14265"
+  },
+  "older_snapshot": {
+   "required": "c4642896-e21f-11f1-bea1-0242c0a81005:1-14265",
+   "snapshot": "c4642896-e21f-11f1-bea1-0242c0a81005:1-8709",
+   "outcome": "REJECTED",
+   "reason": "SNAPSHOT_OLDER_THAN_REQUIRED",
+   "detail": "required c4642896-e21f-11f1-bea1-0242c0a81005:1-14265, inputs at c4642896-e21f-11f1-bea1-0242c0a81005:1-8709, retained up to c4642896-e21f-11f1-bea1-0242c0a81005:1-14265"
+  }
+ }
+}

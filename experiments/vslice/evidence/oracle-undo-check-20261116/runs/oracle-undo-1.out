@@ -1,0 +1,11 @@
+{
+ "U1_check_no_warning": true,
+ "U1_snapshot_went_on": true,
+ "U2_warning_over_retention": true,
+ "U2_snapshot_went_on": true,
+ "U3_warning_no_statistics": true,
+ "no_check_failed": true,
+ "statistics_restored": true
+} 
+pass True
+exit=0

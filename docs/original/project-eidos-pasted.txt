@@ -1,0 +1,101 @@
+Project Eidos (에이도스) 통합 기획 및 아키텍처 사양서"Extracting the true form from industrial shadows."산업 현장의 불완전한 그림자로부터 데이터의 참된 형상을 추출하는 초경량 비침습 엣지 데이터 파이프라인 (제조 IT / MES SI를 위한 무간섭 엣지 ETL 및 데이터 마이그레이터)1. 프로젝트 배경 및 문제 정의 (The Problem)1.1 현장의 현실: 피할 수 없는 데이터 마이그레이션 수요스마트팩토리 및 OT(운영 기술) 현장에서는 설비 PLC, SCADA, 비전 검사기, 계측기 PC 등의 레거시 데이터베이스(MS-SQL 2000~2008, Oracle 9i/10g, Access 등) 및 로컬 드롭 파일(CSV, TXT, 로그)로부터 레코드를 추출하여, 현장 고유의 비즈니스 규칙(UDF)으로 가공한 뒤 상위 시스템(신규 MES, ERP, Kafka, 클라우드 데이터 레이크)으로 적재해야 하는 요구사항이 상시 발생합니다.1.2 핵심 병목 및 고충 요약공장 셧다운의 공포 (OT팀의 절대적 저항)저사양 설비 PC(RAM 4GB 내외, 구형 Windows)에서 무거운 쿼리나 잘못된 파일 I/O 수행 시 테이블 락(Lock), 파일 공유 위반(Sharing Violation), CPU 병목이 발생하여 설비 제어 프로세스가 멈출 위험이 존재합니다.책임 소재(R&R) 공방으로 인해 OT팀은 설비에 부하를 주는 어떠한 에이전트 설치도 극도로 경계합니다.신뢰할 수 없는 증분(Incremental) 기준CMOS 배터리 방전 등으로 시스템 시간이 리셋되어 타임스탬프를 신뢰할 수 없으며, Auto-Increment PK가 없는 레거시 테이블이 허다합니다.암묵지로 뒤덮인 인라인 UDF(사용자 정의 함수)센서 오프셋 보정 공식, 비정형 다중 행 CSV 헤더 파싱, 바코드 예외 처리 등이 문서화되지 않고 하드코딩되어 있어 단순 SQL이나 일반 로그 수집기(Fluentbit 등)로는 처리가 불가능합니다.극단적인 폐쇄망 인프라인터넷 차단 환경으로 인해 최신 툴체인(Docker, pip, npm, JVM) 설치가 불가능합니다.2. 네이밍 및 철학 (Philosophy)이름: Eidos (/ˈaɪ.dɒs/, 에이도스)철학적 메타포:질료(Hyle)와 그림자: 레거시 DB에 쌓인 왜곡된 타임스탬프, 비정형 검사 파일, 파편화된 기계 신호는 동굴 벽의 불완전한 그림자에 불과합니다.형상(Eidos): 비침습 방식으로 안전하게 데이터를 수집하여, 샌드박스 UDF 엔진을 통해 비즈니스 의미가 부여된 온전한 본질적 데이터를 추출합니다.3대 코어 설계 원칙:Zero-Impact Priority (Line Safety First): 처리량(Throughput)보다 설비 무해성(0% Impact)이 절대적으로 우선합니다.Zero External Dependencies: 단일 정적 바이너리(Single Static Binary)와 설정 파일 하나로 10년 된 폐쇄망 OS에서도 즉시 동작합니다.Forward-only Resilience: 무거운 2PC(분산 트랜잭션)와 수동 보상 트랜잭션을 배제하고, 멱등성(Idempotency)과 로컬 WAL 기반의 단방향 전진 복구 모델을 지향합니다.3. 현장 데이터소스 5대 유형 및 Node-RED 대비 차별점3.1 OT 현장의 5대 데이터소스 유형데이터소스 유형실제 현장 사례주된 골칫거리 (Pain Point)① 원샷 드롭 파일(One-shot Batch Files)비전 검사기, 3D 치수 측정기, 바코드 스캐너가 떨구는 CSV, TXT, JSON• 제품 1개 검사마다 파일 1개씩 쏟아짐• 설비가 아직 쓰고 있는 파일(Incomplete write) 접근 시 충돌 발생• 헤더가 3~5번째 줄에 있는 비정형 포맷 및 수집 후 아카이빙 필수② 지속 누적 로그 파일(Continuous Append Logs)가공기 CNC, 용접기, 설비 PC 에이전트의 일자별 텍스트 로그 (.log, .dat)• 파일 회전(Log Rotation) 추적 및 복합 구분자 파싱 필요③ 레거시 로컬 DB(Legacy Local DB)설비 PC에 깔린 MS-SQL 2000~2008, Oracle 9i/10g, MS Access (.mdb)• 인덱스 없는 테이블 조회 시 락 경합• 구형 암호화/드라이버 호환성(TLS 1.0, 구형 TDS/TNS)④ 실시간 컨트롤러 메모리(Industrial Protocols)미쓰비시(MC Protocol), 지멘스(S7comm), LS산전(XGT), Modbus, OPC UA• 비트/워드 단위 메모리 번지에서 바이트 파싱 필요• 폴링 주기 과다 시 PLC 통신 카드 부하 유발⑤ 네트워크 와이어 패킷(Wire Protocols)설비 제어 프로그램이 DB로 날리는 네트워크 패킷(TDS, TNS)• DB 직접 접근이 전면 금지된 환경에서 L2 포트 미러링 패킷 패시브 스니핑3.2 왜 Node-RED나 일반 로그 수집기가 아닌 Eidos인가?비교 항목Node-REDFluentbit / VectorEidos런타임 & 메모리Node.js 필수 (150~300MB RAM)경량이나 서버 로그 위주Rust 단일 바이너리 (15~30MB RAM)설비 보호 안전장치없음 (무제한 I/O 및 쿼리 요청)없음CPU 거버너, 하드 타임아웃, NOLOCK, 쓰기 완료 검증 내장내결함성 버퍼메모리 큐 (크래시/정전 시 증발)제한적 버퍼링Embedded WAL (디스크 영속성, 유실 0%)비즈니스 변환스파게티 GUI 노드 연결단순 정규식/필터 위주Rhai 샌드박스 UDF + 로컬 마스터 캐시 조인형상 관리 (GitOps)거대한 단일 JSON 덤프 (Diff 불가)선언적 설정 파일직관적인 YAML + 독립 스크립트 파일4. 시스템 아키텍처 및 데이터 정합성 설계4.1 통합 파이프라인 아키텍처 (Embedded WAL 중심 설계)단 하나의 코어 컴포넌트인 Embedded WAL(로컬 트랜잭셔널 아웃박스)을 중심으로 오프라인 버퍼링, 백필 스케줄링, 카프카 전송 보장, 대사(Reconciliation)가 복잡도 폭발 없이 유기적으로 통합됩니다.[Harvester Layer (비침습 데이터 추출)]
+  ├─ File Harvester : Write Quiescence 검증, 비정형 CSV/Log 파싱, 원자적 아카이빙 (MVP 1순위)
+  ├─ Safe DB Poller : WITH (NOLOCK), Keyset Pagination, 1s Timeout, CPU Throttling
+  └─ Packet Sniffer : L2 포트 미러링 TDS/TNS 와이어 패킷 스니핑
+         │
+         │ (Dual-Cursor: Live Priority 0 / Backfill Priority 1 with Cooldown)
+         ▼
+[Buffer Layer: Local Embedded WAL (RocksDB / SQLite)]
+  ├─ 역할 1: 네트워크 단절 시 Store & Forward (내결함성 디스크 버퍼)
+  ├─ 역할 2: 브로커/타깃 ACK 수신 전까지 오프셋 보존 (At-Least-Once 보장)
+  ├─ 역할 3: 비침습 대사(Reconciliation)를 위한 Source/Sink 워터마크 기록
+  └─ 역할 4: 설비 ID별 파티션 큐 격리 (Strict FIFO)
+         │
+         ▼
+[Transform Layer: Sandboxed UDF Engine]
+  ├─ Script Runtime : Rhai (연산 횟수 및 메모리 상한 캡핑)
+  ├─ Master Cache   : 품목/기준정보 로컬 인메모리 LRU 캐시 ($O(1)$ 조인)
+  └─ Error Isolation: 변환 실패 레코드는 롤백 대신 로컬 DLQ(Dead Letter Queue)로 즉시 격리
+         │
+         ▼
+[Sink Layer: Idempotent Egress]
+  ├─ RDBMS Sink     : 원천 식별자 기반 Idempotent Upsert (ON CONFLICT DO UPDATE)
+  └─ Broker Sink    : Kafka 설비 ID 파티션 라우팅 (순서 보장) 및 멱등성 프로듀서
+4.2 트랜잭션, 백필, 대사, 순서 보장 메커니즘트랜잭션 및 롤백 대안 (Zero 2PC / Forward-only Recovery)2PC 배제: 타깃 장애 시 원본 설비 DB에 락을 전파하는 2단계 커밋(XA)은 원천 배제합니다.수동 보상 트랜잭션 제거: 사용자에게 고통스러운 역방향 DELETE/UPDATE 쿼리 작성을 요구하지 않습니다. 대신 원천 고유 키 기반의 멱등적 업서트(Idempotent Upsert)를 강제하고, 불량 데이터는 로컬 DLQ 격리 및 논리적 상태 덮어쓰기(status = 'REVOKED')로 해결합니다.듀얼 커서 기반 백필 (Dual-Cursor Backfill Scheduler)실시간 수집(Live Cursor)과 과거 데이터 재적재(Backfill Cursor)의 우선순위를 분리합니다.Backfill 워커는 Live 큐가 비어있을 때만 동작하며, 작은 청크 단위(예: 100건) 조회 후 강제 쿨다운(Sleep 200ms)을 수행해 설비 I/O 스파이크를 방지합니다.설비를 건드리지 않는 비침습 대사 (Non-invasive Reconciliation)원본 DB에 무거운 COUNT(*), SUM() 쿼리를 날리지 않습니다.로컬 WAL 메타데이터에 기록된 Source_Max_Sequence와 타깃에서 ACK 받은 Target_Acked_Sequence 간의 워터마크 Lag를 실시간 감시하며, 정밀 체크섬 대사는 설비 비가동 시간대(Off-Peak)에만 제한적으로 허용합니다.카프카/브로커 연계 시 전송 및 순차 처리 보장 (Strict FIFO)At-Least-Once: 로컬 WAL에 선기록 후 브로커로부터 ACK를 받은 뒤에만 로컬 오프셋을 전진시킵니다.Strict Ordering: partition_by: "machine_id" 설정을 통해 동일 설비 데이터는 무조건 동일한 카프카 파티션으로 라우팅하며, idempotent_producer: true 및 max_in_flight = 1을 통해 네트워크 재시도 시에도 공정 시계열 역전을 원천 차단합니다.5. 도메인 비교 분석: 일반 제조(PLC) vs 반도체(SECS/GEM) vs 로봇(ABB)산업 현장의 제어 및 데이터 통신 아키텍처 비교를 통해 Eidos의 포지셔닝과 향후 확장 가능성을 명확히 정의합니다.5.1 산업별 통신 구조 및 난이도의 본질 비교비교 항목일반 제조 현장 (PLC / 레거시 DB)반도체 팹 (EAP / SECS/GEM)산업용 로봇 (ABB RAPID 등)통신 상대현장 PLC 레지스터, 로컬 구형 DB, 드롭 파일장비 메인 컴퓨터 (CTC / IPC)로봇 컨트롤러 (IRC5, OmniCore)통신 메타포CCTV 감시 / 계량기 검침 (단방향 관찰)무전기 교신 (엄격한 양방향 대화)물리적 안전 교신 (양방향 핸드셰이크)데이터 형태Raw Bit/Word (D100 = 1042), 비정형 CSV구조화된 메시지 트리 (SxFy: S1F1, S6F11)Strobe-Ack 비트 또는 소켓 메시지주도권 및 흐름상위 시스템이 일방적으로 폴링 후 자체 판단홀수(요청)-짝수(응답) W-Bit 핸드셰이크 후 공정 진행진입 요청 $\to$ 인터락 허가 $\to$ 모션 실행 $\to$ 완료 보고난이도의 본질인프라/환경적 고통(설비 락 회피, 파일 충돌 방지, 폐쇄망 배포)상태 머신/시나리오의 고통(벤더별 편차, 수백 가지 예외 타이밍, 인터락 복구)물리적 충돌 및 모션 제어 인터락5.2 반도체 팹(삼성전자/SK하이닉스)의 EAP 구축 실체와 시사점EAP(Equipment Automation Program)의 역할:설비와 MES 사이에서 SECS/GEM(제어/트랜잭션), EDA/Interface A(고속 센서 수집), STDF/파일(테스트 결과)을 분기·통제하는 핵심 미들웨어입니다.실제 구축 생태계:로우 레벨 드라이버: 링크제니시스(XCom/XGem), Cimetrix, 미라콤 등의 검증된 상용 SDK를 라이선스 구매하여 사용합니다.코어 프레임워크: 삼성SDS/미라콤, SK C&C/에임시스템(Aim Systems) 등의 솔루션을 기반으로 자사 표준 EAP 플랫폼을 규격화합니다.장비별 어댑터 코딩: 수많은 상주 SI 협력사 개발자들이 장비마다 미묘하게 다른 SECS/GEM 시나리오와 예외 처리를 C#/Java/C++로 수작업 코딩하고 있습니다.Eidos와의 포지셔닝 차이 및 확장성:반도체 EAP는 설비에 정지(Interlock) 명령을 내리는 무거운 양방향 제어 상태 머신인 반면, Eidos는 설비 제어 권한을 0%로 배제하여 안전성을 극대화한 단방향 비침습 데이터 하베스터입니다.향후 반도체/하이테크 영역의 SI 코딩 병목을 해결하기 위한 별도 확장 도구로 "장비 명세서(Excel) 및 패킷 로그 기반의 선언적 상태 머신(SCXML/YAML) 자동 생성 및 가상 장비 에뮬레이터" 개념으로 발전시킬 수 있습니다.6. 기술 스택 선정: 왜 Go가 아닌 Rust인가?평가 기준Rust (최종 선정)Go선정 사유GC 및 레이턴시 스파이크GC 없음 (결정론적 자원 제어)런타임 GC 존재 (STW 스파이크 가능성)노후 설비 PC에서 예측 불가능한 CPU 스파이크 원천 배제메모리 풋프린트15 ~ 30 MB 고정 가능최소 40 ~ 80 MB 이상RAM 4GB 이하 구형 Windows 7/Server 환경 생존력임베디드 UDF 결합Rhai / Wasm 네이티브 무결점 결합스크립팅 엔진 생태계 상대적 약세명령어 수(Instruction Limit) 및 메모리 상한 샌드박싱 필수C-바인딩 및 정적 빌드C-ABI/pcap/RocksDB 정적 링크 탁월CGO 활성화 시 크로스 컴파일 복잡도 폭증패킷 캡처(pcap) 및 임베디드 DB 탑재 시 단일 바이너리 유지7. 설정 및 UDF 스크립트 명세 예시 (UX / DX)7.1 파이프라인 설정 파일 (eidos.yaml)version: "1.2"
+instance:
+  id: "line03-vision-inspector"
+  guardrails:
+    max_host_cpu_percent: 65
+    io_timeout_ms: 1000
+    circuit_breaker_retries: 3
+
+# 1. 수집 계층: 파일 하베스터 (Phase 1 MVP) 및 DB 폴러 지원
+source:
+  type: file-harvester
+  watch_dir: "C:/InspectData/Output"
+  pattern: "*.csv"
+  quiescence_period_ms: 300 # 파일 쓰기 완료 대기 검증 시간
+  post_action:
+    strategy: "move"
+    archive_dir: "C:/InspectData/Backup"
+  # DB 폴러 사용 시 예시:
+  # type: mssql-safe-poller
+  # connection: "Server=127.0.0.1,1433;Database=LEGACY_LINE;IntegratedSecurity=true;"
+  # table: "TB_PRODUCTION_RESULT"
+  # keyset_column: "ROW_SEQ"
+  # force_nolock: true
+
+# 2. 내결함성 로컬 WAL 버퍼 및 백필 스케줄러
+buffer:
+  type: embedded-wal
+  data_dir: "./.eidos/wal"
+  max_size_mb: 2048
+  backfill:
+    enabled: true
+    chunk_size: 100
+    cooldown_ms: 200
+
+# 3. 샌드박스 UDF 변환 엔진
+transform:
+  engine: rhai
+  entrypoint: "./scripts/transform.rhai"
+  max_instructions: 50000 # 무한 루프 원천 차단
+  dlq_dir: "./.eidos/dlq"
+  cache:
+    preload_lookup: "./cache/model_master.json"
+
+# 4. 목적지 적재 (멱등성 보장 및 순서 보장)
+sink:
+  type: kafka
+  brokers: ["10.20.1.100:9092"]
+  topic: "factory.line03.inspection"
+  partition_by: "station_id" # 동일 설비 Strict FIFO 순서 보장
+  idempotent_producer: true
+  delivery_guarantee: "at-least-once"
+7.2 인라인 UDF 스크립트 (transform.rhai)// 레코드 단위 인라인 비즈니스 변환 로직
+let raw = params.record;
+let cache = params.cache;
+
+// 1. 센서 값 보정 (수학적 연산)
+let calibrated_temp = (raw.RAW_TEMP * 0.1) - 2.5;
+
+// 2. 바코드 예외 처리 및 파싱
+let lot_id = if raw.BARCODE.contains("#") {
+    raw.BARCODE.sub_string(4, 12)
+} else {
+    raw.BARCODE
+};
+
+// 3. 마스터 캐시 로컬 메모리 조인 (외부 DB 쿼리 0회)
+let model_name = cache.get("model_master", raw.MODEL_CODE);
+
+// 4. 정제된 본질(Eidos) 반환
+return #{
+    station_id: "ST-03",
+    source_seq: raw.ROW_SEQ,
+    lot_no: lot_id,
+    model_name: model_name,
+    temperature: calibrated_temp,
+    processed_at: timestamp()
+};
+8. 단계별 개발 로드맵 및 오픈소스 전파 전략8.1 개발 로드맵 (File-First MVP 전략)Phase 1: File Harvester MVP (최우선 구현)외부 DB 설치 없이 즉각 검증 가능한 비침습 파일 수집기(Write Quiescence Check, 비정형 CSV 파서, 원자적 아카이빙) 구현.로컬 임베디드 WAL(SQLite/RocksDB) + Rhai UDF 샌드박스 + PostgreSQL/Kafka Sink 연결.docker compose up 한 줄로 30초 만에 체험 가능한 시뮬레이터 환경 구축.Phase 2: Safe DB Poller & ReconciliationMS-SQL / Oracle / PostgreSQL 대상 Safe Keyset Poller (NOLOCK, 하드 타임아웃, CPU 거버너).듀얼 커서 백필 스케줄러 및 로컬 워터마크 기반 비침습 대사(Reconciliation) 기능 탑재.Phase 3: Out-of-Band Wire Sniffer & Industrial Protocolslibpcap 기반 TDS / TNS 와이어 프로토콜 RPC 패킷 스니퍼 모듈 개발.PLC 메모리 직접 수집(Modbus, MC Protocol, OPC UA) 확장 모듈 연동.8.2 실무자 타깃 오픈소스 전파 전략 (Grassroots Adoption)일반 웹 개발자 커뮤니티가 아닌, 실제 제조 IT / MES SI / SCADA 구축 현장에서 고통받는 엔지니어를 정밀 타깃팅합니다.README 구성: "기능 나열"이 아닌 "고통의 박제와 증명"첫 문단에 현장 엔지니어의 고충(설비 락 공포, 미완성 CSV 파일 읽기 충돌, 폐쇄망 배포 지옥)을 직관적으로 명시합니다.호스트 CPU가 임계치를 넘자 Eidos가 스스로 폴링을 멈추는(Throttling) 터미널 GIF를 최상단에 배치하여 안전성을 시각적으로 증명합니다.글로벌 타깃 채널Inductive Automation (Ignition) 포럼: 전 세계 SCADA/MES 통합 엔지니어들의 핵심 커뮤니티에 경량 로컬 DB/파일 수집 및 변환 에이전트로 소개.Industry 4.0 / UNS (Unified Namespace) 커뮤니티: 4.0 Solutions Discord, HiveMQ 포럼 등에 레거시 데이터를 UNS(MQTT/Kafka)로 안전하게 브리징하는 도구로 공유.Reddit: r/SCADA, r/dataengineering (제조/엣지 파이프라인 사례 공유), r/rust.Hacker News (Show HN): Unix 철학을 따르는 단일 바이너리 산업용 엣지 도구로 공개.국내 타깃 채널네이버 카페 'PLC를 배우는 사람들(PLC포럼)': 상위 통신(PC 인터페이스, C# 연동, DB 적재) 게시판에 실무 예제 배포.카카오톡 오픈채팅방 ('스마트팩토리', 'MES 개발') 및 링크드인(LinkedIn): "설비 DB 락 없이 안전하게 데이터를 마이그레이션하는 아키텍처" 기술 아티클 연재 후 리포지토리 연결.

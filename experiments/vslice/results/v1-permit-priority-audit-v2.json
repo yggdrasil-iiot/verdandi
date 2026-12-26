@@ -1,0 +1,171 @@
+{
+ "note": "PR-A binary (audit format 2), cases S1-S5",
+ "runs": [
+  {
+   "ttl_s": 10.0,
+   "window_s": 3.0,
+   "starve_s": 20.0,
+   "cases": {
+    "S1_priority": {
+     "snapshot_first_ask": 4.205,
+     "snapshot_grants": 4,
+     "snapshot_releases": 1,
+     "reconciler_snapshot_waiting": 2,
+     "reconciler_refusals": {
+      "SNAPSHOT_WAITING": 2,
+      "SOURCE_READ_BUSY": 7
+     },
+     "overlaps": [],
+     "snapshot_wait_s": [
+      1.014
+     ],
+     "reconciler_back_s": 0.001,
+     "checks": {
+      "no_overlap": true,
+      "snapshot_waiting_fired": true,
+      "snapshot_granted_3s": true,
+      "snapshots_released": true,
+      "reconciler_resumes_2s": true
+     },
+     "events": 33
+    },
+    "S2_abandoned": {
+     "snapshot_first_ask": 33.313,
+     "snapshot_grants": 0,
+     "snapshot_releases": 0,
+     "reconciler_snapshot_waiting": 3,
+     "reconciler_refusals": {
+      "SNAPSHOT_WAITING": 3
+     },
+     "overlaps": [],
+     "reconciler_back_s": 3.074,
+     "checks": {
+      "no_overlap": true,
+      "snapshot_waiting_fired": true,
+      "reconciler_back": true
+     },
+     "events": 16
+    },
+    "S3_repeated": {
+     "snapshot_first_ask": 53.434,
+     "snapshot_grants": 6,
+     "snapshot_releases": 3,
+     "reconciler_snapshot_waiting": 1,
+     "reconciler_refusals": {
+      "SNAPSHOT_WAITING": 1,
+      "SOURCE_READ_BUSY": 12
+     },
+     "overlaps": [],
+     "snapshot_wait_s": [
+      1.017,
+      0.0,
+      0.0
+     ],
+     "reconciler_back_s": 0.091,
+     "checks": {
+      "no_overlap": true,
+      "snapshot_granted_3s": true,
+      "snapshots_released": true,
+      "reconciler_resumes_2s": true
+     },
+     "events": 41
+    },
+    "S4_lapsed": {
+     "reconciler_back_s": 10.154,
+     "expired_rows": 1,
+     "expired_held_ms": 10000,
+     "overlaps": [],
+     "checks": {
+      "no_overlap": true,
+      "one_expired_row": true,
+      "expired_after_ttl": true,
+      "reconciler_back_after_lapse": true
+     },
+     "events": 35
+    },
+    "S5_starved": {
+     "starved_rows": 1,
+     "waited_s": 20.1720398,
+     "reconciler_back_s": 0.185,
+     "overlaps": [],
+     "checks": {
+      "no_overlap": true,
+      "one_starved_row": true,
+      "starved_after_threshold": true,
+      "reconciler_resumes_2s": true
+     },
+     "events": 59
+    }
+   },
+   "status_asks": {
+    "intake-s1": 5,
+    "intake-s2": 1,
+    "intake-s3-0": 3,
+    "intake-s3-1": 2,
+    "intake-s3-2": 2,
+    "intake-s4": 2,
+    "intake-s5-0": 5,
+    "intake-s5-1": 4,
+    "intake-s5-2": 4,
+    "reconciler-s": 149
+   },
+   "own_asks": {
+    "reconciler-s": 149,
+    "intake-s1": 5,
+    "intake-s2": 1,
+    "intake-s3-0": 3,
+    "intake-s3-1": 2,
+    "intake-s3-2": 2,
+    "intake-s4": 2,
+    "intake-s5-0": 5,
+    "intake-s5-1": 4,
+    "intake-s5-2": 4
+   },
+   "tenures": {
+    "granted": 18,
+    "ended": 17
+   },
+   "audit": {
+    "SOURCE_PERMIT_GRANTED:reconcile:": 10,
+    "SOURCE_PERMIT_DENIED:snapshot:SOURCE_READ_BUSY": 5,
+    "SOURCE_PERMIT_REVOKED:reconcile:": 5,
+    "SOURCE_PERMIT_DENIED:reconcile:SNAPSHOT_WAITING": 5,
+    "SOURCE_PERMIT_GRANTED:snapshot:": 8,
+    "SOURCE_PERMIT_DENIED:reconcile:SOURCE_READ_BUSY": 4,
+    "SOURCE_PERMIT_RELEASED:snapshot:": 7,
+    "SOURCE_PERMIT_EXPIRED:reconcile:": 4,
+    "SOURCE_PERMIT_EXPIRED:snapshot:": 1,
+    "SOURCE_PERMIT_STARVED::": 1
+   },
+   "audit_snapshot_waiting": 5,
+   "checks": {
+    "S1_priority.no_overlap": true,
+    "S1_priority.snapshot_waiting_fired": true,
+    "S1_priority.snapshot_granted_3s": true,
+    "S1_priority.snapshots_released": true,
+    "S1_priority.reconciler_resumes_2s": true,
+    "S2_abandoned.no_overlap": true,
+    "S2_abandoned.snapshot_waiting_fired": true,
+    "S2_abandoned.reconciler_back": true,
+    "S3_repeated.no_overlap": true,
+    "S3_repeated.snapshot_granted_3s": true,
+    "S3_repeated.snapshots_released": true,
+    "S3_repeated.reconciler_resumes_2s": true,
+    "S4_lapsed.no_overlap": true,
+    "S4_lapsed.one_expired_row": true,
+    "S4_lapsed.expired_after_ttl": true,
+    "S4_lapsed.reconciler_back_after_lapse": true,
+    "S5_starved.no_overlap": true,
+    "S5_starved.one_starved_row": true,
+    "S5_starved.starved_after_threshold": true,
+    "S5_starved.reconciler_resumes_2s": true,
+    "audit_has_snapshot_waiting": true,
+    "audit_format_2": true,
+    "every_tenure_ended": true,
+    "status_asks_match": true
+   },
+   "passed": true,
+   "run": "permit-audit-v2-prA-2"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "bundle": "experiments/vslice/evidence/quiet-band-review-20261116",
+ "note": "no new run; inputs are committed result files (paths relative to the repository root)",
+ "files": [
+  {
+   "path": "scripts/analyze.py",
+   "bytes": 6456,
+   "sha256": "3c32d0a68cb38fe8a06718899e850f4179abb169c40c0b471abf9a39fbcdf98a"
+  },
+  {
+   "path": "scripts/manifest.py",
+   "bytes": 1777,
+   "sha256": "3357b92f9d9ce6002d6f21219a5fb2e0c7b839c6aa3fc4941aba41b9827abfd5"
+  }
+ ],
+ "results": [
+  {
+   "path": "experiments/vslice/results/v1-calibrated-r3-repeat.json",
+   "bytes": 45942,
+   "sha256": "9c3273b632e0f26466cf15535d76688e4f397d02448357cffc3e128c7de79eec"
+  },
+  {
+   "path": "experiments/vslice/results/v1-host-run-sampler.json",
+   "bytes": 2544,
+   "sha256": "0c0f42c91b127151488814c3cfb23b5d5818d7be0c8ba6ceb5c986bcf2ea3dc3"
+  },
+  {
+   "path": "experiments/vslice/results/v1-host-run-loaded.json",
+   "bytes": 3240,
+   "sha256": "90c924a280e01fb985a832f7542bb7b725dab4f849c11eaf545f56e3f4c1774f"
+  },
+  {
+   "path": "experiments/vslice/results/v1-host-run-attribution.json",
+   "bytes": 41900,
+   "sha256": "1efba31d467fda7232060d503d47428b17bf6becb66faf8dafb1b08c84d6511b"
+  },
+  {
+   "path": "experiments/vslice/results/v1-quiet-band-review.json",
+   "bytes": 7738,
+   "sha256": "b678355efeb457a689efa8c9c473c030cecfbececf1a7e4d0a64b51af8a72bdb"
+  },
+  {
+   "path": "experiments/vslice/hostrun.py",
+   "bytes": 11794,
+   "sha256": "d4b0650457127e73d226c252ab3e48596f4f49f249b6b5db17de479922facf22"
+  }
+ ]
+}

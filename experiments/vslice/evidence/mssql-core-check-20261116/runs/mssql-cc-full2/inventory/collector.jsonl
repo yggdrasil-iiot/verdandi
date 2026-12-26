@@ -1,0 +1,43 @@
+{"ssl_mode":"disabled","truststore":"","type":"source_tls","utc":1794805640011000000}
+{"running":"1","type":"agent_status","utc":1794805640500000000}
+{"holder":"intake-vs_inventory","reason":"initial sync","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794805640731000000}
+{"reason":"CONTROLLER_STARTING","governor_mode":"DEGRADED","type":"snapshot_permit_denied","utc":1794805640878000000}
+{"rate":20000.0,"reason":"GRANTED","governor_mode":"NORMAL","after":"CONTROLLER_STARTING","type":"snapshot_permit_granted","utc":1794805646901000000}
+{"rows":99831,"rate":20000.0,"rows_per_s":19944,"type":"snapshot_progress","utc":1794805653078000000}
+{"rows":199911,"rate":20000.0,"rows_per_s":20000,"type":"snapshot_progress","utc":1794805658082000000}
+{"rows":299947,"rate":20000.0,"rows_per_s":20000,"type":"snapshot_progress","utc":1794805663084000000}
+{"rows":400001,"rate":20000.0,"rows_per_s":19965,"type":"snapshot_progress","utc":1794805668095000000}
+{"rows":498908,"rate":20000.0,"rows_per_s":19780,"type":"snapshot_progress","utc":1794805673096000000}
+{"rows":598875,"rate":20000.0,"rows_per_s":19993,"type":"snapshot_progress","utc":1794805678096000000}
+{"rows":699001,"rate":20000.0,"rows_per_s":19955,"type":"snapshot_progress","utc":1794805683113000000}
+{"rows":799001,"rate":20000.0,"rows_per_s":19980,"type":"snapshot_progress","utc":1794805688118000000}
+{"rows":896474,"rate":20000.0,"rows_per_s":19494,"type":"snapshot_progress","utc":1794805693119000000}
+{"rows":996542,"rate":20000.0,"rows_per_s":19999,"type":"snapshot_progress","utc":1794805698122000000}
+{"rows":1096599,"rate":20000.0,"rows_per_s":20003,"type":"snapshot_progress","utc":1794805703124000000}
+{"lsn":"00000100:00013d40:0003","offset":"{event_serial_no=1, command_id=null, commit_lsn=00000100:00013d40:0003, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=true}","type":"snapshot_point","utc":1794805705724000000}
+{"state":"INITIAL_SNAPSHOT","point":"0000010000013d400003","rows":1146656,"tombstoned":0,"reason":"initial sync","type":"resync","utc":1794805736227000000}
+{"holder":"intake-vs_inventory","type":"snapshot_permit_released","utc":1794805736228000000}
+{"slot":"vs_inventory","start":"00000100:00013d40:0003","type":"capture_started","utc":1794805736272000000}
+{"proven":"00000100:00014a48:0003","type":"heartbeat_lsn","utc":1794805736307000000}
+{"proven":"00000100:000162d8:0007","type":"heartbeat_lsn","utc":1794805746997000000}
+{"proven":"00000100:00017e08:0004","type":"heartbeat_lsn","utc":1794805758028000000}
+{"proven":"00000100:000198c8:0008","type":"heartbeat_lsn","utc":1794805778121000000}
+{"proven":"00000100:000198c8:0008","type":"heartbeat_lsn","utc":1794805789231000000}
+{"proven":"00000100:000198c8:0008","type":"heartbeat_lsn","utc":1794805799797000000}
+{"proven":"00000100:000198c8:0008","type":"heartbeat_lsn","utc":1794805810295000000}
+{"proven":"00000100:000198c8:0008","type":"heartbeat_lsn","utc":1794805820965000000}
+{"proven":"00000100:000198c8:0008","type":"heartbeat_lsn","utc":1794805831833000000}
+{"proven":"00000100:000198c8:0008","type":"heartbeat_lsn","utc":1794805842584000000}
+{"proven":"00000100:000198c8:0008","type":"heartbeat_lsn","utc":1794805853181000000}
+{"proven":"00000100:000198c8:0008","type":"heartbeat_lsn","utc":1794805863903000000}
+{"proven":"00000100:000198c8:0008","type":"heartbeat_lsn","utc":1794805874605000000}
+{"proven":"00000100:000198c8:0008","type":"heartbeat_lsn","utc":1794805885505000000}
+{"proven":"00000100:000198c8:0008","type":"heartbeat_lsn","utc":1794805896188000000}
+{"proven":"00000100:000198c8:0008","type":"heartbeat_lsn","utc":1794805906995000000}
+{"proven":"00000100:000198c8:0008","type":"heartbeat_lsn","utc":1794805917807000000}
+{"proven":"00000100:000198c8:0008","type":"heartbeat_lsn","utc":1794805928754000000}
+{"proven":"00000100:000198c8:0008","type":"heartbeat_lsn","utc":1794805939455000000}
+{"proven":"00000100:000198c8:0008","type":"heartbeat_lsn","utc":1794805950011000000}
+{"proven":"00000100:000198c8:0008","type":"heartbeat_lsn","utc":1794805960577000000}
+{"proven":"00000100:000198c8:0008","type":"heartbeat_lsn","utc":1794805971377000000}
+{"proven":"00000100:000198c8:0008","type":"heartbeat_lsn","utc":1794805982230000000}

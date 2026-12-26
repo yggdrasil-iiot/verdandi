@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<repo>\experiments\sec8\e6_mssql_pvs.py", line 80, in <module>
+    main()
+    ~~~~^^
+  File "<repo>\experiments\sec8\e6_mssql_pvs.py", line 74, in main
+    load.stdin.close(); load.wait(timeout=120)
+                        ~~~~~~~~~^^^^^^^^^^^^^
+  File "<home>\miniconda3\Lib\subprocess.py", line 1280, in wait
+    return self._wait(timeout=timeout)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "<home>\miniconda3\Lib\subprocess.py", line 1609, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['docker', 'exec', '-i', 'eidos-prot-mssql-ag1', '/opt/mssql-tools18/bin/sqlcmd', '-C', '-S', 'localhost', '-U', 'sa', '-P', 'Eidos-prot-only1', '-h', '-1', '-W', '-b', '-d', 'sec8']' timed out after 120 seconds

@@ -1,0 +1,178 @@
+{
+ "node": "source",
+ "budget": 20000,
+ "stall_s": 60,
+ "initial_sync_s": 88.0,
+ "A": {
+  "request": "{\"seq\":1,\"slot\":\"vs_resync_life\",\"tables\":\"VERDANDIMES.LOT,VERDANDIMES.RESYNC_PROBE\",\"type\":\"resync_request\",\"utc\":1794569644451040500}",
+  "exits": [
+   75,
+   77
+  ],
+  "after_crash": {
+   "pending": 1,
+   "resync_empty": [
+    {
+     "tables": "VERDANDIMES.RESYNC_PROBE",
+     "tombstoned": 0,
+     "head": "00000000007e9543",
+     "type": "resync_empty",
+     "utc": 1794569651493000000
+    }
+   ],
+   "approval_applied": []
+  },
+  "restart": {
+   "requested": [
+    {
+     "seq": 1,
+     "tables": "VERDANDIMES.LOT,VERDANDIMES.RESYNC_PROBE",
+     "type": "resync_requested",
+     "utc": 1794569673600000000
+    }
+   ],
+   "resync_empty": [
+    {
+     "tables": "VERDANDIMES.RESYNC_PROBE",
+     "tombstoned": 0,
+     "head": "00000000007e95c6",
+     "type": "resync_empty",
+     "utc": 1794569673619000000
+    }
+   ],
+   "applied": [
+    {
+     "version": 1,
+     "snapshot": true,
+     "tables": "VERDANDIMES.LOT",
+     "rows": 126785,
+     "point": "00000000007e93d6",
+     "consistent": "00000000007e9619",
+     "type": "approval_applied",
+     "utc": 1794569691700000000
+    }
+   ]
+  },
+  "pending_after": 0,
+  "verify": {
+   "audit_txns": 0,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "oraclemes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 1204856,
+   "sink_live_rows": 1078071,
+   "sink_txns": 0,
+   "source_rows": 1078071,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794569728533890600
+  },
+  "catch_up_s": 36.8
+ },
+ "B": {
+  "request": "{\"seq\":2,\"slot\":\"vs_resync_life\",\"tables\":\"VERDANDIMES.RESYNC_PROBE\",\"type\":\"resync_request\",\"utc\":1794569731082240000}",
+  "delete_after_requested_s": 0.3,
+  "exits": [
+   75,
+   75
+  ],
+  "signaled": [
+   {
+    "tables": "VERDANDIMES.RESYNC_PROBE",
+    "type": "resync_snapshot_signaled",
+    "utc": 1794569741045000000
+   }
+  ],
+  "stalled": [
+   {
+    "tables": "VERDANDIMES.RESYNC_PROBE",
+    "seconds_without_record": 60,
+    "type": "snapshot_stalled",
+    "utc": 1794569801053000000
+   }
+  ],
+  "applied": [],
+  "restart": {
+   "requested": [
+    {
+     "seq": 2,
+     "tables": "VERDANDIMES.RESYNC_PROBE",
+     "type": "resync_requested",
+     "utc": 1794569803416000000
+    }
+   ],
+   "resync_empty": [
+    {
+     "tables": "VERDANDIMES.RESYNC_PROBE",
+     "tombstoned": 0,
+     "head": "00000000007e98ed",
+     "type": "resync_empty",
+     "utc": 1794569803434000000
+    }
+   ]
+  },
+  "pending_after": 0,
+  "probe_live_after": 0,
+  "probe_tombstoned": 1,
+  "verify": {
+   "audit_txns": 0,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "oraclemes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 1204858,
+   "sink_live_rows": 1078071,
+   "sink_txns": 2,
+   "source_rows": 1078071,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794569835652369700
+  },
+  "catch_up_s": 32.0
+ },
+ "checks": {
+  "A_fault_exit_77": true,
+  "A_empty_table_tombstoned_before_crash": true,
+  "A_not_applied_before_crash": true,
+  "A_request_pending_after_crash": true,
+  "A_request_done_after_restart": true,
+  "A_sink_equals_source": true,
+  "B_signaled": true,
+  "B_snapshot_stalled": true,
+  "B_exit_75_after_stall": true,
+  "B_request_done_after_restart": true,
+  "B_probe_tombstoned": true,
+  "B_sink_equals_source": true,
+  "no_other_exit": true
+ },
+ "passed": true,
+ "exits": [
+  [
+   75,
+   105.2
+  ],
+  [
+   77,
+   126.5
+  ],
+  [
+   75,
+   188.7
+  ],
+  [
+   75,
+   257.5
+  ]
+ ]
+}

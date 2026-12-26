@@ -1,0 +1,15 @@
+# 2026-11-14T17:50:35Z docker ps -a, names containing prot or sink
+verdandi-prot-oracle-tcps Up 37 hours
+eidos-prot-mssql-ag2 Exited (137) 3 days ago
+eidos-prot-mssql-ag1 Exited (137) 3 days ago
+verdandi-prot-oracle Up 27 hours
+eidos-prot-mssql Exited (137) 2 weeks ago
+eidos-prot-mysql-replica Exited (0) 3 days ago
+eidos-prot-mysql Exited (0) 3 days ago
+eidos-prot-sink Exited (0) 2 days ago
+eidos-prot-pg-standby Exited (0) 2 days ago
+eidos-prot-pg-primary Exited (0) 2 days ago
+verdandi-cdc-sink Up 2 days
+$ docker inspect verdandi-prot-sink
+rc=1
+Error: No such object: verdandi-prot-sink

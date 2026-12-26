@@ -1,0 +1,20 @@
+{"columns":16,"out":"<rehearsal4>\\mysql\\state\\run\\intake.properties","type":"schema_intake_config","utc":1794887772858536200,"version":1}
+{"approval_version":1,"memory_mib":768,"pid":28232,"type":"collector_job_started","utc":1794887772866006600}
+{"holder":"intake-verdandi_pilot_mysql","reason":"initial sync","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794887775034000000}
+{"reason":"CONTROLLER_STARTING","governor_mode":"PAUSED","type":"snapshot_permit_denied","utc":1794887775366000000}
+{"rate":20000.0,"reason":"GRANTED","governor_mode":"PAUSED","after":"CONTROLLER_STARTING","type":"snapshot_permit_granted","utc":1794887782397000000}
+{"rows":83001,"rate":20000.0,"rows_per_s":16491,"type":"snapshot_progress","utc":1794887790611000000}
+{"rows":143001,"rate":20000.0,"rows_per_s":11976,"type":"snapshot_progress","utc":1794887795621000000}
+{"rows":237740,"rate":20000.0,"rows_per_s":18946,"type":"snapshot_progress","utc":1794887800620000000}
+{"rows":334796,"rate":20000.0,"rows_per_s":19390,"type":"snapshot_progress","utc":1794887805627000000}
+{"rows":426702,"rate":20000.0,"rows_per_s":18374,"type":"snapshot_progress","utc":1794887810629000000}
+{"rows":526785,"rate":20000.0,"rows_per_s":20001,"type":"snapshot_progress","utc":1794887815633000000}
+{"rows":619240,"rate":20000.0,"rows_per_s":18488,"type":"snapshot_progress","utc":1794887820633000000}
+{"rows":719582,"rate":20000.0,"rows_per_s":20057,"type":"snapshot_progress","utc":1794887825636000000}
+{"rows":819691,"rate":20000.0,"rows_per_s":19999,"type":"snapshot_progress","utc":1794887830642000000}
+{"rows":919779,"rate":20000.0,"rows_per_s":20001,"type":"snapshot_progress","utc":1794887835646000000}
+{"rows":1006001,"rate":20000.0,"rows_per_s":17240,"type":"snapshot_progress","utc":1794887840647000000}
+{"rows":1083727,"rate":20000.0,"rows_per_s":15532,"type":"snapshot_progress","utc":1794887845652000000}
+{"state":"INITIAL_SNAPSHOT","point":"0000000000080081","rows":1091141,"tombstoned":0,"reason":"initial sync","type":"resync","utc":1794887895517000000}
+{"holder":"intake-verdandi_pilot_mysql","type":"snapshot_permit_released","utc":1794887895519000000}
+{"slot":"verdandi_pilot_mysql","start":"49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-524417","type":"capture_started","utc":1794887895554000000}

@@ -1,0 +1,9 @@
+restart SCN below commit SCN: ok want=1500 new={'bound_scn': 1500, 'through_seq': 1, 'rman_calls': 1} old={'bound_scn': 2000, 'through_seq': 2, 'rman_calls': 1}
+empty resume (before the first restart point): ok want=2000 new={'bound_scn': 2000, 'through_seq': 2, 'rman_calls': 1} old={'bound_scn': 2000, 'through_seq': 2, 'rman_calls': 1}
+restart SCN above commit SCN: ok want=2000 new={'bound_scn': 2000, 'through_seq': 2, 'rman_calls': 1} old={'bound_scn': 2000, 'through_seq': 2, 'rman_calls': 1}
+restart SCN below commit, older open transaction: ok want=1200 new={'bound_scn': 1200, 'through_seq': 1, 'rman_calls': 1} old={'bound_scn': 1200, 'through_seq': 1, 'rman_calls': 1}
+restart SCN not a number: ok want=refused new={'refused': "slot prot: restart SCN 'abc' is not a number", 'rman_calls': 0} old={'bound_scn': 2000, 'through_seq': 2, 'rman_calls': 1}
+sink stopped: ok want=refused new={'refused': 'verdandi-prot-sink: position not checkable: Error response from daemon: container is not running', 'rman_calls': 0} old={'bound_scn': 5000, 'through_seq': 3, 'rman_calls': 1}
+no sink_cursor table (after sink_reset): ok want=5000 new={'bound_scn': 5000, 'through_seq': 3, 'rman_calls': 1} old={'bound_scn': 5000, 'through_seq': 3, 'rman_calls': 1}
+no row for the slot: ok want=5000 new={'bound_scn': 5000, 'through_seq': 3, 'rman_calls': 1} old={'bound_scn': 5000, 'through_seq': 3, 'rman_calls': 1}
+MOCK CHECK OK

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:verdandi:openlineage:facets:1-0-0:VerdandiSemanticPinsDatasetFacet.json",
+  "$defs": {
+    "VerdandiSemanticPinsDatasetFacet": {
+      "allOf": [
+        { "$ref": "https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/DatasetFacet" },
+        {
+          "type": "object",
+          "description": "Approved meanings of this dataset's columns, each pinned by digest to a Bifrost mapping release and a record-mapping field. The pin is checked from the published bytes alone (raw-bytes SHA-256).",
+          "properties": {
+            "pins": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "table": { "type": "string" },
+                  "column": { "type": "string" },
+                  "stream_id": { "type": "string" },
+                  "release_id": { "type": "string" },
+                  "version": { "type": "string" },
+                  "release_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+                  "file": { "type": "string" },
+                  "file_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+                  "field_id": { "type": "string" },
+                  "digest_rule": { "const": "raw-bytes-sha256" }
+                },
+                "required": ["table", "column", "stream_id", "release_id", "version", "release_sha256", "file", "file_sha256", "field_id", "digest_rule"],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": ["pins"]
+        }
+      ],
+      "type": "object"
+    }
+  },
+  "type": "object",
+  "properties": {
+    "verdandi_semanticPins": { "$ref": "#/$defs/VerdandiSemanticPinsDatasetFacet" }
+  }
+}

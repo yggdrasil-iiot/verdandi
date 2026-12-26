@@ -1,0 +1,892 @@
+[main] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = <runs>\mssql-cc-full2\budget\dbz-state\offsets-vs_budget.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING' to 'INITIALIZING'
+[pool-4-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.sqlserver.SqlServerSourceInfoStructMaker
+[pool-4-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component SqlServerConnector, id = verdandi named = connection-validation
+[pool-4-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-sqlserverconnector-verdandi-connection-validation
+[debezium-sqlserverconnector-verdandi-connection-validation] INFO io.debezium.connector.sqlserver.SqlServerConnector - Checking if user has access to CDC table
+[debezium-sqlserverconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[debezium-sqlserverconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Found offset store provider 'file' for 'org.apache.kafka.connect.storage.FileOffsetBackingStore'
+[pool-4-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-4-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-4-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = value
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-4-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = <runs>\mssql-cc-full2\budget\dbz-state\offsets-vs_budget.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-4-thread-1] INFO org.apache.kafka.connect.storage.FileOffsetBackingStore - Starting FileOffsetBackingStore with file <runs>\mssql-cc-full2\budget\dbz-state\offsets-vs_budget.dat
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Offset store 'org.apache.kafka.connect.storage.FileOffsetBackingStore' successfully started
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'INITIALIZING' to 'CREATING_TASKS'
+[pool-4-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.sqlserver.SqlServerSourceInfoStructMaker
+[pool-4-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[pool-4-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING_TASKS' to 'STARTING_TASKS'
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Waiting max. for 40000 ms for individual source tasks to start.
+[pool-2-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.sqlserver.SqlServerSourceInfoStructMaker
+[pool-2-thread-1] INFO io.debezium.openlineage.emitter.NoOpLineageEmitter - You are using a no-op lineage emitter. If you want to emit open lineage event, please set 'openlineage.integration.enabled=true'
+[pool-2-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Starting SqlServerConnectorTask with configuration:
+   driver.encrypt = false
+   connector.class = io.debezium.connector.sqlserver.SqlServerConnector
+   database.sqlserver.agent.status.query = SELECT #db.dbo.verdandi_agent_running()
+   max.queue.size = 2000
+   record.processing.shutdown.timeout.ms = 1000
+   data.query.mode = function
+   bootstrap.servers = localhost:9092
+   provide.transaction.metadata = true
+   schema.history.internal.store.only.captured.tables.ddl = true
+   include.schema.changes = false
+   record.processing.order = ORDERED
+   schema.history.internal.file.filename = <runs>\mssql-cc-full2\budget\dbz-state\schema-vs_budget.dat
+   tombstones.on.delete = false
+   topic.prefix = verdandi
+   offset.storage.file.filename = <runs>\mssql-cc-full2\budget\dbz-state\offsets-vs_budget.dat
+   poll.interval.ms = 100
+   record.processing.threads = 
+   errors.retry.delay.initial.ms = 300
+   value.converter = org.apache.kafka.connect.json.JsonConverter
+   snapshot.fetch.size = 1000
+   key.converter = org.apache.kafka.connect.json.JsonConverter
+   database.encrypt = false
+   snapshot.include.collection.list = \Qverdandimes\E\.\Qdbo\E\.\Qlot\E,\Qverdandimes\E\.\Qdbo\E\.\Qinspection\E,\Qverdandimes\E\.\Qdbo\E\.\Qdefect\E
+   driver.selectMethod = cursor
+   database.user = verdandi_capture
+   database.names = verdandimes
+   offset.storage = org.apache.kafka.connect.storage.FileOffsetBackingStore
+   database.applicationName = verdandi-intake
+   offset.flush.timeout.ms = 5000
+   errors.retry.delay.max.ms = 10000
+   heartbeat.interval.ms = 1000
+   snapshot.isolation.mode = read_committed
+   database.port = 58130
+   offset.flush.interval.ms = 1000
+   internal.task.management.timeout.ms = 40000
+   schema.history.internal = io.debezium.storage.file.history.FileSchemaHistory
+   record.processing.with.serial.consumer = false
+   errors.max.retries = -1
+   database.hostname = 127.0.0.1
+   database.password = ********
+   name = verdandi-intake-vs_budget
+   task.id = 0
+   table.include.list = \Qdbo\E\.\Qlot\E,\Qdbo\E\.\Qinspection\E,\Qdbo\E\.\Qdefect\E,\Qdbo\E\.\Qmes_audit\E
+   max.batch.size = 500
+   snapshot.mode = initial
+
+[pool-2-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.SchemaTopicNamingStrategy
+[pool-2-thread-1] INFO io.debezium.connector.common.BaseSourceTask - No previous offsets found
+[pool-2-thread-1] INFO io.debezium.connector.sqlserver.SqlServerConnectorTask - Guardrail validation skipped
+[pool-2-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Connector started with no previous offset for partition 'SqlServerPartition [sourcePartition={server=verdandi, database=verdandimes}]'
+[pool-2-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Database schema history storage was found. Connector will use the pre-existing storage. Checking settings for the same.
+[pool-2-thread-1] INFO io.debezium.connector.base.QueueProviderServiceProvider - Using QueueProvider io.debezium.connector.base.DefaultQueueProvider
+[pool-2-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component SqlServerConnector, id = verdandi named = SignalProcessor
+[pool-2-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.SchemaTopicNamingStrategy
+[pool-2-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component SqlServerConnector, id = verdandi named = change-event-source-coordinator
+[pool-2-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component SqlServerConnector, id = verdandi named = blocking-snapshot
+[pool-2-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-sqlserverconnector-verdandi-change-event-source-coordinator
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - All tasks have started successfully.
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'STARTING_TASKS' to 'POLLING_TASKS'
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Using io.debezium.embedded.async.ParallelSmtAndConvertBatchProcessor processor
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Metrics registered
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Context created
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - According to the connector configuration both schema and data will be snapshot.
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 1 - Preparing
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerConnection - Reopening SQL Server JDBC connection
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 2 - Determining captured tables
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table verdandimes.dbo.inspection to the list of capture schema tables
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table verdandimes.dbo.lot to the list of capture schema tables
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table verdandimes.dbo.defect to the list of capture schema tables
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table verdandimes.dbo.mes_audit to the list of capture schema tables
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Created connection pool with 1 threads
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 3 - Locking captured tables [verdandimes.dbo.lot, verdandimes.dbo.inspection, verdandimes.dbo.defect]
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerSnapshotChangeEventSource - Schema locking was disabled in connector configuration
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 4 - Determining snapshot offset
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 5 - Reading structure of captured tables
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerSnapshotChangeEventSource - Only captured tables schema should be captured, capturing: [verdandimes.dbo.lot, verdandimes.dbo.inspection, verdandimes.dbo.defect]
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerSnapshotChangeEventSource - Reading structure of schema 'verdandimes'
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 6 - Persisting schema history
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Capturing structure of table verdandimes.dbo.defect
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Capturing structure of table verdandimes.dbo.inspection
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Capturing structure of table verdandimes.dbo.lot
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Capturing structure of table verdandimes.dbo.mes_audit
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 7 - Snapshotting data
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'verdandimes.dbo.lot' using select statement: 'SELECT [lot_id], [product], [line], [started_at], [state] FROM [verdandimes].[dbo].[lot]'
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'verdandimes.dbo.inspection' using select statement: 'SELECT [insp_id], [lot_id], [station], [measured_at], [value], [result] FROM [verdandimes].[dbo].[inspection]'
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'verdandimes.dbo.defect' using select statement: 'SELECT [defect_id], [lot_id], [station], [code], [qty] FROM [verdandimes].[dbo].[defect]'
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Creating snapshot worker pool with 1 worker thread(s)
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'verdandimes.dbo.lot' (1 of 3 tables)
+[pool-2-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 77549 records sent during previous 00:00:05.013, last recorded offset of {server=verdandi, database=verdandimes} partition is {event_serial_no=1, command_id=null, commit_lsn=000000fe:000048a8:0003, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=false}
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 130436 records for table 'verdandimes.dbo.lot' (1 of 3 tables); total duration '00:00:06.484'
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'verdandimes.dbo.inspection' (2 of 3 tables)
+[pool-2-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 349000 records sent during previous 00:00:09.998, last recorded offset of {server=verdandi, database=verdandimes} partition is {event_serial_no=1, command_id=null, commit_lsn=000000fe:000048a8:0003, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=false}
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 347065 records for table 'verdandimes.dbo.inspection' after 00:00:10.009
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 766616 records for table 'verdandimes.dbo.inspection' after 00:00:20.02
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 873219 records for table 'verdandimes.dbo.inspection' (2 of 3 tables); total duration '00:00:22.461'
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'verdandimes.dbo.defect' (3 of 3 tables)
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 106987 records for table 'verdandimes.dbo.defect' (3 of 3 tables); total duration '00:00:02.508'
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.source.AbstractSnapshotChangeEventSource - Snapshot - Final stage
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.source.AbstractSnapshotChangeEventSource - Snapshot completed
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerSnapshotChangeEventSource - Removing locking timeout
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Snapshot ended with SnapshotResult [status=COMPLETED, offset=SqlServerOffsetContext [sourceInfoSchema=Schema{io.debezium.connector.sqlserver.Source:STRUCT}, sourceInfo=SourceInfo [serverName=verdandi, changeLsn=NULL, commitLsn=000000fe:000048a8:0003, eventSerialNo=null, commandId=null, snapshot=FALSE, sourceTime=2026-11-16T04:27:27.266869500Z], snapshotCompleted=true, eventSerialNo=1]]
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] WARN io.debezium.connector.sqlserver.SqlServerConnection - Exception caught while calling sys.sp_cdc_help_jobs
+com.microsoft.sqlserver.jdbc.SQLServerException: Caller is not authorized to initiate the requested action. DBO privileges are required.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:259)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1695)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:648)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:567)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7675)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4137)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:272)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeQuery(SQLServerPreparedStatement.java:485)
+	at io.debezium.jdbc.JdbcConnection.call(JdbcConnection.java:561)
+	at io.debezium.connector.sqlserver.SqlServerConnection.getCdcCapturePollingInterval(SqlServerConnection.java:947)
+	at io.debezium.connector.sqlserver.SqlServerStreamingChangeEventSource.<init>(SqlServerStreamingChangeEventSource.java:129)
+	at io.debezium.connector.sqlserver.SqlServerChangeEventSourceFactory.getStreamingChangeEventSource(SqlServerChangeEventSourceFactory.java:64)
+	at io.debezium.pipeline.ChangeEventSourceCoordinator.initStreamEvents(ChangeEventSourceCoordinator.java:360)
+	at io.debezium.connector.sqlserver.SqlServerChangeEventSourceCoordinator.executeChangeEventSources(SqlServerChangeEventSourceCoordinator.java:97)
+	at io.debezium.pipeline.ChangeEventSourceCoordinator.lambda$start$0(ChangeEventSourceCoordinator.java:151)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at io.debezium.util.Threads$3.lambda$newThread$0(Threads.java:316)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.monitor.DefaultOffsetActivityMonitorService - Offset activity monitoring is disabled.
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Connected metrics set to 'true'
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.signal.SignalProcessor - SignalProcessor started. Scheduling it every 5000ms
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-sqlserverconnector-verdandi-SignalProcessor
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerChangeEventSourceCoordinator - Starting streaming
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerStreamingChangeEventSource - Last position recorded in offsets is 000000fe:000048a8:0003(NULL,0,null)[1]
+[main] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = <runs>\mssql-cc-full2\budget\dbz-state\offsets-vs_budget.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING' to 'INITIALIZING'
+[pool-4-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.sqlserver.SqlServerSourceInfoStructMaker
+[pool-4-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component SqlServerConnector, id = verdandi named = connection-validation
+[pool-4-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-sqlserverconnector-verdandi-connection-validation
+[debezium-sqlserverconnector-verdandi-connection-validation] INFO io.debezium.connector.sqlserver.SqlServerConnector - Checking if user has access to CDC table
+[debezium-sqlserverconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[debezium-sqlserverconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Found offset store provider 'file' for 'org.apache.kafka.connect.storage.FileOffsetBackingStore'
+[pool-4-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-4-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-4-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = value
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-4-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = <runs>\mssql-cc-full2\budget\dbz-state\offsets-vs_budget.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-4-thread-1] INFO org.apache.kafka.connect.storage.FileOffsetBackingStore - Starting FileOffsetBackingStore with file <runs>\mssql-cc-full2\budget\dbz-state\offsets-vs_budget.dat
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Offset store 'org.apache.kafka.connect.storage.FileOffsetBackingStore' successfully started
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'INITIALIZING' to 'CREATING_TASKS'
+[pool-4-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.sqlserver.SqlServerSourceInfoStructMaker
+[pool-4-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[pool-4-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING_TASKS' to 'STARTING_TASKS'
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Waiting max. for 40000 ms for individual source tasks to start.
+[pool-2-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.sqlserver.SqlServerSourceInfoStructMaker
+[pool-2-thread-1] INFO io.debezium.openlineage.emitter.NoOpLineageEmitter - You are using a no-op lineage emitter. If you want to emit open lineage event, please set 'openlineage.integration.enabled=true'
+[pool-2-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Starting SqlServerConnectorTask with configuration:
+   driver.encrypt = false
+   connector.class = io.debezium.connector.sqlserver.SqlServerConnector
+   database.sqlserver.agent.status.query = SELECT #db.dbo.verdandi_agent_running()
+   max.queue.size = 2000
+   record.processing.shutdown.timeout.ms = 1000
+   data.query.mode = function
+   bootstrap.servers = localhost:9092
+   provide.transaction.metadata = true
+   schema.history.internal.store.only.captured.tables.ddl = true
+   include.schema.changes = false
+   record.processing.order = ORDERED
+   schema.history.internal.file.filename = <runs>\mssql-cc-full2\budget\dbz-state\schema-vs_budget.dat
+   tombstones.on.delete = false
+   topic.prefix = verdandi
+   offset.storage.file.filename = <runs>\mssql-cc-full2\budget\dbz-state\offsets-vs_budget.dat
+   poll.interval.ms = 100
+   record.processing.threads = 
+   errors.retry.delay.initial.ms = 300
+   value.converter = org.apache.kafka.connect.json.JsonConverter
+   snapshot.fetch.size = 1000
+   key.converter = org.apache.kafka.connect.json.JsonConverter
+   database.encrypt = false
+   snapshot.include.collection.list = \Qverdandimes\E\.\Qdbo\E\.\Qlot\E,\Qverdandimes\E\.\Qdbo\E\.\Qinspection\E,\Qverdandimes\E\.\Qdbo\E\.\Qdefect\E
+   driver.selectMethod = cursor
+   database.user = verdandi_capture
+   database.names = verdandimes
+   offset.storage = org.apache.kafka.connect.storage.FileOffsetBackingStore
+   database.applicationName = verdandi-intake
+   offset.flush.timeout.ms = 5000
+   errors.retry.delay.max.ms = 10000
+   heartbeat.interval.ms = 1000
+   snapshot.isolation.mode = read_committed
+   database.port = 58130
+   offset.flush.interval.ms = 1000
+   internal.task.management.timeout.ms = 40000
+   schema.history.internal = io.debezium.storage.file.history.FileSchemaHistory
+   record.processing.with.serial.consumer = false
+   errors.max.retries = -1
+   database.hostname = 127.0.0.1
+   database.password = ********
+   name = verdandi-intake-vs_budget
+   task.id = 0
+   table.include.list = \Qdbo\E\.\Qlot\E,\Qdbo\E\.\Qinspection\E,\Qdbo\E\.\Qdefect\E,\Qdbo\E\.\Qmes_audit\E
+   max.batch.size = 500
+   snapshot.mode = initial
+
+[pool-2-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.SchemaTopicNamingStrategy
+[pool-2-thread-1] INFO io.debezium.connector.common.BaseSourceTask - No previous offsets found
+[pool-2-thread-1] INFO io.debezium.connector.sqlserver.SqlServerConnectorTask - Guardrail validation skipped
+[pool-2-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Connector started with no previous offset for partition 'SqlServerPartition [sourcePartition={server=verdandi, database=verdandimes}]'
+[pool-2-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Database schema history storage was found. Connector will use the pre-existing storage. Checking settings for the same.
+[pool-2-thread-1] INFO io.debezium.connector.base.QueueProviderServiceProvider - Using QueueProvider io.debezium.connector.base.DefaultQueueProvider
+[pool-2-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component SqlServerConnector, id = verdandi named = SignalProcessor
+[pool-2-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.SchemaTopicNamingStrategy
+[pool-2-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component SqlServerConnector, id = verdandi named = change-event-source-coordinator
+[pool-2-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component SqlServerConnector, id = verdandi named = blocking-snapshot
+[pool-2-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-sqlserverconnector-verdandi-change-event-source-coordinator
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - All tasks have started successfully.
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'STARTING_TASKS' to 'POLLING_TASKS'
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Using io.debezium.embedded.async.ParallelSmtAndConvertBatchProcessor processor
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Metrics registered
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Context created
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - According to the connector configuration both schema and data will be snapshot.
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 1 - Preparing
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerConnection - Reopening SQL Server JDBC connection
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 2 - Determining captured tables
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table verdandimes.dbo.inspection to the list of capture schema tables
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table verdandimes.dbo.lot to the list of capture schema tables
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table verdandimes.dbo.defect to the list of capture schema tables
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table verdandimes.dbo.mes_audit to the list of capture schema tables
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Created connection pool with 1 threads
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 3 - Locking captured tables [verdandimes.dbo.lot, verdandimes.dbo.inspection, verdandimes.dbo.defect]
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerSnapshotChangeEventSource - Schema locking was disabled in connector configuration
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 4 - Determining snapshot offset
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 5 - Reading structure of captured tables
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerSnapshotChangeEventSource - Only captured tables schema should be captured, capturing: [verdandimes.dbo.lot, verdandimes.dbo.inspection, verdandimes.dbo.defect]
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerSnapshotChangeEventSource - Reading structure of schema 'verdandimes'
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 6 - Persisting schema history
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Capturing structure of table verdandimes.dbo.defect
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Capturing structure of table verdandimes.dbo.inspection
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Capturing structure of table verdandimes.dbo.lot
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Capturing structure of table verdandimes.dbo.mes_audit
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 7 - Snapshotting data
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'verdandimes.dbo.lot' using select statement: 'SELECT [lot_id], [product], [line], [started_at], [state] FROM [verdandimes].[dbo].[lot]'
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'verdandimes.dbo.inspection' using select statement: 'SELECT [insp_id], [lot_id], [station], [measured_at], [value], [result] FROM [verdandimes].[dbo].[inspection]'
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'verdandimes.dbo.defect' using select statement: 'SELECT [defect_id], [lot_id], [station], [code], [qty] FROM [verdandimes].[dbo].[defect]'
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Creating snapshot worker pool with 1 worker thread(s)
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'verdandimes.dbo.lot' (1 of 3 tables)
+[pool-2-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 45192 records sent during previous 00:00:05.031, last recorded offset of {server=verdandi, database=verdandimes} partition is {event_serial_no=1, command_id=null, commit_lsn=000000fe:000048a8:0003, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=false}
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 101195 records for table 'verdandimes.dbo.lot' after 00:00:10.031
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 130436 records for table 'verdandimes.dbo.lot' (1 of 3 tables); total duration '00:00:12.931'
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'verdandimes.dbo.inspection' (2 of 3 tables)
+[pool-2-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 100000 records sent during previous 00:00:09.997, last recorded offset of {server=verdandi, database=verdandimes} partition is {event_serial_no=1, command_id=null, commit_lsn=000000fe:000048a8:0003, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=false}
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 100259 records for table 'verdandimes.dbo.inspection' after 00:00:10.05
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 200759 records for table 'verdandimes.dbo.inspection' after 00:00:20.098
+[pool-2-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 200000 records sent during previous 00:00:20.001, last recorded offset of {server=verdandi, database=verdandimes} partition is {event_serial_no=1, command_id=null, commit_lsn=000000fe:000048a8:0003, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=false}
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 300759 records for table 'verdandimes.dbo.inspection' after 00:00:30.1
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 400759 records for table 'verdandimes.dbo.inspection' after 00:00:40.12
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 500759 records for table 'verdandimes.dbo.inspection' after 00:00:50.121
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 601001 records for table 'verdandimes.dbo.inspection' after 00:01:00.123
+[pool-2-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 399500 records sent during previous 00:00:39.975, last recorded offset of {server=verdandi, database=verdandimes} partition is {event_serial_no=1, command_id=null, commit_lsn=000000fe:000048a8:0003, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=false}
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 701259 records for table 'verdandimes.dbo.inspection' after 00:01:10.169
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 801259 records for table 'verdandimes.dbo.inspection' after 00:01:20.17
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 873219 records for table 'verdandimes.dbo.inspection' (2 of 3 tables); total duration '00:01:27.321'
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'verdandimes.dbo.defect' (3 of 3 tables)
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 100040 records for table 'verdandimes.dbo.defect' after 00:00:10.048
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 106987 records for table 'verdandimes.dbo.defect' (3 of 3 tables); total duration '00:00:10.7'
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.source.AbstractSnapshotChangeEventSource - Snapshot - Final stage
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.source.AbstractSnapshotChangeEventSource - Snapshot completed
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerSnapshotChangeEventSource - Removing locking timeout
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Snapshot ended with SnapshotResult [status=COMPLETED, offset=SqlServerOffsetContext [sourceInfoSchema=Schema{io.debezium.connector.sqlserver.Source:STRUCT}, sourceInfo=SourceInfo [serverName=verdandi, changeLsn=NULL, commitLsn=000000fe:000048a8:0003, eventSerialNo=null, commandId=null, snapshot=FALSE, sourceTime=2026-11-16T04:29:43.950332800Z], snapshotCompleted=true, eventSerialNo=1]]
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] WARN io.debezium.connector.sqlserver.SqlServerConnection - Exception caught while calling sys.sp_cdc_help_jobs
+com.microsoft.sqlserver.jdbc.SQLServerException: Caller is not authorized to initiate the requested action. DBO privileges are required.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:259)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1695)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:648)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:567)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7675)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4137)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:272)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeQuery(SQLServerPreparedStatement.java:485)
+	at io.debezium.jdbc.JdbcConnection.call(JdbcConnection.java:561)
+	at io.debezium.connector.sqlserver.SqlServerConnection.getCdcCapturePollingInterval(SqlServerConnection.java:947)
+	at io.debezium.connector.sqlserver.SqlServerStreamingChangeEventSource.<init>(SqlServerStreamingChangeEventSource.java:129)
+	at io.debezium.connector.sqlserver.SqlServerChangeEventSourceFactory.getStreamingChangeEventSource(SqlServerChangeEventSourceFactory.java:64)
+	at io.debezium.pipeline.ChangeEventSourceCoordinator.initStreamEvents(ChangeEventSourceCoordinator.java:360)
+	at io.debezium.connector.sqlserver.SqlServerChangeEventSourceCoordinator.executeChangeEventSources(SqlServerChangeEventSourceCoordinator.java:97)
+	at io.debezium.pipeline.ChangeEventSourceCoordinator.lambda$start$0(ChangeEventSourceCoordinator.java:151)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at io.debezium.util.Threads$3.lambda$newThread$0(Threads.java:316)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.monitor.DefaultOffsetActivityMonitorService - Offset activity monitoring is disabled.
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Connected metrics set to 'true'
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.signal.SignalProcessor - SignalProcessor started. Scheduling it every 5000ms
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-sqlserverconnector-verdandi-SignalProcessor
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerChangeEventSourceCoordinator - Starting streaming
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerStreamingChangeEventSource - Last position recorded in offsets is 000000fe:000048a8:0003(NULL,0,null)[1]
+[main] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = <runs>\mssql-cc-full2\budget\dbz-state\offsets-vs_budget.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING' to 'INITIALIZING'
+[pool-4-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.sqlserver.SqlServerSourceInfoStructMaker
+[pool-4-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component SqlServerConnector, id = verdandi named = connection-validation
+[pool-4-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-sqlserverconnector-verdandi-connection-validation
+[debezium-sqlserverconnector-verdandi-connection-validation] INFO io.debezium.connector.sqlserver.SqlServerConnector - Checking if user has access to CDC table
+[debezium-sqlserverconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[debezium-sqlserverconnector-verdandi-connection-validation] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Found offset store provider 'file' for 'org.apache.kafka.connect.storage.FileOffsetBackingStore'
+[pool-4-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-4-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = key
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-4-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - JsonConverterConfig values: 
+	converter.type = value
+	decimal.format = BASE64
+	replace.null.with.default = true
+	schema.content = null
+	schemas.cache.size = 1000
+	schemas.enable = false
+
+[pool-4-thread-1] INFO org.apache.kafka.common.config.AbstractConfig - EmbeddedWorkerConfig values: 
+	access.control.allow.methods = 
+	access.control.allow.origin = 
+	admin.listeners = null
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	config.providers = []
+	connector.client.config.override.policy = All
+	header.converter = class org.apache.kafka.connect.storage.SimpleHeaderConverter
+	header.converter.plugin.version = null
+	key.converter = class org.apache.kafka.connect.json.JsonConverter
+	key.converter.plugin.version = null
+	listeners = [http://:8083]
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	offset.flush.interval.ms = 1000
+	offset.flush.timeout.ms = 5000
+	offset.storage.file.filename = <runs>\mssql-cc-full2\budget\dbz-state\offsets-vs_budget.dat
+	offset.storage.partitions = null
+	offset.storage.replication.factor = null
+	offset.storage.topic = 
+	plugin.discovery = hybrid_warn
+	plugin.path = null
+	response.http.headers.config = 
+	rest.advertised.host.name = null
+	rest.advertised.listener = null
+	rest.advertised.port = null
+	rest.extension.classes = []
+	ssl.cipher.suites = []
+	ssl.client.auth = none
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	task.shutdown.graceful.timeout.ms = 5000
+	topic.creation.enable = true
+	topic.tracking.allow.reset = true
+	topic.tracking.enable = true
+	value.converter = class org.apache.kafka.connect.json.JsonConverter
+	value.converter.plugin.version = null
+
+[pool-4-thread-1] INFO org.apache.kafka.connect.storage.FileOffsetBackingStore - Starting FileOffsetBackingStore with file <runs>\mssql-cc-full2\budget\dbz-state\offsets-vs_budget.dat
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Offset store 'org.apache.kafka.connect.storage.FileOffsetBackingStore' successfully started
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'INITIALIZING' to 'CREATING_TASKS'
+[pool-4-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.sqlserver.SqlServerSourceInfoStructMaker
+[pool-4-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component JdbcConnection, id = JdbcConnection named = jdbc-connection-close
+[pool-4-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-jdbcconnection-JdbcConnection-jdbc-connection-close
+[debezium-jdbcconnection-JdbcConnection-jdbc-connection-close] INFO io.debezium.jdbc.JdbcConnection - Connection gracefully closed
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'CREATING_TASKS' to 'STARTING_TASKS'
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Waiting max. for 40000 ms for individual source tasks to start.
+[pool-2-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom source info struct maker plugin: io.debezium.connector.sqlserver.SqlServerSourceInfoStructMaker
+[pool-2-thread-1] INFO io.debezium.openlineage.emitter.NoOpLineageEmitter - You are using a no-op lineage emitter. If you want to emit open lineage event, please set 'openlineage.integration.enabled=true'
+[pool-2-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Starting SqlServerConnectorTask with configuration:
+   driver.encrypt = false
+   connector.class = io.debezium.connector.sqlserver.SqlServerConnector
+   database.sqlserver.agent.status.query = SELECT #db.dbo.verdandi_agent_running()
+   max.queue.size = 2000
+   record.processing.shutdown.timeout.ms = 1000
+   data.query.mode = function
+   bootstrap.servers = localhost:9092
+   provide.transaction.metadata = true
+   schema.history.internal.store.only.captured.tables.ddl = true
+   include.schema.changes = false
+   record.processing.order = ORDERED
+   schema.history.internal.file.filename = <runs>\mssql-cc-full2\budget\dbz-state\schema-vs_budget.dat
+   tombstones.on.delete = false
+   topic.prefix = verdandi
+   offset.storage.file.filename = <runs>\mssql-cc-full2\budget\dbz-state\offsets-vs_budget.dat
+   poll.interval.ms = 100
+   record.processing.threads = 
+   errors.retry.delay.initial.ms = 300
+   value.converter = org.apache.kafka.connect.json.JsonConverter
+   snapshot.fetch.size = 1000
+   key.converter = org.apache.kafka.connect.json.JsonConverter
+   database.encrypt = false
+   snapshot.include.collection.list = \Qverdandimes\E\.\Qdbo\E\.\Qlot\E,\Qverdandimes\E\.\Qdbo\E\.\Qinspection\E,\Qverdandimes\E\.\Qdbo\E\.\Qdefect\E
+   driver.selectMethod = cursor
+   database.user = verdandi_capture
+   database.names = verdandimes
+   offset.storage = org.apache.kafka.connect.storage.FileOffsetBackingStore
+   database.applicationName = verdandi-intake
+   offset.flush.timeout.ms = 5000
+   errors.retry.delay.max.ms = 10000
+   heartbeat.interval.ms = 1000
+   snapshot.isolation.mode = read_committed
+   database.port = 58130
+   offset.flush.interval.ms = 1000
+   internal.task.management.timeout.ms = 40000
+   schema.history.internal = io.debezium.storage.file.history.FileSchemaHistory
+   record.processing.with.serial.consumer = false
+   errors.max.retries = -1
+   database.hostname = 127.0.0.1
+   database.password = ********
+   name = verdandi-intake-vs_budget
+   task.id = 0
+   table.include.list = \Qdbo\E\.\Qlot\E,\Qdbo\E\.\Qinspection\E,\Qdbo\E\.\Qdefect\E,\Qdbo\E\.\Qmes_audit\E
+   max.batch.size = 500
+   snapshot.mode = initial
+
+[pool-2-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.SchemaTopicNamingStrategy
+[pool-2-thread-1] INFO io.debezium.connector.common.BaseSourceTask - No previous offsets found
+[pool-2-thread-1] INFO io.debezium.connector.sqlserver.SqlServerConnectorTask - Guardrail validation skipped
+[pool-2-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Connector started with no previous offset for partition 'SqlServerPartition [sourcePartition={server=verdandi, database=verdandimes}]'
+[pool-2-thread-1] INFO io.debezium.connector.common.BaseSourceTask - Database schema history storage was found. Connector will use the pre-existing storage. Checking settings for the same.
+[pool-2-thread-1] INFO io.debezium.connector.base.QueueProviderServiceProvider - Using QueueProvider io.debezium.connector.base.DefaultQueueProvider
+[pool-2-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component SqlServerConnector, id = verdandi named = SignalProcessor
+[pool-2-thread-1] INFO io.debezium.config.CommonConnectorConfig - Loading the custom topic naming strategy plugin: io.debezium.schema.SchemaTopicNamingStrategy
+[pool-2-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component SqlServerConnector, id = verdandi named = change-event-source-coordinator
+[pool-2-thread-1] INFO io.debezium.util.Threads - Requested thread factory for component SqlServerConnector, id = verdandi named = blocking-snapshot
+[pool-2-thread-1] INFO io.debezium.util.Threads - Creating thread debezium-sqlserverconnector-verdandi-change-event-source-coordinator
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - All tasks have started successfully.
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Engine state has changed from 'STARTING_TASKS' to 'POLLING_TASKS'
+[pool-4-thread-1] INFO io.debezium.embedded.async.AsyncEmbeddedEngine - Using io.debezium.embedded.async.ParallelSmtAndConvertBatchProcessor processor
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Metrics registered
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Context created
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - According to the connector configuration both schema and data will be snapshot.
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 1 - Preparing
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerConnection - Reopening SQL Server JDBC connection
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 2 - Determining captured tables
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table verdandimes.dbo.inspection to the list of capture schema tables
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table verdandimes.dbo.lot to the list of capture schema tables
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table verdandimes.dbo.defect to the list of capture schema tables
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Adding table verdandimes.dbo.mes_audit to the list of capture schema tables
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Created connection pool with 1 threads
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 3 - Locking captured tables [verdandimes.dbo.lot, verdandimes.dbo.inspection, verdandimes.dbo.defect]
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerSnapshotChangeEventSource - Schema locking was disabled in connector configuration
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 4 - Determining snapshot offset
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 5 - Reading structure of captured tables
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerSnapshotChangeEventSource - Only captured tables schema should be captured, capturing: [verdandimes.dbo.lot, verdandimes.dbo.inspection, verdandimes.dbo.defect]
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerSnapshotChangeEventSource - Reading structure of schema 'verdandimes'
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 6 - Persisting schema history
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Capturing structure of table verdandimes.dbo.defect
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Capturing structure of table verdandimes.dbo.inspection
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Capturing structure of table verdandimes.dbo.lot
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Capturing structure of table verdandimes.dbo.mes_audit
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Snapshot step 7 - Snapshotting data
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'verdandimes.dbo.lot' using select statement: 'SELECT [lot_id], [product], [line], [started_at], [state] FROM [verdandimes].[dbo].[lot]'
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'verdandimes.dbo.inspection' using select statement: 'SELECT [insp_id], [lot_id], [station], [measured_at], [value], [result] FROM [verdandimes].[dbo].[inspection]'
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - For table 'verdandimes.dbo.defect' using select statement: 'SELECT [defect_id], [lot_id], [station], [code], [qty] FROM [verdandimes].[dbo].[defect]'
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Creating snapshot worker pool with 1 worker thread(s)
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'verdandimes.dbo.lot' (1 of 3 tables)
+[pool-2-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 38113 records sent during previous 00:00:05.051, last recorded offset of {server=verdandi, database=verdandimes} partition is {event_serial_no=1, command_id=null, commit_lsn=000000fe:000051e8:0003, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=false}
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 81616 records for table 'verdandimes.dbo.lot' after 00:00:10.018
+[pool-2-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 80000 records sent during previous 00:00:09.999, last recorded offset of {server=verdandi, database=verdandimes} partition is {event_serial_no=1, command_id=null, commit_lsn=000000fe:000051e8:0003, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=false}
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 130436 records for table 'verdandimes.dbo.lot' (1 of 3 tables); total duration '00:00:16.086'
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'verdandimes.dbo.inspection' (2 of 3 tables)
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 80180 records for table 'verdandimes.dbo.inspection' after 00:00:10.056
+[pool-2-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 160000 records sent during previous 00:00:20.005, last recorded offset of {server=verdandi, database=verdandimes} partition is {event_serial_no=1, command_id=null, commit_lsn=000000fe:000051e8:0003, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=false}
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 160680 records for table 'verdandimes.dbo.inspection' after 00:00:20.117
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 241180 records for table 'verdandimes.dbo.inspection' after 00:00:30.179
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 321680 records for table 'verdandimes.dbo.inspection' after 00:00:40.241
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 402001 records for table 'verdandimes.dbo.inspection' after 00:00:50.243
+[pool-2-thread-1] INFO io.debezium.connector.common.BaseSourceTask - 320000 records sent during previous 00:00:39.998, last recorded offset of {server=verdandi, database=verdandimes} partition is {event_serial_no=1, command_id=null, commit_lsn=000000fe:000051e8:0003, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=false}
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 482001 records for table 'verdandimes.dbo.inspection' after 00:01:00.244
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 562180 records for table 'verdandimes.dbo.inspection' after 00:01:10.304
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 642680 records for table 'verdandimes.dbo.inspection' after 00:01:20.368
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 723180 records for table 'verdandimes.dbo.inspection' after 00:01:30.427
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 803180 records for table 'verdandimes.dbo.inspection' after 00:01:40.429
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 873219 records for table 'verdandimes.dbo.inspection' (2 of 3 tables); total duration '00:01:49.177'
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - Exporting data from table 'verdandimes.dbo.defect' (3 of 3 tables)
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Exported 80461 records for table 'verdandimes.dbo.defect' after 00:00:10.059
+[pool-5-thread-1] INFO io.debezium.relational.RelationalSnapshotChangeEventSource - 	 Finished exporting 106987 records for table 'verdandimes.dbo.defect' (3 of 3 tables); total duration '00:00:13.373'
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.source.AbstractSnapshotChangeEventSource - Snapshot - Final stage
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.source.AbstractSnapshotChangeEventSource - Snapshot completed
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerSnapshotChangeEventSource - Removing locking timeout
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Snapshot ended with SnapshotResult [status=COMPLETED, offset=SqlServerOffsetContext [sourceInfoSchema=Schema{io.debezium.connector.sqlserver.Source:STRUCT}, sourceInfo=SourceInfo [serverName=verdandi, changeLsn=NULL, commitLsn=000000fe:000051e8:0003, eventSerialNo=null, commandId=null, snapshot=FALSE, sourceTime=2026-11-16T04:33:08.268372Z], snapshotCompleted=true, eventSerialNo=1]]
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] WARN io.debezium.connector.sqlserver.SqlServerConnection - Exception caught while calling sys.sp_cdc_help_jobs
+com.microsoft.sqlserver.jdbc.SQLServerException: Caller is not authorized to initiate the requested action. DBO privileges are required.
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:259)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1695)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:648)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:567)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7675)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4137)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:272)
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:246)
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeQuery(SQLServerPreparedStatement.java:485)
+	at io.debezium.jdbc.JdbcConnection.call(JdbcConnection.java:561)
+	at io.debezium.connector.sqlserver.SqlServerConnection.getCdcCapturePollingInterval(SqlServerConnection.java:947)
+	at io.debezium.connector.sqlserver.SqlServerStreamingChangeEventSource.<init>(SqlServerStreamingChangeEventSource.java:129)
+	at io.debezium.connector.sqlserver.SqlServerChangeEventSourceFactory.getStreamingChangeEventSource(SqlServerChangeEventSourceFactory.java:64)
+	at io.debezium.pipeline.ChangeEventSourceCoordinator.initStreamEvents(ChangeEventSourceCoordinator.java:360)
+	at io.debezium.connector.sqlserver.SqlServerChangeEventSourceCoordinator.executeChangeEventSources(SqlServerChangeEventSourceCoordinator.java:97)
+	at io.debezium.pipeline.ChangeEventSourceCoordinator.lambda$start$0(ChangeEventSourceCoordinator.java:151)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at io.debezium.util.Threads$3.lambda$newThread$0(Threads.java:316)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.monitor.DefaultOffsetActivityMonitorService - Offset activity monitoring is disabled.
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.ChangeEventSourceCoordinator - Connected metrics set to 'true'
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.pipeline.signal.SignalProcessor - SignalProcessor started. Scheduling it every 5000ms
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.util.Threads - Creating thread debezium-sqlserverconnector-verdandi-SignalProcessor
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerChangeEventSourceCoordinator - Starting streaming
+[debezium-sqlserverconnector-verdandi-change-event-source-coordinator] INFO io.debezium.connector.sqlserver.SqlServerStreamingChangeEventSource - Last position recorded in offsets is 000000fe:000051e8:0003(NULL,0,null)[1]

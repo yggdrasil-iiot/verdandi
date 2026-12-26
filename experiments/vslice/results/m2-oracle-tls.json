@@ -1,0 +1,84 @@
+{
+ "no_truststore": {
+  "started": false,
+  "exit": 2,
+  "seconds": 3.0,
+  "reason": "ssl_mode verify_identity needs ssl_truststore (the listener's certificate or its CA) in D:\\vs\\otls2\\no_truststore.properties; ssl_mode=disabled only for a local container",
+  "listener_establish": {
+   "tcps": 0,
+   "tcp": 0
+  }
+ },
+ "plain_port": {
+  "started": false,
+  "exit": 1,
+  "seconds": 3.0,
+  "reason": "Exception in thread \"main\" java.sql.SQLRecoverableException: ORA-17002: I/O 오류: Connection closed, connect lapse 87 ms., Authentication lapse 0 ms.",
+  "listener_establish": {
+   "tcps": 0,
+   "tcp": 0
+  }
+ },
+ "name_mismatch": {
+  "started": false,
+  "exit": 1,
+  "seconds": 3.0,
+  "reason": "Exception in thread \"main\" java.sql.SQLException: ORA-17965: 호스트 이름 \"127.0.0.1\"이(가) 서버 인증서의 CN \"localhost\" 또는 SAN \"null\"과(와) 일치하지 않습니다. (CONNECTION_ID=cwilqLMeQfeygkkr9IyXNw==)",
+  "listener_establish": {
+   "tcps": 0,
+   "tcp": 0
+  }
+ },
+ "other_ca": {
+  "started": false,
+  "exit": 1,
+  "seconds": 3.0,
+  "reason": "Exception in thread \"main\" java.sql.SQLRecoverableException: ORA-17002: I/O 오류: IO Error (bad_certificate) PKIX path validation failed: java.security.cert.CertPathValidatorException: signature check failed, connect lapse 110 ms., Authentication lapse 0 ms.",
+  "listener_establish": {
+   "tcps": 0,
+   "tcp": 0
+  }
+ },
+ "verify_ca": {
+  "started": true,
+  "exit": 1,
+  "seconds": 4.1,
+  "reason": "ssl.trustmanager.algorithm = PKIX",
+  "listener_establish": {
+   "tcps": 4,
+   "tcp": 0
+  }
+ },
+ "verify_identity": {
+  "started": true,
+  "exit": 1,
+  "seconds": 4.0,
+  "reason": "ssl.trustmanager.algorithm = PKIX",
+  "listener_establish": {
+   "tcps": 4,
+   "tcp": 0
+  }
+ },
+ "disabled": {
+  "started": true,
+  "exit": 1,
+  "seconds": 4.1,
+  "reason": "ssl.trustmanager.algorithm = PKIX",
+  "listener_establish": {
+   "tcps": 0,
+   "tcp": 4
+  }
+ },
+ "checks": {
+  "default_needs_truststore": true,
+  "no_plain_fallback": true,
+  "name_checked": true,
+  "certificate_checked": true,
+  "verify_ca_starts": true,
+  "verify_identity_starts": true,
+  "disabled_starts": true,
+  "tls_cases_no_tcp": true,
+  "verify_identity_tcps": true
+ },
+ "pass": true
+}

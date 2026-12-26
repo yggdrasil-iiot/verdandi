@@ -1,0 +1,56 @@
+## 2026-11-17T13:38:58Z verdandi.ps1 check
+ok    kit files present
+FAIL  MySQL Connector/J not found: put mysql-connector-j-26.10.0.jar (com.mysql:mysql-connector-j:26.10.0) in <rehearsal10>\verdandi-0.1.0-pilot.6ce0fb6-windows-amd64\collector\drivers
+## exit 1 after 0.6 s
+## 2026-11-17T13:38:58Z verdandi.ps1 check
+ok    kit files present
+FAIL  more than one MySQL Connector/J on the class path: <rehearsal10>\verdandi-0.1.0-pilot.6ce0fb6-windows-amd64\collector\drivers\mysql-connector-j-26.10.0.jar, <rehearsal10>\verdandi-0.1.0-pilot.6ce0fb6-windows-amd64\collector\lib\mysql-connector-j-9.1.0.jar
+## exit 1 after 0.4 s
+## 2026-11-17T13:38:59Z verdandi.ps1 check
+ok    kit files present
+WARN  MySQL Connector/J mysql-connector-j-9.1.0.jar differs from mysql-connector-j-26.10.0.jar the collector was built with (SHA-256 8776e2ebc46072c9a47ea59d98298c4273bd9f16a7b26b5dfa4744535aa26c62); not tried with this kit
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58102 free
+WARN  secrets_file can be read by NT AUTHORITY\Authenticated Users, BUILTIN\Users; limit it to the operator, e.g. icacls <file> /inheritance:r /grant:r <user>:F
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal10>\mysql\state
+## exit 0 after 1.7 s
+## 2026-11-17T13:39:00Z verdandi.ps1 check
+ok    kit files present
+ok    MySQL Connector/J mysql-connector-j-26.10.0.jar (SHA-256 matches com.mysql:mysql-connector-j:26.10.0)
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58102 free
+WARN  secrets_file can be read by NT AUTHORITY\Authenticated Users, BUILTIN\Users; limit it to the operator, e.g. icacls <file> /inheritance:r /grant:r <user>:F
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal10>\mysql\state
+## exit 0 after 1.1 s
+## 2026-11-17T13:39:08Z verdandi.ps1 approve
+{"approver":"pilot","engine":"mysql","fences_lifted":0,"fingerprint":"3ad83de8a3ed81c3203d61cb29d2b3047bf2ecd5120e7b9870f65e7f3a4c7f1b","head":"49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-524417","source":"127.0.0.1:58120/verdandimes","tables":["verdandimes.defect","verdandimes.inspection","verdandimes.lot"],"type":"schema_approved","unapproved_readable":4,"utc":1794922750645648300,"version":1}
+ok    approval recorded in <rehearsal10>\mysql\state\catalog.sqlite
+## exit 0 after 2.2 s
+## 2026-11-17T13:39:10Z verdandi.ps1 start
+ok    kit files present
+ok    MySQL Connector/J mysql-connector-j-26.10.0.jar (SHA-256 matches com.mysql:mysql-connector-j:26.10.0)
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58102 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal10>\mysql\state
+ok    controller PID 21180
+ok    collector PID 27152 (capture_started)
+ok    reconciler PID 1976
+ok    started; logs in <rehearsal10>\mysql\state\logs
+## exit 0 after 107.9 s
+## 2026-11-17T13:40:58Z verdandi.ps1 status
+controller  PID 21180   running
+collector   PID 27152   running
+reconciler  PID 1976    running
+controller  mode=PAUSED capture="NORMAL" streaming=
+collector last event: {"slot":"verdandi_pilot_mysql","start":"49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-524417","type":"capture_started","utc":1794922853536000000}
+reconciler last event: {"batch":1,"behind":0,"judge_ms":120,"paced_ms":0,"pass":1,"read_ms":20,"rows":5000,"table":"verdandimes.defect","type":"reconcile_chunk","utc":1794922858978947600,"via":"cursor","wait_ms":0}
+## exit 0 after 0.5 s
+## 2026-11-17T13:41:50Z verdandi.ps1 stop
+ok    reconciler PID 1976 stopped
+ok    collector PID 27152 stopped
+ok    controller PID 21180 stopped
+## exit 0 after 1.7 s

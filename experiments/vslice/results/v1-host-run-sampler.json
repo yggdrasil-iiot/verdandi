@@ -1,0 +1,108 @@
+{
+ "source": "experiments/vslice/evidence/host-run-sampler-20261115",
+ "tolerance_pct_point": 0.5,
+ "quiet_band_pct": [
+  7.07,
+  8.33
+ ],
+ "runs": [
+  {
+   "run": "oracle-hostrun-prE2-1",
+   "passed": true,
+   "R3_s": 776.7,
+   "window_s": 1354.1,
+   "harness_errors": [],
+   "quiet": true,
+   "summary_host_run": {
+    "start_utc": 1794721358258476100,
+    "end_utc": 1794722712398815400,
+    "n": 268,
+    "processor_time_pct_mean": 7.97,
+    "processor_time_pct_p90": 13.56,
+    "processor_performance_pct_mean": 283.98,
+    "other_processes_pct_mean": 28.16,
+    "quiet": true,
+    "quiet_basis": "provisional, Oracle R2+R3 only: run-wide % Processor Time mean <= 8.33, the top of the fast-group band 7.07-8.33 % of docs/CALIBRATED-R3-REPEAT-20261115.md §6, chosen after the results were seen; that band came from host.csv windows that also covered the preflight and host_after",
+    "errors": []
+   },
+   "series": {
+    "processor_time_pct": {
+     "harness": {
+      "n": 268,
+      "mean": 7.97,
+      "median": 6.1,
+      "p90": 13.56
+     },
+     "recomputed_from_samples": {
+      "n": 268,
+      "mean": 7.97,
+      "median": 6.1,
+      "p90": 13.56
+     },
+     "recomputed_equal": true,
+     "host_csv_run_window": {
+      "n": 270,
+      "mean": 7.99,
+      "median": 6.07,
+      "p90": 13.84
+     },
+     "host_csv_pr68_window": {
+      "n": 277,
+      "mean": 8.06,
+      "median": 6.24,
+      "p90": 13.83
+     },
+     "mean_diff_run_window": -0.02,
+     "mean_diff_pr68_window": -0.09
+    },
+    "processor_performance_pct": {
+     "harness": {
+      "n": 268,
+      "mean": 283.98,
+      "median": 293.59,
+      "p90": 310.08
+     },
+     "recomputed_from_samples": {
+      "n": 268,
+      "mean": 283.98,
+      "median": 293.59,
+      "p90": 310.08
+     },
+     "recomputed_equal": true,
+     "host_csv_run_window": {
+      "n": 270,
+      "mean": 284.06,
+      "median": 293.37,
+      "p90": 310.24
+     },
+     "host_csv_pr68_window": {
+      "n": 277,
+      "mean": 283.92,
+      "median": 293.22,
+      "p90": 310.19
+     },
+     "mean_diff_run_window": -0.08,
+     "mean_diff_pr68_window": 0.06
+    },
+    "other_processes_pct": {
+     "harness": {
+      "n": 268,
+      "mean": 28.16,
+      "median": 17.6,
+      "p90": 43.31
+     },
+     "recomputed_from_samples": {
+      "n": 268,
+      "mean": 28.16,
+      "median": 17.6,
+      "p90": 43.31
+     },
+     "recomputed_equal": true
+    }
+   },
+   "summary_matches_record": true,
+   "within_tolerance_run_window": true,
+   "quiet_under_pr68_window": true
+  }
+ ]
+}

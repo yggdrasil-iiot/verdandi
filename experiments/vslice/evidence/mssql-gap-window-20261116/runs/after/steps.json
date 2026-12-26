@@ -1,0 +1,89 @@
+[
+ {
+  "trial": 0,
+  "checked": "000000f7:00000198:0153",
+  "min_lsn": [
+   "dbo_defect=0x000000F7000005800008",
+   "dbo_inspection=0x000000F7000005800008",
+   "dbo_lot=0x000000F7000005800008",
+   "dbo_mes_audit=0x000000F7000005800008"
+  ],
+  "cleanup_s": 0.55,
+  "kill_after_check_s": 2.1,
+  "alive_at_kill": true,
+  "cursor_at_kill": [
+   "000000f7000023e80006",
+   "000000f7:00000198:0153"
+  ],
+  "exits_after_start": [],
+  "streamed_events": [],
+  "gaps_before": 0,
+  "gaps_after_kill": 0,
+  "gaps_after_start": 1,
+  "start_events": [
+   "resync"
+  ],
+  "equal_after_s": 149.7,
+  "outcome": "gap_at_start",
+  "step": "trial",
+  "t": 338.1
+ },
+ {
+  "trial": 1,
+  "checked": "000000f7:000073d0:0014",
+  "min_lsn": [
+   "dbo_defect=0x000000F7000076D00006",
+   "dbo_inspection=0x000000F7000076D00006",
+   "dbo_lot=0x000000F7000076D00006",
+   "dbo_mes_audit=0x000000F7000076D00006"
+  ],
+  "cleanup_s": 0.67,
+  "kill_after_check_s": 2.2,
+  "alive_at_kill": true,
+  "cursor_at_kill": [
+   "000000f8000010e80002",
+   "000000f7:000073d0:0014"
+  ],
+  "exits_after_start": [],
+  "streamed_events": [],
+  "gaps_before": 1,
+  "gaps_after_kill": 1,
+  "gaps_after_start": 2,
+  "start_events": [
+   "resync"
+  ],
+  "equal_after_s": 163.7,
+  "outcome": "gap_at_start",
+  "step": "trial",
+  "t": 530.9
+ },
+ {
+  "trial": 2,
+  "checked": "000000f8:00007a08:0006",
+  "min_lsn": [
+   "dbo_defect=0x000000F800007C50015A",
+   "dbo_inspection=0x000000F800007C50015A",
+   "dbo_lot=0x000000F800007C50015A",
+   "dbo_mes_audit=0x000000F800007C50015A"
+  ],
+  "cleanup_s": 0.6,
+  "kill_after_check_s": 2.14,
+  "alive_at_kill": true,
+  "cursor_at_kill": [
+   "000000f9000027780005",
+   "000000f8:00007a08:0006"
+  ],
+  "exits_after_start": [],
+  "streamed_events": [],
+  "gaps_before": 2,
+  "gaps_after_kill": 2,
+  "gaps_after_start": 3,
+  "start_events": [
+   "resync"
+  ],
+  "equal_after_s": 170.0,
+  "outcome": "gap_at_start",
+  "step": "trial",
+  "t": 729.8
+ }
+]

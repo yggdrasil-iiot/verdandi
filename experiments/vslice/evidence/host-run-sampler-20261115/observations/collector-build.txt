@@ -1,0 +1,5 @@
+# Collector build comparison, taken 2026-11-15 after the run (no rebuild in between)
+# tree hash = sha256 over 'sha256sum' of every file of src/intake-pg/target/classes, sorted by path (paths relative to target/)
+worktree=serene-zhukovsky-2c7a0a classes_files=19 classes_tree_sha256=4eabfa913e44fa620838740e205e0a61b59d7139d7992470ce1d4c74071ee7a2 lib_files=169
+worktree=vigorous-rubin-f12015 classes_files=19 classes_tree_sha256=4eabfa913e44fa620838740e205e0a61b59d7139d7992470ce1d4c74071ee7a2 lib_files=167
+# this run: oracle-hostrun-prE2-1 from serene-zhukovsky-2c7a0a (built with mvn -o package -DskipTests); PR #68 oracle-calrep-* ran from vigorous-rubin-f12015

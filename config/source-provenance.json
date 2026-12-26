@@ -1,0 +1,2698 @@
+[
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/configuration.json",
+    "origin": "D:\\Eidos-Admission-20261019\\configuration.json",
+    "sha256": "400f14b1011cd5ce3f06b6fce8ec68541fd80f2a2ad49ebde60ba74e70b5127a"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/audit_mixed.py",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\audit_mixed.py",
+    "sha256": "7dab7f52a20574b6dceeae7caca8a92f9cdb35c6371485b7fc4de15c58d9a753"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/cause.py",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\cause.py",
+    "sha256": "264056bfebbaffacaa452b8009e6b6b42ee31f4398fd563b437caa73df9a5f57"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/combine_campaigns.py",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\combine_campaigns.py",
+    "sha256": "28fe4b07af1503dfcf87e4d24c934b49855395224bcd36f029f99a802fe9c4a3"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/frozen-limits.json",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\frozen-limits.json",
+    "sha256": "83228e5a87a0cd5daa266fad7ca72aa2bcc50a5a58e39a875255716c9ac678f2"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/go.mod",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\go.mod",
+    "sha256": "cc051297929730c3ab535ad70b302dd80041ba3b4a36fd61896e0cce4b2de9f4"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/go.sum",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/host_probe.py",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\host_probe.py",
+    "sha256": "42148f1fdbc36fb259d7e9e20806131ac7b0db23df89fa7599915c129b0ff81f"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/main.go",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\main.go",
+    "sha256": "7c48633e4a83a56dabd59a8ae77af9c26a298be84fcce0f8017f148a009c9bc4"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/mixed.py",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\mixed.py",
+    "sha256": "aeda2673f8ad1713c5877db27b20e5a72c97d5eec594dc570613e9b1fbabb8f9"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/mixed_recovery.py",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\mixed_recovery.py",
+    "sha256": "5e20bcfb9d44e93eb4e93b27cc1387fc995f6200ef3392da069a11acf022461f"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/mixed_validated.py",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\mixed_validated.py",
+    "sha256": "92b8e3c49ed5f0230c5ba08cca4ca8a6907eff3823ab34ca9f5e416117a0df0e"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/native.go",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\native.go",
+    "sha256": "c72da3b092c1e7d2f83089afd26eca954f81b9afadde8a6047f87da5ab5545f7"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/ops.py",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\ops.py",
+    "sha256": "3ed079e128db46f590ad6d37fc8489f9e7256c88fbac417e97de1d8d84fae83b"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/pack_admission.py",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\pack_admission.py",
+    "sha256": "eb234a93f207a940f42bdf361db66c4637a39f84c2d36fe85ab58c69277c07dd",
+    "published_sha256": "18ed80d89e06498001bb2bcd6102316a61892d3415299a6418007d7c010a6ea0"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/pgseed.go",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\pgseed.go",
+    "sha256": "9595638d0e7796e76ea7537ae87639a051cf6504cb2e28c2ced9f2dac8a3b7f8"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/plot_causes.py",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\plot_causes.py",
+    "sha256": "f7025f89074beb28661295cb93dcbbeabb923208bc8a42c1753825805cf85449"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/policies.go",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\policies.go",
+    "sha256": "219443a2f6172bec0690015f4e942b81e32972fb68a97fe16a45b5e692a79a68"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/README.txt",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\README.txt",
+    "sha256": "6a3d1969fa6d9b82b4405e8c0070deb3809bee061c11d8eefa16dcf6601920be"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/report_admission.py",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\report_admission.py",
+    "sha256": "d435666e7635e371663223422d4f13a77a2ce766e37d76bcfb7f56ad32869fc7"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/source-setup.sql",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\source-setup.sql",
+    "sha256": "e1959e4a78293af2702d9d59bb0447f632a4f461a854a9d38e932d85cd826579"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/winjob.py",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\winjob.py",
+    "sha256": "462c40a7070e7ec0439041ea88d6bb5f72892822416ac7261bd6c104e6e41194"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/pgengine/go.mod",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\pgengine\\go.mod",
+    "sha256": "54ab7d246ac4a05a12103e04a8a977af8963fd7e979bb00888ed55eda21785d6"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/pgengine/go.sum",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\pgengine\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/pgengine/main.go",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\pgengine\\main.go",
+    "sha256": "69524f8722f58cbf66b3b20c86adc1ba6df5cc1bedc1aeed893703ad76830336"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Admission-20261019/source-code/pgengine/native.go",
+    "origin": "D:\\Eidos-Admission-20261019\\source-code\\pgengine\\native.go",
+    "sha256": "c72da3b092c1e7d2f83089afd26eca954f81b9afadde8a6047f87da5ab5545f7"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v1-source/frozen-limits.json",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v1-source\\frozen-limits.json",
+    "sha256": "83228e5a87a0cd5daa266fad7ca72aa2bcc50a5a58e39a875255716c9ac678f2"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v1-source/main.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v1-source\\main.go",
+    "sha256": "f926f813534f2f93b314385fe1954e4321b7ff0322256195f1593bd9cf8fe492"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v1-source/ops.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v1-source\\ops.py",
+    "sha256": "7beece57ab821eb0fea41be972b4d8882e934d84008e63dbb853bb0ce7b4b556"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v1-source/policies.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v1-source\\policies.go",
+    "sha256": "ea112e19a1fbb9355704db1459ad94580965e8787acb176949810aa687f9142a"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v1-source/validate_candidate.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v1-source\\validate_candidate.py",
+    "sha256": "c10fba407037128c30991a1e8fbd77b3e119af9884455381d1013f0fbcc23982"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v1-source/winjob.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v1-source\\winjob.py",
+    "sha256": "21978a24967f92c71f638dc5dc32351387a117bb96f17a23bf5c42fbd1d29710"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v2-source/main.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v2-source\\main.go",
+    "sha256": "f926f813534f2f93b314385fe1954e4321b7ff0322256195f1593bd9cf8fe492"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v2-source/ops.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v2-source\\ops.py",
+    "sha256": "7beece57ab821eb0fea41be972b4d8882e934d84008e63dbb853bb0ce7b4b556"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v2-source/pgengine-main.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v2-source\\pgengine-main.go",
+    "sha256": "a87d48ace8955aa36bb711120eee46b57b59fe3c5c4e5ae749138f154af6dd51"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v2-source/policies.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v2-source\\policies.go",
+    "sha256": "ea112e19a1fbb9355704db1459ad94580965e8787acb176949810aa687f9142a"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v2-source/validate_candidate.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v2-source\\validate_candidate.py",
+    "sha256": "55da2a4212fcaf028036714855d1ba25cd8ad362532381601847e028b0d47230"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v2-source/winjob.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v2-source\\winjob.py",
+    "sha256": "21978a24967f92c71f638dc5dc32351387a117bb96f17a23bf5c42fbd1d29710"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v3-source/main.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v3-source\\main.go",
+    "sha256": "f926f813534f2f93b314385fe1954e4321b7ff0322256195f1593bd9cf8fe492"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v3-source/ops.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v3-source\\ops.py",
+    "sha256": "7beece57ab821eb0fea41be972b4d8882e934d84008e63dbb853bb0ce7b4b556"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v3-source/pgengine-main.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v3-source\\pgengine-main.go",
+    "sha256": "5cc3e9f32ce85f8352fad525cc4b4b1dff293b81aa8bc52d6e595f34fef446f6"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v3-source/policies.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v3-source\\policies.go",
+    "sha256": "ea112e19a1fbb9355704db1459ad94580965e8787acb176949810aa687f9142a"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v3-source/validate_candidate.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v3-source\\validate_candidate.py",
+    "sha256": "e21759c1b7b8fb7e17b4a2073118a98a36241ca74d4666c97eb75d384559b755"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v3-source/winjob.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v3-source\\winjob.py",
+    "sha256": "21978a24967f92c71f638dc5dc32351387a117bb96f17a23bf5c42fbd1d29710"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v4-source/cause.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v4-source\\cause.py",
+    "sha256": "264056bfebbaffacaa452b8009e6b6b42ee31f4398fd563b437caa73df9a5f57"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v4-source/main.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v4-source\\main.go",
+    "sha256": "8c4ced4a4a96893e98f16cfe52283dc04b01b7102eebe4d57aa566afcdffb6b5"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v4-source/ops.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v4-source\\ops.py",
+    "sha256": "7beece57ab821eb0fea41be972b4d8882e934d84008e63dbb853bb0ce7b4b556"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v4-source/pgengine-main.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v4-source\\pgengine-main.go",
+    "sha256": "4ece0ba21748166f56134dd60e616331c9f332d914fad7b6fb0ba02d24de3620"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v4-source/policies.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v4-source\\policies.go",
+    "sha256": "faf9d6d747a3d64b831dbed2754c021fd267d35e36339a076cbade234f293e3d"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v4-source/validate_candidate.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v4-source\\validate_candidate.py",
+    "sha256": "76648a07c553e4236d8cf5007f80c30d4d286aa491bdf9aacb5479bff4d7336e"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v4-source/winjob.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v4-source\\winjob.py",
+    "sha256": "e558fd8dbc6ebd65dda20e0ad0fb6a4022d706d25622d60637f5e899ea4dbcf3"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/analyze_failure_window.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\analyze_failure_window.py",
+    "sha256": "e2b51c1cb509d08319da253e8177896682ddd43bfa3f110c4a6a04ef33698b50"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/audit_candidate.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\audit_candidate.py",
+    "sha256": "0df8defd026409d762528326a85cee4c14c204fd7ba95e26b37d12bf3aecc3ae"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/audit_diagnostic.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\audit_diagnostic.py",
+    "sha256": "6d54c06225dbc8dd2226dfeda4e6dca4025efd82403b36c94bc448d37bc30734"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/audit_mixed.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\audit_mixed.py",
+    "sha256": "7dab7f52a20574b6dceeae7caca8a92f9cdb35c6371485b7fc4de15c58d9a753"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/bench.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\bench.py",
+    "sha256": "42a64badf0479ed8508957a186e456e4c1063c0a934379d76071b559b9a08a62"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/campaign_causal.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\campaign_causal.py",
+    "sha256": "48855bd746b943842b48d7353315d356b8a73dda9ce76e6cbcdd056f3198a9b5"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/campaign_light.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\campaign_light.py",
+    "sha256": "b1fd71b0f73ff9cb31150a5942ecf0bcdb111b9795698705e9b353ca70feb365"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/causal_extra.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\causal_extra.go",
+    "sha256": "ca8705306b4ffe7d172bc51d5e09b39059d92d619597e5ecb3971bb393b206a7"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/cause.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\cause.py",
+    "sha256": "264056bfebbaffacaa452b8009e6b6b42ee31f4398fd563b437caa73df9a5f57"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/combine_campaigns.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\combine_campaigns.py",
+    "sha256": "28fe4b07af1503dfcf87e4d24c934b49855395224bcd36f029f99a802fe9c4a3"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/disk_pdh.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\disk_pdh.py",
+    "sha256": "d60907cf78e9100fe2881e2728f795adb543787e7abbab0f22120a6442601684"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/fast_oracle.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\fast_oracle.py",
+    "sha256": "30fb5753a897782385251cd11037b507c210d2b661daa09fc5740e0e879383df"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/frozen-limits.json",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\frozen-limits.json",
+    "sha256": "83228e5a87a0cd5daa266fad7ca72aa2bcc50a5a58e39a875255716c9ac678f2"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/go.mod",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\go.mod",
+    "sha256": "cc051297929730c3ab535ad70b302dd80041ba3b4a36fd61896e0cce4b2de9f4"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/go.sum",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/gomax_control.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\gomax_control.py",
+    "sha256": "d94568720400855b934eb1e54910d721ffea4e981d108cd62690ea99f501613e"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/host_probe.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\host_probe.py",
+    "sha256": "42148f1fdbc36fb259d7e9e20806131ac7b0db23df89fa7599915c129b0ff81f"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/main.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\main.go",
+    "sha256": "8c4ced4a4a96893e98f16cfe52283dc04b01b7102eebe4d57aa566afcdffb6b5"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/mixed.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\mixed.py",
+    "sha256": "aeda2673f8ad1713c5877db27b20e5a72c97d5eec594dc570613e9b1fbabb8f9"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/mixed_recovery.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\mixed_recovery.py",
+    "sha256": "5e20bcfb9d44e93eb4e93b27cc1387fc995f6200ef3392da069a11acf022461f"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/mixed_validated.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\mixed_validated.py",
+    "sha256": "92b8e3c49ed5f0230c5ba08cca4ca8a6907eff3823ab34ca9f5e416117a0df0e"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/native.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\native.go",
+    "sha256": "c72da3b092c1e7d2f83089afd26eca954f81b9afadde8a6047f87da5ab5545f7"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/ops.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\ops.py",
+    "sha256": "7beece57ab821eb0fea41be972b4d8882e934d84008e63dbb853bb0ce7b4b556"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/pack_admission.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\pack_admission.py",
+    "sha256": "eb234a93f207a940f42bdf361db66c4637a39f84c2d36fe85ab58c69277c07dd",
+    "published_sha256": "18ed80d89e06498001bb2bcd6102316a61892d3415299a6418007d7c010a6ea0"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/pgseed.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\pgseed.go",
+    "sha256": "9595638d0e7796e76ea7537ae87639a051cf6504cb2e28c2ced9f2dac8a3b7f8"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/phase_match.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\phase_match.py",
+    "sha256": "4d2ff4e5cb815fb5280a7b9b4068924b70791e7842c271daf876dd0ddb50c39b"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/plot_causes.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\plot_causes.py",
+    "sha256": "f7025f89074beb28661295cb93dcbbeabb923208bc8a42c1753825805cf85449"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/policies.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\policies.go",
+    "sha256": "01c3b41bdf12e6404879155847b458c540ed682ee2f6ab1aaf692783f2701c1b"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/profile_mixed.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\profile_mixed.py",
+    "sha256": "c0572417acebef556e048a442e3680b4f709d08f9ad6b638180d2a490ef11869"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/profile_startup.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\profile_startup.py",
+    "sha256": "9704ac0392168da9e15ed7cdc9a0cda2f529e7ab99ea5e67bf879d51a798668b"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/report.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\report.py",
+    "sha256": "2bcb6aed31ea588cd204afbd65d6c9182a971ead8941cf8322c9441a9cee0a6e",
+    "published_sha256": "e433480b038a5f8f1bc0c37ba0d575ed2a46587ebad0a48ee3a19bafba8b18d7"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/report_admission.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\report_admission.py",
+    "sha256": "d435666e7635e371663223422d4f13a77a2ce766e37d76bcfb7f56ad32869fc7"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/validate_candidate.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\validate_candidate.py",
+    "sha256": "76648a07c553e4236d8cf5007f80c30d4d286aa491bdf9aacb5479bff4d7336e"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/validate_diagnostic.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\validate_diagnostic.py",
+    "sha256": "2603c49a1125a46e362ddda0b79c4d55189920afc906d2735f767dffe7a6dad3"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/validate_placement.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\validate_placement.py",
+    "sha256": "d09315bb54e34a9402c3b37cf1cb05a5e3c7335f8c93fdfea98c7408d91052bc"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/validate_strict.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\validate_strict.py",
+    "sha256": "94a3a1efdcf4680199598736e8ad57bd6df898437281dc1c360dd378c4cb1f4b"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/winjob.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\winjob.py",
+    "sha256": "e558fd8dbc6ebd65dda20e0ad0fb6a4022d706d25622d60637f5e899ea4dbcf3"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/profile-startup/profiled-pgengine-main.go",
+    "origin": "D:\\Eidos-Causal-20261019\\profile-startup\\profiled-pgengine-main.go",
+    "sha256": "98d8ba39161eeb994306037bb434fbbda9b9fb525587619a2ec12c2a40abd3fb"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/pgengine/go.mod",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\pgengine\\go.mod",
+    "sha256": "54ab7d246ac4a05a12103e04a8a977af8963fd7e979bb00888ed55eda21785d6"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/pgengine/go.sum",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\pgengine\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/pgengine/main.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\pgengine\\main.go",
+    "sha256": "086c6ef647cbe84982b7ff342072c6c5a383690d99376eb1773020a8ca307b44"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/pgengine/native.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\pgengine\\native.go",
+    "sha256": "c72da3b092c1e7d2f83089afd26eca954f81b9afadde8a6047f87da5ab5545f7"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/pgengine/supervision.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\pgengine\\supervision.go",
+    "sha256": "6e647bdd81ec50e9a713d5365eae006d850095e1a82ae3ec965763598a7d54ec"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/stress/causal_extra.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\stress\\causal_extra.go",
+    "sha256": "4ec7148788bab6bef4183987567b3cf2832b8bbeafac8fff606251286084ea9b"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/stress/disk_pdh.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\stress\\disk_pdh.py",
+    "sha256": "d60907cf78e9100fe2881e2728f795adb543787e7abbab0f22120a6442601684"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/stress/frozen-limits.json",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\stress\\frozen-limits.json",
+    "sha256": "83228e5a87a0cd5daa266fad7ca72aa2bcc50a5a58e39a875255716c9ac678f2"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/stress/go.mod",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\stress\\go.mod",
+    "sha256": "cc051297929730c3ab535ad70b302dd80041ba3b4a36fd61896e0cce4b2de9f4"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/stress/go.sum",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\stress\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/stress/host_probe.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\stress\\host_probe.py",
+    "sha256": "42148f1fdbc36fb259d7e9e20806131ac7b0db23df89fa7599915c129b0ff81f"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/stress/main.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\stress\\main.go",
+    "sha256": "94bf9a9bb89a7248891d0119cf2141a69435e58051da055c358a90da46dab729"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/stress/native.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\stress\\native.go",
+    "sha256": "c72da3b092c1e7d2f83089afd26eca954f81b9afadde8a6047f87da5ab5545f7"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/stress/ops.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\stress\\ops.py",
+    "sha256": "0aebef0c634fa5ddb9a6f1e19d0e0ba35459c922c7bf344eb9e4a75a159299a6"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/stress/pgseed.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\stress\\pgseed.go",
+    "sha256": "9595638d0e7796e76ea7537ae87639a051cf6504cb2e28c2ced9f2dac8a3b7f8"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/stress/policies.go",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\stress\\policies.go",
+    "sha256": "774124855802921b3da7632d40ca7e6ef01b2b14ca3153916afb6906e3febbd9"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/stress/stress_confirm.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\stress\\stress_confirm.py",
+    "sha256": "dc4dfbd3f2a8d34eb642756001af2cbd430eb661a5ab88e10f47e3a9f13bd6f0"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Causal-20261019/candidate-v5-source/stress/winjob.py",
+    "origin": "D:\\Eidos-Causal-20261019\\candidate-v5-source\\stress\\winjob.py",
+    "sha256": "462c40a7070e7ec0439041ea88d6bb5f72892822416ac7261bd6c104e6e41194"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/make_guard_report.py",
+    "origin": "D:\\Eidos-Control-20261019\\make_guard_report.py",
+    "sha256": "b6729c2b6aa988303d9bf62aec79f6d92914f4239c38cc94bff2346761cd062c"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/make_report.py",
+    "origin": "D:\\Eidos-Control-20261019\\make_report.py",
+    "sha256": "bf3e50ed7cb5c92fcf0c176f1c806e877849e3e179a74fa0c508dc15020f6ed0"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/analyze_failure_window.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\analyze_failure_window.py",
+    "sha256": "e2b51c1cb509d08319da253e8177896682ddd43bfa3f110c4a6a04ef33698b50"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/analyze_guard.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\analyze_guard.py",
+    "sha256": "47fd71e55bf42715a880c36e6e57237a0a3b68eb0cabe3de15421650dc94dfac"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/audit_candidate.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\audit_candidate.py",
+    "sha256": "0df8defd026409d762528326a85cee4c14c204fd7ba95e26b37d12bf3aecc3ae"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/audit_control.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\audit_control.py",
+    "sha256": "2ca1311f1e6043d275944626faa61d9264e348f41fd87c1b7770d7d3900c4f0c"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/audit_diagnostic.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\audit_diagnostic.py",
+    "sha256": "6d54c06225dbc8dd2226dfeda4e6dca4025efd82403b36c94bc448d37bc30734"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/audit_guard.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\audit_guard.py",
+    "sha256": "6bacd45d0bd08bf33bc918730047c96915c8be7a9a3abbee86d1c8c0af613e24"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/audit_guard_common.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\audit_guard_common.py",
+    "sha256": "ac7b539b4c71804cf27acb2b8634acfee586626f7b36e5c94613ff0ca41dda28"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/audit_mixed.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\audit_mixed.py",
+    "sha256": "7dab7f52a20574b6dceeae7caca8a92f9cdb35c6371485b7fc4de15c58d9a753"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/bench.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\bench.py",
+    "sha256": "42a64badf0479ed8508957a186e456e4c1063c0a934379d76071b559b9a08a62"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/campaign_causal.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\campaign_causal.py",
+    "sha256": "48855bd746b943842b48d7353315d356b8a73dda9ce76e6cbcdd056f3198a9b5"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/campaign_light.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\campaign_light.py",
+    "sha256": "b1fd71b0f73ff9cb31150a5942ecf0bcdb111b9795698705e9b353ca70feb365"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/causal_extra.go",
+    "origin": "D:\\Eidos-Control-20261019\\src\\causal_extra.go",
+    "sha256": "9c745b616c80e8291b1569667e4b9996ff5f0dca440bafa92c300887c3ea6bab"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/cause.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\cause.py",
+    "sha256": "264056bfebbaffacaa452b8009e6b6b42ee31f4398fd563b437caa73df9a5f57"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/combine_campaigns.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\combine_campaigns.py",
+    "sha256": "28fe4b07af1503dfcf87e4d24c934b49855395224bcd36f029f99a802fe9c4a3"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/control_integration.go",
+    "origin": "D:\\Eidos-Control-20261019\\src\\control_integration.go",
+    "sha256": "ee20435f1305eb8f09f0058c0e0e7c15dedec4dee9435a3984312ef3cd84a6cd"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/disk_pdh.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\disk_pdh.py",
+    "sha256": "d60907cf78e9100fe2881e2728f795adb543787e7abbab0f22120a6442601684"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/fast_oracle.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\fast_oracle.py",
+    "sha256": "30fb5753a897782385251cd11037b507c210d2b661daa09fc5740e0e879383df"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/frozen-limits.json",
+    "origin": "D:\\Eidos-Control-20261019\\src\\frozen-limits.json",
+    "sha256": "83228e5a87a0cd5daa266fad7ca72aa2bcc50a5a58e39a875255716c9ac678f2"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/functional_burst.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\functional_burst.py",
+    "sha256": "46f27b100c2fcd46e5d1654521368f361ff416d0f5543265d03d08ec91f139a1"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/functional_confirmed.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\functional_confirmed.py",
+    "sha256": "36d40a2ff198b64644a95d6d69382ca961e7739a4b0bf65057b62de2f5e232df"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/functional_guard.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\functional_guard.py",
+    "sha256": "f7340990facf4cd1a71104e661036b7833c10ce00190c757c16a42aff865c5e1"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/go.mod",
+    "origin": "D:\\Eidos-Control-20261019\\src\\go.mod",
+    "sha256": "cc051297929730c3ab535ad70b302dd80041ba3b4a36fd61896e0cce4b2de9f4"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/go.sum",
+    "origin": "D:\\Eidos-Control-20261019\\src\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/gomax_control.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\gomax_control.py",
+    "sha256": "d94568720400855b934eb1e54910d721ffea4e981d108cd62690ea99f501613e"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/guard_campaign.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\guard_campaign.py",
+    "sha256": "0c4af0e0f24d09644a0e22f8b8c0714b855dad417a72722e2efdd4857b824c41"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/guard_direct.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\guard_direct.py",
+    "sha256": "0b3d8346e4949a5a16f9052a19a45924f2655cbbd4bc7658f17740d36072c7e7"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/host_probe.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\host_probe.py",
+    "sha256": "42148f1fdbc36fb259d7e9e20806131ac7b0db23df89fa7599915c129b0ff81f"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/main.go",
+    "origin": "D:\\Eidos-Control-20261019\\src\\main.go",
+    "sha256": "02309216a194eeb550510e8dfc382e30a0bd11492ab59906e757448bfd0d5764"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/mixed.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\mixed.py",
+    "sha256": "aeda2673f8ad1713c5877db27b20e5a72c97d5eec594dc570613e9b1fbabb8f9"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/mixed_recovery.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\mixed_recovery.py",
+    "sha256": "5e20bcfb9d44e93eb4e93b27cc1387fc995f6200ef3392da069a11acf022461f"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/mixed_validated.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\mixed_validated.py",
+    "sha256": "92b8e3c49ed5f0230c5ba08cca4ca8a6907eff3823ab34ca9f5e416117a0df0e"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/native.go",
+    "origin": "D:\\Eidos-Control-20261019\\src\\native.go",
+    "sha256": "3a7b7a22226b5eb6dd4733eaff937cb1ea78cb10a7be830252ffb73f92e8bf36"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/ops.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\ops.py",
+    "sha256": "7beece57ab821eb0fea41be972b4d8882e934d84008e63dbb853bb0ce7b4b556"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/pack_admission.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\pack_admission.py",
+    "sha256": "eb234a93f207a940f42bdf361db66c4637a39f84c2d36fe85ab58c69277c07dd",
+    "published_sha256": "18ed80d89e06498001bb2bcd6102316a61892d3415299a6418007d7c010a6ea0"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/pgseed.go",
+    "origin": "D:\\Eidos-Control-20261019\\src\\pgseed.go",
+    "sha256": "9595638d0e7796e76ea7537ae87639a051cf6504cb2e28c2ced9f2dac8a3b7f8"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/phase_match.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\phase_match.py",
+    "sha256": "4d2ff4e5cb815fb5280a7b9b4068924b70791e7842c271daf876dd0ddb50c39b"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/plot_causes.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\plot_causes.py",
+    "sha256": "f7025f89074beb28661295cb93dcbbeabb923208bc8a42c1753825805cf85449"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/policies.go",
+    "origin": "D:\\Eidos-Control-20261019\\src\\policies.go",
+    "sha256": "fe616374d141ddd72bb7c826fee7f0d43221f0945fd2ee002ade8a10b4bfc7b3"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/profile_mixed.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\profile_mixed.py",
+    "sha256": "c0572417acebef556e048a442e3680b4f709d08f9ad6b638180d2a490ef11869"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/profile_startup.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\profile_startup.py",
+    "sha256": "9704ac0392168da9e15ed7cdc9a0cda2f529e7ab99ea5e67bf879d51a798668b"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/ramp_final.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\ramp_final.py",
+    "sha256": "8e765ea4c93ffdafc4ea0437d4655ee1368d570562d8fb1577f94fc36e71c5c3"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/ramp_profile.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\ramp_profile.py",
+    "sha256": "c73cbbb2b075c67951bd3c6a6ab0783cd7aea9fbe7bda5e5be94fdd898392c76"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/ramp_stage.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\ramp_stage.py",
+    "sha256": "c231aacb4872a865a3078d6a44f07591690b8df9bdf96502a05c592164564a3c"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/README.txt",
+    "origin": "D:\\Eidos-Control-20261019\\src\\README.txt",
+    "sha256": "6a5a1fed18b8524a0744ba22d4299854d06cb87258eb3dd0a419b295e789680f",
+    "published_sha256": "d5c42bdd5177fc24d7867a53ea9dbf05098af121627f18c2fecdb37dd38b7fe6"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/real_guard.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\real_guard.py",
+    "sha256": "fe7ac660aaddc6c9d9f79d536e76886473573b51b2d45437a44109217ebb881c"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/report.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\report.py",
+    "sha256": "2bcb6aed31ea588cd204afbd65d6c9182a971ead8941cf8322c9441a9cee0a6e",
+    "published_sha256": "e433480b038a5f8f1bc0c37ba0d575ed2a46587ebad0a48ee3a19bafba8b18d7"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/report_admission.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\report_admission.py",
+    "sha256": "d435666e7635e371663223422d4f13a77a2ce766e37d76bcfb7f56ad32869fc7"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/validate_candidate.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\validate_candidate.py",
+    "sha256": "76648a07c553e4236d8cf5007f80c30d4d286aa491bdf9aacb5479bff4d7336e"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/validate_diagnostic.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\validate_diagnostic.py",
+    "sha256": "2603c49a1125a46e362ddda0b79c4d55189920afc906d2735f767dffe7a6dad3"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/validate_placement.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\validate_placement.py",
+    "sha256": "d09315bb54e34a9402c3b37cf1cb05a5e3c7335f8c93fdfea98c7408d91052bc"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/validate_strict.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\validate_strict.py",
+    "sha256": "94a3a1efdcf4680199598736e8ad57bd6df898437281dc1c360dd378c4cb1f4b"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/winjob.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\winjob.py",
+    "sha256": "e558fd8dbc6ebd65dda20e0ad0fb6a4022d706d25622d60637f5e899ea4dbcf3"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v1/control_integration.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v1\\control_integration.go",
+    "sha256": "926369d7020152ec23fbec751466b371006fe46bbd06eb778857f312709130dc"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v1/main.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v1\\main.go",
+    "sha256": "63a4d852991921aae1af998fbda48d876a3ea13e7f0f6b8515552cd29f6400cb"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v1/policies.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v1\\policies.go",
+    "sha256": "eb6d4b33f8ff735d4d0f21bca7c1ffe4f920b098b0dc6d1f148fcd3d3b87530c"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v2/control_integration.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v2\\control_integration.go",
+    "sha256": "8965269d0018c0c56cb917d7ec22c7deb51a62169010381186a2867f63de406f"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v2/main.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v2\\main.go",
+    "sha256": "63a4d852991921aae1af998fbda48d876a3ea13e7f0f6b8515552cd29f6400cb"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v2/policies.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v2\\policies.go",
+    "sha256": "eb6d4b33f8ff735d4d0f21bca7c1ffe4f920b098b0dc6d1f148fcd3d3b87530c"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v3/control_integration.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v3\\control_integration.go",
+    "sha256": "537f90fb82dcc1c8409ea58215128832490dfe14f1109620e55cfeb9604c4d80"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v3/main.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v3\\main.go",
+    "sha256": "02309216a194eeb550510e8dfc382e30a0bd11492ab59906e757448bfd0d5764"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v3/policies.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v3\\policies.go",
+    "sha256": "f9cc20b058e896af126a1f4bd24fab6e040801a3c511ec8968b0bea857f3a2fc"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v4-final/causal_extra.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v4-final\\causal_extra.go",
+    "sha256": "9c745b616c80e8291b1569667e4b9996ff5f0dca440bafa92c300887c3ea6bab"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v4-final/control_integration.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v4-final\\control_integration.go",
+    "sha256": "ee20435f1305eb8f09f0058c0e0e7c15dedec4dee9435a3984312ef3cd84a6cd"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v4-final/go.mod",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v4-final\\go.mod",
+    "sha256": "cc051297929730c3ab535ad70b302dd80041ba3b4a36fd61896e0cce4b2de9f4"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v4-final/go.sum",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v4-final\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v4-final/main.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v4-final\\main.go",
+    "sha256": "02309216a194eeb550510e8dfc382e30a0bd11492ab59906e757448bfd0d5764"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v4-final/native.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v4-final\\native.go",
+    "sha256": "3a7b7a22226b5eb6dd4733eaff937cb1ea78cb10a7be830252ffb73f92e8bf36"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v4-final/pgseed.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v4-final\\pgseed.go",
+    "sha256": "9595638d0e7796e76ea7537ae87639a051cf6504cb2e28c2ced9f2dac8a3b7f8"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v4-final/policies.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v4-final\\policies.go",
+    "sha256": "fe616374d141ddd72bb7c826fee7f0d43221f0945fd2ee002ade8a10b4bfc7b3"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v5-guard/control.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v5-guard\\control.go",
+    "sha256": "72fef64b54c77760d5f736395b6d60154a2c05599a07e02eb251677f14a0ea31"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v5-guard/control_test.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v5-guard\\control_test.go",
+    "sha256": "14ce1f5b8fac64962eab92f36a9bfdf6bd78cfe8de1b38abcfb7abf50d9ba5e4"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v5-guard/functional_guard.py",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v5-guard\\functional_guard.py",
+    "sha256": "f7340990facf4cd1a71104e661036b7833c10ce00190c757c16a42aff865c5e1"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v5-guard/guard_campaign.py",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v5-guard\\guard_campaign.py",
+    "sha256": "0c4af0e0f24d09644a0e22f8b8c0714b855dad417a72722e2efdd4857b824c41"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v5-guard/guard_direct.py",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v5-guard\\guard_direct.py",
+    "sha256": "0b3d8346e4949a5a16f9052a19a45924f2655cbbd4bc7658f17740d36072c7e7"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v4-final/pgengine/credits.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v4-final\\pgengine\\credits.go",
+    "sha256": "462c2e2bb47cbab7287e2958d22dbc30fef85880fa60a3ef7933f772912047ac"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v4-final/pgengine/go.mod",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v4-final\\pgengine\\go.mod",
+    "sha256": "54ab7d246ac4a05a12103e04a8a977af8963fd7e979bb00888ed55eda21785d6"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v4-final/pgengine/go.sum",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v4-final\\pgengine\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v4-final/pgengine/main.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v4-final\\pgengine\\main.go",
+    "sha256": "d4d6522dd46f393a7d8c7bbd0a6c62b55b9c17dead05349ceec3c7e547dd8f68"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v4-final/pgengine/native.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v4-final\\pgengine\\native.go",
+    "sha256": "c72da3b092c1e7d2f83089afd26eca954f81b9afadde8a6047f87da5ab5545f7"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v4-final/pgengine/supervision.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v4-final\\pgengine\\supervision.go",
+    "sha256": "6e647bdd81ec50e9a713d5365eae006d850095e1a82ae3ec965763598a7d54ec"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v4-final/internal/control/control.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v4-final\\internal\\control\\control.go",
+    "sha256": "a0e4df7d04385f757ea7886d9951bec7747b02692131344f39c1aa9f5ede9400"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v4-final/internal/control/control_test.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v4-final\\internal\\control\\control_test.go",
+    "sha256": "8002599cdda764e145297260a0ed2da5496fafab0c5907fa1aae49ce5727e210"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v4-final/internal/local/local_windows.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v4-final\\internal\\local\\local_windows.go",
+    "sha256": "f5ed5a3557a355ba639fc9f09d27f69855cfb788f7ac0638647ef618e097d142"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v3/pgengine/credits.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v3\\pgengine\\credits.go",
+    "sha256": "462c2e2bb47cbab7287e2958d22dbc30fef85880fa60a3ef7933f772912047ac"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v3/pgengine/go.mod",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v3\\pgengine\\go.mod",
+    "sha256": "54ab7d246ac4a05a12103e04a8a977af8963fd7e979bb00888ed55eda21785d6"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v3/pgengine/go.sum",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v3\\pgengine\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v3/pgengine/main.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v3\\pgengine\\main.go",
+    "sha256": "d4d6522dd46f393a7d8c7bbd0a6c62b55b9c17dead05349ceec3c7e547dd8f68"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v3/pgengine/native.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v3\\pgengine\\native.go",
+    "sha256": "c72da3b092c1e7d2f83089afd26eca954f81b9afadde8a6047f87da5ab5545f7"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v3/pgengine/supervision.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v3\\pgengine\\supervision.go",
+    "sha256": "6e647bdd81ec50e9a713d5365eae006d850095e1a82ae3ec965763598a7d54ec"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v3/internal/control/control.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v3\\internal\\control\\control.go",
+    "sha256": "a0e4df7d04385f757ea7886d9951bec7747b02692131344f39c1aa9f5ede9400"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v3/internal/control/control_test.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v3\\internal\\control\\control_test.go",
+    "sha256": "8002599cdda764e145297260a0ed2da5496fafab0c5907fa1aae49ce5727e210"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v3/internal/local/local_windows.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v3\\internal\\local\\local_windows.go",
+    "sha256": "b938c96ad62bbc886f21939c82a7e6e271c3b26b612855a1664e4a1d0f273557"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v2/pgengine/credits.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v2\\pgengine\\credits.go",
+    "sha256": "462c2e2bb47cbab7287e2958d22dbc30fef85880fa60a3ef7933f772912047ac"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v2/pgengine/go.mod",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v2\\pgengine\\go.mod",
+    "sha256": "54ab7d246ac4a05a12103e04a8a977af8963fd7e979bb00888ed55eda21785d6"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v2/pgengine/go.sum",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v2\\pgengine\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v2/pgengine/main.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v2\\pgengine\\main.go",
+    "sha256": "d4d6522dd46f393a7d8c7bbd0a6c62b55b9c17dead05349ceec3c7e547dd8f68"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v2/pgengine/native.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v2\\pgengine\\native.go",
+    "sha256": "c72da3b092c1e7d2f83089afd26eca954f81b9afadde8a6047f87da5ab5545f7"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v2/pgengine/supervision.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v2\\pgengine\\supervision.go",
+    "sha256": "6e647bdd81ec50e9a713d5365eae006d850095e1a82ae3ec965763598a7d54ec"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v2/internal/control/control.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v2\\internal\\control\\control.go",
+    "sha256": "d7a08dd2e14ad7209f72ba8e1b55d55c3a2857c2d7ad84b99b77a894c0e38e37"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v2/internal/control/control_test.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v2\\internal\\control\\control_test.go",
+    "sha256": "13d90c0b3864ed8d26f5dff55ce1efed78c04384a30ab3c125d6b8ca9f93c462"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v2/internal/local/local_windows.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v2\\internal\\local\\local_windows.go",
+    "sha256": "db9ec212e0986135d1827c950d53ae79a3af504eb128cd34f01bfc3c9052d817"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v1/pgengine/go.mod",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v1\\pgengine\\go.mod",
+    "sha256": "54ab7d246ac4a05a12103e04a8a977af8963fd7e979bb00888ed55eda21785d6"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v1/pgengine/go.sum",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v1\\pgengine\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v1/pgengine/main.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v1\\pgengine\\main.go",
+    "sha256": "086c6ef647cbe84982b7ff342072c6c5a383690d99376eb1773020a8ca307b44"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v1/pgengine/native.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v1\\pgengine\\native.go",
+    "sha256": "c72da3b092c1e7d2f83089afd26eca954f81b9afadde8a6047f87da5ab5545f7"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v1/pgengine/supervision.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v1\\pgengine\\supervision.go",
+    "sha256": "6e647bdd81ec50e9a713d5365eae006d850095e1a82ae3ec965763598a7d54ec"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v1/internal/control/control.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v1\\internal\\control\\control.go",
+    "sha256": "9555caf16b5d067c85cade13c121c15220024d5cf2de37a9bc0e85b426b4ad0d"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v1/internal/control/control_test.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v1\\internal\\control\\control_test.go",
+    "sha256": "a1e7b82200c445d697c944ff51fb8096b8514525c245816def893fefc33ce96a"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/versions/v1/internal/local/local_windows.go",
+    "origin": "D:\\Eidos-Control-20261019\\versions\\v1\\internal\\local\\local_windows.go",
+    "sha256": "db9ec212e0986135d1827c950d53ae79a3af504eb128cd34f01bfc3c9052d817"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/pgengine/credits.go",
+    "origin": "D:\\Eidos-Control-20261019\\src\\pgengine\\credits.go",
+    "sha256": "462c2e2bb47cbab7287e2958d22dbc30fef85880fa60a3ef7933f772912047ac"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/pgengine/go.mod",
+    "origin": "D:\\Eidos-Control-20261019\\src\\pgengine\\go.mod",
+    "sha256": "54ab7d246ac4a05a12103e04a8a977af8963fd7e979bb00888ed55eda21785d6"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/pgengine/go.sum",
+    "origin": "D:\\Eidos-Control-20261019\\src\\pgengine\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/pgengine/main.go",
+    "origin": "D:\\Eidos-Control-20261019\\src\\pgengine\\main.go",
+    "sha256": "d4d6522dd46f393a7d8c7bbd0a6c62b55b9c17dead05349ceec3c7e547dd8f68"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/pgengine/native.go",
+    "origin": "D:\\Eidos-Control-20261019\\src\\pgengine\\native.go",
+    "sha256": "c72da3b092c1e7d2f83089afd26eca954f81b9afadde8a6047f87da5ab5545f7"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/pgengine/supervision.go",
+    "origin": "D:\\Eidos-Control-20261019\\src\\pgengine\\supervision.go",
+    "sha256": "6e647bdd81ec50e9a713d5365eae006d850095e1a82ae3ec965763598a7d54ec"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/stress/causal_extra.go",
+    "origin": "D:\\Eidos-Control-20261019\\src\\stress\\causal_extra.go",
+    "sha256": "4ec7148788bab6bef4183987567b3cf2832b8bbeafac8fff606251286084ea9b"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/stress/disk_pdh.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\stress\\disk_pdh.py",
+    "sha256": "d60907cf78e9100fe2881e2728f795adb543787e7abbab0f22120a6442601684"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/stress/frozen-limits.json",
+    "origin": "D:\\Eidos-Control-20261019\\src\\stress\\frozen-limits.json",
+    "sha256": "83228e5a87a0cd5daa266fad7ca72aa2bcc50a5a58e39a875255716c9ac678f2"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/stress/go.mod",
+    "origin": "D:\\Eidos-Control-20261019\\src\\stress\\go.mod",
+    "sha256": "cc051297929730c3ab535ad70b302dd80041ba3b4a36fd61896e0cce4b2de9f4"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/stress/go.sum",
+    "origin": "D:\\Eidos-Control-20261019\\src\\stress\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/stress/host_probe.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\stress\\host_probe.py",
+    "sha256": "42148f1fdbc36fb259d7e9e20806131ac7b0db23df89fa7599915c129b0ff81f"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/stress/main.go",
+    "origin": "D:\\Eidos-Control-20261019\\src\\stress\\main.go",
+    "sha256": "94bf9a9bb89a7248891d0119cf2141a69435e58051da055c358a90da46dab729"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/stress/native.go",
+    "origin": "D:\\Eidos-Control-20261019\\src\\stress\\native.go",
+    "sha256": "c72da3b092c1e7d2f83089afd26eca954f81b9afadde8a6047f87da5ab5545f7"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/stress/ops.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\stress\\ops.py",
+    "sha256": "0aebef0c634fa5ddb9a6f1e19d0e0ba35459c922c7bf344eb9e4a75a159299a6"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/stress/pgseed.go",
+    "origin": "D:\\Eidos-Control-20261019\\src\\stress\\pgseed.go",
+    "sha256": "9595638d0e7796e76ea7537ae87639a051cf6504cb2e28c2ced9f2dac8a3b7f8"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/stress/policies.go",
+    "origin": "D:\\Eidos-Control-20261019\\src\\stress\\policies.go",
+    "sha256": "774124855802921b3da7632d40ca7e6ef01b2b14ca3153916afb6906e3febbd9"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/stress/stress_confirm.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\stress\\stress_confirm.py",
+    "sha256": "dc4dfbd3f2a8d34eb642756001af2cbd430eb661a5ab88e10f47e3a9f13bd6f0"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/stress/winjob.py",
+    "origin": "D:\\Eidos-Control-20261019\\src\\stress\\winjob.py",
+    "sha256": "462c40a7070e7ec0439041ea88d6bb5f72892822416ac7261bd6c104e6e41194"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/internal/control/control.go",
+    "origin": "D:\\Eidos-Control-20261019\\src\\internal\\control\\control.go",
+    "sha256": "72fef64b54c77760d5f736395b6d60154a2c05599a07e02eb251677f14a0ea31"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/internal/control/control_test.go",
+    "origin": "D:\\Eidos-Control-20261019\\src\\internal\\control\\control_test.go",
+    "sha256": "14ce1f5b8fac64962eab92f36a9bfdf6bd78cfe8de1b38abcfb7abf50d9ba5e4"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Control-20261019/src/internal/local/local_windows.go",
+    "origin": "D:\\Eidos-Control-20261019\\src\\internal\\local\\local_windows.go",
+    "sha256": "f5ed5a3557a355ba639fc9f09d27f69855cfb788f7ac0638647ef618e097d142"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Fanout-20261019/configuration.json",
+    "origin": "D:\\Eidos-Fanout-20261019\\configuration.json",
+    "sha256": "5b2ed0a1e804aee4bc5a8e63c6ac9db28d8d484d5b643227c0b56f5b3e56b093"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Fanout-20261019/source-code/bench.py",
+    "origin": "D:\\Eidos-Fanout-20261019\\source-code\\bench.py",
+    "sha256": "42a64badf0479ed8508957a186e456e4c1063c0a934379d76071b559b9a08a62"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Fanout-20261019/source-code/configuration.json",
+    "origin": "D:\\Eidos-Fanout-20261019\\source-code\\configuration.json",
+    "sha256": "5b2ed0a1e804aee4bc5a8e63c6ac9db28d8d484d5b643227c0b56f5b3e56b093"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Fanout-20261019/source-code/go.mod",
+    "origin": "D:\\Eidos-Fanout-20261019\\source-code\\go.mod",
+    "sha256": "10447ae979a74f20c961abb561c98cf4622e2b1b25d5ec329a3842a0141897d6"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Fanout-20261019/source-code/main.go",
+    "origin": "D:\\Eidos-Fanout-20261019\\source-code\\main.go",
+    "sha256": "8bc2766770aaa5176c5a2b7857d58c9d064eb899435044fd03f9628ae17cfd78"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Fanout-20261019/source-code/native.go",
+    "origin": "D:\\Eidos-Fanout-20261019\\source-code\\native.go",
+    "sha256": "c72da3b092c1e7d2f83089afd26eca954f81b9afadde8a6047f87da5ab5545f7"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Fanout-20261019/source-code/README.txt",
+    "origin": "D:\\Eidos-Fanout-20261019\\source-code\\README.txt",
+    "sha256": "1548f3e73c4019e7962eca8964874d8961f80c290ab76ffb65ed1f56a87d963a",
+    "published_sha256": "9102a51a964d1d61e3b3e533e32192956c998bf411a320056a1a4d44612bf40c"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Fanout-20261019/source-code/report.py",
+    "origin": "D:\\Eidos-Fanout-20261019\\source-code\\report.py",
+    "sha256": "2bcb6aed31ea588cd204afbd65d6c9182a971ead8941cf8322c9441a9cee0a6e",
+    "published_sha256": "e433480b038a5f8f1bc0c37ba0d575ed2a46587ebad0a48ee3a19bafba8b18d7"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Fanout-20261019/source-code/winjob.py",
+    "origin": "D:\\Eidos-Fanout-20261019\\source-code\\winjob.py",
+    "sha256": "462c40a7070e7ec0439041ea88d6bb5f72892822416ac7261bd6c104e6e41194"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Multiprocess-20261018/configuration.json",
+    "origin": "D:\\Eidos-Multiprocess-20261018\\configuration.json",
+    "sha256": "087f4ba2acdb32be04c4113c9e1e6d9ee8328549a49acb4019bfcd1b7901d2dc"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Multiprocess-20261018/dependency-metadata.json",
+    "origin": "D:\\Eidos-Multiprocess-20261018\\dependency-metadata.json",
+    "sha256": "6ab805c92fe2007197f5d55b3cfc8b5f3d0a8caf338f3be233c154cc1f58a28e"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Multiprocess-20261018/fanout-design-draft.md",
+    "origin": "D:\\Eidos-Multiprocess-20261018\\fanout-design-draft.md",
+    "sha256": "df5f53ad8f22824d05abb2cd29594faadaee95fd309c1813f9c7eda9a6e4f179"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Multiprocess-20261018/report/Eidos-integrated-spec-v2.7.md",
+    "origin": "D:\\Eidos-Multiprocess-20261018\\report\\Eidos-integrated-spec-v2.7.md",
+    "sha256": "d8ac012f587df30b652e2423d069684fa9707ee90cfb1f7eb0f34b735b28eca7"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Multiprocess-20261018/report/fanout-design.md",
+    "origin": "D:\\Eidos-Multiprocess-20261018\\report\\fanout-design.md",
+    "sha256": "df5f53ad8f22824d05abb2cd29594faadaee95fd309c1813f9c7eda9a6e4f179"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Multiprocess-20261018/report/spec-append.md",
+    "origin": "D:\\Eidos-Multiprocess-20261018\\report\\spec-append.md",
+    "sha256": "b0d4bdbad06ebe16482d75ecd1079817f1037f8c9f2ac0d9005ddfd30d6cdf30"
+  },
+  {
+    "path": "experiments/archive/drive-d/Eidos-Runtime-Compare-20261018/report/README.txt",
+    "origin": "D:\\Eidos-Runtime-Compare-20261018\\report\\README.txt",
+    "sha256": "ba40412ff91a56b9e188112c8525463c21ff285e68b8f405cb4f6ede49dbe517",
+    "published_sha256": "228b6bfff87c2e4d2c403a81c68065c492875406f4df272847b099bc5afccdf1"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/audit_mixed.py",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\audit_mixed.py",
+    "sha256": "7dab7f52a20574b6dceeae7caca8a92f9cdb35c6371485b7fc4de15c58d9a753"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/bench.py",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\bench.py",
+    "sha256": "42a64badf0479ed8508957a186e456e4c1063c0a934379d76071b559b9a08a62"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/cause.py",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\cause.py",
+    "sha256": "264056bfebbaffacaa452b8009e6b6b42ee31f4398fd563b437caa73df9a5f57"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/combine_campaigns.py",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\combine_campaigns.py",
+    "sha256": "28fe4b07af1503dfcf87e4d24c934b49855395224bcd36f029f99a802fe9c4a3"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/frozen-limits.json",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\frozen-limits.json",
+    "sha256": "83228e5a87a0cd5daa266fad7ca72aa2bcc50a5a58e39a875255716c9ac678f2"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/go.mod",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\go.mod",
+    "sha256": "cc051297929730c3ab535ad70b302dd80041ba3b4a36fd61896e0cce4b2de9f4"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/go.sum",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/host_probe.py",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\host_probe.py",
+    "sha256": "42148f1fdbc36fb259d7e9e20806131ac7b0db23df89fa7599915c129b0ff81f"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/main.go",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\main.go",
+    "sha256": "7c48633e4a83a56dabd59a8ae77af9c26a298be84fcce0f8017f148a009c9bc4"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/mixed.py",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\mixed.py",
+    "sha256": "aeda2673f8ad1713c5877db27b20e5a72c97d5eec594dc570613e9b1fbabb8f9"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/mixed_recovery.py",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\mixed_recovery.py",
+    "sha256": "5e20bcfb9d44e93eb4e93b27cc1387fc995f6200ef3392da069a11acf022461f"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/mixed_validated.py",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\mixed_validated.py",
+    "sha256": "92b8e3c49ed5f0230c5ba08cca4ca8a6907eff3823ab34ca9f5e416117a0df0e"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/native.go",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\native.go",
+    "sha256": "c72da3b092c1e7d2f83089afd26eca954f81b9afadde8a6047f87da5ab5545f7"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/ops.py",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\ops.py",
+    "sha256": "3ed079e128db46f590ad6d37fc8489f9e7256c88fbac417e97de1d8d84fae83b"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/pack_admission.py",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\pack_admission.py",
+    "sha256": "eb234a93f207a940f42bdf361db66c4637a39f84c2d36fe85ab58c69277c07dd",
+    "published_sha256": "18ed80d89e06498001bb2bcd6102316a61892d3415299a6418007d7c010a6ea0"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/pgseed.go",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\pgseed.go",
+    "sha256": "9595638d0e7796e76ea7537ae87639a051cf6504cb2e28c2ced9f2dac8a3b7f8"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/plot_causes.py",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\plot_causes.py",
+    "sha256": "f7025f89074beb28661295cb93dcbbeabb923208bc8a42c1753825805cf85449"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/policies.go",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\policies.go",
+    "sha256": "219443a2f6172bec0690015f4e942b81e32972fb68a97fe16a45b5e692a79a68"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/report.py",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\report.py",
+    "sha256": "2bcb6aed31ea588cd204afbd65d6c9182a971ead8941cf8322c9441a9cee0a6e",
+    "published_sha256": "e433480b038a5f8f1bc0c37ba0d575ed2a46587ebad0a48ee3a19bafba8b18d7"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/report_admission.py",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\report_admission.py",
+    "sha256": "d435666e7635e371663223422d4f13a77a2ce766e37d76bcfb7f56ad32869fc7"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/winjob.py",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\winjob.py",
+    "sha256": "462c40a7070e7ec0439041ea88d6bb5f72892822416ac7261bd6c104e6e41194"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/pgengine/go.mod",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\pgengine\\go.mod",
+    "sha256": "54ab7d246ac4a05a12103e04a8a977af8963fd7e979bb00888ed55eda21785d6"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/pgengine/go.sum",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\pgengine\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/pgengine/main.go",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\pgengine\\main.go",
+    "sha256": "69524f8722f58cbf66b3b20c86adc1ba6df5cc1bedc1aeed893703ad76830336"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-admission-20261019/pgengine/native.go",
+    "origin": "<legacy-temp>\\eidos-admission-20261019\\pgengine\\native.go",
+    "sha256": "c72da3b092c1e7d2f83089afd26eca954f81b9afadde8a6047f87da5ab5545f7"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/harness.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\harness.py",
+    "sha256": "b7bfae1c4b58e0acee205f512833633548feed407264a63b8f156d4f5ef0d3fb"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/sdk-source.json",
+    "origin": "<legacy-temp>\\eidos-bench-work\\sdk-source.json",
+    "sha256": "5da2f8a89560a3e3429110c34289a965a7451ce2c2ff6e830ad5d205bbdfaa1d"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/supplement.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\supplement.py",
+    "sha256": "0e5820833382e930428e1697ed93a93c37cacc1d6306d5dd66acc2fc21109b3b"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/cs/eidos.csproj",
+    "origin": "<legacy-temp>\\eidos-bench-work\\cs\\eidos.csproj",
+    "sha256": "55ac4289e1a910d8d3092c42bc0b75152f63b3a378ac532bff789c4aa92c2849"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/cs/Program.cs",
+    "origin": "<legacy-temp>\\eidos-bench-work\\cs\\Program.cs",
+    "sha256": "5052412c3b4e313137adf7fcd402a64f17b24d89cde9943afd450936c72f042e"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/go/go.mod",
+    "origin": "<legacy-temp>\\eidos-bench-work\\go\\go.mod",
+    "sha256": "54ab7d246ac4a05a12103e04a8a977af8963fd7e979bb00888ed55eda21785d6"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/go/go.sum",
+    "origin": "<legacy-temp>\\eidos-bench-work\\go\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/go/main.go",
+    "origin": "<legacy-temp>\\eidos-bench-work\\go\\main.go",
+    "sha256": "2d32092fa8b4f3de74757d0beb1f0992f3e6b33b875b1a0b352daed540ed128c"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/.dockerignore",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\.dockerignore",
+    "sha256": "59ade8a435db5b8be09c80c04e9d23946f835ecfa26e46bbe97d2a6a84a5b57f"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/analyze.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\analyze.py",
+    "sha256": "6dea2751ffe449eef0ff2362efc80f1ae61642f385083f222560be5274f19b57"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/compare_prior.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\compare_prior.py",
+    "sha256": "72059caeddd88cbb9496da59109245fe4b0c43a940cf736c1a2499b3434237e0"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/compose-model.yaml",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\compose-model.yaml",
+    "sha256": "061f6b5de7fb79af5a34f4c28dfc7b39ba10e41d4b1d9a84545651c43f5d785a"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/controller.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\controller.py",
+    "sha256": "9e35f56e0a8ba1ee6ff497ea1b5f691d113e6291f743e678254e086d8813bbd5"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/controller_resume.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\controller_resume.py",
+    "sha256": "2897ec90b2c74d131fa7b85494397a2b42a9ff82253a1842072228cecfd62a7c"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/controller_safe.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\controller_safe.py",
+    "sha256": "cf566102f7fcb4b0f6c98bc1acadcff0636f45cda92781a168c2642f44a4704b"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/Dockerfile",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\Dockerfile",
+    "sha256": "c0bd7a1f74fbd46a0d0d39dcae154c13154719ab781002e4f72a1b0834e75598"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/Dockerfile.gov",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\Dockerfile.gov",
+    "sha256": "1bbc35c966fa1f6d37f210e3589b8a5df584dbf1e15c8c5707160f86a1f86721"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/fixture.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\fixture.py",
+    "sha256": "f5428c6cdce1021f4bb7f023f4deeefabe39589b693e64bdd459654fa821014e"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/handoff_replay.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\handoff_replay.py",
+    "sha256": "f1abaa5d099bb91b0a84b43faa1dd0a424a577d03341cc81e97b1a92ed52de3a"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/host_metrics.ps1",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\host_metrics.ps1",
+    "sha256": "4d8aa86ab22ebcfc3444bfc0a95634c1600a00ae1508848d37c6e26531df7478"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/host_probe.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\host_probe.py",
+    "sha256": "289a3a8f9f0cce356ca6c2b3fceb0c640b4e80ac2de34f132e9032b28f6d5058"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/ops.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\ops.py",
+    "sha256": "80d6b09f3215f5e8c48e749d7d42d23d18554067671684c3d83cf9f4511473c8"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/package_results.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\package_results.py",
+    "sha256": "41b8b3e3d803ed9ab456127d58c7cbef281872dbc34e90ba1855016519bc4500"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/README.txt",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\README.txt",
+    "sha256": "6da8435c5d6919d23335309f34974db4f2a068d859bf1186d519032f6ceb28c5"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/source-fixture.sql",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\source-fixture.sql",
+    "sha256": "811840e78310db559ac49d4e30eae19d0fccf57942ba6eefb0daea98d100c2bf"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/transfer.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\transfer.py",
+    "sha256": "1e806ffd6730b54954cbc0fb1a7b3d6d810a7dd52893ac7418cae7bfda88bd71"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/wal_sampler.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\wal_sampler.py",
+    "sha256": "5a18b41ce6fd235d6bd331f6a5ec89e152a915941b7c4441297aa392988f9b74"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/worker.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\worker.py",
+    "sha256": "7429f0f5296243b192b98dbb6dfbea0a9bd772fbd75b8f26a99da2ee87010018"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/large/fault_tests.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\large\\fault_tests.py",
+    "sha256": "e5dd8b659f451a7117822204ac215b5088a94ec4e9c6b845894773f5b1b3c8ac"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/large/harness.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\large\\harness.py",
+    "sha256": "b7bfae1c4b58e0acee205f512833633548feed407264a63b8f156d4f5ef0d3fb"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/large/large_harness-reconciled.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\large\\large_harness-reconciled.py",
+    "sha256": "8b865521ccfb6a3695448d7ac9c7cedc9fe850df780ef7574e438ed8451b14b0"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/large/large_harness.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\large\\large_harness.py",
+    "sha256": "ad2982369b115273e3a8e9ccffae235225860509fcad375749321901d3fbf12f"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/large/package_results.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\large\\package_results.py",
+    "sha256": "85921c6f4adad120e286db389ffbc82f95b283978e656041a14da006233a0ae6",
+    "published_sha256": "bc7fe6092721c0080158e04d98f25a3198bda80f66b9895960885dc5a6b3bf0c"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/large/README.txt",
+    "origin": "<legacy-temp>\\eidos-bench-work\\large\\README.txt",
+    "sha256": "db8e5e062b0eba29d9adae52745e7ffd4e35c5856f4fc5435efb0e3ba3c72cf6"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/large/reconcile.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\large\\reconcile.py",
+    "sha256": "5693cdd027c23b081a5974bba519cac721c874df29a1a0d95b14d35249def12c"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/package/harness-executed.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\package\\harness-executed.py",
+    "sha256": "b7bfae1c4b58e0acee205f512833633548feed407264a63b8f156d4f5ef0d3fb"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/package/harness.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\package\\harness.py",
+    "sha256": "3b744c5eb069069932acd40df35e6d40f8e6c96fee72cebba3975ef2727683de"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/package/README.txt",
+    "origin": "<legacy-temp>\\eidos-bench-work\\package\\README.txt",
+    "sha256": "a3a75dfa2f8a5510c9763231ea05b4b8ee8535f5a4723b2c255a305918255a2e",
+    "published_sha256": "2c99b478c56f9b066b6b0a4e1f1afd2518bb238d2edc6fbe730de5bcb2feff10"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/package/supplement-executed.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\package\\supplement-executed.py",
+    "sha256": "0e5820833382e930428e1697ed93a93c37cacc1d6306d5dd66acc2fc21109b3b"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/package/cs/eidos.csproj",
+    "origin": "<legacy-temp>\\eidos-bench-work\\package\\cs\\eidos.csproj",
+    "sha256": "55ac4289e1a910d8d3092c42bc0b75152f63b3a378ac532bff789c4aa92c2849"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/package/cs/Program.cs",
+    "origin": "<legacy-temp>\\eidos-bench-work\\package\\cs\\Program.cs",
+    "sha256": "5052412c3b4e313137adf7fcd402a64f17b24d89cde9943afd450936c72f042e"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/package/go/go.mod",
+    "origin": "<legacy-temp>\\eidos-bench-work\\package\\go\\go.mod",
+    "sha256": "54ab7d246ac4a05a12103e04a8a977af8963fd7e979bb00888ed55eda21785d6"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/package/go/go.sum",
+    "origin": "<legacy-temp>\\eidos-bench-work\\package\\go\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/package/go/main.go",
+    "origin": "<legacy-temp>\\eidos-bench-work\\package\\go\\main.go",
+    "sha256": "2d32092fa8b4f3de74757d0beb1f0992f3e6b33b875b1a0b352daed540ed128c"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/large/cs/eidos.csproj",
+    "origin": "<legacy-temp>\\eidos-bench-work\\large\\cs\\eidos.csproj",
+    "sha256": "55ac4289e1a910d8d3092c42bc0b75152f63b3a378ac532bff789c4aa92c2849"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/large/cs/Program.cs",
+    "origin": "<legacy-temp>\\eidos-bench-work\\large\\cs\\Program.cs",
+    "sha256": "f57746b999f687049aede4632c657833c7c2c3d35ffb3d3b81c4a6c82efcd9fb"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/large/deliverable/README.txt",
+    "origin": "<legacy-temp>\\eidos-bench-work\\large\\deliverable\\README.txt",
+    "sha256": "db8e5e062b0eba29d9adae52745e7ffd4e35c5856f4fc5435efb0e3ba3c72cf6"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/large/go/go.mod",
+    "origin": "<legacy-temp>\\eidos-bench-work\\large\\go\\go.mod",
+    "sha256": "54ab7d246ac4a05a12103e04a8a977af8963fd7e979bb00888ed55eda21785d6"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/large/go/go.sum",
+    "origin": "<legacy-temp>\\eidos-bench-work\\large\\go\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/large/go/main.go",
+    "origin": "<legacy-temp>\\eidos-bench-work\\large\\go\\main.go",
+    "sha256": "a1ec9b3807ec4ee7b113f01c1872c1024b623eb92139409e4ba01be7cfea3cab"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/large/deliverable/large/fault_tests.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\large\\deliverable\\large\\fault_tests.py",
+    "sha256": "e5dd8b659f451a7117822204ac215b5088a94ec4e9c6b845894773f5b1b3c8ac"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/large/deliverable/large/harness.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\large\\deliverable\\large\\harness.py",
+    "sha256": "b7bfae1c4b58e0acee205f512833633548feed407264a63b8f156d4f5ef0d3fb"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/large/deliverable/large/large_harness.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\large\\deliverable\\large\\large_harness.py",
+    "sha256": "ad2982369b115273e3a8e9ccffae235225860509fcad375749321901d3fbf12f"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/large/deliverable/large/reconcile.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\large\\deliverable\\large\\reconcile.py",
+    "sha256": "5693cdd027c23b081a5974bba519cac721c874df29a1a0d95b14d35249def12c"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/large/deliverable/large/cs/eidos.csproj",
+    "origin": "<legacy-temp>\\eidos-bench-work\\large\\deliverable\\large\\cs\\eidos.csproj",
+    "sha256": "55ac4289e1a910d8d3092c42bc0b75152f63b3a378ac532bff789c4aa92c2849"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/large/deliverable/large/cs/Program.cs",
+    "origin": "<legacy-temp>\\eidos-bench-work\\large\\deliverable\\large\\cs\\Program.cs",
+    "sha256": "f57746b999f687049aede4632c657833c7c2c3d35ffb3d3b81c4a6c82efcd9fb"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/large/deliverable/large/go/go.mod",
+    "origin": "<legacy-temp>\\eidos-bench-work\\large\\deliverable\\large\\go\\go.mod",
+    "sha256": "54ab7d246ac4a05a12103e04a8a977af8963fd7e979bb00888ed55eda21785d6"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/large/deliverable/large/go/go.sum",
+    "origin": "<legacy-temp>\\eidos-bench-work\\large\\deliverable\\large\\go\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/large/deliverable/large/go/main.go",
+    "origin": "<legacy-temp>\\eidos-bench-work\\large\\deliverable\\large\\go\\main.go",
+    "sha256": "a1ec9b3807ec4ee7b113f01c1872c1024b623eb92139409e4ba01be7cfea3cab"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/cs/eidos.csproj",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\cs\\eidos.csproj",
+    "sha256": "55ac4289e1a910d8d3092c42bc0b75152f63b3a378ac532bff789c4aa92c2849"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/cs/Program.cs",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\cs\\Program.cs",
+    "sha256": "d3cae6cf26f76c4e10ee0bec1e92fe83950ffdec221b4ab163df06b0e4ba7e94"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/cs-gov/eidos.csproj",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\cs-gov\\eidos.csproj",
+    "sha256": "55ac4289e1a910d8d3092c42bc0b75152f63b3a378ac532bff789c4aa92c2849"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/cs-gov/Program.cs",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\cs-gov\\Program.cs",
+    "sha256": "ec5655babfa27c66fa883ad0d9ae7198d0805fafd2bca72f1cb45b47cb910458"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/align_failures.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\align_failures.py",
+    "sha256": "402fdb38845015151f5cc26cf0dcf35ac284d1a9c12867f106e1695748486044"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/analyze.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\analyze.py",
+    "sha256": "a8fc104a34c9f75791214ff0b62b53c6c96169210e030fad549ea314092013ae"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/attach_io.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\attach_io.py",
+    "sha256": "4dfcb07c50e0693ac55a631cf54f31079e7475aecb66fbc3ffea5d91e2b2e4b0"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/bench.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\bench.py",
+    "sha256": "df51219d0f371a5e03ccbbf3d78ee7d430285ea01302a1246b184329fd3fe0f2"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/broker.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\broker.py",
+    "sha256": "734e20bd28b867227eac8c66245092ec898282836d968a236575d34588c31cce"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/causal_analysis.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\causal_analysis.py",
+    "sha256": "477ce5f2fc451442484ad49bc311948209c1fd76142236f5f060957b899f9259"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/causal_bench.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\causal_bench.py",
+    "sha256": "db61c0e98a3001a95b545ca47a20234855b9789b1f891bb75647607b651e75c1"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/collector_stats.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\collector_stats.py",
+    "sha256": "e28d3971583b1911cc22d43d562f33fe66b5c0ea4206abaaa7a0b0bb36470460"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/control_only.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\control_only.py",
+    "sha256": "c638fb97110e931c2713989427c808e04b4d1ae73c4c65e00a9e00b924cc0eb1"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/debug_pause_audit.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\debug_pause_audit.py",
+    "sha256": "85f5bcbf788128eaac61772485eb355bfe0f986b3399c43a5f7a3bbedad55095",
+    "published_sha256": "2413f1a192b442e0d83c9329c1af130b8cbcf94543ed093a62f7aaa85d9b92b3"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/failure_timeline.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\failure_timeline.py",
+    "sha256": "70482611ac607be4035effe8e3119b59e4a1a08725f17e55a3b7138255c4cd99"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/final_audit.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\final_audit.py",
+    "sha256": "667c5ece562407fc39969f06ae4283a01a2528d2e7028a1acd32127bd633bab9"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/generate_revision.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\generate_revision.py",
+    "sha256": "6c3d86875455681c2b8ef9e18ec03decfbb229608301fa1f31b0a98e98439cd2"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/hold_exec.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\hold_exec.py",
+    "sha256": "2326097614efd5f6e054e6e20bfb5e3745fea27a29d52db00646663c5a4cb5da"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/host_probe.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\host_probe.py",
+    "sha256": "585ea1c7376ad8591a0dfcee8dcc9605860f7493426af6e3b5c05197bef3a3f4"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/independent_host.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\independent_host.py",
+    "sha256": "4469e670e53afd55d228f45c3939c03304ef36f681c8c8216fcd6c0d649e1e3e"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/late_diagnostics.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\late_diagnostics.py",
+    "sha256": "094abd8b078719252f21d5851b2aaf752c95343b24bdb17efa88419d50e6eb3d"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/ops.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\ops.py",
+    "sha256": "206aaa807816efdef8410724ae0879b883bb4a29eb47482a23fb53ad417eb685"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/package_causal.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\package_causal.py",
+    "sha256": "fa82f5c5839443843a5b7773969d63bd2c4d1f63e8e6a404281e1650a6a96144"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/package_governor.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\package_governor.py",
+    "sha256": "3dc8e36f6edad424fac5c98aab025d9d21856f2a39bc46a59a29a4b9adeed02e",
+    "published_sha256": "f87564ad9295777da62d8140a8923b3f886a09907c9e2cd7c3020c9265072d30"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/paired_bench.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\paired_bench.py",
+    "sha256": "6907a2204907dcbd1c38ac996157e1eaa5c1a6f6a63cb7f4c604e88b785931d5"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/path_bench.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\path_bench.py",
+    "sha256": "6a5740fd0efb11109596ed1c1787cd9d75cbcd6ead6a339cd760e0da89fce12e"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/plot_causal.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\plot_causal.py",
+    "sha256": "506f7e0c5fefe8e762c02d1ddbe7228e19921267e1a5bb4a7bab20284ce6cbc4"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/plot_failure.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\plot_failure.py",
+    "sha256": "ef3981d5e4e1ab16c45e0b6a531ab7d1b428e5ad2c1fe0db30d388cfaba0ab35"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/preflight.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\preflight.py",
+    "sha256": "fe006917eb1a9a86b388c3509ae0b5e608738599eef536cfd986ea2e947b765a"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/prepare_pairs.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\prepare_pairs.py",
+    "sha256": "36045a9b93d77026bd8bea88a996802318d0b7bb5c54160da3328ca0587976a1"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/prepare_paths.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\prepare_paths.py",
+    "sha256": "61f14b0a40a1e9304242aa02fbbc687d9d6524313522385ea16142705f1f632f"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/revision_preflight.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\revision_preflight.py",
+    "sha256": "6bf4e631622018cffcd4edf315a1d276514ceb0e52655c248769485d69a56d75"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/safety_audit.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\safety_audit.py",
+    "sha256": "193f12c3185796828c3444982ac4feebc32bff5445a59e9e4ec2cb4eae2d62a8"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/sql_audit.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\sql_audit.py",
+    "sha256": "521f56b6f77a719ac59ad004b379a9141245f5833983584bc9d9e9638b4ef263"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/worker_guard.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\worker_guard.py",
+    "sha256": "f4d5dc5d798c57743561f8011b3206a82f3ec97c1633b2a4533944d5bcb8b634"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/causal/broker.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\causal\\broker.py",
+    "sha256": "734e20bd28b867227eac8c66245092ec898282836d968a236575d34588c31cce"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/causal/causal_observer.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\causal\\causal_observer.py",
+    "sha256": "dd5e5fe29b7005dd0afd6d43cac0b99ef2a5d313994396cfb0481ea43ca25154"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/causal/hold_exec.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\causal\\hold_exec.py",
+    "sha256": "2326097614efd5f6e054e6e20bfb5e3745fea27a29d52db00646663c5a4cb5da"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/causal/host_probe.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\causal\\host_probe.py",
+    "sha256": "585ea1c7376ad8591a0dfcee8dcc9605860f7493426af6e3b5c05197bef3a3f4"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/causal/independent_host.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\causal\\independent_host.py",
+    "sha256": "4469e670e53afd55d228f45c3939c03304ef36f681c8c8216fcd6c0d649e1e3e"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/causal/io_probe.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\causal\\io_probe.py",
+    "sha256": "33039e7289e519680c5504bab37701b57ed325531932f8ffb43757a2e94a89fe"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/causal/ops.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\causal\\ops.py",
+    "sha256": "206aaa807816efdef8410724ae0879b883bb4a29eb47482a23fb53ad417eb685"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/causal/worker_guard.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\causal\\worker_guard.py",
+    "sha256": "f4d5dc5d798c57743561f8011b3206a82f3ec97c1633b2a4533944d5bcb8b634"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/causal-deliverables/README.txt",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\causal-deliverables\\README.txt",
+    "sha256": "b7123cbb138f4015679c990936ff5f5141ec0099191960d4c5272ee9b54fb31f"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/deliverables/README.txt",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\deliverables\\README.txt",
+    "sha256": "75cec14bb29aaccde6c8248703e474248d04272e500eab2ba99f9c7781ff48f5"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/paired_old/hold_exec.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\paired_old\\hold_exec.py",
+    "sha256": "5b18b46cd27fe66db294bc90347bc722698f8daafda02a3a70bed866080bbb1c"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/paired_old/worker_guard.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\paired_old\\worker_guard.py",
+    "sha256": "e0e7fd2d0b09a35046b46e431e93c240c82ea57f9c074a67f05e7b9344f4f816"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/revision/broker.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\revision\\broker.py",
+    "sha256": "823739c72de49f1897b7043e60bc36aa0c20c1ba523121c9d1e5921813e8d8b8"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/revision/causal_observer.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\revision\\causal_observer.py",
+    "sha256": "b46d81b8bc2c7c925b8a32906edb1196241031e54c16f761ff2c113b95e4b43e"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/revision/hold_exec.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\revision\\hold_exec.py",
+    "sha256": "2326097614efd5f6e054e6e20bfb5e3745fea27a29d52db00646663c5a4cb5da"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/revision/host_probe.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\revision\\host_probe.py",
+    "sha256": "585ea1c7376ad8591a0dfcee8dcc9605860f7493426af6e3b5c05197bef3a3f4"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/revision/independent_host.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\revision\\independent_host.py",
+    "sha256": "4469e670e53afd55d228f45c3939c03304ef36f681c8c8216fcd6c0d649e1e3e"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/revision/ops.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\revision\\ops.py",
+    "sha256": "206aaa807816efdef8410724ae0879b883bb4a29eb47482a23fb53ad417eb685"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-bench-work/isolation/governor/revision/worker_guard.py",
+    "origin": "<legacy-temp>\\eidos-bench-work\\isolation\\governor\\revision\\worker_guard.py",
+    "sha256": "ae2a60aec3e929ea397aebfa15be74182a523b14d94b1e6190d400e54aad37d3"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/analyze_failure_window.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\analyze_failure_window.py",
+    "sha256": "e2b51c1cb509d08319da253e8177896682ddd43bfa3f110c4a6a04ef33698b50"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/audit_mixed.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\audit_mixed.py",
+    "sha256": "7dab7f52a20574b6dceeae7caca8a92f9cdb35c6371485b7fc4de15c58d9a753"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/bench.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\bench.py",
+    "sha256": "42a64badf0479ed8508957a186e456e4c1063c0a934379d76071b559b9a08a62"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/campaign_causal.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\campaign_causal.py",
+    "sha256": "48855bd746b943842b48d7353315d356b8a73dda9ce76e6cbcdd056f3198a9b5"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/campaign_light.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\campaign_light.py",
+    "sha256": "b1fd71b0f73ff9cb31150a5942ecf0bcdb111b9795698705e9b353ca70feb365"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/causal_extra.go",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\causal_extra.go",
+    "sha256": "ca8705306b4ffe7d172bc51d5e09b39059d92d619597e5ecb3971bb393b206a7"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/cause.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\cause.py",
+    "sha256": "264056bfebbaffacaa452b8009e6b6b42ee31f4398fd563b437caa73df9a5f57"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/combine_campaigns.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\combine_campaigns.py",
+    "sha256": "28fe4b07af1503dfcf87e4d24c934b49855395224bcd36f029f99a802fe9c4a3"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/disk_pdh.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\disk_pdh.py",
+    "sha256": "d60907cf78e9100fe2881e2728f795adb543787e7abbab0f22120a6442601684"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/frozen-limits.json",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\frozen-limits.json",
+    "sha256": "83228e5a87a0cd5daa266fad7ca72aa2bcc50a5a58e39a875255716c9ac678f2"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/go.mod",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\go.mod",
+    "sha256": "cc051297929730c3ab535ad70b302dd80041ba3b4a36fd61896e0cce4b2de9f4"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/go.sum",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/host_probe.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\host_probe.py",
+    "sha256": "42148f1fdbc36fb259d7e9e20806131ac7b0db23df89fa7599915c129b0ff81f"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/main.go",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\main.go",
+    "sha256": "94bf9a9bb89a7248891d0119cf2141a69435e58051da055c358a90da46dab729"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/mixed.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\mixed.py",
+    "sha256": "aeda2673f8ad1713c5877db27b20e5a72c97d5eec594dc570613e9b1fbabb8f9"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/mixed_recovery.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\mixed_recovery.py",
+    "sha256": "5e20bcfb9d44e93eb4e93b27cc1387fc995f6200ef3392da069a11acf022461f"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/mixed_validated.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\mixed_validated.py",
+    "sha256": "92b8e3c49ed5f0230c5ba08cca4ca8a6907eff3823ab34ca9f5e416117a0df0e"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/native.go",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\native.go",
+    "sha256": "c72da3b092c1e7d2f83089afd26eca954f81b9afadde8a6047f87da5ab5545f7"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/ops.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\ops.py",
+    "sha256": "91c666ca40baaa7f82bf637aaf803983da412f54c2676982471e7ec67cba7115"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/pack_admission.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\pack_admission.py",
+    "sha256": "eb234a93f207a940f42bdf361db66c4637a39f84c2d36fe85ab58c69277c07dd",
+    "published_sha256": "18ed80d89e06498001bb2bcd6102316a61892d3415299a6418007d7c010a6ea0"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/pgseed.go",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\pgseed.go",
+    "sha256": "9595638d0e7796e76ea7537ae87639a051cf6504cb2e28c2ced9f2dac8a3b7f8"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/phase_match.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\phase_match.py",
+    "sha256": "4d2ff4e5cb815fb5280a7b9b4068924b70791e7842c271daf876dd0ddb50c39b"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/plot_causes.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\plot_causes.py",
+    "sha256": "f7025f89074beb28661295cb93dcbbeabb923208bc8a42c1753825805cf85449"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/policies.go",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\policies.go",
+    "sha256": "774124855802921b3da7632d40ca7e6ef01b2b14ca3153916afb6906e3febbd9"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/prepare_stress.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\prepare_stress.py",
+    "sha256": "1ed27cdb2b8743674a3b97a298f3efc441779611a3115c2406564c00664c3b93"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/report.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\report.py",
+    "sha256": "2bcb6aed31ea588cd204afbd65d6c9182a971ead8941cf8322c9441a9cee0a6e",
+    "published_sha256": "e433480b038a5f8f1bc0c37ba0d575ed2a46587ebad0a48ee3a19bafba8b18d7"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/report_admission.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\report_admission.py",
+    "sha256": "d435666e7635e371663223422d4f13a77a2ce766e37d76bcfb7f56ad32869fc7"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/winjob.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\winjob.py",
+    "sha256": "462c40a7070e7ec0439041ea88d6bb5f72892822416ac7261bd6c104e6e41194"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/audit_candidate.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\audit_candidate.py",
+    "sha256": "0df8defd026409d762528326a85cee4c14c204fd7ba95e26b37d12bf3aecc3ae"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/audit_diagnostic.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\audit_diagnostic.py",
+    "sha256": "6d54c06225dbc8dd2226dfeda4e6dca4025efd82403b36c94bc448d37bc30734"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/audit_mixed.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\audit_mixed.py",
+    "sha256": "7dab7f52a20574b6dceeae7caca8a92f9cdb35c6371485b7fc4de15c58d9a753"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/bench.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\bench.py",
+    "sha256": "42a64badf0479ed8508957a186e456e4c1063c0a934379d76071b559b9a08a62"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/campaign_causal.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\campaign_causal.py",
+    "sha256": "48855bd746b943842b48d7353315d356b8a73dda9ce76e6cbcdd056f3198a9b5"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/campaign_light.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\campaign_light.py",
+    "sha256": "b1fd71b0f73ff9cb31150a5942ecf0bcdb111b9795698705e9b353ca70feb365"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/causal_extra.go",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\causal_extra.go",
+    "sha256": "ca8705306b4ffe7d172bc51d5e09b39059d92d619597e5ecb3971bb393b206a7"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/cause.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\cause.py",
+    "sha256": "264056bfebbaffacaa452b8009e6b6b42ee31f4398fd563b437caa73df9a5f57"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/combine_campaigns.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\combine_campaigns.py",
+    "sha256": "28fe4b07af1503dfcf87e4d24c934b49855395224bcd36f029f99a802fe9c4a3"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/fast_oracle.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\fast_oracle.py",
+    "sha256": "30fb5753a897782385251cd11037b507c210d2b661daa09fc5740e0e879383df"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/frozen-limits.json",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\frozen-limits.json",
+    "sha256": "83228e5a87a0cd5daa266fad7ca72aa2bcc50a5a58e39a875255716c9ac678f2"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/go.mod",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\go.mod",
+    "sha256": "cc051297929730c3ab535ad70b302dd80041ba3b4a36fd61896e0cce4b2de9f4"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/go.sum",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/gomax_control.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\gomax_control.py",
+    "sha256": "d94568720400855b934eb1e54910d721ffea4e981d108cd62690ea99f501613e"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/host_probe.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\host_probe.py",
+    "sha256": "42148f1fdbc36fb259d7e9e20806131ac7b0db23df89fa7599915c129b0ff81f"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/main.go",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\main.go",
+    "sha256": "8c4ced4a4a96893e98f16cfe52283dc04b01b7102eebe4d57aa566afcdffb6b5"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/mixed.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\mixed.py",
+    "sha256": "aeda2673f8ad1713c5877db27b20e5a72c97d5eec594dc570613e9b1fbabb8f9"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/mixed_recovery.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\mixed_recovery.py",
+    "sha256": "5e20bcfb9d44e93eb4e93b27cc1387fc995f6200ef3392da069a11acf022461f"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/mixed_validated.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\mixed_validated.py",
+    "sha256": "92b8e3c49ed5f0230c5ba08cca4ca8a6907eff3823ab34ca9f5e416117a0df0e"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/native.go",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\native.go",
+    "sha256": "c72da3b092c1e7d2f83089afd26eca954f81b9afadde8a6047f87da5ab5545f7"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/ops.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\ops.py",
+    "sha256": "7beece57ab821eb0fea41be972b4d8882e934d84008e63dbb853bb0ce7b4b556"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/pack_admission.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\pack_admission.py",
+    "sha256": "eb234a93f207a940f42bdf361db66c4637a39f84c2d36fe85ab58c69277c07dd",
+    "published_sha256": "18ed80d89e06498001bb2bcd6102316a61892d3415299a6418007d7c010a6ea0"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/pgseed.go",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\pgseed.go",
+    "sha256": "9595638d0e7796e76ea7537ae87639a051cf6504cb2e28c2ced9f2dac8a3b7f8"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/plot_causes.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\plot_causes.py",
+    "sha256": "f7025f89074beb28661295cb93dcbbeabb923208bc8a42c1753825805cf85449"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/policies.go",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\policies.go",
+    "sha256": "01c3b41bdf12e6404879155847b458c540ed682ee2f6ab1aaf692783f2701c1b"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/profile_mixed.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\profile_mixed.py",
+    "sha256": "c0572417acebef556e048a442e3680b4f709d08f9ad6b638180d2a490ef11869"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/profile_startup.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\profile_startup.py",
+    "sha256": "9704ac0392168da9e15ed7cdc9a0cda2f529e7ab99ea5e67bf879d51a798668b"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/report.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\report.py",
+    "sha256": "2bcb6aed31ea588cd204afbd65d6c9182a971ead8941cf8322c9441a9cee0a6e",
+    "published_sha256": "e433480b038a5f8f1bc0c37ba0d575ed2a46587ebad0a48ee3a19bafba8b18d7"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/report_admission.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\report_admission.py",
+    "sha256": "d435666e7635e371663223422d4f13a77a2ce766e37d76bcfb7f56ad32869fc7"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/validate_candidate.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\validate_candidate.py",
+    "sha256": "76648a07c553e4236d8cf5007f80c30d4d286aa491bdf9aacb5479bff4d7336e"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/validate_diagnostic.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\validate_diagnostic.py",
+    "sha256": "2603c49a1125a46e362ddda0b79c4d55189920afc906d2735f767dffe7a6dad3"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/validate_placement.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\validate_placement.py",
+    "sha256": "d09315bb54e34a9402c3b37cf1cb05a5e3c7335f8c93fdfea98c7408d91052bc"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/validate_strict.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\validate_strict.py",
+    "sha256": "94a3a1efdcf4680199598736e8ad57bd6df898437281dc1c360dd378c4cb1f4b"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/winjob.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\winjob.py",
+    "sha256": "e558fd8dbc6ebd65dda20e0ad0fb6a4022d706d25622d60637f5e899ea4dbcf3"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/pgengine/go.mod",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\pgengine\\go.mod",
+    "sha256": "54ab7d246ac4a05a12103e04a8a977af8963fd7e979bb00888ed55eda21785d6"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/pgengine/go.sum",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\pgengine\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/pgengine/main.go",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\pgengine\\main.go",
+    "sha256": "a87d48ace8955aa36bb711120eee46b57b59fe3c5c4e5ae749138f154af6dd51"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/pgengine/native.go",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\pgengine\\native.go",
+    "sha256": "c72da3b092c1e7d2f83089afd26eca954f81b9afadde8a6047f87da5ab5545f7"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/stress/causal_extra.go",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\stress\\causal_extra.go",
+    "sha256": "4ec7148788bab6bef4183987567b3cf2832b8bbeafac8fff606251286084ea9b"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/stress/disk_pdh.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\stress\\disk_pdh.py",
+    "sha256": "d60907cf78e9100fe2881e2728f795adb543787e7abbab0f22120a6442601684"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/stress/frozen-limits.json",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\stress\\frozen-limits.json",
+    "sha256": "83228e5a87a0cd5daa266fad7ca72aa2bcc50a5a58e39a875255716c9ac678f2"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/stress/go.mod",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\stress\\go.mod",
+    "sha256": "cc051297929730c3ab535ad70b302dd80041ba3b4a36fd61896e0cce4b2de9f4"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/stress/go.sum",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\stress\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/stress/host_probe.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\stress\\host_probe.py",
+    "sha256": "42148f1fdbc36fb259d7e9e20806131ac7b0db23df89fa7599915c129b0ff81f"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/stress/main.go",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\stress\\main.go",
+    "sha256": "94bf9a9bb89a7248891d0119cf2141a69435e58051da055c358a90da46dab729"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/stress/native.go",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\stress\\native.go",
+    "sha256": "c72da3b092c1e7d2f83089afd26eca954f81b9afadde8a6047f87da5ab5545f7"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/stress/ops.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\stress\\ops.py",
+    "sha256": "0aebef0c634fa5ddb9a6f1e19d0e0ba35459c922c7bf344eb9e4a75a159299a6"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/stress/pgseed.go",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\stress\\pgseed.go",
+    "sha256": "9595638d0e7796e76ea7537ae87639a051cf6504cb2e28c2ced9f2dac8a3b7f8"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/stress/policies.go",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\stress\\policies.go",
+    "sha256": "774124855802921b3da7632d40ca7e6ef01b2b14ca3153916afb6906e3febbd9"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/stress/stress_confirm.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\stress\\stress_confirm.py",
+    "sha256": "dc4dfbd3f2a8d34eb642756001af2cbd430eb661a5ab88e10f47e3a9f13bd6f0"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/stress/winjob.py",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\stress\\winjob.py",
+    "sha256": "462c40a7070e7ec0439041ea88d6bb5f72892822416ac7261bd6c104e6e41194"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/pgengine/go.mod",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\pgengine\\go.mod",
+    "sha256": "54ab7d246ac4a05a12103e04a8a977af8963fd7e979bb00888ed55eda21785d6"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/pgengine/go.sum",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\pgengine\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/pgengine/main.go",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\pgengine\\main.go",
+    "sha256": "086c6ef647cbe84982b7ff342072c6c5a383690d99376eb1773020a8ca307b44"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/pgengine/native.go",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\pgengine\\native.go",
+    "sha256": "c72da3b092c1e7d2f83089afd26eca954f81b9afadde8a6047f87da5ab5545f7"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-causal-20261019/candidate/pgengine/supervision.go",
+    "origin": "<legacy-temp>\\eidos-causal-20261019\\candidate\\pgengine\\supervision.go",
+    "sha256": "6e647bdd81ec50e9a713d5365eae006d850095e1a82ae3ec965763598a7d54ec"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-fanout-20261019/bench.py",
+    "origin": "<legacy-temp>\\eidos-fanout-20261019\\bench.py",
+    "sha256": "42a64badf0479ed8508957a186e456e4c1063c0a934379d76071b559b9a08a62"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-fanout-20261019/go.mod",
+    "origin": "<legacy-temp>\\eidos-fanout-20261019\\go.mod",
+    "sha256": "10447ae979a74f20c961abb561c98cf4622e2b1b25d5ec329a3842a0141897d6"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-fanout-20261019/main.go",
+    "origin": "<legacy-temp>\\eidos-fanout-20261019\\main.go",
+    "sha256": "8bc2766770aaa5176c5a2b7857d58c9d064eb899435044fd03f9628ae17cfd78"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-fanout-20261019/native.go",
+    "origin": "<legacy-temp>\\eidos-fanout-20261019\\native.go",
+    "sha256": "c72da3b092c1e7d2f83089afd26eca954f81b9afadde8a6047f87da5ab5545f7"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-fanout-20261019/report.py",
+    "origin": "<legacy-temp>\\eidos-fanout-20261019\\report.py",
+    "sha256": "2bcb6aed31ea588cd204afbd65d6c9182a971ead8941cf8322c9441a9cee0a6e",
+    "published_sha256": "e433480b038a5f8f1bc0c37ba0d575ed2a46587ebad0a48ee3a19bafba8b18d7"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-fanout-20261019/winjob.py",
+    "origin": "<legacy-temp>\\eidos-fanout-20261019\\winjob.py",
+    "sha256": "462c40a7070e7ec0439041ea88d6bb5f72892822416ac7261bd6c104e6e41194"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-multiprocess-20261018/audit.py",
+    "origin": "<legacy-temp>\\eidos-multiprocess-20261018\\audit.py",
+    "sha256": "1e032f3e0cb75b0a4fc15aed044dcd1ec4b03c0a338d76526533a97ea065830b"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-multiprocess-20261018/audit_sql.py",
+    "origin": "<legacy-temp>\\eidos-multiprocess-20261018\\audit_sql.py",
+    "sha256": "e4c03db46f034ae321ce71ffc7829b24673043998a7194aa1b938a265bb2931d"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-multiprocess-20261018/bench.py",
+    "origin": "<legacy-temp>\\eidos-multiprocess-20261018\\bench.py",
+    "sha256": "dfd2b003f1139a56f6f458c010c205e36db560b7e3f5a0b9adfc737f1a102e29"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-multiprocess-20261018/build_report.py",
+    "origin": "<legacy-temp>\\eidos-multiprocess-20261018\\build_report.py",
+    "sha256": "c865cdaee1a1dbc03e4740cb0d90c3df7e55745dda88a92d19f18b71e4fa92f9"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-multiprocess-20261018/fixture.sql",
+    "origin": "<legacy-temp>\\eidos-multiprocess-20261018\\fixture.sql",
+    "sha256": "e1959e4a78293af2702d9d59bb0447f632a4f461a854a9d38e932d85cd826579"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-multiprocess-20261018/fixture_csv.py",
+    "origin": "<legacy-temp>\\eidos-multiprocess-20261018\\fixture_csv.py",
+    "sha256": "7a5d7123b38e3a10c9b507cafaafbecb720382f2075315567423a6eab57b271a"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-multiprocess-20261018/frozen-limits.json",
+    "origin": "<legacy-temp>\\eidos-multiprocess-20261018\\frozen-limits.json",
+    "sha256": "83228e5a87a0cd5daa266fad7ca72aa2bcc50a5a58e39a875255716c9ac678f2"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-multiprocess-20261018/host_background.py",
+    "origin": "<legacy-temp>\\eidos-multiprocess-20261018\\host_background.py",
+    "sha256": "1295bca680fdc008c7e9af2388f0be87d6041dbe9b645e2abf582e268fa52004"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-multiprocess-20261018/host_probe.py",
+    "origin": "<legacy-temp>\\eidos-multiprocess-20261018\\host_probe.py",
+    "sha256": "42148f1fdbc36fb259d7e9e20806131ac7b0db23df89fa7599915c129b0ff81f"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-multiprocess-20261018/keep_observer.py",
+    "origin": "<legacy-temp>\\eidos-multiprocess-20261018\\keep_observer.py",
+    "sha256": "08d9506f503dc938784706a7d627647e992aef9d56d439a3c492dc96c68d9119",
+    "published_sha256": "6b1db47b27f1853aa2b65178e9e39f11aa0f44da06591a87916257b5d8792bae"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-multiprocess-20261018/limits_probe.py",
+    "origin": "<legacy-temp>\\eidos-multiprocess-20261018\\limits_probe.py",
+    "sha256": "fecf123034fc1ed59e4a877b25b5a77a52ddc1b15c0125ad37ca3afab078b216"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-multiprocess-20261018/make_spec.py",
+    "origin": "<legacy-temp>\\eidos-multiprocess-20261018\\make_spec.py",
+    "sha256": "095c26c356350e5ddb97ed225b2d24096dcf538874637e7cefa72a03df9b5f6f"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-multiprocess-20261018/ops.py",
+    "origin": "<legacy-temp>\\eidos-multiprocess-20261018\\ops.py",
+    "sha256": "3ed079e128db46f590ad6d37fc8489f9e7256c88fbac417e97de1d8d84fae83b"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-multiprocess-20261018/pack.py",
+    "origin": "<legacy-temp>\\eidos-multiprocess-20261018\\pack.py",
+    "sha256": "e195aba436830e6e11222e7deb499056c88349b2595374479725594a08026a77"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-multiprocess-20261018/README.txt",
+    "origin": "<legacy-temp>\\eidos-multiprocess-20261018\\README.txt",
+    "sha256": "0807eba096a901d2c990f5efb2e1d329122ac9b93c57d9ba6dc83eaf0210a15b"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-multiprocess-20261018/winjob.py",
+    "origin": "<legacy-temp>\\eidos-multiprocess-20261018\\winjob.py",
+    "sha256": "462c40a7070e7ec0439041ea88d6bb5f72892822416ac7261bd6c104e6e41194"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-multiprocess-20261018/go/go.mod",
+    "origin": "<legacy-temp>\\eidos-multiprocess-20261018\\go\\go.mod",
+    "sha256": "54ab7d246ac4a05a12103e04a8a977af8963fd7e979bb00888ed55eda21785d6"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-multiprocess-20261018/go/go.sum",
+    "origin": "<legacy-temp>\\eidos-multiprocess-20261018\\go\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-multiprocess-20261018/go/main.go",
+    "origin": "<legacy-temp>\\eidos-multiprocess-20261018\\go\\main.go",
+    "sha256": "b4ddae993d164aad3bb1f7d844f92c71f579ba195513e753ae8e9dd84c31e3f0"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-multiprocess-20261018/go/native.go",
+    "origin": "<legacy-temp>\\eidos-multiprocess-20261018\\go\\native.go",
+    "sha256": "c72da3b092c1e7d2f83089afd26eca954f81b9afadde8a6047f87da5ab5545f7"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/analyse.py",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\analyse.py",
+    "sha256": "354d9bdb83d24d9d8ed4c2179c0a7dd1800696a6ee2858331e8287382103de96"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/bench.py",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\bench.py",
+    "sha256": "236e0d3c1f427f0553f8b30674253c45bc684e24598d952a67f3b879bbad3a92"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/clock-runs.py",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\clock-runs.py",
+    "sha256": "c8eb16df7e45b4ebbf302d6c502f0f8d80024fc392d0cfc76ca1bf87279041ca"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/finish-runs.py",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\finish-runs.py",
+    "sha256": "c58a9ccf74ef192f05c4662704367c4bd0c3164b5b70821c16e436590e4ddab2"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/finish2.py",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\finish2.py",
+    "sha256": "89824bb8b5fe49a6e7140607ac5f7e45be56b7d8f9a5799e7398a543eb83d59c"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/idle-after.py",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\idle-after.py",
+    "sha256": "907b168d625440bd9310d0d7c4af6a81cc69d577f0da493d1da3394e67ce1b86",
+    "published_sha256": "343bfccafd2e3135fc2c1ff12c6ec6f68a8bff883dfde01a3cd7f8f587596825"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/make_profiler.py",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\make_profiler.py",
+    "sha256": "d1bff4d5a6b7549749ec10967aa28833579e827cf7623cb3c1c1e7ed1b340361",
+    "published_sha256": "0be4a183c499c133720f8ca0ddb7b1bfe611f078cd7bca7ee7176c6e34833ee0"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/package.py",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\package.py",
+    "sha256": "7f13f77d1dfa225acf9328d93daaca38b4405c89b29e4cef1d85b08de732e979",
+    "published_sha256": "eb10c3df09d57c478c1083afbc94312f845bbd9a7f21b01b6a43b1af6039a7a8"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/recovery.py",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\recovery.py",
+    "sha256": "77f6518e80f646bbfc1eb5c6e95a8ce6f1a62d63b41b4354e8e4cdf14c75b300"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/report.py",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\report.py",
+    "sha256": "9ec3f44eda3e3f829e3da40012b351cb6bdf5a02a11c8e9a4adee797d9151f92",
+    "published_sha256": "9ceadca36018f209a7a47e4f40937b3c9de19a150c51c7c485aacfb935043ccb"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/setup_managed.py",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\setup_managed.py",
+    "sha256": "44231777f6aa0560296de4287a99cc8eaf5e2b157b30d0588d2bd3b9f9c362c4",
+    "published_sha256": "2770012eb9aaa0c655ebc94ef5cca66bd3281b3c1bf152fa2fda10228b7de6c5"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/cs/eidos.csproj",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\cs\\eidos.csproj",
+    "sha256": "55ac4289e1a910d8d3092c42bc0b75152f63b3a378ac532bff789c4aa92c2849"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/cs/Program.cs",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\cs\\Program.cs",
+    "sha256": "774d144e67086b5a0988724c14ff96141201f09855f0358da29f84932c0e9c60"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/cs-control/eidos.csproj",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\cs-control\\eidos.csproj",
+    "sha256": "55ac4289e1a910d8d3092c42bc0b75152f63b3a378ac532bff789c4aa92c2849"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/cs-control/Program.cs",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\cs-control\\Program.cs",
+    "sha256": "4fc4321149941a49c0813df31dafd310a7b3daadb2b4540e9c9e7ecdeb944b8c"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/cs-nogc/eidos.csproj",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\cs-nogc\\eidos.csproj",
+    "sha256": "55ac4289e1a910d8d3092c42bc0b75152f63b3a378ac532bff789c4aa92c2849"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/cs-nogc/Program.cs",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\cs-nogc\\Program.cs",
+    "sha256": "02515c54f78a934ec5fd84d59fe327347ad624cb5fe2d5944786f5d1188968f5"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/go/go.mod",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\go\\go.mod",
+    "sha256": "54ab7d246ac4a05a12103e04a8a977af8963fd7e979bb00888ed55eda21785d6"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/go/go.sum",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\go\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/go/main.go",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\go\\main.go",
+    "sha256": "64cfd438e9ea865b3edbbf7d722af4c40f814ae21da198b0cbecedc9d7ac7104"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/go-clock/go.mod",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\go-clock\\go.mod",
+    "sha256": "54ab7d246ac4a05a12103e04a8a977af8963fd7e979bb00888ed55eda21785d6"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/go-clock/go.sum",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\go-clock\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/go-clock/main.go",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\go-clock\\main.go",
+    "sha256": "d7685d8f9fd8494c5de1c0a2a6be9ef8902343de5e1dacfd9d0aee0e960ab7b6"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/go-control/go.mod",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\go-control\\go.mod",
+    "sha256": "54ab7d246ac4a05a12103e04a8a977af8963fd7e979bb00888ed55eda21785d6"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/go-control/go.sum",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\go-control\\go.sum",
+    "sha256": "4e7e05768d607a1cc09d1dbe92d138751e9111200e8eadf2be5d7c99b189e834"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/go-control/main.go",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\go-control\\main.go",
+    "sha256": "ee114af3cc7cd787f7bc8643f742cc4c5d250e11551728b42b075d4318190ef3"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/profiler/profiler.rs",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\profiler\\profiler.rs",
+    "sha256": "82607a36afa51dd474e590d9ae7e288ef78deacb8903d9724d14485b32d473bd"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/rust/Cargo.lock",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\rust\\Cargo.lock",
+    "sha256": "82b595f7dd782ebe9cab2d32ce4bc33f3c095ceb98532ec77ee6d51751876b99"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/rust/Cargo.toml",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\rust\\Cargo.toml",
+    "sha256": "8972a9ed57d0bbc120ceba4bee8bdc7778ad0520e4b4dad3cc4ad7cae313b586"
+  },
+  {
+    "path": "experiments/archive/temp/eidos-runtime-compare-20261018/rust/src/main.rs",
+    "origin": "<legacy-temp>\\eidos-runtime-compare-20261018\\rust\\src\\main.rs",
+    "sha256": "fd9824474da1f0898c78637d23c95e0e16f16b1bfd356c3246b0b9a1fc8c3a2b"
+  }
+]

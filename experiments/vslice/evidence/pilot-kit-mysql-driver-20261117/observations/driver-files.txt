@@ -1,0 +1,6 @@
+mysql-connector-j-26.10.0.jar sha256 cef70caf532833c9ab8f41f74773ce22c08bf503fad215c9c2ee1e9db87e759e sha1 6394cd2713b8bfb8c6692a1ca92bff5ddb939415
+  .sha1 file from the repository: 6394cd2713b8bfb8c6692a1ca92bff5ddb939415
+  _remote.repositories: mysql-connector-j-26.10.0.jar>central=; mysql-connector-j-26.10.0.pom>central=
+mysql-connector-j-9.1.0.jar sha256 8776e2ebc46072c9a47ea59d98298c4273bd9f16a7b26b5dfa4744535aa26c62 sha1 005fb1d513278e1a9767dfa80ea9d8d7ee909f1a
+  .sha1 file from the repository: 005fb1d513278e1a9767dfa80ea9d8d7ee909f1a
+  _remote.repositories: mysql-connector-j-9.1.0.jar>central=; mysql-connector-j-9.1.0.pom>central=

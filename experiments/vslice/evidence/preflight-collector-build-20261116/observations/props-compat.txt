@@ -1,0 +1,40 @@
+same plain: java=a=1;b=2;c=3; python=a=1;b=2;c=3;
+same last-wins: java=ssl_truststore=y.p12; python=ssl_truststore=y.p12;
+same comments: java=k=v; python=k=v;
+same continuation-odd: java=k=ab; python=k=ab;
+same continuation-even: java=b=2;k=a\; python=b=2;k=a\;
+same continuation-comment-looking: java=k=a# not a comment; python=k=a# not a comment;
+same empty-continuation-then-comment: java=ssl_truststore=missing.p12; python=ssl_truststore=missing.p12;
+same whitespace-continuation-then-comment: java=ssl_truststore=m.p12; python=ssl_truststore=m.p12;
+same whitespace-only-lines: java=k=v; python=k=v;
+same trailing-backslash-eof: java=k=v; python=k=v;
+same form-feed-not-line-end: java=ssl_truststore=missing.p12\u000cssl_truststore=; python=ssl_truststore=missing.p12\u000cssl_truststore=;
+same cr-and-crlf: java=a=1;b=2;c=3; python=a=1;b=2;c=3;
+same escapes: java=k ey=vA\u0009x; python=k ey=vA\u0009x;
+same malformed-u: java=IllegalArgumentException python=IllegalArgumentException
+same short-u: java=IllegalArgumentException python=IllegalArgumentException
+same em-space-value: java=ssl_truststore=\u2003; python=ssl_truststore=\u2003;
+same key-only: java=ssl_truststore=; python=ssl_truststore=;
+same separator-only: java=ssl_truststore=; python=ssl_truststore=;
+same eof-after-bs-lf: java==; python==;
+same eof-after-bs-cr: java==; python==;
+same eof-after-bs-crlf: java= python=
+same eof-after-bs-lf-spaces: java= python=
+same eof-after-bs-cr-cr: java= python=
+same eof-bs: java==; python==;
+same value-then-eof-after-bs-lf: java==;a=1; python==;a=1;
+same supplementary-value: java=ssl_truststore=trust\ud83d\ude00.p12; python=ssl_truststore=trust\ud83d\ude00.p12;
+same escaped-surrogate-pair: java=k=\ud83d\ude00; python=k=\ud83d\ude00;
+same supervise-continued-lines: java=approval_version=ssl_truststore=other.p12;columns=ssl_mode=verify_identity;ssl_mode=disabled;ssl_truststore=;tables=VERDANDIMES.LOT; python=approval_version=ssl_truststore=other.p12;columns=ssl_mode=verify_identity;ssl_mode=disabled;ssl_truststore=;tables=VERDANDIMES.LOT;
+same committed-mes-oracle.properties: java=audit_table=VERDANDIMES.MES_AUDIT;columns=*;source_read_rate=20000;ssl_truststore=../../experiments/vslice/tls/oracle-truststore.p12;ssl_truststore_password=verdandi-prot-only;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT; python=audit_table=VERDANDIMES.MES_AUDIT;columns=*;source_read_rate=20000;ssl_truststore=../../experiments/vslice/tls/oracle-truststore.p12;ssl_truststore_password=verdandi-prot-only;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT;
+same committed-mes-mssql.properties: java=agent_status_query=SELECT #db.dbo.verdandi_agent_running();audit_table=dbo.mes_audit;columns=*;source_read_rate=20000;ssl_mode=disabled;tables=dbo.lot,dbo.inspection,dbo.defect; python=agent_status_query=SELECT #db.dbo.verdandi_agent_running();audit_table=dbo.mes_audit;columns=*;source_read_rate=20000;ssl_mode=disabled;tables=dbo.lot,dbo.inspection,dbo.defect;
+22030 cases (20000 random, seed 20261116; 2000 truststore, seed 20261117)
+PROPS COMPAT OK
+same rebased committed-mes-oracle.properties: java=audit_table=VERDANDIMES.MES_AUDIT;source_read_rate=20000;ssl_truststore=<repo>/experiments/vslice/tls/oracle-truststore.p12;ssl_truststore_password=verdandi-prot-only;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT; expected=audit_table=VERDANDIMES.MES_AUDIT;source_read_rate=20000;ssl_truststore=<repo>/experiments/vslice/tls/oracle-truststore.p12;ssl_truststore_password=verdandi-prot-only;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT; (trust store file readable: True)
+same rebased committed-mes-mssql.properties: java=agent_status_query=SELECT #db.dbo.verdandi_agent_running();audit_table=dbo.mes_audit;source_read_rate=20000;ssl_mode=disabled;ssl_truststore=;tables=dbo.lot,dbo.inspection,dbo.defect; expected=agent_status_query=SELECT #db.dbo.verdandi_agent_running();audit_table=dbo.mes_audit;source_read_rate=20000;ssl_mode=disabled;ssl_truststore=;tables=dbo.lot,dbo.inspection,dbo.defect;
+same supervised supervise-continued-lines: java=approval_version=1;columns=VERDANDIMES.LOT.ID;ssl_mode=verify_identity;ssl_truststore=;tables=VERDANDIMES.LOT; trust store expected=''
+same supervised committed-mes-oracle.properties: java=approval_version=1;audit_table=VERDANDIMES.MES_AUDIT;columns=VERDANDIMES.LOT.ID;source_read_rate=20000;ssl_truststore=<repo>/experiments/vslice/tls/oracle-truststore.p12;ssl_truststore_password=verdandi-prot-only;tables=VERDANDIMES.LOT,VERDANDIMES.INSPECTION,VERDANDIMES.DEFECT; trust store expected='<repo>/experiments/vslice/tls/oracle-truststore.p12'
+same supervised committed-mes-mssql.properties: java=agent_status_query=SELECT #db.dbo.verdandi_agent_running();approval_version=1;audit_table=dbo.mes_audit;columns=VERDANDIMES.LOT.ID;source_read_rate=20000;ssl_mode=disabled;ssl_truststore=;tables=dbo.lot,dbo.inspection,dbo.defect; trust store expected=''
+21246 intakeConfig copies of them read by Java (0 not naming the checked trust store; 804 with a columns or approval_version line spelled with a space or colon)
+21246 rebased copies read by Java (1021 with a trust store; 931 with a columns= line the harness edit removes, 247 with a character above U+FFFF)
+REBASE COMPAT OK

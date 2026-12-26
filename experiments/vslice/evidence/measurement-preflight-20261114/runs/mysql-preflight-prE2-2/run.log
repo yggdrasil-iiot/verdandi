@@ -1,0 +1,28 @@
+{"without": "cut", "with_": "reconcile_diverged", "step": "R2a", "t": 126.3}
+{"kinds": ["verdandimes.defect:missing:3", "verdandimes.inspection:sink_state:3", "verdandimes.lot:sink_state:3"], "cut": "reconcile_diverged", "coverage": "INITIAL_SNAPSHOT", "step": "R2", "t": 272.5}
+{"exit": 75, "step": "collector_restart", "t": 280.6}
+{"seconds": 465.2, "cut": 0, "step": "R3", "t": 798.4}
+{
+ "checks": {
+  "no_reconciler_writes": true,
+  "reconciler_statements_logged": true,
+  "no_gap": true,
+  "collector_ok": true,
+  "no_read_overran_lease": true,
+  "R2_three_tables": true,
+  "R2_three_keys_each": true,
+  "R2_other_tables_served": true,
+  "R2_partial_refused": true,
+  "R2_cut_refused": true,
+  "R3_released": true,
+  "R3_sink_equals_source": true,
+  "R3_cut_served": true,
+  "permit_snapshot_seen": true,
+  "permit_last_snapshot_completed": true,
+  "permit_snapshot_not_passed": true,
+  "permit_snapshot_wait_bounded": true,
+  "permit_no_grant_while_held": true,
+  "permit_reconciler_resumed": true
+ },
+ "passed": true
+}

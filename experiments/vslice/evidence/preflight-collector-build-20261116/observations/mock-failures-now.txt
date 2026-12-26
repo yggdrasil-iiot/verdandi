@@ -1,0 +1,15 @@
+docker ps fails: passed=False problems=['docker: check failed: RuntimeError: docker ps failed: Cannot connect to the Docker daemon']
+no verdandi container: passed=False problems=['docker: no verdandi-* container is up']
+docker stats fails: passed=False problems=['docker stats failed: error during connect', 'docker stats failed: error during connect', 'docker stats failed: error during connect', 'verdandi-cdc-sink: 0 of 3 CPU samples']
+fewer CPU samples: passed=False problems=['verdandi-cdc-sink: 0 of 3 CPU samples']
+two-line statement row: passed=False problems=['verdandi-cdc-sink: check failed: RuntimeError: unparsable row: pg_sleep(120)']
+pg query error: passed=False problems=['verdandi-cdc-sink: check failed: RuntimeError: ERROR: boom']
+all fine: passed=True problems=[]
+oracle FRA limit 0: passed=False problems=['verdandi-prot-oracle FRA: check failed: RuntimeError: FRA limit is 0.0 MB (no recovery area?)'] cleanup=skipped: other checks failed
+oracle consumer positions fail: passed=False problems=['verdandi-prot-oracle consumer positions: check failed: RuntimeError: sink down'] cleanup=skipped: other checks failed
+oracle kept position bounds cleanup: passed=True problems=[] cleanup={'bound_scn': 1234, 'through_sequence': 0, 'deleted': 0}
+oracle restart SCN below commit SCN: passed=False problems=['verdandi-prot-oracle consumer positions: check failed: RuntimeError: verdandi-cdc-sink/verdandivs_oracle: s|2000|1500'] cleanup=skipped: other checks failed
+oracle protect sink stopped: passed=False problems=['verdandi-prot-oracle consumer positions: check failed: RuntimeError: verdandi-cdc-sink/verdandivs_oracle: s|2000|1500'] cleanup=skipped: other checks failed
+oracle restart SCN not a number: passed=False problems=['verdandi-prot-oracle consumer positions: check failed: RuntimeError: verdandi-cdc-sink/verdandivs_oracle: s|2000|abc'] cleanup=skipped: other checks failed
+MOCK CHECK FAILED (1)
+exit=1

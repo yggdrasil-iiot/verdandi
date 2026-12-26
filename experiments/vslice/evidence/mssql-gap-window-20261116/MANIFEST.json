@@ -1,0 +1,203 @@
+{
+ "bundle": "experiments/vslice/evidence/mssql-gap-window-20261116",
+ "note": "code paths are relative to the repository root",
+ "files": [
+  {
+   "path": "observations/collect.txt",
+   "bytes": 2780,
+   "sha256": "af35ff463ea6e08debb91061ef1d66e4e70dd9351e86d95867fc2d4f3f7123b1"
+  },
+  {
+   "path": "observations/procedure-after-pause.log",
+   "bytes": 546,
+   "sha256": "e7c4823175925d5cfd0ded7e5ea5e1f1bb2632d96a7ea62cf7443e20fc876c37"
+  },
+  {
+   "path": "observations/procedure-after.log",
+   "bytes": 522,
+   "sha256": "d2bb5aa03396aca90904bbe5c47583b8b7687900c551750795b29d9e7e72a69b"
+  },
+  {
+   "path": "observations/procedure-before-pause.log",
+   "bytes": 548,
+   "sha256": "d84f591e07ba3279b084542fe2d3a4ec6c9655c6411dd12ff75408ef9c746b2f"
+  },
+  {
+   "path": "observations/procedure-before.log",
+   "bytes": 524,
+   "sha256": "d4d91b44e97e069a79f2a2c251ad91a36167e3d1047688abd5ac3e045943124e"
+  },
+  {
+   "path": "observations/procedure-regress.log",
+   "bytes": 407,
+   "sha256": "1531c99127682ba15f7170d1700ef9ba2e165c0824472ca6b878cf5b97e92b54"
+  },
+  {
+   "path": "README.md",
+   "bytes": 3036,
+   "sha256": "4f27624d417acb4930bfcb2f79b7c6994471e39cd698e5cc73487789a7606045"
+  },
+  {
+   "path": "runs/after/catchup.jsonl",
+   "bytes": 355,
+   "sha256": "600a07405d122d32aa2741cae9c1f26249ba6bfd756ae4a3d5cd27ba8862fc77"
+  },
+  {
+   "path": "runs/after/collector.jsonl",
+   "bytes": 11419,
+   "sha256": "3ad4f9a3d888ddb5a3f881ac3c27822022c19f26e34b109f052e35c58bb87e76"
+  },
+  {
+   "path": "runs/after/result.json",
+   "bytes": 3577,
+   "sha256": "4bb91112d13058db3c60170250f57abd26e0b48100a62b3b57fa7577cca288e0"
+  },
+  {
+   "path": "runs/after/steps.json",
+   "bytes": 1937,
+   "sha256": "322b416e3e84563b5e2ce633c6d5edeead2a27c2c8dc015f8d173eb0b5043965"
+  },
+  {
+   "path": "runs/after-pause/catchup.jsonl",
+   "bytes": 355,
+   "sha256": "5a125699fbb0b5abc6550177a3f3308731524b24ef61547f244927029b0dea97"
+  },
+  {
+   "path": "runs/after-pause/collector.jsonl",
+   "bytes": 15142,
+   "sha256": "60b81f96eb74fa92337b9c8ba9be1bfb9f4979362b5ee521479a3ee7f8f70767"
+  },
+  {
+   "path": "runs/after-pause/result.json",
+   "bytes": 4653,
+   "sha256": "e4fa07f71622d6b83826d9f19ac39c191c861264010b5b95a29ed35340940367"
+  },
+  {
+   "path": "runs/after-pause/steps.json",
+   "bytes": 2587,
+   "sha256": "0c0743fb56546a8becff5798808e7f85bd90ed328272e37c424713bb5dcacafb"
+  },
+  {
+   "path": "runs/after-pause.log",
+   "bytes": 2399,
+   "sha256": "7f3cc561b2bb45fe8d2502de32afa867a20193c7faaaea0d6dca4bbb05752fea"
+  },
+  {
+   "path": "runs/after.log",
+   "bytes": 1821,
+   "sha256": "3645fc764b3e2e41bad31c8b996380e889f5769b5f35b843cf64c090232395f8"
+  },
+  {
+   "path": "runs/before/catchup.jsonl",
+   "bytes": 352,
+   "sha256": "4930fa63f313dd4ba7a97812eb239259c6e9854bf4b57cb761e59ceca81f6d40"
+  },
+  {
+   "path": "runs/before/collector.jsonl",
+   "bytes": 19251,
+   "sha256": "33e2cf687ac4761d0b9294a5defafe7a4101720145e10d4ce07e76da4a9325d3"
+  },
+  {
+   "path": "runs/before/result.json",
+   "bytes": 6513,
+   "sha256": "8e3359dd20c5bb67b0699ea35c0e1466ff38a693784e1d9d57c6faaf55a49b96"
+  },
+  {
+   "path": "runs/before/steps.json",
+   "bytes": 3619,
+   "sha256": "82c630cef8fe941b7ccc6d9592a56b8306bd4a6ef723bc8104dfebd42a49b307"
+  },
+  {
+   "path": "runs/before-pause/catchup.jsonl",
+   "bytes": 1071,
+   "sha256": "4098201b970c233003ceed0ffa9a41cfa603a7c06586d3724fe5920ae1b9cc26"
+  },
+  {
+   "path": "runs/before-pause/collector-err-excerpt.txt",
+   "bytes": 530,
+   "sha256": "9a54099e1c1741ae8b3c40b5bf82623f1e112bbd0428d7377e885193c0226ecc"
+  },
+  {
+   "path": "runs/before-pause/collector.jsonl",
+   "bytes": 17708,
+   "sha256": "2ab9dafc98532d83d84efe7b4784aa559cec9aa12ac6fdd98a60b55e08d2416f"
+  },
+  {
+   "path": "runs/before-pause/result.json",
+   "bytes": 3141,
+   "sha256": "955f1d9f5fa9bfcc948977115b298d34cd2fe22dee82a105c289ca457f0805ff"
+  },
+  {
+   "path": "runs/before-pause/steps.json",
+   "bytes": 1852,
+   "sha256": "df19ccfbb95183ad982092ac6c099faebca64075b65b46b76543f1de1707626b"
+  },
+  {
+   "path": "runs/before-pause.log",
+   "bytes": 1759,
+   "sha256": "c5fb32e9ef4d5417084f0ad0485c8ac0371c8524b295f124de25652daaf4dc6b"
+  },
+  {
+   "path": "runs/before.log",
+   "bytes": 3341,
+   "sha256": "4455c8a2481ba003d9b69db269b2249767ee1d3c7ff37e999b53158dd96267fb"
+  },
+  {
+   "path": "runs/regress/catchup.jsonl",
+   "bytes": 1796,
+   "sha256": "35aafa404620be40840c02fdc9cd3c9c078b35ef191dfcb2540b5ee4a6a0255c"
+  },
+  {
+   "path": "runs/regress/collector.jsonl",
+   "bytes": 9251,
+   "sha256": "ca46404b374f6ec143949528a0ed400cc7fe8514f7a6afa679bc45dc1db48231"
+  },
+  {
+   "path": "runs/regress/result.json",
+   "bytes": 4684,
+   "sha256": "48170290f531519cd57e3e00414e886d587a93e63f3f119858ba0b32c6d1fbd3"
+  },
+  {
+   "path": "runs/regress/steps.json",
+   "bytes": 3172,
+   "sha256": "a9f54012bfe65b27c3b90ee26ff9370090a77b3bff8602c056ae311a8ce046a9"
+  },
+  {
+   "path": "runs/regress.log",
+   "bytes": 2953,
+   "sha256": "9ed1144ef2129c4f49ab0a2eee87ff321b1fbb87e5431d15c3fae35f2a394fe6"
+  },
+  {
+   "path": "scripts/collect.py",
+   "bytes": 3229,
+   "sha256": "a270ff8931639ea416c5ffe2fb2879128768a66924415a8e62e72343e0227823"
+  },
+  {
+   "path": "scripts/manifest.py",
+   "bytes": 1613,
+   "sha256": "421da1b98f882fcf3c1316f374e523840ac41f8d31523adad810d6dbc2f3d3e1"
+  },
+  {
+   "path": "scripts/run-regress.sh",
+   "bytes": 1559,
+   "sha256": "5cb9c9a722716856951f0b1927b52e63cbdbda459fa0e69674bc608c34df623e"
+  },
+  {
+   "path": "scripts/run.sh",
+   "bytes": 1695,
+   "sha256": "3cf8340ea53b0ee4d677a794604378dfd46590fc364786e163f72d2f509f19c7"
+  }
+ ],
+ "code": [
+  {
+   "path": "src/intake-pg/src/main/java/verdandi/intake/SqlServerMain.java",
+   "bytes": 48766,
+   "sha256": "b1a9069401103b8e1ad2f2ff94f5acd0d14ada8b98f1222353ffd654bf16588c"
+  },
+  {
+   "path": "experiments/vslice/m2_mssql_gap_window.py",
+   "bytes": 7667,
+   "sha256": "2bc4d04d6cd6ec51dcca601bfbf1d651d030c0d87370fa05d9428399a3e74ae9"
+  }
+ ]
+}

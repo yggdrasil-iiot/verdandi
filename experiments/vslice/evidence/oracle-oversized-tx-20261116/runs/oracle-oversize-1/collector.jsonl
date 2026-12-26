@@ -1,0 +1,34 @@
+{"columns":16,"out":"<runs>\\oracle-oversize-1\\intake.properties","type":"schema_intake_config","utc":1794821279375372700,"version":1}
+{"approval_version":1,"memory_mib":768,"pid":17252,"type":"collector_job_started","utc":1794821279383071200}
+{"ssl_mode":"verify_identity","truststore":"<repo>\\experiments\\vslice\\tls\\oracle-truststore.p12","type":"source_tls","utc":1794821280085000000}
+{"holder":"intake-vs_oversize","reason":"initial sync","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794821280572000000}
+{"rate":20000.0,"reason":"GRANTED","governor_mode":"NORMAL","after":"","type":"snapshot_permit_granted","utc":1794821280678000000}
+{"rows":97672,"rate":20000.0,"rows_per_s":19520,"type":"snapshot_progress","utc":1794821289526000000}
+{"rows":197785,"rate":20000.0,"rows_per_s":20000,"type":"snapshot_progress","utc":1794821294532000000}
+{"rows":297899,"rate":20000.0,"rows_per_s":20001,"type":"snapshot_progress","utc":1794821299538000000}
+{"rows":397903,"rate":20000.0,"rows_per_s":19997,"type":"snapshot_progress","utc":1794821304538000000}
+{"rows":497938,"rate":20000.0,"rows_per_s":19999,"type":"snapshot_progress","utc":1794821309540000000}
+{"rows":597980,"rate":20000.0,"rows_per_s":20004,"type":"snapshot_progress","utc":1794821314542000000}
+{"rows":698001,"rate":20000.0,"rows_per_s":19954,"type":"snapshot_progress","utc":1794821319554000000}
+{"rows":798001,"rate":20000.0,"rows_per_s":19993,"type":"snapshot_progress","utc":1794821324555000000}
+{"rows":898001,"rate":20000.0,"rows_per_s":19998,"type":"snapshot_progress","utc":1794821329556000000}
+{"rows":998388,"rate":20000.0,"rows_per_s":20053,"type":"snapshot_progress","utc":1794821334562000000}
+{"rows":1098501,"rate":20000.0,"rows_per_s":20022,"type":"snapshot_progress","utc":1794821339562000000}
+{"scn":24919641,"offset":"{commit_scn=null, snapshot_scn=24919641, snapshot=INITIAL, snapshot_completed=true, scn=24919641}","type":"snapshot_point","utc":1794821340700000000}
+{"state":"INITIAL_SNAPSHOT","point":"00000000017c3e59","rows":1117733,"tombstoned":0,"reason":"initial sync","type":"resync","utc":1794821374194000000}
+{"holder":"intake-vs_oversize","type":"snapshot_permit_released","utc":1794821374194000000}
+{"slot":"vs_oversize","start":"24919641","type":"capture_started","utc":1794821374200000000}
+{"read_through":24919641,"type":"heartbeat_scn","utc":1794821374204000000}
+{"read_through":24919672,"type":"heartbeat_scn","utc":1794821384637000000}
+{"read_through":24920056,"type":"heartbeat_scn","utc":1794821396590000000}
+{"where":"thread pool-1-thread-1","max_heap_mib":256,"error":"java.lang.OutOfMemoryError: Java heap space","type":"collector_out_of_memory","utc":1794821424643000000}
+{"where":"thread mysql-cj-abandoned-connection-cleanup","max_heap_mib":256,"error":"java.lang.OutOfMemoryError: Java heap space","type":"collector_out_of_memory","utc":1794821424643000000}
+{"exit":78,"memory_mib":768,"peak_job_mib":486.76953125,"type":"collector_job_exit","utc":1794821424718013700}
+{"exit":78,"memory_mib":768,"peak_job_mib":486.76953125,"reason":"out_of_memory","remedy":"raise the collector's Java heap (-Xmx) within its memory limit, or split the source transaction","type":"collector_supervise_stopped","utc":1794821424718013700}
+{"columns":16,"out":"<runs>\\oracle-oversize-1\\intake.properties","type":"schema_intake_config","utc":1794821425862420100,"version":1}
+{"approval_version":1,"memory_mib":2560,"pid":3720,"type":"collector_job_started","utc":1794821425872265200}
+{"ssl_mode":"verify_identity","truststore":"<repo>\\experiments\\vslice\\tls\\oracle-truststore.p12","type":"source_tls","utc":1794821426641000000}
+{"slot":"vs_oversize","start":"24920056","type":"capture_started","utc":1794821429200000000}
+{"where":"thread mysql-cj-abandoned-connection-cleanup","max_heap_mib":1536,"error":"java.lang.OutOfMemoryError: Java heap space","type":"collector_out_of_memory","utc":1794821567179000000}
+{"exit":78,"memory_mib":2560,"peak_job_mib":1812.87109375,"type":"collector_job_exit","utc":1794821567545972300}
+{"exit":78,"memory_mib":2560,"peak_job_mib":1812.87109375,"reason":"out_of_memory","remedy":"raise the collector's Java heap (-Xmx) within its memory limit, or split the source transaction","type":"collector_supervise_stopped","utc":1794821567545972300}

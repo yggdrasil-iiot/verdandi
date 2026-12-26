@@ -1,0 +1,24 @@
+{
+  "engine": "oracle",
+  "state_dir": "<rehearsal7>/oracle/state",
+  "secrets_file": "<rehearsal7>/oracle/secrets.json",
+  "java": "C:/Program Files/Java/jdk-25.0.2/bin/java.exe",
+  "collector_config": "<rehearsal7>/oracle/collector.properties",
+  "slot": "verdandi_pilot_oracle",
+  "approver": "pilot",
+  "tables": [
+    "VERDANDIMES.LOT",
+    "VERDANDIMES.INSPECTION",
+    "VERDANDIMES.DEFECT"
+  ],
+  "source_budget_rows_per_s": 20000,
+  "reconcile": {
+    "enabled": true,
+    "chunk_rows": 5000,
+    "gap_ms": 200
+  },
+  "log_keep": 5,
+  "controller": {
+    "listen": "127.0.0.1:58202"
+  }
+}

@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+experiments/archive/** -text
+docs/original/** -text
+src/testdata/bifrost-release/** -text
+src/testdata/bifrost-metric-release/** -text
+src/testdata/metric-plans/** -text
+src/testdata/bifrost-signed-head/** -text
+src/testdata/duckdb-plans/** -text
+src/testdata/odcs/** -text

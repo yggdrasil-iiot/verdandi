@@ -1,0 +1,35 @@
+﻿## 2026-11-17T04:34:48Z verdandi.ps1 check
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58102 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal5>/pg/state
+## exit 0 after 1.7 s
+## 2026-11-17T04:34:49Z verdandi.ps1 approve
+{"approver":"pilot","engine":"postgres","fences_lifted":0,"fingerprint":"49c008964cc09bb7309fe125599f7c4164f85bdc8b67daa752a73ec1ebe01997","head":"5/D4D3378","source":"127.0.0.1:58110/verdandimes","tables":["public.defect","public.inspection","public.lot"],"type":"schema_approved","unapproved_published":1,"utc":1794890090856471200,"version":1,"wal_head":"5/D4D3378"}
+ok    approval recorded in <rehearsal5>\pg\state\catalog.sqlite
+## exit 0 after 0.9 s
+## 2026-11-17T04:34:51Z verdandi.ps1 start
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58102 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal5>/pg/state
+ok    controller PID 10412
+ok    collector PID 30388 (capture_started)
+ok    reconciler PID 23412
+ok    started; logs in <rehearsal5>\pg\state\logs
+## exit 0 after 162.8 s
+## 2026-11-17T04:37:34Z verdandi.ps1 start
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+FAIL  port 58102 is in use by PID 10412
+## exit 1 after 1.1 s
+## 2026-11-17T04:37:35Z verdandi.ps1 stop
+ok    unrecorded verdandi-fanout.exe PID 10412 stopped
+ok    unrecorded verdandi-fanout.exe PID 30388 stopped
+ok    unrecorded java.exe PID 7108 stopped
+ok    unrecorded verdandi-cdc.exe PID 23412 stopped
+## exit 0 after 1.7 s

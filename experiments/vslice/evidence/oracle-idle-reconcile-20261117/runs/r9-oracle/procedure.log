@@ -1,0 +1,61 @@
+## 2026-11-17T07:38:25Z verdandi.ps1 check
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58202 free
+WARN  secrets_file can be read by NT AUTHORITY\Authenticated Users, BUILTIN\Users; limit it to the operator, e.g. icacls <file> /inheritance:r /grant:r <user>:F
+ok    collector_config tables match (3)
+FAIL  collector_config: ssl_truststore must be an absolute path (the copy is written under state_dir)
+## exit 1 after 1.4 s
+## 2026-11-17T07:38:27Z verdandi.ps1 approve
+{"approver":"pilot","engine":"oracle","fences_lifted":0,"fingerprint":"eda03a24ae407550fd676374e1667eabd78edeab4a6bd5040029eafa0a2f6eb9","head":"25585059","source":"127.0.0.1:58240/FREEPDB1","tables":["VERDANDIMES.DEFECT","VERDANDIMES.INSPECTION","VERDANDIMES.LOT"],"type":"schema_approved","unapproved_readable":1,"utc":1794901109861756400,"version":1}
+ok    approval recorded in <rehearsal9>\oracle\state\catalog.sqlite
+## exit 0 after 2.3 s
+## 2026-11-17T07:38:36Z verdandi.ps1 check
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58202 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal9>\oracle\state
+## exit 0 after 1.1 s
+## 2026-11-17T07:38:42Z verdandi.ps1 start
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58202 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal9>\oracle\state
+ok    controller PID 10116
+FAIL  collector stopped before capture_started; see <rehearsal9>\oracle\state\logs\collector.out.log and <rehearsal9>\oracle\state\logs\collector.err.log
+start failed: stopping the components this start launched
+ok    controller PID 10116 stopped
+## exit 1 after 14.3 s
+## 2026-11-17T07:39:05Z verdandi.ps1 start
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58202 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal9>\oracle\state
+ok    controller PID 23592
+FAIL  collector stopped before capture_started; see <rehearsal9>\oracle\state\logs\collector.out.log and <rehearsal9>\oracle\state\logs\collector.err.log
+start failed: stopping the components this start launched
+ok    controller PID 23592 stopped
+## exit 1 after 14.2 s
+## 2026-11-17T07:39:26Z verdandi.ps1 start
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58202 free
+ok    secrets_file readable by the current user, SYSTEM and Administrators only
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal9>\oracle\state
+ok    controller PID 30636
+ok    collector PID 22764 (capture_started)
+ok    reconciler PID 28684
+ok    started; logs in <rehearsal9>\oracle\state\logs
+## exit 0 after 113.5 s
+## 2026-11-17T08:44:29Z verdandi.ps1 stop
+ok    reconciler PID 28684 stopped
+ok    collector PID 22764 stopped
+ok    controller PID 30636 stopped
+## exit 0 after 1.8 s

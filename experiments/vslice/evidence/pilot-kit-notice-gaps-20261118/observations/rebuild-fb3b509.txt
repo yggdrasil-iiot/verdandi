@@ -1,0 +1,32 @@
+# Kit rebuilt from fb3b509 after the second review of PR #97 (tools/package.ps1 output, last lines)
+THIRD-PARTY.txt: 166 jars, 29 Go modules, 2 native files; licenses/: 142 files
+kit: <dist>\verdandi-0.1.0-pilot.fb3b509-windows-amd64.zip
+sha256: 5c9118ab0a6928b80ce268faec8ec07a2a9ec81ec92f0a8b4ba47d50367ae799
+files: 340
+
+# scripts/check.py on the rebuilt kit
+ok    166 jars in collector/lib
+ok    no Linux-only netty-transport-native-epoll jar
+ok    no MySQL Connector/J
+ok    THIRD-PARTY.txt has one entry per jar (166)
+ok    THIRD-PARTY.txt has one entry per Go module (29)
+ok    entries for duckdb.exe and sqlite3.dll
+ok    142 texts referenced, all in the kit
+ok    142 files under licenses/, all referenced
+ok    licenses/* texts equal to pilot/third-party/texts/
+ok    licenses/jars/ files equal to the entries inside their jars
+ok    zstd-jni entry has the copyright line of its project
+ok    javassist entry refers to the MPL-1.1 text in the kit
+ok    MANIFEST.json lists every other file (340)
+ok    MANIFEST.json hashes match
+kit verdandi-0.1.0-pilot.fb3b509-windows-amd64.zip sha256 5c9118ab0a6928b80ce268faec8ec07a2a9ec81ec92f0a8b4ba47d50367ae799
+ALL OK
+exit 0
+
+# Kit fb3b509 compared with kit 9bfd18f (files whose MANIFEST.json hash differs), then the THIRD-PARTY.txt diff
+different files: THIRD-PARTY.txt
+--- 9bfd18f
++++ fb3b509
+@@ -1224 +1224 @@
+-  note: Copyright line from the LICENSE of its project (https://github.com/luben/zstd-jni/blob/v1.5.0-2/LICENSE). Its Windows native library defines the Zstandard functions itself (the Zstandard library is compiled in); the copyright notice of the Zstandard project is not included.
++  note: Copyright line from the LICENSE of its project (https://github.com/luben/zstd-jni/blob/v1.5.0-2/LICENSE). Its Windows amd64 native library defines the Zstandard functions itself (the Zstandard library is compiled in); the copyright notice of the Zstandard project is not included.

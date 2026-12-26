@@ -1,0 +1,73 @@
+{
+ "thread": {
+  "exit": 78,
+  "want": 78,
+  "events": [
+   "collector_out_of_memory"
+  ],
+  "where": "thread filler",
+  "seconds": 0.5,
+  "ok": true
+ },
+ "engine": {
+  "exit": 78,
+  "want": 78,
+  "events": [
+   "collector_out_of_memory"
+  ],
+  "where": "engine",
+  "seconds": 0.5,
+  "ok": true
+ },
+ "message": {
+  "exit": 78,
+  "want": 78,
+  "events": [
+   "collector_out_of_memory"
+  ],
+  "where": "engine",
+  "seconds": 0.6,
+  "ok": true
+ },
+ "other": {
+  "exit": 1,
+  "want": 1,
+  "events": [],
+  "where": null,
+  "seconds": 0.6,
+  "ok": true
+ },
+ "plain": {
+  "exit": 0,
+  "want": 0,
+  "events": [],
+  "where": null,
+  "seconds": 1.0,
+  "ok": true
+ },
+ "cycle": {
+  "exit": 1,
+  "want": 1,
+  "events": [],
+  "where": null,
+  "seconds": 0.7,
+  "ok": true
+ },
+ "blocked": {
+  "exit": 78,
+  "want": 78,
+  "events": [],
+  "where": null,
+  "seconds": 2.8,
+  "ok": true
+ },
+ "callback": {
+  "exit": 78,
+  "want": 78,
+  "events": [],
+  "where": null,
+  "seconds": 10.7,
+  "ok": true
+ },
+ "pass": true
+}

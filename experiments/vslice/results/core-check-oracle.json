@@ -1,0 +1,290 @@
+{
+ "date": "2026-11-13",
+ "engine": "oraclemes",
+ "parts": [
+  "unit",
+  "budget",
+  "cut",
+  "recovery",
+  "inventory"
+ ],
+ "seconds": {
+  "inventory": 811.0,
+  "unit": "reused",
+  "budget": "reused",
+  "cut": "reused",
+  "recovery": "reused"
+ },
+ "promises": {
+  "1": {
+   "promise": "소비자는 원천에 추가 작업을 유발하지 않는다",
+   "checks": [
+    {
+     "part": "recovery",
+     "check": "C1_no_table_reads_by_verdandi",
+     "ok": true
+    },
+    {
+     "part": "recovery",
+     "check": "C1_no_new_connections",
+     "ok": true
+    },
+    {
+     "part": "recovery",
+     "check": "C1_one_replication_connection",
+     "ok": true
+    },
+    {
+     "part": "recovery",
+     "check": "C1_same_sources_for_1_3_6",
+     "ok": true
+    },
+    {
+     "part": "recovery",
+     "check": "C1_consumers_ok",
+     "ok": true
+    }
+   ],
+   "verdict": true
+  },
+  "2": {
+   "promise": "모든 원천 읽기는 강제되는 예산 하에서 수행된다",
+   "checks": [
+    {
+     "part": "budget",
+     "check": "N_refused_without_slot",
+     "ok": true
+    },
+    {
+     "part": "budget",
+     "check": "L_within_budget",
+     "ok": true
+    },
+    {
+     "part": "budget",
+     "check": "C_controller_rate",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "reconciler_granted_controller_budget",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "reconciler_pass_within_budget",
+     "ok": true
+    },
+    {
+     "part": "unit",
+     "check": "go_test",
+     "ok": true
+    }
+   ],
+   "verdict": true
+  },
+  "3": {
+   "promise": "원천 읽기 허가는 연산 모드와 분리된 계약이다",
+   "checks": [
+    {
+     "part": "budget",
+     "check": "C_waited_for_lease",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "snapshot_granted_before_stream",
+     "ok": true
+    },
+    {
+     "part": "unit",
+     "check": "go_test",
+     "ok": true
+    }
+   ],
+   "verdict": true
+  },
+  "4": {
+   "promise": "실패는 항상 가시적이다",
+   "checks": [
+    {
+     "part": "cut",
+     "check": "pass",
+     "ok": true
+    },
+    {
+     "part": "recovery",
+     "check": "C2_newer_refused",
+     "ok": true
+    },
+    {
+     "part": "recovery",
+     "check": "C2_older_snapshot_refused",
+     "ok": true
+    },
+    {
+     "part": "recovery",
+     "check": "C3_sink_equal_after_kills",
+     "ok": true
+    },
+    {
+     "part": "recovery",
+     "check": "C3_one_snapshot_only",
+     "ok": true
+    }
+   ],
+   "verdict": true
+  },
+  "5": {
+   "promise": "중단·철수 시 제한된 시간 안에 원천 작업과 자원을 해제한다",
+   "checks": [
+    {
+     "part": "inventory",
+     "check": "stop_reconciler_sessions_10s",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "stop_reconciler_lease_free_15s",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "stop_collector_sessions_30s",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "stop_controller_sessions_10s",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "stop_no_source_work_after",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "withdrawal_steps_succeeded",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "withdrawal_nothing_left",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "restored",
+     "ok": true
+    }
+   ],
+   "verdict": true
+  },
+  "6": {
+   "promise": "실행 결과로부터 원천 작업 목록을 생성한다",
+   "checks": [
+    {
+     "part": "inventory",
+     "check": "inventory_three_accounts_only",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "inventory_no_write_statement",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "inventory_reads_approved_tables_only",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "inventory_monitor_reads_no_table",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "inventory_no_owned_objects",
+     "ok": true
+    },
+    {
+     "part": "inventory",
+     "check": "inventory_one_logminer_session",
+     "ok": true
+    }
+   ],
+   "verdict": true
+  },
+  "7": {
+   "promise": "예산을 낮추면 원천 교란이 감소한다 (부분: 원천 읽기 속도만, 지연시간은 단계 4)",
+   "checks": [
+    {
+     "part": "budget",
+     "check": "peak_order_U_L_C",
+     "ok": true
+    }
+   ],
+   "verdict": true
+  }
+ },
+ "part_checks": {
+  "inventory": {
+   "inventory_three_accounts_only": true,
+   "inventory_no_write_statement": true,
+   "inventory_temp_writes_logminer_only": true,
+   "inventory_reads_approved_tables_only": true,
+   "inventory_monitor_reads_no_table": true,
+   "inventory_logminer_by_capture_only": true,
+   "inventory_one_logminer_session": true,
+   "inventory_no_owned_objects": true,
+   "snapshot_granted_before_stream": true,
+   "reconciler_granted_controller_budget": true,
+   "reconciler_pass_within_budget": true,
+   "reconciler_no_divergence": true,
+   "stop_reconciler_sessions_10s": true,
+   "stop_reconciler_lease_free_15s": true,
+   "stop_collector_sessions_30s": true,
+   "stop_controller_sessions_10s": true,
+   "stop_no_source_work_after": true,
+   "withdrawal_steps_succeeded": true,
+   "withdrawal_nothing_left": true,
+   "restored": true,
+   "pass": true
+  },
+  "unit": {
+   "go_test": true,
+   "pass": true
+  },
+  "budget": {
+   "N_refused_without_slot": true,
+   "L_within_budget": true,
+   "C_waited_for_lease": true,
+   "C_controller_rate": true,
+   "peak_order_U_L_C": true
+  },
+  "cut": {
+   "pass": true
+  },
+  "recovery": {
+   "C1_no_table_reads_by_verdandi": true,
+   "C1_no_new_connections": true,
+   "C1_one_replication_connection": true,
+   "C1_same_sources_for_1_3_6": true,
+   "C1_consumers_ok": true,
+   "C2_offline_consumer_succeeded": true,
+   "C2_newer_refused": true,
+   "C2_older_snapshot_refused": true,
+   "C3_sink_equal_after_kills": true,
+   "C3_one_snapshot_only": true,
+   "C3_no_table_reads_after_initial_sync": true,
+   "C3_worker_kill_published_once": true,
+   "C3_controller_kill_published_once": true,
+   "reconciliation": true,
+   "C3_each_task_published_once": true,
+   "pass": true
+  }
+ },
+ "pass": true
+}

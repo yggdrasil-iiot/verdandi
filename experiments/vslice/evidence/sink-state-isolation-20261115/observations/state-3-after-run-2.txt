@@ -1,0 +1,144 @@
+### date 2026-11-14T19:00:05Z
+### container
+started=2026-11-14T18:12:43.215875148Z restarts=0 mem_limit=536870912 cpus=1000000000 image=postgres:16
+### docker stats
+verdandi-prot-oracle-tcps 0.00% 18.43MiB / 15.62GiB 0B / 0B
+verdandi-cdc-mssql 2.99% 1.798GiB / 2.5GiB 0B / 0B
+verdandi-cdc-mysql-replica 0.43% 728.6MiB / 768MiB 0B / 0B
+verdandi-cdc-mysql 0.39% 742.5MiB / 768MiB 0B / 0B
+verdandi-prot-oracle 1.69% 2.603GiB / 3GiB 0B / 0B
+verdandi-cdc-sink 0.49% 215.6MiB / 512MiB 0B / 0B
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB 0B / 0B
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB 0B / 0B
+### running containers
+verdandi-prot-oracle-tcps Up 39 hours
+verdandi-cdc-mssql Up 44 hours
+verdandi-cdc-mysql-replica Up 46 hours
+verdandi-cdc-mysql Up 14 hours
+verdandi-prot-oracle Up 28 hours
+verdandi-cdc-sink Up 47 minutes
+verdandi-cdc-standby Up 45 hours
+verdandi-cdc-primary Up 45 hours
+### docker info
+ncpu=18 mem=16771829760 driver=overlay2 kernel=5.15.146.1-microsoft-standard-WSL2
+### docker system df
+TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE
+Images          31        15        18.3GB    4.801GB (26%)
+Containers      32        8         27.84GB   12.08GB (43%)
+Local Volumes   340       22        25.14GB   3.029GB (12%)
+Build Cache     10        0         0B        0B
+### volume df
+df: 'C:/Program Files/Git/var/lib/postgresql/data': No such file or directory
+### meminfo
+MemTotal:       16378740 kB
+MemFree:          347840 kB
+MemAvailable:    8871384 kB
+Buffers:         1359604 kB
+Cached:          8955784 kB
+### SELECT name, setting, unit FROM pg_settings WHERE name IN ('shared_buffers','work_mem','maintenance_work_mem','effective_cache_size','max_wal_size','checkpoint_timeout','synchronous_commit','fsync','wal_level','autovacuum')
+autovacuum|on|
+checkpoint_timeout|300|s
+effective_cache_size|524288|8kB
+fsync|on|
+maintenance_work_mem|65536|kB
+max_wal_size|1024|MB
+shared_buffers|16384|8kB
+synchronous_commit|on|
+wal_level|replica|
+work_mem|4096|kB
+
+### SELECT datname, pg_database_size(datname) FROM pg_database ORDER BY 2 DESC
+verdandivs|2875218967
+verdandivs_oracle|1686699031
+verdandivs_mysql|1578368023
+verdandivs_mssql|1524038679
+verdandisink|335920151
+verdandisink_mysql|28867607
+dbzsmoke|27409431
+verdandisink_oracle|19602455
+verdandisink_mssql|13204503
+postgres|7699479
+template1|7553551
+template0|7537167
+
+### SELECT count(*), pg_size_pretty(sum(size)) FROM pg_ls_waldir()
+64|1024 MB
+
+### SELECT * FROM pg_stat_bgwriter
+534|533|59809028|49938|1586668|6239259|51702|78737728|0|462797172|2026-11-11 14:39:00.748267+00
+
+### SELECT * FROM pg_stat_checkpointer
+ERROR:  relation "pg_stat_checkpointer" does not exist
+LINE 1: SELECT * FROM pg_stat_checkpointer
+                      ^
+
+### SELECT datname, xact_commit, blks_read, blks_hit, tup_inserted, tup_deleted, temp_bytes, stats_reset FROM pg_stat_database WHERE datname LIKE 'verdandi%'
+verdandisink|332|3154|12600|0|0|0|
+verdandisink_mssql|320|3096|11410|0|0|0|
+verdandisink_oracle|3469|31841|105025|0|0|0|
+verdandisink_mysql|320|3054|11452|0|0|0|
+verdandivs|374561|157823198|1867072385|122860371|19356|48016336742|
+verdandivs_mysql|409230|245759752|2650445040|117738851|30561|39304932508|
+verdandivs_oracle|482002|173637105|2730069643|155651844|38216|43890991671|
+verdandivs_mssql|54548|74588692|1347104784|32112631|6460|9147594171|
+
+### SELECT relname, pg_total_relation_size(oid) FROM pg_class WHERE relname IN ('pg_class','pg_attribute','pg_depend','pg_type','pg_index','pg_statistic') ORDER BY 1
+pg_attribute|1040384
+pg_class|270336
+pg_depend|417792
+pg_index|106496
+pg_statistic|524288
+pg_type|245760
+
+### SELECT relname, n_live_tup, n_dead_tup, last_autovacuum FROM pg_stat_sys_tables WHERE relname IN ('pg_class','pg_attribute','pg_depend','pg_type') ORDER BY 1
+pg_attribute|3418|48|2026-11-14 18:37:55.641459+00
+pg_class|462|70|2026-11-14 18:13:55.323354+00
+pg_depend|1824|156|2026-11-14 18:13:55.328508+00
+pg_type|653|54|2026-11-14 17:04:38.477527+00
+
+### SELECT relname, pg_total_relation_size(relid), n_live_tup, n_dead_tup FROM pg_stat_user_tables ORDER BY 2 DESC LIMIT 12
+raw_changes|914726912|2235222|0
+state_rows|763052032|1117586|0
+sink_cursor|65536|1|44
+sink_reconcile_progress|65536|1|51
+sink_coverage|32768|2|0
+sink_reconcile_tables|32768|3|3
+sink_resync_request|32768|1|1
+sink_reconcile|32768|9|0
+sink_approval|32768|1|2
+sink_audit|16384|0|0
+sink_txns|16384|0|0
+
+### SELECT age(datfrozenxid) FROM pg_database WHERE datname = current_database()
+2679264
+
+### SELECT relname, pg_total_relation_size(oid) FROM pg_class WHERE relname IN ('pg_class','pg_attribute','pg_depend','pg_type','pg_index','pg_statistic') ORDER BY 1
+pg_attribute|983040
+pg_class|270336
+pg_depend|434176
+pg_index|106496
+pg_statistic|458752
+pg_type|245760
+
+### SELECT relname, n_live_tup, n_dead_tup, last_autovacuum FROM pg_stat_sys_tables WHERE relname IN ('pg_class','pg_attribute','pg_depend','pg_type') ORDER BY 1
+pg_attribute|3418|328|2026-11-14 15:23:13.955707+00
+pg_class|462|118|2026-11-14 14:46:13.502708+00
+pg_depend|1824|399|2026-11-14 14:32:13.410703+00
+pg_type|653|102|2026-11-14 11:50:11.466049+00
+
+### SELECT relname, pg_total_relation_size(relid), n_live_tup, n_dead_tup FROM pg_stat_user_tables ORDER BY 2 DESC LIMIT 12
+raw_changes|794591232|1960469|0
+state_rows|774995968|977077|0
+sink_reconcile_progress|65536|1|0
+sink_reconcile_tables|32768|3|4
+sink_coverage|32768|2|0
+sink_resync_request|32768|1|1
+sink_reconcile|32768|12|0
+sink_cursor|32768|1|0
+sink_approval|32768|1|1
+sink_audit|16384|0|0
+sink_txns|16384|0|0
+
+### SELECT age(datfrozenxid) FROM pg_database WHERE datname = current_database()
+2679264
+

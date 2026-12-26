@@ -1,0 +1,16 @@
+## 2026-11-17T13:39:01Z verdandi.ps1 check
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58102 free
+WARN  secrets_file can be read by NT AUTHORITY\Authenticated Users, BUILTIN\Users; limit it to the operator, e.g. icacls <file> /inheritance:r /grant:r <user>:F
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal10>\pg\state
+## exit 0 after 1.1 s
+## 2026-11-17T14:00:34Z verdandi.ps1 check
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+ok    port 58102 free
+WARN  secrets_file can be read by NT AUTHORITY\Authenticated Users, BUILTIN\Users; limit it to the operator, e.g. icacls <file> /inheritance:r /grant:r <user>:F
+ok    collector_config tables match (3)
+ok    state_dir <rehearsal10>\pg\state
+## exit 0 after 1.2 s

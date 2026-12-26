@@ -1,0 +1,54 @@
+{
+  "experiment": "M1",
+  "first_gno_after": 158553,
+  "markers": 35542,
+  "markers_in_binlog": 35541,
+  "mysql_version": "8.4.11",
+  "nodes": {
+    "replica": {
+      "snapshots": 2261,
+      "covered": 1697,
+      "missed_below_g0": 0,
+      "seen_above_g1": 0,
+      "seen_above_g2": 0,
+      "max_visible_gno_over_g1": 0,
+      "undecided": 1586,
+      "undecided_visible": 774,
+      "max_g1_minus_g0": 5,
+      "mean_g1_minus_g0": 0.8297213622291022,
+      "snapshots_not_gno_prefix": 0
+    },
+    "source": {
+      "snapshots": 2493,
+      "covered": 2493,
+      "missed_below_g0": 0,
+      "seen_above_g1": 42,
+      "seen_above_g2": 6,
+      "max_visible_gno_over_g1": 8,
+      "undecided": 4445,
+      "undecided_visible": 2300,
+      "max_g1_minus_g0": 17,
+      "mean_g1_minus_g0": 1.7829923786602486,
+      "snapshots_not_gno_prefix": 0,
+      "violation_examples": [
+        "source t=6.66 id 3442 gno 161996 \u003e G1 161995 visible",
+        "source t=6.66 id 3444 gno 161998 \u003e G1 161995 visible",
+        "source t=6.66 id 3445 gno 161997 \u003e G1 161995 visible",
+        "source t=6.66 id 3453 gno 161999 \u003e G1 161995 visible",
+        "source t=7.61 id 4064 gno 162615 \u003e G1 162614 visible",
+        "source t=7.61 id 4069 gno 162616 \u003e G1 162614 visible",
+        "source t=25.61 id 17183 gno 175739 \u003e G1 175736 visible",
+        "source t=25.61 id 17184 gno 175742 \u003e G1 175736 visible",
+        "source t=25.61 id 17185 gno 175737 \u003e G1 175736 visible",
+        "source t=25.61 id 17186 gno 175741 \u003e G1 175736 visible"
+      ]
+    }
+  },
+  "replica_setting": "4 workers, preserve_commit_order=1, LOGICAL_CLOCK",
+  "rule_holds": false,
+  "seconds": 60,
+  "source_setting": "binlog_order_commits=1, sync_binlog=1, isolation=REPEATABLE-READ",
+  "started_utc": "2026-11-12T16:35:05Z",
+  "write_errors": 0,
+  "writers": 16
+}

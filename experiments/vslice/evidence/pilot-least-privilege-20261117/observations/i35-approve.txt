@@ -1,0 +1,17 @@
+# ledger I-35: schema-approve as the capture account vs rehearsal 4 approvals (administrator account)
+## pg: schema-approve <new catalog> @<capture dsn file: user verdandi_capture> verdandi_mes_pub pilot public.lot,public.inspection,public.defect
+{"approver":"pilot","engine":"postgres","fences_lifted":0,"fingerprint":"49c008964cc09bb7309fe125599f7c4164f85bdc8b67daa752a73ec1ebe01997","head":"5/D4D3678","source":"127.0.0.1:58110/verdandimes","tables":["public.defect","public.inspection","public.lot"],"type":"schema_approved","unapproved_published":1,"utc":1794896298409249100,"version":1,"wal_head":"5/D4D3678"}
+
+exit 0
+approved-table metadata equal to rehearsal 4 (administrator): True
+unapproved_published: capture=1 admin=1
+unapproved_readable: capture=None admin=None
+fingerprint: capture=49c008964cc09bb7309fe125599f7c4164f85bdc8b67daa752a73ec1ebe01997 admin=49c008964cc09bb7309fe125599f7c4164f85bdc8b67daa752a73ec1ebe01997
+## mysql: schema-approve <new catalog> @<capture dsn file: user verdandi_capture> - pilot verdandimes.lot,verdandimes.inspection,verdandimes.defect
+{"approver":"pilot","engine":"mysql","fences_lifted":0,"fingerprint":"41173793b224ed2cf5757b4d7064f11c251caf0bb0a7d79dfc6c64f9c792c085","head":"49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-524417","source":"127.0.0.1:58120/verdandimes","tables":["verdandimes.defect","verdandimes.inspection","verdandimes.lot"],"type":"schema_approved","unapproved_readable":1,"utc":1794896298474306500,"version":1}
+
+exit 0
+approved-table metadata equal to rehearsal 4 (administrator): True
+unapproved_published: capture=0 admin=0
+unapproved_readable: capture=1 admin=4
+fingerprint: capture=41173793b224ed2cf5757b4d7064f11c251caf0bb0a7d79dfc6c64f9c792c085 admin=3ad83de8a3ed81c3203d61cb29d2b3047bf2ecd5120e7b9870f65e7f3a4c7f1b

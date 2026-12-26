@@ -1,0 +1,8 @@
+{"after":"","governor_mode":"PAUSED","rate":20000,"reason":"GRANTED","type":"reconcile_permit_granted","utc":1794891180474530600}
+{"batch":1,"behind":96,"judge_ms":584,"paced_ms":2,"pass":1,"read_ms":25,"rows":5000,"table":"public.defect","type":"reconcile_chunk","utc":1794891181804995900,"via":"quiet","wait_ms":607}
+{"batch":1,"behind":96,"judge_ms":193,"paced_ms":3,"pass":1,"read_ms":20,"rows":5000,"table":"public.defect","type":"reconcile_chunk","utc":1794891182302750100,"via":"quiet","wait_ms":0}
+{"batch":1,"behind":96,"judge_ms":183,"paced_ms":0,"pass":1,"read_ms":17,"rows":5000,"table":"public.defect","type":"reconcile_chunk","utc":1794891182801166500,"via":"quiet","wait_ms":0}
+{"batch":1,"behind":96,"judge_ms":160,"paced_ms":0,"pass":1,"read_ms":20,"rows":5000,"table":"public.defect","type":"reconcile_chunk","utc":1794891183267831300,"via":"quiet","wait_ms":0}
+{"batch":1,"behind":96,"judge_ms":189,"paced_ms":0,"pass":1,"read_ms":22,"rows":5000,"table":"public.defect","type":"reconcile_chunk","utc":1794891183783048100,"via":"quiet","wait_ms":0}
+{"batch":1,"behind":96,"judge_ms":138,"paced_ms":0,"pass":1,"read_ms":28,"rows":5000,"table":"public.defect","type":"reconcile_chunk","utc":1794891184237713000,"via":"quiet","wait_ms":0}
+{"batch":1,"behind":96,"judge_ms":136,"paced_ms":1,"pass":1,"read_ms":26,"rows":5000,"table":"public.defect","type":"reconcile_chunk","utc":1794891184690971200,"via":"quiet","wait_ms":0}

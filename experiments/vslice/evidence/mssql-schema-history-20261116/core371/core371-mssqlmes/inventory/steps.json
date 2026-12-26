@@ -1,0 +1,38 @@
+[
+ {
+  "counts": "lot=144821 inspection=956804 defect=121607 audit=313787 cdc_tables=4 max_lsn=0x0000010800003DC80003",
+  "step": "source",
+  "t": 2.3
+ },
+ {
+  "exit": null,
+  "pass_s": 155.5,
+  "rows": 1226881,
+  "min_pass_s_at_budget": 61.3,
+  "step": "reconciler",
+  "t": 323.4
+ },
+ {
+  "inventory_three_accounts_only": true,
+  "inventory_no_write_statement": true,
+  "inventory_reads_approved_tables_only": true,
+  "inventory_monitor_reads_no_table": true,
+  "inventory_no_reader_state_by_verdandi": true,
+  "inventory_no_owned_objects": true,
+  "snapshot_granted_before_stream": true,
+  "reconciler_granted_controller_budget": true,
+  "reconciler_pass_within_budget": true,
+  "reconciler_no_divergence": true,
+  "stop_reconciler_sessions_10s": true,
+  "stop_reconciler_lease_free_15s": true,
+  "stop_collector_sessions_30s": true,
+  "stop_controller_sessions_10s": true,
+  "stop_no_source_work_after": true,
+  "withdrawal_steps_succeeded": true,
+  "withdrawal_nothing_left": true,
+  "withdrawal_cdc_left_to_dba": true,
+  "restored": true,
+  "step": "result",
+  "t": 464.6
+ }
+]

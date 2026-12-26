@@ -1,0 +1,88 @@
+{"ssl_mode":"disabled","truststore":"","type":"source_tls","utc":1794835287477000000}
+{"running":"1","type":"agent_status","utc":1794835288085000000}
+{"holder":"intake-vs_budget","reason":"initial sync","local_rate":0.0,"type":"snapshot_permit_wait","utc":1794835288363000000}
+{"rate":0.0,"reason":"LOCAL_BUDGET","governor_mode":"","after":"","type":"snapshot_permit_granted","utc":1794835288364000000}
+{"rows":147001,"rate":0.0,"rows_per_s":29366,"type":"snapshot_progress","utc":1794835294770000000}
+{"rows":339001,"rate":0.0,"rows_per_s":38395,"type":"snapshot_progress","utc":1794835299770000000}
+{"rows":534001,"rate":0.0,"rows_per_s":38825,"type":"snapshot_progress","utc":1794835304793000000}
+{"rows":668001,"rate":0.0,"rows_per_s":26564,"type":"snapshot_progress","utc":1794835309837000000}
+{"rows":820001,"rate":0.0,"rows_per_s":30392,"type":"snapshot_progress","utc":1794835314839000000}
+{"rows":937001,"rate":0.0,"rows_per_s":23347,"type":"snapshot_progress","utc":1794835319850000000}
+{"rows":1056880,"rate":0.0,"rows_per_s":23971,"type":"snapshot_progress","utc":1794835324851000000}
+{"rows":1183001,"rate":0.0,"rows_per_s":25132,"type":"snapshot_progress","utc":1794835329869000000}
+{"lsn":"00000104:00012fe0:0003","offset":"{event_serial_no=1, command_id=null, commit_lsn=00000104:00012fe0:0003, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=true}","type":"snapshot_point","utc":1794835330098000000}
+{"state":"INITIAL_SNAPSHOT","point":"0000010400012fe00003","rows":1187036,"tombstoned":0,"reason":"initial sync","type":"resync","utc":1794835383113000000}
+{"holder":"intake-vs_budget","type":"snapshot_permit_released","utc":1794835383114000000}
+{"slot":"vs_budget","start":"00000104:00012fe0:0003","type":"capture_started","utc":1794835383114000000}
+{"proven":"00000104:00012fe0:0003","type":"heartbeat_lsn","utc":1794835383154000000}
+{"ssl_mode":"disabled","truststore":"","type":"source_tls","utc":1794835390712000000}
+{"running":"1","type":"agent_status","utc":1794835391366000000}
+{"holder":"intake-vs_budget","reason":"initial sync","local_rate":10000.0,"type":"snapshot_permit_wait","utc":1794835391822000000}
+{"rate":10000.0,"reason":"LOCAL_BUDGET","governor_mode":"","after":"","type":"snapshot_permit_granted","utc":1794835391822000000}
+{"rows":49575,"rate":10000.0,"rows_per_s":9908,"type":"snapshot_progress","utc":1794835397866000000}
+{"rows":99559,"rate":10000.0,"rows_per_s":9994,"type":"snapshot_progress","utc":1794835402868000000}
+{"rows":149001,"rate":10000.0,"rows_per_s":9835,"type":"snapshot_progress","utc":1794835407895000000}
+{"rows":199001,"rate":10000.0,"rows_per_s":10000,"type":"snapshot_progress","utc":1794835412894000000}
+{"rows":249001,"rate":10000.0,"rows_per_s":9994,"type":"snapshot_progress","utc":1794835417898000000}
+{"rows":298001,"rate":10000.0,"rows_per_s":9776,"type":"snapshot_progress","utc":1794835422911000000}
+{"rows":348192,"rate":10000.0,"rows_per_s":10030,"type":"snapshot_progress","utc":1794835427915000000}
+{"rows":397372,"rate":10000.0,"rows_per_s":9827,"type":"snapshot_progress","utc":1794835432920000000}
+{"rows":446508,"rate":10000.0,"rows_per_s":9819,"type":"snapshot_progress","utc":1794835437924000000}
+{"rows":496543,"rate":10000.0,"rows_per_s":10007,"type":"snapshot_progress","utc":1794835442923000000}
+{"rows":546522,"rate":10000.0,"rows_per_s":9994,"type":"snapshot_progress","utc":1794835447925000000}
+{"rows":596538,"rate":10000.0,"rows_per_s":10001,"type":"snapshot_progress","utc":1794835452926000000}
+{"rows":646562,"rate":10000.0,"rows_per_s":10001,"type":"snapshot_progress","utc":1794835457928000000}
+{"rows":696208,"rate":10000.0,"rows_per_s":9920,"type":"snapshot_progress","utc":1794835462933000000}
+{"rows":746234,"rate":10000.0,"rows_per_s":9998,"type":"snapshot_progress","utc":1794835467937000000}
+{"rows":796288,"rate":10000.0,"rows_per_s":10000,"type":"snapshot_progress","utc":1794835472942000000}
+{"rows":846336,"rate":10000.0,"rows_per_s":10002,"type":"snapshot_progress","utc":1794835477946000000}
+{"rows":896367,"rate":10000.0,"rows_per_s":10000,"type":"snapshot_progress","utc":1794835482949000000}
+{"rows":946417,"rate":10000.0,"rows_per_s":9999,"type":"snapshot_progress","utc":1794835487955000000}
+{"rows":996474,"rate":10000.0,"rows_per_s":10001,"type":"snapshot_progress","utc":1794835492960000000}
+{"rows":1046524,"rate":10000.0,"rows_per_s":9999,"type":"snapshot_progress","utc":1794835497966000000}
+{"rows":1096506,"rate":10000.0,"rows_per_s":9992,"type":"snapshot_progress","utc":1794835502968000000}
+{"rows":1146521,"rate":10000.0,"rows_per_s":10002,"type":"snapshot_progress","utc":1794835507969000000}
+{"lsn":"00000104:00012fe0:0003","offset":"{event_serial_no=1, command_id=null, commit_lsn=00000104:00012fe0:0003, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=true}","type":"snapshot_point","utc":1794835512083000000}
+{"state":"INITIAL_SNAPSHOT","point":"0000010400012fe00003","rows":1187036,"tombstoned":0,"reason":"initial sync","type":"resync","utc":1794835536821000000}
+{"holder":"intake-vs_budget","type":"snapshot_permit_released","utc":1794835536821000000}
+{"slot":"vs_budget","start":"00000104:00012fe0:0003","type":"capture_started","utc":1794835536821000000}
+{"proven":"00000104:00013910:0003","type":"heartbeat_lsn","utc":1794835536849000000}
+{"ssl_mode":"disabled","truststore":"","type":"source_tls","utc":1794835549873000000}
+{"running":"1","type":"agent_status","utc":1794835550283000000}
+{"holder":"intake-vs_budget","reason":"initial sync","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794835550592000000}
+{"reason":"SOURCE_READ_BUSY","governor_mode":"NORMAL","type":"snapshot_permit_denied","utc":1794835550689000000}
+{"rate":8000.0,"reason":"GRANTED","governor_mode":"NORMAL","after":"SOURCE_READ_BUSY","type":"snapshot_permit_granted","utc":1794835576815000000}
+{"rows":40199,"rate":8000.0,"rows_per_s":8035,"type":"snapshot_progress","utc":1794835582442000000}
+{"rows":80242,"rate":8000.0,"rows_per_s":7999,"type":"snapshot_progress","utc":1794835587448000000}
+{"rows":120264,"rate":8000.0,"rows_per_s":8004,"type":"snapshot_progress","utc":1794835592448000000}
+{"rows":160287,"rate":8000.0,"rows_per_s":7997,"type":"snapshot_progress","utc":1794835597453000000}
+{"rows":200333,"rate":8000.0,"rows_per_s":8000,"type":"snapshot_progress","utc":1794835602459000000}
+{"rows":240341,"rate":8000.0,"rows_per_s":8001,"type":"snapshot_progress","utc":1794835607460000000}
+{"rows":280341,"rate":8000.0,"rows_per_s":8000,"type":"snapshot_progress","utc":1794835612460000000}
+{"rows":320373,"rate":8000.0,"rows_per_s":7999,"type":"snapshot_progress","utc":1794835617464000000}
+{"rows":360423,"rate":8000.0,"rows_per_s":8000,"type":"snapshot_progress","utc":1794835622470000000}
+{"rows":400465,"rate":8000.0,"rows_per_s":8000,"type":"snapshot_progress","utc":1794835627476000000}
+{"rows":440516,"rate":8000.0,"rows_per_s":8001,"type":"snapshot_progress","utc":1794835632481000000}
+{"rows":480525,"rate":8000.0,"rows_per_s":7998,"type":"snapshot_progress","utc":1794835637484000000}
+{"rows":520578,"rate":8000.0,"rows_per_s":8002,"type":"snapshot_progress","utc":1794835642489000000}
+{"rows":560605,"rate":8000.0,"rows_per_s":7999,"type":"snapshot_progress","utc":1794835647493000000}
+{"rows":600638,"rate":8000.0,"rows_per_s":8001,"type":"snapshot_progress","utc":1794835652497000000}
+{"rows":640676,"rate":8000.0,"rows_per_s":7999,"type":"snapshot_progress","utc":1794835657502000000}
+{"rows":680717,"rate":8000.0,"rows_per_s":8000,"type":"snapshot_progress","utc":1794835662507000000}
+{"rows":720736,"rate":8000.0,"rows_per_s":8000,"type":"snapshot_progress","utc":1794835667510000000}
+{"rows":760760,"rate":8000.0,"rows_per_s":8000,"type":"snapshot_progress","utc":1794835672513000000}
+{"rows":800777,"rate":8000.0,"rows_per_s":8002,"type":"snapshot_progress","utc":1794835677514000000}
+{"rows":840804,"rate":8000.0,"rows_per_s":8000,"type":"snapshot_progress","utc":1794835682517000000}
+{"rows":880803,"rate":8000.0,"rows_per_s":8000,"type":"snapshot_progress","utc":1794835687517000000}
+{"rows":920847,"rate":8000.0,"rows_per_s":7999,"type":"snapshot_progress","utc":1794835692523000000}
+{"rows":960896,"rate":8000.0,"rows_per_s":7999,"type":"snapshot_progress","utc":1794835697530000000}
+{"rows":1000932,"rate":8000.0,"rows_per_s":7999,"type":"snapshot_progress","utc":1794835702535000000}
+{"rows":1040941,"rate":8000.0,"rows_per_s":8001,"type":"snapshot_progress","utc":1794835707536000000}
+{"rows":1080978,"rate":8000.0,"rows_per_s":8001,"type":"snapshot_progress","utc":1794835712539000000}
+{"rows":1121001,"rate":8000.0,"rows_per_s":7984,"type":"snapshot_progress","utc":1794835717552000000}
+{"rows":1161001,"rate":8000.0,"rows_per_s":7992,"type":"snapshot_progress","utc":1794835722557000000}
+{"lsn":"00000104:00013910:0003","offset":"{event_serial_no=1, command_id=null, commit_lsn=00000104:00013910:0003, change_lsn=NULL, snapshot=INITIAL, snapshot_completed=true}","type":"snapshot_point","utc":1794835725874000000}
+{"state":"INITIAL_SNAPSHOT","point":"00000104000139100003","rows":1187036,"tombstoned":0,"reason":"initial sync","type":"resync","utc":1794835748929000000}
+{"holder":"intake-vs_budget","type":"snapshot_permit_released","utc":1794835748929000000}
+{"slot":"vs_budget","start":"00000104:00013910:0003","type":"capture_started","utc":1794835748934000000}
+{"proven":"00000104:00013910:0003","type":"heartbeat_lsn","utc":1794835748961000000}

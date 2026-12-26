@@ -1,0 +1,2205 @@
+T 1794703090
+verdandi-prot-oracle-tcps 0.00% 16.9MiB / 15.62GiB
+verdandi-cdc-mssql 4.20% 1.774GiB / 2.5GiB
+verdandi-cdc-mysql-replica 2.73% 728.6MiB / 768MiB
+verdandi-cdc-mysql 3.29% 742.8MiB / 768MiB
+verdandi-prot-oracle 7.76% 2.556GiB / 3GiB
+verdandi-cdc-sink 0.02% 197.1MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 3.22% 249.1MiB / 768MiB
+T 1794703096
+verdandi-prot-oracle-tcps 0.00% 16.9MiB / 15.62GiB
+verdandi-cdc-mssql 4.04% 1.774GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.52% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.51% 742.6MiB / 768MiB
+verdandi-prot-oracle 1.58% 2.556GiB / 3GiB
+verdandi-cdc-sink 0.00% 197.1MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703101
+verdandi-prot-oracle-tcps 0.10% 16.93MiB / 15.62GiB
+verdandi-cdc-mssql 4.11% 1.774GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.48% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.46% 742.6MiB / 768MiB
+verdandi-prot-oracle 11.79% 2.558GiB / 3GiB
+verdandi-cdc-sink 0.01% 197.1MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703107
+verdandi-prot-oracle-tcps 0.00% 16.93MiB / 15.62GiB
+verdandi-cdc-mssql 3.02% 1.775GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.46% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 29.66% 2.553GiB / 3GiB
+verdandi-cdc-sink 0.00% 197.1MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794703113
+verdandi-prot-oracle-tcps 0.00% 16.93MiB / 15.62GiB
+verdandi-cdc-mssql 3.70% 1.775GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.46% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.47% 742.6MiB / 768MiB
+verdandi-prot-oracle 1.20% 2.548GiB / 3GiB
+verdandi-cdc-sink 0.01% 197.1MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703119
+verdandi-prot-oracle-tcps 0.00% 16.93MiB / 15.62GiB
+verdandi-cdc-mssql 4.49% 1.774GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.55% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.56% 742.6MiB / 768MiB
+verdandi-prot-oracle 19.85% 2.55GiB / 3GiB
+verdandi-cdc-sink 0.04% 150.2MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703125
+verdandi-prot-oracle-tcps 0.00% 16.93MiB / 15.62GiB
+verdandi-cdc-mssql 3.85% 1.775GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.47% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.50% 742.6MiB / 768MiB
+verdandi-prot-oracle 1.14% 2.553GiB / 3GiB
+verdandi-cdc-sink 0.02% 150.2MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703131
+verdandi-prot-oracle-tcps 0.00% 16.93MiB / 15.62GiB
+verdandi-cdc-mssql 3.82% 1.775GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.49% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.48% 742.6MiB / 768MiB
+verdandi-prot-oracle 3.46% 2.553GiB / 3GiB
+verdandi-cdc-sink 0.00% 150.2MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703137
+verdandi-prot-oracle-tcps 2.11% 17.77MiB / 15.62GiB
+verdandi-cdc-mssql 4.67% 1.775GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.53% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.54% 742.6MiB / 768MiB
+verdandi-prot-oracle 48.62% 2.579GiB / 3GiB
+verdandi-cdc-sink 0.57% 152.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703143
+verdandi-prot-oracle-tcps 1.22% 19.82MiB / 15.62GiB
+verdandi-cdc-mssql 4.03% 1.775GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.48% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.48% 742.6MiB / 768MiB
+verdandi-prot-oracle 2.59% 2.634GiB / 3GiB
+verdandi-cdc-sink 23.20% 161.5MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.49% 249.2MiB / 768MiB
+T 1794703149
+verdandi-prot-oracle-tcps 1.36% 20.76MiB / 15.62GiB
+verdandi-cdc-mssql 4.24% 1.775GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.51% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.53% 742.6MiB / 768MiB
+verdandi-prot-oracle 2.39% 2.634GiB / 3GiB
+verdandi-cdc-sink 24.13% 162.6MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703155
+verdandi-prot-oracle-tcps 1.79% 20.61MiB / 15.62GiB
+verdandi-cdc-mssql 4.30% 1.776GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.65% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.67% 742.6MiB / 768MiB
+verdandi-prot-oracle 2.88% 2.634GiB / 3GiB
+verdandi-cdc-sink 33.14% 164.1MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703161
+verdandi-prot-oracle-tcps 1.65% 20.33MiB / 15.62GiB
+verdandi-cdc-mssql 4.90% 1.776GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.61% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.57% 742.6MiB / 768MiB
+verdandi-prot-oracle 2.62% 2.634GiB / 3GiB
+verdandi-cdc-sink 28.75% 165.2MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794703167
+verdandi-prot-oracle-tcps 1.45% 20.12MiB / 15.62GiB
+verdandi-cdc-mssql 4.48% 1.776GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.49% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.51% 742.6MiB / 768MiB
+verdandi-prot-oracle 2.73% 2.634GiB / 3GiB
+verdandi-cdc-sink 27.08% 166.7MiB / 512MiB
+verdandi-cdc-standby 0.03% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794703172
+verdandi-prot-oracle-tcps 1.50% 19.17MiB / 15.62GiB
+verdandi-cdc-mssql 3.64% 1.776GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.47% 742.6MiB / 768MiB
+verdandi-prot-oracle 2.63% 2.635GiB / 3GiB
+verdandi-cdc-sink 22.51% 167.8MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703178
+verdandi-prot-oracle-tcps 1.23% 20.94MiB / 15.62GiB
+verdandi-cdc-mssql 3.76% 1.776GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.54% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.49% 742.6MiB / 768MiB
+verdandi-prot-oracle 2.45% 2.629GiB / 3GiB
+verdandi-cdc-sink 23.04% 169.2MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.46% 249.1MiB / 768MiB
+T 1794703184
+verdandi-prot-oracle-tcps 2.20% 20.5MiB / 15.62GiB
+verdandi-cdc-mssql 4.37% 1.776GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.55% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.51% 742.6MiB / 768MiB
+verdandi-prot-oracle 2.58% 2.634GiB / 3GiB
+verdandi-cdc-sink 29.32% 170.6MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703190
+verdandi-prot-oracle-tcps 1.16% 20.64MiB / 15.62GiB
+verdandi-cdc-mssql 3.88% 1.776GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.55% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.53% 742.6MiB / 768MiB
+verdandi-prot-oracle 2.52% 2.634GiB / 3GiB
+verdandi-cdc-sink 22.94% 170.9MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703196
+verdandi-prot-oracle-tcps 0.27% 19.09MiB / 15.62GiB
+verdandi-cdc-mssql 3.78% 1.776GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.57% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.56% 742.6MiB / 768MiB
+verdandi-prot-oracle 9.58% 2.645GiB / 3GiB
+verdandi-cdc-sink 97.67% 182.7MiB / 512MiB
+verdandi-cdc-standby 0.03% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794703202
+verdandi-prot-oracle-tcps 0.44% 19.09MiB / 15.62GiB
+verdandi-cdc-mssql 3.95% 1.776GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.51% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.50% 742.6MiB / 768MiB
+verdandi-prot-oracle 6.98% 2.633GiB / 3GiB
+verdandi-cdc-sink 97.93% 183.2MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.41% 249.1MiB / 768MiB
+T 1794703208
+verdandi-prot-oracle-tcps 0.51% 19.09MiB / 15.62GiB
+verdandi-cdc-mssql 4.40% 1.776GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.54% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.49% 742.6MiB / 768MiB
+verdandi-prot-oracle 36.26% 2.633GiB / 3GiB
+verdandi-cdc-sink 99.56% 183.9MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703214
+verdandi-prot-oracle-tcps 0.14% 19.09MiB / 15.62GiB
+verdandi-cdc-mssql 3.57% 1.776GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.46% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.46% 742.6MiB / 768MiB
+verdandi-prot-oracle 41.33% 2.633GiB / 3GiB
+verdandi-cdc-sink 98.29% 184.3MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703220
+verdandi-prot-oracle-tcps 0.48% 19.09MiB / 15.62GiB
+verdandi-cdc-mssql 4.55% 1.777GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.51% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.45% 742.6MiB / 768MiB
+verdandi-prot-oracle 54.53% 2.633GiB / 3GiB
+verdandi-cdc-sink 95.38% 184.9MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703226
+verdandi-prot-oracle-tcps 0.14% 19.09MiB / 15.62GiB
+verdandi-cdc-mssql 3.53% 1.777GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 14.55% 2.633GiB / 3GiB
+verdandi-cdc-sink 96.14% 185.3MiB / 512MiB
+verdandi-cdc-standby 0.02% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703232
+verdandi-prot-oracle-tcps 0.38% 19.09MiB / 15.62GiB
+verdandi-cdc-mssql 3.21% 1.777GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 47.26% 2.646GiB / 3GiB
+verdandi-cdc-sink 0.24% 177.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794703238
+verdandi-prot-oracle-tcps 0.12% 19.09MiB / 15.62GiB
+verdandi-cdc-mssql 3.08% 1.777GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.38% 742.6MiB / 768MiB
+verdandi-prot-oracle 12.09% 2.646GiB / 3GiB
+verdandi-cdc-sink 0.25% 179.2MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703244
+verdandi-prot-oracle-tcps 0.42% 19.09MiB / 15.62GiB
+verdandi-cdc-mssql 3.21% 1.777GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.43% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 19.63% 2.645GiB / 3GiB
+verdandi-cdc-sink 0.84% 179.1MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703250
+verdandi-prot-oracle-tcps 0.34% 19.09MiB / 15.62GiB
+verdandi-cdc-mssql 3.13% 1.777GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 20.81% 2.645GiB / 3GiB
+verdandi-cdc-sink 0.85% 179.1MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703256
+verdandi-prot-oracle-tcps 0.06% 19.09MiB / 15.62GiB
+verdandi-cdc-mssql 3.07% 1.777GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.41% 742.6MiB / 768MiB
+verdandi-prot-oracle 1.61% 2.645GiB / 3GiB
+verdandi-cdc-sink 0.80% 179.1MiB / 512MiB
+verdandi-cdc-standby 0.03% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794703262
+verdandi-prot-oracle-tcps 0.19% 19.09MiB / 15.62GiB
+verdandi-cdc-mssql 3.45% 1.778GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.46% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.42% 742.6MiB / 768MiB
+verdandi-prot-oracle 16.96% 2.65GiB / 3GiB
+verdandi-cdc-sink 14.93% 182MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.45% 249.2MiB / 768MiB
+T 1794703268
+verdandi-prot-oracle-tcps 0.40% 19.09MiB / 15.62GiB
+verdandi-cdc-mssql 3.42% 1.777GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.39% 742.6MiB / 768MiB
+verdandi-prot-oracle 20.17% 2.65GiB / 3GiB
+verdandi-cdc-sink 32.29% 189.2MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703274
+verdandi-prot-oracle-tcps 0.31% 19.09MiB / 15.62GiB
+verdandi-cdc-mssql 3.60% 1.778GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.45% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 6.67% 2.662GiB / 3GiB
+verdandi-cdc-sink 43.49% 247MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794703279
+verdandi-prot-oracle-tcps 0.39% 19.09MiB / 15.62GiB
+verdandi-cdc-mssql 3.33% 1.778GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 17.40% 2.65GiB / 3GiB
+verdandi-cdc-sink 15.24% 265.7MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703285
+verdandi-prot-oracle-tcps 0.44% 19.09MiB / 15.62GiB
+verdandi-cdc-mssql 3.85% 1.779GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.46% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.45% 742.6MiB / 768MiB
+verdandi-prot-oracle 29.97% 2.651GiB / 3GiB
+verdandi-cdc-sink 71.37% 369.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703291
+verdandi-prot-oracle-tcps 0.36% 19.09MiB / 15.62GiB
+verdandi-cdc-mssql 3.38% 1.779GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.42% 742.6MiB / 768MiB
+verdandi-prot-oracle 17.63% 2.646GiB / 3GiB
+verdandi-cdc-sink 1.91% 363.2MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703297
+verdandi-prot-oracle-tcps 0.34% 19.09MiB / 15.62GiB
+verdandi-cdc-mssql 3.09% 1.779GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.42% 742.6MiB / 768MiB
+verdandi-prot-oracle 2.39% 2.646GiB / 3GiB
+verdandi-cdc-sink 0.71% 336.9MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.44% 249.1MiB / 768MiB
+T 1794703303
+verdandi-prot-oracle-tcps 0.43% 19.24MiB / 15.62GiB
+verdandi-cdc-mssql 3.70% 1.779GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.45% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.46% 742.6MiB / 768MiB
+verdandi-prot-oracle 29.58% 2.646GiB / 3GiB
+verdandi-cdc-sink 10.78% 336.2MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703309
+verdandi-prot-oracle-tcps 0.39% 19.41MiB / 15.62GiB
+verdandi-cdc-mssql 3.19% 1.779GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.45% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.42% 742.6MiB / 768MiB
+verdandi-prot-oracle 26.08% 2.651GiB / 3GiB
+verdandi-cdc-sink 95.64% 340MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703315
+verdandi-prot-oracle-tcps 0.56% 19.04MiB / 15.62GiB
+verdandi-cdc-mssql 2.97% 1.779GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.46% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.42% 742.6MiB / 768MiB
+verdandi-prot-oracle 23.97% 2.651GiB / 3GiB
+verdandi-cdc-sink 62.62% 336.1MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703321
+verdandi-prot-oracle-tcps 0.37% 19.04MiB / 15.62GiB
+verdandi-cdc-mssql 3.54% 1.78GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.40% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 16.69% 2.662GiB / 3GiB
+verdandi-cdc-sink 79.69% 336.1MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703327
+verdandi-prot-oracle-tcps 0.30% 19.04MiB / 15.62GiB
+verdandi-cdc-mssql 3.31% 1.779GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.45% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.42% 742.6MiB / 768MiB
+verdandi-prot-oracle 9.66% 2.654GiB / 3GiB
+verdandi-cdc-sink 88.24% 337.2MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703333
+verdandi-prot-oracle-tcps 0.11% 19.04MiB / 15.62GiB
+verdandi-cdc-mssql 3.62% 1.78GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.46% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 23.56% 2.654GiB / 3GiB
+verdandi-cdc-sink 99.29% 339.8MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703339
+verdandi-prot-oracle-tcps 0.36% 19.04MiB / 15.62GiB
+verdandi-cdc-mssql 3.64% 1.78GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.47% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 24.51% 2.655GiB / 3GiB
+verdandi-cdc-sink 94.85% 350.9MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703345
+verdandi-prot-oracle-tcps 0.33% 19.04MiB / 15.62GiB
+verdandi-cdc-mssql 3.68% 1.78GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.46% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 27.26% 2.655GiB / 3GiB
+verdandi-cdc-sink 99.09% 339.6MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703350
+verdandi-prot-oracle-tcps 0.11% 19.04MiB / 15.62GiB
+verdandi-cdc-mssql 3.70% 1.78GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.41% 742.6MiB / 768MiB
+verdandi-prot-oracle 2.84% 2.655GiB / 3GiB
+verdandi-cdc-sink 97.14% 338.3MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703356
+verdandi-prot-oracle-tcps 0.33% 19.04MiB / 15.62GiB
+verdandi-cdc-mssql 4.58% 1.78GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.41% 742.6MiB / 768MiB
+verdandi-prot-oracle 12.54% 2.655GiB / 3GiB
+verdandi-cdc-sink 61.00% 338MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703362
+verdandi-prot-oracle-tcps 0.41% 19.04MiB / 15.62GiB
+verdandi-cdc-mssql 3.49% 1.78GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.43% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.39% 742.6MiB / 768MiB
+verdandi-prot-oracle 22.01% 2.655GiB / 3GiB
+verdandi-cdc-sink 52.30% 337.6MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703368
+verdandi-prot-oracle-tcps 0.39% 19.04MiB / 15.62GiB
+verdandi-cdc-mssql 3.43% 1.78GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 22.86% 2.655GiB / 3GiB
+verdandi-cdc-sink 96.70% 338MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703374
+verdandi-prot-oracle-tcps 0.10% 19.04MiB / 15.62GiB
+verdandi-cdc-mssql 3.04% 1.781GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.42% 742.6MiB / 768MiB
+verdandi-prot-oracle 4.06% 2.655GiB / 3GiB
+verdandi-cdc-sink 87.38% 350.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703380
+verdandi-prot-oracle-tcps 0.32% 19.04MiB / 15.62GiB
+verdandi-cdc-mssql 3.36% 1.78GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.50% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 22.59% 2.655GiB / 3GiB
+verdandi-cdc-sink 50.06% 338.1MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703386
+verdandi-prot-oracle-tcps 0.36% 19.04MiB / 15.62GiB
+verdandi-cdc-mssql 3.33% 1.78GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 23.12% 2.655GiB / 3GiB
+verdandi-cdc-sink 0.20% 334.7MiB / 512MiB
+verdandi-cdc-standby 0.03% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703392
+verdandi-prot-oracle-tcps 0.24% 19.04MiB / 15.62GiB
+verdandi-cdc-mssql 2.88% 1.781GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.39% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.36% 742.6MiB / 768MiB
+verdandi-prot-oracle 6.47% 2.659GiB / 3GiB
+verdandi-cdc-sink 0.20% 334.6MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703398
+verdandi-prot-oracle-tcps 0.11% 19.04MiB / 15.62GiB
+verdandi-cdc-mssql 3.10% 1.78GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.41% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 28.91% 2.649GiB / 3GiB
+verdandi-cdc-sink 0.23% 334.4MiB / 512MiB
+verdandi-cdc-standby 0.02% 148.3MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794703404
+verdandi-prot-oracle-tcps 0.34% 19.04MiB / 15.62GiB
+verdandi-cdc-mssql 3.57% 1.781GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.39% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.39% 742.6MiB / 768MiB
+verdandi-prot-oracle 19.62% 2.649GiB / 3GiB
+verdandi-cdc-sink 26.89% 338.2MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703410
+verdandi-prot-oracle-tcps 0.33% 19.21MiB / 15.62GiB
+verdandi-cdc-mssql 3.15% 1.781GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.40% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.38% 742.6MiB / 768MiB
+verdandi-prot-oracle 26.70% 2.649GiB / 3GiB
+verdandi-cdc-sink 0.18% 334.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703415
+verdandi-prot-oracle-tcps 0.11% 19.14MiB / 15.62GiB
+verdandi-cdc-mssql 3.19% 1.781GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.39% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.42% 742.6MiB / 768MiB
+verdandi-prot-oracle 11.74% 2.66GiB / 3GiB
+verdandi-cdc-sink 0.24% 334.5MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703421
+verdandi-prot-oracle-tcps 0.37% 19.15MiB / 15.62GiB
+verdandi-cdc-mssql 2.97% 1.781GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.39% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 28.74% 2.649GiB / 3GiB
+verdandi-cdc-sink 0.19% 334.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703427
+verdandi-prot-oracle-tcps 0.26% 19.2MiB / 15.62GiB
+verdandi-cdc-mssql 3.19% 1.781GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.40% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 27.95% 2.666GiB / 3GiB
+verdandi-cdc-sink 0.14% 334.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703433
+verdandi-prot-oracle-tcps 0.25% 19.22MiB / 15.62GiB
+verdandi-cdc-mssql 2.89% 1.781GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.39% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.39% 742.6MiB / 768MiB
+verdandi-prot-oracle 3.40% 2.684GiB / 3GiB
+verdandi-cdc-sink 0.21% 334.5MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703439
+verdandi-prot-oracle-tcps 0.23% 18.32MiB / 15.62GiB
+verdandi-cdc-mssql 3.20% 1.781GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.39% 742.6MiB / 768MiB
+verdandi-prot-oracle 5.26% 2.817GiB / 3GiB
+verdandi-cdc-sink 0.17% 334.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703445
+verdandi-prot-oracle-tcps 0.38% 18.32MiB / 15.62GiB
+verdandi-cdc-mssql 3.22% 1.781GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.39% 742.6MiB / 768MiB
+verdandi-prot-oracle 19.86% 2.793GiB / 3GiB
+verdandi-cdc-sink 0.18% 334.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703451
+verdandi-prot-oracle-tcps 0.34% 18.33MiB / 15.62GiB
+verdandi-cdc-mssql 3.55% 1.781GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 14.91% 2.785GiB / 3GiB
+verdandi-cdc-sink 0.19% 334.6MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703457
+verdandi-prot-oracle-tcps 0.36% 18.33MiB / 15.62GiB
+verdandi-cdc-mssql 3.10% 1.782GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.43% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.41% 742.6MiB / 768MiB
+verdandi-prot-oracle 14.07% 2.78GiB / 3GiB
+verdandi-cdc-sink 0.18% 334.5MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794703463
+verdandi-prot-oracle-tcps 0.34% 18.33MiB / 15.62GiB
+verdandi-cdc-mssql 3.57% 1.782GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.46% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.41% 742.6MiB / 768MiB
+verdandi-prot-oracle 13.91% 2.765GiB / 3GiB
+verdandi-cdc-sink 0.19% 334.3MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703469
+verdandi-prot-oracle-tcps 0.36% 18.33MiB / 15.62GiB
+verdandi-cdc-mssql 3.03% 1.782GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.43% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 14.65% 2.762GiB / 3GiB
+verdandi-cdc-sink 0.19% 334.3MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703475
+verdandi-prot-oracle-tcps 0.25% 18.33MiB / 15.62GiB
+verdandi-cdc-mssql 2.96% 1.782GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.39% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 4.88% 2.762GiB / 3GiB
+verdandi-cdc-sink 0.19% 334.3MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703480
+verdandi-prot-oracle-tcps 0.19% 18.33MiB / 15.62GiB
+verdandi-cdc-mssql 3.30% 1.782GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 8.43% 2.759GiB / 3GiB
+verdandi-cdc-sink 0.14% 334.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703486
+verdandi-prot-oracle-tcps 0.24% 18.33MiB / 15.62GiB
+verdandi-cdc-mssql 3.46% 1.782GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 17.29% 2.759GiB / 3GiB
+verdandi-cdc-sink 0.18% 334.5MiB / 512MiB
+verdandi-cdc-standby 0.02% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794703492
+verdandi-prot-oracle-tcps 0.37% 18.33MiB / 15.62GiB
+verdandi-cdc-mssql 3.35% 1.782GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.43% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 18.61% 2.763GiB / 3GiB
+verdandi-cdc-sink 0.23% 334.5MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703498
+verdandi-prot-oracle-tcps 0.39% 18.33MiB / 15.62GiB
+verdandi-cdc-mssql 3.42% 1.783GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.45% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 19.82% 2.761GiB / 3GiB
+verdandi-cdc-sink 24.69% 334.5MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703504
+verdandi-prot-oracle-tcps 0.36% 18.33MiB / 15.62GiB
+verdandi-cdc-mssql 3.10% 1.783GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.42% 742.6MiB / 768MiB
+verdandi-prot-oracle 22.05% 2.764GiB / 3GiB
+verdandi-cdc-sink 0.18% 334.5MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703510
+verdandi-prot-oracle-tcps 0.37% 18.34MiB / 15.62GiB
+verdandi-cdc-mssql 3.86% 1.783GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.39% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.39% 742.6MiB / 768MiB
+verdandi-prot-oracle 23.85% 2.763GiB / 3GiB
+verdandi-cdc-sink 2.47% 334.2MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703516
+verdandi-prot-oracle-tcps 0.32% 18.36MiB / 15.62GiB
+verdandi-cdc-mssql 3.25% 1.783GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 21.74% 2.764GiB / 3GiB
+verdandi-cdc-sink 7.69% 334.1MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.3MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703522
+verdandi-prot-oracle-tcps 0.31% 18.38MiB / 15.62GiB
+verdandi-cdc-mssql 4.02% 1.783GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.46% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 22.39% 2.764GiB / 3GiB
+verdandi-cdc-sink 4.67% 334MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703528
+verdandi-prot-oracle-tcps 0.37% 18.38MiB / 15.62GiB
+verdandi-cdc-mssql 3.15% 1.783GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.47% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 25.03% 2.764GiB / 3GiB
+verdandi-cdc-sink 8.19% 333.8MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794703534
+verdandi-prot-oracle-tcps 0.32% 18.56MiB / 15.62GiB
+verdandi-cdc-mssql 3.29% 1.783GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.46% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.42% 742.6MiB / 768MiB
+verdandi-prot-oracle 26.14% 2.764GiB / 3GiB
+verdandi-cdc-sink 0.71% 333.5MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703540
+verdandi-prot-oracle-tcps 0.34% 18.49MiB / 15.62GiB
+verdandi-cdc-mssql 3.10% 1.783GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.45% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 25.77% 2.699GiB / 3GiB
+verdandi-cdc-sink 0.21% 333MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703545
+verdandi-prot-oracle-tcps 0.56% 18.5MiB / 15.62GiB
+verdandi-cdc-mssql 3.53% 1.783GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.43% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 19.75% 2.699GiB / 3GiB
+verdandi-cdc-sink 94.57% 336.3MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703551
+verdandi-prot-oracle-tcps 0.38% 18.54MiB / 15.62GiB
+verdandi-cdc-mssql 3.49% 1.783GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.45% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 18.19% 2.699GiB / 3GiB
+verdandi-cdc-sink 93.67% 348.5MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703557
+verdandi-prot-oracle-tcps 0.34% 18.46MiB / 15.62GiB
+verdandi-cdc-mssql 2.90% 1.783GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.42% 742.6MiB / 768MiB
+verdandi-prot-oracle 18.12% 2.7GiB / 3GiB
+verdandi-cdc-sink 4.02% 337.8MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.02% 249.1MiB / 768MiB
+T 1794703563
+verdandi-prot-oracle-tcps 0.39% 18.48MiB / 15.62GiB
+verdandi-cdc-mssql 2.97% 1.783GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.41% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 17.79% 2.695GiB / 3GiB
+verdandi-cdc-sink 0.17% 337.9MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703569
+verdandi-prot-oracle-tcps 0.37% 18.5MiB / 15.62GiB
+verdandi-cdc-mssql 2.86% 1.783GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.40% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 13.19% 2.695GiB / 3GiB
+verdandi-cdc-sink 0.16% 336.5MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794703575
+verdandi-prot-oracle-tcps 0.39% 18.66MiB / 15.62GiB
+verdandi-cdc-mssql 3.15% 1.783GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.40% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.39% 742.6MiB / 768MiB
+verdandi-prot-oracle 20.95% 2.696GiB / 3GiB
+verdandi-cdc-sink 0.16% 336.3MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703581
+verdandi-prot-oracle-tcps 0.35% 18.59MiB / 15.62GiB
+verdandi-cdc-mssql 7.55% 1.786GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.43% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.46% 742.6MiB / 768MiB
+verdandi-prot-oracle 12.43% 2.706GiB / 3GiB
+verdandi-cdc-sink 0.13% 336.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703587
+verdandi-prot-oracle-tcps 0.24% 18.73MiB / 15.62GiB
+verdandi-cdc-mssql 3.01% 1.786GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.38% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 9.02% 2.695GiB / 3GiB
+verdandi-cdc-sink 0.17% 336.1MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703593
+verdandi-prot-oracle-tcps 0.32% 18.62MiB / 15.62GiB
+verdandi-cdc-mssql 2.71% 1.786GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.38% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.41% 742.6MiB / 768MiB
+verdandi-prot-oracle 19.25% 2.696GiB / 3GiB
+verdandi-cdc-sink 0.18% 336.5MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703599
+verdandi-prot-oracle-tcps 0.35% 18.62MiB / 15.62GiB
+verdandi-cdc-mssql 2.66% 1.786GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.38% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.35% 742.6MiB / 768MiB
+verdandi-prot-oracle 19.49% 2.696GiB / 3GiB
+verdandi-cdc-sink 0.21% 340.8MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.40% 249.1MiB / 768MiB
+T 1794703605
+verdandi-prot-oracle-tcps 0.32% 18.62MiB / 15.62GiB
+verdandi-cdc-mssql 2.93% 1.786GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.40% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.37% 742.6MiB / 768MiB
+verdandi-prot-oracle 21.15% 2.696GiB / 3GiB
+verdandi-cdc-sink 0.58% 336.3MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703611
+verdandi-prot-oracle-tcps 0.34% 18.62MiB / 15.62GiB
+verdandi-cdc-mssql 3.63% 1.786GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.39% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 21.66% 2.701GiB / 3GiB
+verdandi-cdc-sink 0.19% 335.8MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703616
+verdandi-prot-oracle-tcps 0.24% 18.62MiB / 15.62GiB
+verdandi-cdc-mssql 2.95% 1.786GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.39% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.41% 742.6MiB / 768MiB
+verdandi-prot-oracle 20.32% 2.706GiB / 3GiB
+verdandi-cdc-sink 0.10% 335.9MiB / 512MiB
+verdandi-cdc-standby 0.04% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703622
+verdandi-prot-oracle-tcps 0.12% 18.62MiB / 15.62GiB
+verdandi-cdc-mssql 3.12% 1.786GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.41% 742.6MiB / 768MiB
+verdandi-prot-oracle 11.18% 2.696GiB / 3GiB
+verdandi-cdc-sink 0.15% 336.3MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703628
+verdandi-prot-oracle-tcps 0.44% 18.62MiB / 15.62GiB
+verdandi-cdc-mssql 3.18% 1.787GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.41% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 26.17% 2.698GiB / 3GiB
+verdandi-cdc-sink 0.74% 336.7MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703634
+verdandi-prot-oracle-tcps 0.38% 18.67MiB / 15.62GiB
+verdandi-cdc-mssql 3.38% 1.787GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.43% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.45% 742.6MiB / 768MiB
+verdandi-prot-oracle 22.84% 2.698GiB / 3GiB
+verdandi-cdc-sink 1.83% 339.3MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703640
+verdandi-prot-oracle-tcps 2.31% 19.27MiB / 15.62GiB
+verdandi-cdc-mssql 4.35% 1.787GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.53% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.52% 742.6MiB / 768MiB
+verdandi-prot-oracle 23.69% 2.618GiB / 3GiB
+verdandi-cdc-sink 0.96% 314MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703646
+verdandi-prot-oracle-tcps 0.16% 19.53MiB / 15.62GiB
+verdandi-cdc-mssql 3.42% 1.787GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.45% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 7.14% 2.645GiB / 3GiB
+verdandi-cdc-sink 102.04% 382.8MiB / 512MiB
+verdandi-cdc-standby 0.03% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794703652
+verdandi-prot-oracle-tcps 1.89% 19.04MiB / 15.62GiB
+verdandi-cdc-mssql 4.35% 1.787GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.71% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.54% 742.6MiB / 768MiB
+verdandi-prot-oracle 3.64% 2.7GiB / 3GiB
+verdandi-cdc-sink 38.10% 362.9MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703658
+verdandi-prot-oracle-tcps 1.51% 20.86MiB / 15.62GiB
+verdandi-cdc-mssql 4.85% 1.787GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.43% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 2.95% 2.7GiB / 3GiB
+verdandi-cdc-sink 27.40% 338.1MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.64% 249.1MiB / 768MiB
+T 1794703664
+verdandi-prot-oracle-tcps 1.32% 20.42MiB / 15.62GiB
+verdandi-cdc-mssql 3.48% 1.787GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.41% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 2.69% 2.7GiB / 3GiB
+verdandi-cdc-sink 27.43% 338.7MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703670
+verdandi-prot-oracle-tcps 1.29% 20.76MiB / 15.62GiB
+verdandi-cdc-mssql 3.87% 1.787GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.43% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.48% 742.6MiB / 768MiB
+verdandi-prot-oracle 5.45% 2.705GiB / 3GiB
+verdandi-cdc-sink 27.46% 338.7MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703676
+verdandi-prot-oracle-tcps 1.67% 19.22MiB / 15.62GiB
+verdandi-cdc-mssql 3.35% 1.787GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 2.98% 2.705GiB / 3GiB
+verdandi-cdc-sink 27.38% 338.5MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794703682
+verdandi-prot-oracle-tcps 1.55% 20.71MiB / 15.62GiB
+verdandi-cdc-mssql 2.81% 1.787GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.42% 742.6MiB / 768MiB
+verdandi-prot-oracle 2.86% 2.705GiB / 3GiB
+verdandi-cdc-sink 27.22% 338.6MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.53% 249.1MiB / 768MiB
+T 1794703688
+verdandi-prot-oracle-tcps 1.50% 19.45MiB / 15.62GiB
+verdandi-cdc-mssql 3.61% 1.787GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.47% 742.6MiB / 768MiB
+verdandi-prot-oracle 3.21% 2.708GiB / 3GiB
+verdandi-cdc-sink 28.16% 338.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703694
+verdandi-prot-oracle-tcps 1.61% 20.44MiB / 15.62GiB
+verdandi-cdc-mssql 3.54% 1.787GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.43% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.47% 742.6MiB / 768MiB
+verdandi-prot-oracle 2.96% 2.708GiB / 3GiB
+verdandi-cdc-sink 27.96% 320.8MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703700
+verdandi-prot-oracle-tcps 1.71% 19.34MiB / 15.62GiB
+verdandi-cdc-mssql 3.62% 1.788GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.39% 742.6MiB / 768MiB
+verdandi-prot-oracle 3.86% 2.708GiB / 3GiB
+verdandi-cdc-sink 27.24% 320.9MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703706
+verdandi-prot-oracle-tcps 2.31% 20.87MiB / 15.62GiB
+verdandi-cdc-mssql 4.62% 1.788GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.55% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.54% 742.6MiB / 768MiB
+verdandi-prot-oracle 80.23% 2.703GiB / 3GiB
+verdandi-cdc-sink 77.23% 333.2MiB / 512MiB
+verdandi-cdc-standby 0.03% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703712
+verdandi-prot-oracle-tcps 0.17% 20.52MiB / 15.62GiB
+verdandi-cdc-mssql 3.74% 1.788GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.46% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.48% 742.6MiB / 768MiB
+verdandi-prot-oracle 20.28% 2.714GiB / 3GiB
+verdandi-cdc-sink 96.79% 333.8MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794703718
+verdandi-prot-oracle-tcps 0.32% 20.52MiB / 15.62GiB
+verdandi-cdc-mssql 4.24% 1.788GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.51% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.52% 742.6MiB / 768MiB
+verdandi-prot-oracle 33.97% 2.704GiB / 3GiB
+verdandi-cdc-sink 98.54% 338.1MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.57% 249.1MiB / 768MiB
+T 1794703724
+verdandi-prot-oracle-tcps 0.30% 20.52MiB / 15.62GiB
+verdandi-cdc-mssql 4.05% 1.788GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.52% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.54% 742.6MiB / 768MiB
+verdandi-prot-oracle 37.71% 2.715GiB / 3GiB
+verdandi-cdc-sink 91.61% 342.6MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794703730
+verdandi-prot-oracle-tcps 0.32% 20.52MiB / 15.62GiB
+verdandi-cdc-mssql 3.94% 1.789GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.49% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.53% 742.6MiB / 768MiB
+verdandi-prot-oracle 57.16% 2.703GiB / 3GiB
+verdandi-cdc-sink 93.30% 347MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703736
+verdandi-prot-oracle-tcps 0.19% 20.52MiB / 15.62GiB
+verdandi-cdc-mssql 4.17% 1.788GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.52% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 36.22% 2.697GiB / 3GiB
+verdandi-cdc-sink 87.49% 345.6MiB / 512MiB
+verdandi-cdc-standby 0.03% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794703742
+verdandi-prot-oracle-tcps 0.49% 20.52MiB / 15.62GiB
+verdandi-cdc-mssql 3.91% 1.788GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.53% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 14.94% 2.709GiB / 3GiB
+verdandi-cdc-sink 92.54% 350.3MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.47% 249.1MiB / 768MiB
+T 1794703748
+verdandi-prot-oracle-tcps 0.55% 20.52MiB / 15.62GiB
+verdandi-cdc-mssql 4.11% 1.788GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.53% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.49% 742.6MiB / 768MiB
+verdandi-prot-oracle 25.26% 2.71GiB / 3GiB
+verdandi-cdc-sink 62.13% 317.5MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703754
+verdandi-prot-oracle-tcps 0.12% 20.52MiB / 15.62GiB
+verdandi-cdc-mssql 3.58% 1.789GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.47% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 26.78% 2.688GiB / 3GiB
+verdandi-cdc-sink 1.14% 319.2MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703760
+verdandi-prot-oracle-tcps 0.27% 20.52MiB / 15.62GiB
+verdandi-cdc-mssql 3.89% 1.789GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.46% 742.6MiB / 768MiB
+verdandi-prot-oracle 14.55% 2.7GiB / 3GiB
+verdandi-cdc-sink 83.70% 300.1MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703766
+verdandi-prot-oracle-tcps 0.43% 20.52MiB / 15.62GiB
+verdandi-cdc-mssql 5.19% 1.789GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.55% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.54% 742.6MiB / 768MiB
+verdandi-prot-oracle 34.88% 2.7GiB / 3GiB
+verdandi-cdc-sink 86.29% 376MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703772
+verdandi-prot-oracle-tcps 0.57% 20.52MiB / 15.62GiB
+verdandi-cdc-mssql 2.99% 1.789GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.41% 742.6MiB / 768MiB
+verdandi-prot-oracle 4.88% 2.658GiB / 3GiB
+verdandi-cdc-sink 0.14% 361.6MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703777
+verdandi-prot-oracle-tcps 0.62% 20.52MiB / 15.62GiB
+verdandi-cdc-mssql 4.73% 1.789GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.58% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.54% 742.6MiB / 768MiB
+verdandi-prot-oracle 44.27% 2.791GiB / 3GiB
+verdandi-cdc-sink 89.75% 382MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.58% 249.1MiB / 768MiB
+T 1794703783
+verdandi-prot-oracle-tcps 0.39% 20.52MiB / 15.62GiB
+verdandi-cdc-mssql 3.42% 1.789GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.41% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.46% 742.6MiB / 768MiB
+verdandi-prot-oracle 36.32% 2.789GiB / 3GiB
+verdandi-cdc-sink 0.74% 338.8MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794703789
+verdandi-prot-oracle-tcps 0.57% 19.67MiB / 15.62GiB
+verdandi-cdc-mssql 4.17% 1.789GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.54% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.53% 742.6MiB / 768MiB
+verdandi-prot-oracle 11.19% 2.797GiB / 3GiB
+verdandi-cdc-sink 89.80% 360.5MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703795
+verdandi-prot-oracle-tcps 0.42% 19.67MiB / 15.62GiB
+verdandi-cdc-mssql 2.93% 1.789GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 24.61% 2.793GiB / 3GiB
+verdandi-cdc-sink 0.17% 399.3MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703801
+verdandi-prot-oracle-tcps 0.62% 19.67MiB / 15.62GiB
+verdandi-cdc-mssql 4.40% 1.789GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.53% 728.6MiB / 768MiB
+verdandi-cdc-mysql 1.10% 742.6MiB / 768MiB
+verdandi-prot-oracle 18.94% 2.788GiB / 3GiB
+verdandi-cdc-sink 98.71% 456.3MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.52% 249.2MiB / 768MiB
+T 1794703807
+verdandi-prot-oracle-tcps 0.26% 19.68MiB / 15.62GiB
+verdandi-cdc-mssql 3.48% 1.79GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.41% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.45% 742.6MiB / 768MiB
+verdandi-prot-oracle 5.18% 2.788GiB / 3GiB
+verdandi-cdc-sink 6.22% 342.2MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703813
+verdandi-prot-oracle-tcps 0.44% 19.68MiB / 15.62GiB
+verdandi-cdc-mssql 4.55% 1.79GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.57% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.56% 742.6MiB / 768MiB
+verdandi-prot-oracle 19.93% 2.788GiB / 3GiB
+verdandi-cdc-sink 91.67% 339.3MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703819
+verdandi-prot-oracle-tcps 0.50% 19.68MiB / 15.62GiB
+verdandi-cdc-mssql 4.20% 1.79GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.60% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.47% 742.6MiB / 768MiB
+verdandi-prot-oracle 34.78% 2.788GiB / 3GiB
+verdandi-cdc-sink 10.48% 317.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703825
+verdandi-prot-oracle-tcps 0.38% 19.68MiB / 15.62GiB
+verdandi-cdc-mssql 4.27% 1.79GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.45% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 12.30% 2.797GiB / 3GiB
+verdandi-cdc-sink 5.53% 324.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703831
+verdandi-prot-oracle-tcps 0.13% 19.68MiB / 15.62GiB
+verdandi-cdc-mssql 3.43% 1.79GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.45% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 14.25% 2.788GiB / 3GiB
+verdandi-cdc-sink 8.08% 360MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703837
+verdandi-prot-oracle-tcps 0.46% 19.68MiB / 15.62GiB
+verdandi-cdc-mssql 3.83% 1.79GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.47% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 29.32% 2.787GiB / 3GiB
+verdandi-cdc-sink 8.37% 350.5MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703843
+verdandi-prot-oracle-tcps 0.44% 19.68MiB / 15.62GiB
+verdandi-cdc-mssql 3.27% 1.79GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.39% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.49% 742.6MiB / 768MiB
+verdandi-prot-oracle 17.45% 2.786GiB / 3GiB
+verdandi-cdc-sink 97.32% 346.2MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703849
+verdandi-prot-oracle-tcps 0.36% 19.68MiB / 15.62GiB
+verdandi-cdc-mssql 3.75% 1.79GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.46% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.48% 742.6MiB / 768MiB
+verdandi-prot-oracle 11.86% 2.783GiB / 3GiB
+verdandi-cdc-sink 98.25% 336.6MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703855
+verdandi-prot-oracle-tcps 0.37% 19.68MiB / 15.62GiB
+verdandi-cdc-mssql 3.42% 1.79GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.43% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 14.70% 2.77GiB / 3GiB
+verdandi-cdc-sink 0.18% 323.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703861
+verdandi-prot-oracle-tcps 0.49% 19.68MiB / 15.62GiB
+verdandi-cdc-mssql 3.93% 1.79GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.48% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.45% 742.6MiB / 768MiB
+verdandi-prot-oracle 23.00% 2.77GiB / 3GiB
+verdandi-cdc-sink 79.31% 376.6MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703867
+verdandi-prot-oracle-tcps 0.40% 19.68MiB / 15.62GiB
+verdandi-cdc-mssql 3.34% 1.79GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.45% 742.6MiB / 768MiB
+verdandi-prot-oracle 18.01% 2.767GiB / 3GiB
+verdandi-cdc-sink 87.71% 369.3MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703873
+verdandi-prot-oracle-tcps 0.34% 19.68MiB / 15.62GiB
+verdandi-cdc-mssql 3.75% 1.79GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.42% 742.6MiB / 768MiB
+verdandi-prot-oracle 16.26% 2.765GiB / 3GiB
+verdandi-cdc-sink 92.22% 362.2MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703879
+verdandi-prot-oracle-tcps 0.25% 19.68MiB / 15.62GiB
+verdandi-cdc-mssql 2.91% 1.79GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.41% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 8.47% 2.772GiB / 3GiB
+verdandi-cdc-sink 0.18% 333.6MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703885
+verdandi-prot-oracle-tcps 0.33% 19.68MiB / 15.62GiB
+verdandi-cdc-mssql 2.96% 1.792GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.45% 742.6MiB / 768MiB
+verdandi-prot-oracle 22.45% 2.761GiB / 3GiB
+verdandi-cdc-sink 0.17% 333.1MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703891
+verdandi-prot-oracle-tcps 0.27% 19.68MiB / 15.62GiB
+verdandi-cdc-mssql 3.87% 1.792GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.46% 742.6MiB / 768MiB
+verdandi-prot-oracle 21.20% 2.76GiB / 3GiB
+verdandi-cdc-sink 91.42% 351MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703896
+verdandi-prot-oracle-tcps 0.12% 19.68MiB / 15.62GiB
+verdandi-cdc-mssql 3.57% 1.792GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.48% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.49% 742.6MiB / 768MiB
+verdandi-prot-oracle 19.83% 2.757GiB / 3GiB
+verdandi-cdc-sink 29.28% 332.4MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703902
+verdandi-prot-oracle-tcps 0.15% 19.68MiB / 15.62GiB
+verdandi-cdc-mssql 3.28% 1.792GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.48% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.48% 742.6MiB / 768MiB
+verdandi-prot-oracle 16.02% 2.755GiB / 3GiB
+verdandi-cdc-sink 28.47% 331.9MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703908
+verdandi-prot-oracle-tcps 0.15% 18.36MiB / 15.62GiB
+verdandi-cdc-mssql 3.65% 1.792GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.47% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 19.18% 2.751GiB / 3GiB
+verdandi-cdc-sink 96.25% 335.1MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703914
+verdandi-prot-oracle-tcps 0.15% 18.36MiB / 15.62GiB
+verdandi-cdc-mssql 3.90% 1.792GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.48% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.51% 742.6MiB / 768MiB
+verdandi-prot-oracle 25.38% 2.75GiB / 3GiB
+verdandi-cdc-sink 32.08% 330.8MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703920
+verdandi-prot-oracle-tcps 0.47% 18.36MiB / 15.62GiB
+verdandi-cdc-mssql 3.32% 1.792GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.46% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.45% 742.6MiB / 768MiB
+verdandi-prot-oracle 23.61% 2.747GiB / 3GiB
+verdandi-cdc-sink 79.55% 346.3MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703926
+verdandi-prot-oracle-tcps 0.44% 18.36MiB / 15.62GiB
+verdandi-cdc-mssql 4.32% 1.792GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.56% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.57% 742.6MiB / 768MiB
+verdandi-prot-oracle 25.89% 2.746GiB / 3GiB
+verdandi-cdc-sink 80.58% 335.1MiB / 512MiB
+verdandi-cdc-standby 0.05% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.02% 249.1MiB / 768MiB
+T 1794703932
+verdandi-prot-oracle-tcps 0.44% 18.36MiB / 15.62GiB
+verdandi-cdc-mssql 3.70% 1.792GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.45% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 23.18% 2.741GiB / 3GiB
+verdandi-cdc-sink 89.55% 349.2MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703938
+verdandi-prot-oracle-tcps 0.37% 18.36MiB / 15.62GiB
+verdandi-cdc-mssql 3.02% 1.793GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.41% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.41% 742.6MiB / 768MiB
+verdandi-prot-oracle 18.25% 2.74GiB / 3GiB
+verdandi-cdc-sink 38.82% 336.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703944
+verdandi-prot-oracle-tcps 0.37% 18.36MiB / 15.62GiB
+verdandi-cdc-mssql 2.79% 1.792GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.39% 742.6MiB / 768MiB
+verdandi-prot-oracle 25.27% 2.738GiB / 3GiB
+verdandi-cdc-sink 0.21% 333.7MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703950
+verdandi-prot-oracle-tcps 0.40% 18.36MiB / 15.62GiB
+verdandi-cdc-mssql 3.65% 1.793GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.43% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.39% 742.6MiB / 768MiB
+verdandi-prot-oracle 28.28% 2.737GiB / 3GiB
+verdandi-cdc-sink 0.16% 334MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703956
+verdandi-prot-oracle-tcps 0.25% 18.36MiB / 15.62GiB
+verdandi-cdc-mssql 3.63% 1.793GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 6.93% 2.744GiB / 3GiB
+verdandi-cdc-sink 0.15% 333.6MiB / 512MiB
+verdandi-cdc-standby 0.02% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703962
+verdandi-prot-oracle-tcps 0.24% 18.36MiB / 15.62GiB
+verdandi-cdc-mssql 3.18% 1.792GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.45% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 18.81% 2.733GiB / 3GiB
+verdandi-cdc-sink 0.21% 334.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703968
+verdandi-prot-oracle-tcps 0.37% 18.36MiB / 15.62GiB
+verdandi-cdc-mssql 3.23% 1.792GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 26.46% 2.733GiB / 3GiB
+verdandi-cdc-sink 0.23% 334.3MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794703974
+verdandi-prot-oracle-tcps 0.39% 18.36MiB / 15.62GiB
+verdandi-cdc-mssql 3.25% 1.792GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.41% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 21.35% 2.733GiB / 3GiB
+verdandi-cdc-sink 99.81% 338.3MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703980
+verdandi-prot-oracle-tcps 0.42% 18.36MiB / 15.62GiB
+verdandi-cdc-mssql 3.21% 1.792GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 23.91% 2.733GiB / 3GiB
+verdandi-cdc-sink 92.09% 351.1MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703986
+verdandi-prot-oracle-tcps 0.31% 18.37MiB / 15.62GiB
+verdandi-cdc-mssql 2.92% 1.792GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.41% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.39% 742.6MiB / 768MiB
+verdandi-prot-oracle 2.56% 2.693GiB / 3GiB
+verdandi-cdc-sink 89.93% 337.3MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703992
+verdandi-prot-oracle-tcps 0.33% 18.39MiB / 15.62GiB
+verdandi-cdc-mssql 2.84% 1.792GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.39% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.38% 742.6MiB / 768MiB
+verdandi-prot-oracle 9.73% 2.695GiB / 3GiB
+verdandi-cdc-sink 58.18% 337.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794703998
+verdandi-prot-oracle-tcps 0.38% 18.42MiB / 15.62GiB
+verdandi-cdc-mssql 2.96% 1.793GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.40% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.41% 742.6MiB / 768MiB
+verdandi-prot-oracle 19.18% 2.695GiB / 3GiB
+verdandi-cdc-sink 0.26% 334.3MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.70% 249.1MiB / 768MiB
+T 1794704004
+verdandi-prot-oracle-tcps 0.36% 18.57MiB / 15.62GiB
+verdandi-cdc-mssql 3.46% 1.793GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.37% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 27.99% 2.695GiB / 3GiB
+verdandi-cdc-sink 0.17% 334.1MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704010
+verdandi-prot-oracle-tcps 0.13% 18.49MiB / 15.62GiB
+verdandi-cdc-mssql 3.30% 1.793GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.41% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 10.74% 2.695GiB / 3GiB
+verdandi-cdc-sink 97.73% 338MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704016
+verdandi-prot-oracle-tcps 0.46% 18.54MiB / 15.62GiB
+verdandi-cdc-mssql 3.48% 1.793GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 26.73% 2.688GiB / 3GiB
+verdandi-cdc-sink 47.35% 334.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704022
+verdandi-prot-oracle-tcps 0.36% 18.61MiB / 15.62GiB
+verdandi-cdc-mssql 4.09% 1.793GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.39% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.36% 742.6MiB / 768MiB
+verdandi-prot-oracle 22.39% 2.688GiB / 3GiB
+verdandi-cdc-sink 37.14% 338.1MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704027
+verdandi-prot-oracle-tcps 0.23% 18.77MiB / 15.62GiB
+verdandi-cdc-mssql 2.66% 1.793GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.37% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 11.94% 2.698GiB / 3GiB
+verdandi-cdc-sink 0.19% 334.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704033
+verdandi-prot-oracle-tcps 0.40% 18.38MiB / 15.62GiB
+verdandi-cdc-mssql 2.88% 1.793GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.40% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 27.70% 2.659GiB / 3GiB
+verdandi-cdc-sink 0.17% 334.3MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704039
+verdandi-prot-oracle-tcps 0.17% 18.51MiB / 15.62GiB
+verdandi-cdc-mssql 3.25% 1.793GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.51% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 29.26% 2.661GiB / 3GiB
+verdandi-cdc-sink 0.20% 334.2MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704045
+verdandi-prot-oracle-tcps 0.40% 18.39MiB / 15.62GiB
+verdandi-cdc-mssql 3.41% 1.793GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.39% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 28.02% 2.661GiB / 3GiB
+verdandi-cdc-sink 61.72% 334.9MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704051
+verdandi-prot-oracle-tcps 0.32% 18.4MiB / 15.62GiB
+verdandi-cdc-mssql 4.04% 1.793GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.47% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 22.47% 2.623GiB / 3GiB
+verdandi-cdc-sink 88.79% 337.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704057
+verdandi-prot-oracle-tcps 0.39% 18.54MiB / 15.62GiB
+verdandi-cdc-mssql 2.86% 1.793GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 24.00% 2.623GiB / 3GiB
+verdandi-cdc-sink 0.13% 334.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704063
+verdandi-prot-oracle-tcps 0.41% 18.54MiB / 15.62GiB
+verdandi-cdc-mssql 3.04% 1.793GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 19.55% 2.632GiB / 3GiB
+verdandi-cdc-sink 0.12% 335.6MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704069
+verdandi-prot-oracle-tcps 0.40% 18.43MiB / 15.62GiB
+verdandi-cdc-mssql 3.45% 1.793GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 29.77% 2.623GiB / 3GiB
+verdandi-cdc-sink 0.17% 336.5MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794704075
+verdandi-prot-oracle-tcps 0.36% 18.43MiB / 15.62GiB
+verdandi-cdc-mssql 3.36% 1.793GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.41% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.42% 742.6MiB / 768MiB
+verdandi-prot-oracle 32.37% 2.624GiB / 3GiB
+verdandi-cdc-sink 97.78% 356.8MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704081
+verdandi-prot-oracle-tcps 0.27% 18.43MiB / 15.62GiB
+verdandi-cdc-mssql 4.14% 1.793GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.50% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 10.46% 2.632GiB / 3GiB
+verdandi-cdc-sink 101.46% 340.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704087
+verdandi-prot-oracle-tcps 0.12% 18.46MiB / 15.62GiB
+verdandi-cdc-mssql 3.71% 1.793GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.48% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.42% 742.6MiB / 768MiB
+verdandi-prot-oracle 31.04% 2.623GiB / 3GiB
+verdandi-cdc-sink 67.03% 342.5MiB / 512MiB
+verdandi-cdc-standby 0.02% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794704093
+verdandi-prot-oracle-tcps 0.35% 18.47MiB / 15.62GiB
+verdandi-cdc-mssql 3.96% 1.793GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.47% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.48% 742.6MiB / 768MiB
+verdandi-prot-oracle 29.46% 2.632GiB / 3GiB
+verdandi-cdc-sink 73.06% 350.2MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704099
+verdandi-prot-oracle-tcps 0.49% 18.53MiB / 15.62GiB
+verdandi-cdc-mssql 6.22% 1.793GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.51% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.46% 742.6MiB / 768MiB
+verdandi-prot-oracle 35.27% 2.797GiB / 3GiB
+verdandi-cdc-sink 70.19% 350.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704105
+verdandi-prot-oracle-tcps 0.38% 18.7MiB / 15.62GiB
+verdandi-cdc-mssql 3.33% 1.794GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.43% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.47% 742.6MiB / 768MiB
+verdandi-prot-oracle 18.28% 2.789GiB / 3GiB
+verdandi-cdc-sink 20.03% 333.9MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704111
+verdandi-prot-oracle-tcps 0.41% 18.72MiB / 15.62GiB
+verdandi-cdc-mssql 3.42% 1.793GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.47% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 8.77% 2.789GiB / 3GiB
+verdandi-cdc-sink 13.00% 333.8MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794704116
+verdandi-prot-oracle-tcps 0.11% 18.61MiB / 15.62GiB
+verdandi-cdc-mssql 3.57% 1.794GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.46% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.42% 742.6MiB / 768MiB
+verdandi-prot-oracle 7.98% 2.789GiB / 3GiB
+verdandi-cdc-sink 65.84% 349.1MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704122
+verdandi-prot-oracle-tcps 0.19% 18.64MiB / 15.62GiB
+verdandi-cdc-mssql 3.76% 1.794GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.43% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 11.93% 2.789GiB / 3GiB
+verdandi-cdc-sink 62.18% 350.7MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704128
+verdandi-prot-oracle-tcps 0.34% 18.67MiB / 15.62GiB
+verdandi-cdc-mssql 3.66% 1.794GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.45% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 6.81% 2.79GiB / 3GiB
+verdandi-cdc-sink 0.13% 333.8MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704134
+verdandi-prot-oracle-tcps 0.34% 18.69MiB / 15.62GiB
+verdandi-cdc-mssql 3.18% 1.795GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.45% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.41% 742.6MiB / 768MiB
+verdandi-prot-oracle 12.73% 2.787GiB / 3GiB
+verdandi-cdc-sink 0.58% 331.3MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704140
+verdandi-prot-oracle-tcps 0.37% 18.97MiB / 15.62GiB
+verdandi-cdc-mssql 3.42% 1.795GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 9.69% 2.785GiB / 3GiB
+verdandi-cdc-sink 0.15% 330.2MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704146
+verdandi-prot-oracle-tcps 0.40% 18.8MiB / 15.62GiB
+verdandi-cdc-mssql 2.98% 1.794GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.41% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.39% 742.6MiB / 768MiB
+verdandi-prot-oracle 10.96% 2.78GiB / 3GiB
+verdandi-cdc-sink 0.15% 328.7MiB / 512MiB
+verdandi-cdc-standby 0.02% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704152
+verdandi-prot-oracle-tcps 0.34% 18.46MiB / 15.62GiB
+verdandi-cdc-mssql 3.10% 1.794GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.39% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.41% 742.6MiB / 768MiB
+verdandi-prot-oracle 17.67% 2.78GiB / 3GiB
+verdandi-cdc-sink 0.16% 329.8MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794704158
+verdandi-prot-oracle-tcps 0.35% 18.48MiB / 15.62GiB
+verdandi-cdc-mssql 6.29% 1.794GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.40% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.46% 742.6MiB / 768MiB
+verdandi-prot-oracle 16.70% 2.777GiB / 3GiB
+verdandi-cdc-sink 0.15% 330MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704164
+verdandi-prot-oracle-tcps 0.37% 18.55MiB / 15.62GiB
+verdandi-cdc-mssql 3.01% 1.794GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.45% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 16.42% 2.775GiB / 3GiB
+verdandi-cdc-sink 0.15% 333.7MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704170
+verdandi-prot-oracle-tcps 0.40% 18.61MiB / 15.62GiB
+verdandi-cdc-mssql 3.47% 1.794GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 16.21% 2.774GiB / 3GiB
+verdandi-cdc-sink 33.77% 330.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704176
+verdandi-prot-oracle-tcps 0.39% 18.63MiB / 15.62GiB
+verdandi-cdc-mssql 3.21% 1.794GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.51% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.46% 742.6MiB / 768MiB
+verdandi-prot-oracle 13.24% 2.774GiB / 3GiB
+verdandi-cdc-sink 66.73% 330.5MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704181
+verdandi-prot-oracle-tcps 0.39% 18.63MiB / 15.62GiB
+verdandi-cdc-mssql 16.16% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.38% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 18.66% 2.769GiB / 3GiB
+verdandi-cdc-sink 88.77% 348.8MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704187
+verdandi-prot-oracle-tcps 0.36% 18.64MiB / 15.62GiB
+verdandi-cdc-mssql 3.06% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.43% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 14.63% 2.768GiB / 3GiB
+verdandi-cdc-sink 0.13% 331.1MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794704193
+verdandi-prot-oracle-tcps 0.34% 18.66MiB / 15.62GiB
+verdandi-cdc-mssql 3.04% 1.799GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.41% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.41% 742.6MiB / 768MiB
+verdandi-prot-oracle 27.08% 2.765GiB / 3GiB
+verdandi-cdc-sink 0.18% 331.6MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704199
+verdandi-prot-oracle-tcps 0.34% 18.66MiB / 15.62GiB
+verdandi-cdc-mssql 3.45% 1.799GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.37% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.38% 742.6MiB / 768MiB
+verdandi-prot-oracle 24.63% 2.764GiB / 3GiB
+verdandi-cdc-sink 0.15% 331.9MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704205
+verdandi-prot-oracle-tcps 0.39% 18.68MiB / 15.62GiB
+verdandi-cdc-mssql 3.29% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.42% 742.6MiB / 768MiB
+verdandi-prot-oracle 17.90% 2.758GiB / 3GiB
+verdandi-cdc-sink 0.17% 332.3MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704211
+verdandi-prot-oracle-tcps 0.35% 18.72MiB / 15.62GiB
+verdandi-cdc-mssql 3.86% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 21.99% 2.758GiB / 3GiB
+verdandi-cdc-sink 0.15% 332.9MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704217
+verdandi-prot-oracle-tcps 0.59% 18.73MiB / 15.62GiB
+verdandi-cdc-mssql 3.04% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 25.84% 2.755GiB / 3GiB
+verdandi-cdc-sink 0.18% 333.5MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794704223
+verdandi-prot-oracle-tcps 0.34% 18.74MiB / 15.62GiB
+verdandi-cdc-mssql 3.21% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.41% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.39% 742.6MiB / 768MiB
+verdandi-prot-oracle 17.65% 2.753GiB / 3GiB
+verdandi-cdc-sink 90.99% 350.2MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794704229
+verdandi-prot-oracle-tcps 0.38% 18.74MiB / 15.62GiB
+verdandi-cdc-mssql 3.08% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.41% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.42% 742.6MiB / 768MiB
+verdandi-prot-oracle 16.46% 2.742GiB / 3GiB
+verdandi-cdc-sink 97.84% 337.5MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704235
+verdandi-prot-oracle-tcps 0.43% 18.74MiB / 15.62GiB
+verdandi-cdc-mssql 3.14% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.41% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 15.71% 2.742GiB / 3GiB
+verdandi-cdc-sink 96.18% 337.1MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704241
+verdandi-prot-oracle-tcps 0.38% 18.74MiB / 15.62GiB
+verdandi-cdc-mssql 3.44% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.39% 742.6MiB / 768MiB
+verdandi-prot-oracle 16.53% 2.742GiB / 3GiB
+verdandi-cdc-sink 7.03% 337.1MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704247
+verdandi-prot-oracle-tcps 0.36% 18.86MiB / 15.62GiB
+verdandi-cdc-mssql 2.80% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.38% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.38% 742.6MiB / 768MiB
+verdandi-prot-oracle 14.14% 2.745GiB / 3GiB
+verdandi-cdc-sink 0.73% 333.9MiB / 512MiB
+verdandi-cdc-standby 0.03% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.02% 249.1MiB / 768MiB
+T 1794704253
+verdandi-prot-oracle-tcps 0.34% 18.74MiB / 15.62GiB
+verdandi-cdc-mssql 3.14% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.38% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.41% 742.6MiB / 768MiB
+verdandi-prot-oracle 27.69% 2.748GiB / 3GiB
+verdandi-cdc-sink 0.79% 333.9MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704259
+verdandi-prot-oracle-tcps 0.24% 18.74MiB / 15.62GiB
+verdandi-cdc-mssql 3.21% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.42% 742.6MiB / 768MiB
+verdandi-prot-oracle 19.00% 2.755GiB / 3GiB
+verdandi-cdc-sink 37.53% 333.9MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704265
+verdandi-prot-oracle-tcps 0.47% 18.74MiB / 15.62GiB
+verdandi-cdc-mssql 3.38% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.45% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 14.60% 2.75GiB / 3GiB
+verdandi-cdc-sink 20.46% 333.9MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794704270
+verdandi-prot-oracle-tcps 0.45% 18.49MiB / 15.62GiB
+verdandi-cdc-mssql 2.80% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.39% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.41% 742.6MiB / 768MiB
+verdandi-prot-oracle 6.16% 2.741GiB / 3GiB
+verdandi-cdc-sink 38.06% 334MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704276
+verdandi-prot-oracle-tcps 0.34% 18.48MiB / 15.62GiB
+verdandi-cdc-mssql 3.07% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.40% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.42% 742.6MiB / 768MiB
+verdandi-prot-oracle 15.23% 2.741GiB / 3GiB
+verdandi-cdc-sink 32.13% 334MiB / 512MiB
+verdandi-cdc-standby 0.04% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.02% 249.1MiB / 768MiB
+T 1794704282
+verdandi-prot-oracle-tcps 0.31% 18.5MiB / 15.62GiB
+verdandi-cdc-mssql 3.27% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.45% 742.6MiB / 768MiB
+verdandi-prot-oracle 24.73% 2.736GiB / 3GiB
+verdandi-cdc-sink 50.12% 333.9MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.2MiB / 768MiB
+T 1794704288
+verdandi-prot-oracle-tcps 0.44% 18.5MiB / 15.62GiB
+verdandi-cdc-mssql 3.49% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 26.32% 2.734GiB / 3GiB
+verdandi-cdc-sink 58.52% 333MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704294
+verdandi-prot-oracle-tcps 0.44% 18.5MiB / 15.62GiB
+verdandi-cdc-mssql 3.09% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.45% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.45% 742.6MiB / 768MiB
+verdandi-prot-oracle 24.03% 2.734GiB / 3GiB
+verdandi-cdc-sink 78.22% 333.6MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794704300
+verdandi-prot-oracle-tcps 0.41% 18.51MiB / 15.62GiB
+verdandi-cdc-mssql 4.04% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.46% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.46% 742.6MiB / 768MiB
+verdandi-prot-oracle 23.07% 2.724GiB / 3GiB
+verdandi-cdc-sink 83.06% 349.4MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704306
+verdandi-prot-oracle-tcps 0.37% 18.51MiB / 15.62GiB
+verdandi-cdc-mssql 3.46% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.46% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 23.47% 2.724GiB / 3GiB
+verdandi-cdc-sink 95.47% 337.8MiB / 512MiB
+verdandi-cdc-standby 0.03% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.02% 249.1MiB / 768MiB
+T 1794704312
+verdandi-prot-oracle-tcps 0.25% 18.51MiB / 15.62GiB
+verdandi-cdc-mssql 3.51% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 17.32% 2.733GiB / 3GiB
+verdandi-cdc-sink 94.25% 337.9MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704318
+verdandi-prot-oracle-tcps 0.32% 18.51MiB / 15.62GiB
+verdandi-cdc-mssql 3.40% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.40% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 2.33% 2.724GiB / 3GiB
+verdandi-cdc-sink 95.43% 337.2MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704324
+verdandi-prot-oracle-tcps 0.11% 18.51MiB / 15.62GiB
+verdandi-cdc-mssql 4.42% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.45% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.42% 742.6MiB / 768MiB
+verdandi-prot-oracle 19.92% 2.724GiB / 3GiB
+verdandi-cdc-sink 88.59% 349.9MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704330
+verdandi-prot-oracle-tcps 0.37% 18.51MiB / 15.62GiB
+verdandi-cdc-mssql 3.47% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.39% 742.6MiB / 768MiB
+verdandi-prot-oracle 24.95% 2.724GiB / 3GiB
+verdandi-cdc-sink 97.39% 337MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704336
+verdandi-prot-oracle-tcps 0.41% 18.51MiB / 15.62GiB
+verdandi-cdc-mssql 3.89% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.49% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.51% 742.6MiB / 768MiB
+verdandi-prot-oracle 22.81% 2.719GiB / 3GiB
+verdandi-cdc-sink 91.34% 333.8MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704342
+verdandi-prot-oracle-tcps 0.26% 18.51MiB / 15.62GiB
+verdandi-cdc-mssql 3.00% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.43% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 12.34% 2.731GiB / 3GiB
+verdandi-cdc-sink 0.11% 333.9MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704348
+verdandi-prot-oracle-tcps 0.35% 18.51MiB / 15.62GiB
+verdandi-cdc-mssql 3.35% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 24.98% 2.721GiB / 3GiB
+verdandi-cdc-sink 0.21% 333.6MiB / 512MiB
+verdandi-cdc-standby 0.03% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704354
+verdandi-prot-oracle-tcps 0.44% 18.52MiB / 15.62GiB
+verdandi-cdc-mssql 4.08% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.47% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.52% 742.6MiB / 768MiB
+verdandi-prot-oracle 93.26% 2.719GiB / 3GiB
+verdandi-cdc-sink 0.73% 333MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704360
+verdandi-prot-oracle-tcps 0.32% 18.65MiB / 15.62GiB
+verdandi-cdc-mssql 3.43% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.50% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 14.09% 2.704GiB / 3GiB
+verdandi-cdc-sink 7.06% 333.7MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704366
+verdandi-prot-oracle-tcps 0.36% 18.54MiB / 15.62GiB
+verdandi-cdc-mssql 3.54% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 23.57% 2.699GiB / 3GiB
+verdandi-cdc-sink 60.33% 337.8MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794704371
+verdandi-prot-oracle-tcps 0.36% 18.55MiB / 15.62GiB
+verdandi-cdc-mssql 3.33% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.45% 742.6MiB / 768MiB
+verdandi-prot-oracle 22.55% 2.698GiB / 3GiB
+verdandi-cdc-sink 0.14% 334.8MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704377
+verdandi-prot-oracle-tcps 0.10% 18.58MiB / 15.62GiB
+verdandi-cdc-mssql 3.04% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.42% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.41% 742.6MiB / 768MiB
+verdandi-prot-oracle 2.29% 2.632GiB / 3GiB
+verdandi-cdc-sink 0.61% 334.2MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704383
+verdandi-prot-oracle-tcps 0.43% 18.62MiB / 15.62GiB
+verdandi-cdc-mssql 3.05% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.48% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.47% 742.6MiB / 768MiB
+verdandi-prot-oracle 40.36% 2.633GiB / 3GiB
+verdandi-cdc-sink 94.88% 337.8MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704389
+verdandi-prot-oracle-tcps 0.42% 18.66MiB / 15.62GiB
+verdandi-cdc-mssql 3.47% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.51% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.50% 742.6MiB / 768MiB
+verdandi-prot-oracle 26.79% 2.645GiB / 3GiB
+verdandi-cdc-sink 84.38% 351MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704395
+verdandi-prot-oracle-tcps 0.26% 18.46MiB / 15.62GiB
+verdandi-cdc-mssql 3.47% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.39% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.43% 742.6MiB / 768MiB
+verdandi-prot-oracle 17.25% 2.628GiB / 3GiB
+verdandi-cdc-sink 0.15% 334.6MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704401
+verdandi-prot-oracle-tcps 0.37% 18.48MiB / 15.62GiB
+verdandi-cdc-mssql 3.28% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.40% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.46% 742.6MiB / 768MiB
+verdandi-prot-oracle 20.54% 2.633GiB / 3GiB
+verdandi-cdc-sink 0.12% 334.3MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704407
+verdandi-prot-oracle-tcps 0.28% 18.5MiB / 15.62GiB
+verdandi-cdc-mssql 3.48% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.45% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.39% 742.6MiB / 768MiB
+verdandi-prot-oracle 11.40% 2.642GiB / 3GiB
+verdandi-cdc-sink 74.64% 334.1MiB / 512MiB
+verdandi-cdc-standby 0.02% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794704413
+verdandi-prot-oracle-tcps 0.46% 18.51MiB / 15.62GiB
+verdandi-cdc-mssql 4.18% 1.799GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.47% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.42% 742.6MiB / 768MiB
+verdandi-prot-oracle 33.76% 2.788GiB / 3GiB
+verdandi-cdc-sink 93.05% 341.8MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704419
+verdandi-prot-oracle-tcps 0.02% 18.54MiB / 15.62GiB
+verdandi-cdc-mssql 2.95% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.59% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.50% 742.6MiB / 768MiB
+verdandi-prot-oracle 108.69% 2.72GiB / 3GiB
+verdandi-cdc-sink 0.11% 334.2MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704425
+verdandi-prot-oracle-tcps 0.27% 18.54MiB / 15.62GiB
+verdandi-cdc-mssql 3.34% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.46% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.45% 742.6MiB / 768MiB
+verdandi-prot-oracle 43.32% 2.719GiB / 3GiB
+verdandi-cdc-sink 0.14% 336.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704431
+verdandi-prot-oracle-tcps 0.27% 18.68MiB / 15.62GiB
+verdandi-cdc-mssql 3.02% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.43% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 13.12% 2.715GiB / 3GiB
+verdandi-cdc-sink 82.57% 352.4MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704437
+verdandi-prot-oracle-tcps 0.29% 18.72MiB / 15.62GiB
+verdandi-cdc-mssql 3.74% 1.799GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.45% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.47% 742.6MiB / 768MiB
+verdandi-prot-oracle 10.25% 2.705GiB / 3GiB
+verdandi-cdc-sink 92.51% 340.1MiB / 512MiB
+verdandi-cdc-standby 0.02% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704443
+verdandi-prot-oracle-tcps 0.15% 18.61MiB / 15.62GiB
+verdandi-cdc-mssql 3.45% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.44% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.46% 742.6MiB / 768MiB
+verdandi-prot-oracle 3.61% 2.703GiB / 3GiB
+verdandi-cdc-sink 93.95% 337.6MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704449
+verdandi-prot-oracle-tcps 0.28% 18.77MiB / 15.62GiB
+verdandi-cdc-mssql 3.51% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.46% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.46% 742.6MiB / 768MiB
+verdandi-prot-oracle 11.52% 2.702GiB / 3GiB
+verdandi-cdc-sink 95.83% 337.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794704454
+verdandi-prot-oracle-tcps 0.39% 18.66MiB / 15.62GiB
+verdandi-cdc-mssql 3.53% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.49% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.46% 742.6MiB / 768MiB
+verdandi-prot-oracle 14.56% 2.709GiB / 3GiB
+verdandi-cdc-sink 95.16% 337.8MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704460
+verdandi-prot-oracle-tcps 0.35% 18.66MiB / 15.62GiB
+verdandi-cdc-mssql 3.62% 1.799GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.41% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.37% 742.6MiB / 768MiB
+verdandi-prot-oracle 15.76% 2.708GiB / 3GiB
+verdandi-cdc-sink 93.45% 337.1MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704466
+verdandi-prot-oracle-tcps 0.42% 18.66MiB / 15.62GiB
+verdandi-cdc-mssql 4.66% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.41% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.53% 742.6MiB / 768MiB
+verdandi-prot-oracle 50.37% 2.706GiB / 3GiB
+verdandi-cdc-sink 75.02% 338.2MiB / 512MiB
+verdandi-cdc-standby 0.04% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794704472
+verdandi-prot-oracle-tcps 0.25% 18.67MiB / 15.62GiB
+verdandi-cdc-mssql 5.06% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.51% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.61% 742.6MiB / 768MiB
+verdandi-prot-oracle 63.59% 2.694GiB / 3GiB
+verdandi-cdc-sink 69.75% 336.3MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704478
+verdandi-prot-oracle-tcps 0.58% 18.67MiB / 15.62GiB
+verdandi-cdc-mssql 5.50% 1.798GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.51% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.63% 742.6MiB / 768MiB
+verdandi-prot-oracle 18.18% 2.692GiB / 3GiB
+verdandi-cdc-sink 99.37% 321.4MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.63% 249.4MiB / 768MiB
+T 1794704484
+verdandi-prot-oracle-tcps 0.70% 18.67MiB / 15.62GiB
+verdandi-cdc-mssql 5.98% 1.799GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.78% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.82% 742.6MiB / 768MiB
+verdandi-prot-oracle 19.98% 2.701GiB / 3GiB
+verdandi-cdc-sink 92.59% 320MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704491
+verdandi-prot-oracle-tcps 0.10% 18.67MiB / 15.62GiB
+verdandi-cdc-mssql 3.92% 1.801GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.54% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.50% 742.6MiB / 768MiB
+verdandi-prot-oracle 23.80% 2.681GiB / 3GiB
+verdandi-cdc-sink 93.37% 347MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704497
+verdandi-prot-oracle-tcps 0.49% 18.82MiB / 15.62GiB
+verdandi-cdc-mssql 3.86% 1.801GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.53% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.46% 742.6MiB / 768MiB
+verdandi-prot-oracle 18.92% 2.681GiB / 3GiB
+verdandi-cdc-sink 97.59% 332.1MiB / 512MiB
+verdandi-cdc-standby 0.04% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794704503
+verdandi-prot-oracle-tcps 0.47% 18.7MiB / 15.62GiB
+verdandi-cdc-mssql 3.78% 1.801GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.43% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.46% 742.6MiB / 768MiB
+verdandi-prot-oracle 15.59% 2.673GiB / 3GiB
+verdandi-cdc-sink 96.51% 341.2MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704509
+verdandi-prot-oracle-tcps 0.59% 18.7MiB / 15.62GiB
+verdandi-cdc-mssql 4.30% 1.801GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.56% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.44% 742.6MiB / 768MiB
+verdandi-prot-oracle 30.70% 2.662GiB / 3GiB
+verdandi-cdc-sink 73.70% 325.9MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704515
+verdandi-prot-oracle-tcps 0.25% 18.43MiB / 15.62GiB
+verdandi-cdc-mssql 3.71% 1.802GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.47% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.45% 742.6MiB / 768MiB
+verdandi-prot-oracle 13.45% 2.662GiB / 3GiB
+verdandi-cdc-sink 98.16% 357.6MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704521
+verdandi-prot-oracle-tcps 0.65% 18.45MiB / 15.62GiB
+verdandi-cdc-mssql 6.30% 1.801GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.69% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.62% 742.6MiB / 768MiB
+verdandi-prot-oracle 33.55% 2.667GiB / 3GiB
+verdandi-cdc-sink 52.71% 374.5MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704527
+verdandi-prot-oracle-tcps 0.00% 18.46MiB / 15.62GiB
+verdandi-cdc-mssql 3.29% 1.801GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.45% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.38% 742.6MiB / 768MiB
+verdandi-prot-oracle 1.16% 2.573GiB / 3GiB
+verdandi-cdc-sink 0.04% 180.3MiB / 512MiB
+verdandi-cdc-standby 0.03% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB
+T 1794704533
+verdandi-prot-oracle-tcps 0.00% 18.46MiB / 15.62GiB
+verdandi-cdc-mssql 2.88% 1.801GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.40% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.37% 742.6MiB / 768MiB
+verdandi-prot-oracle 1.41% 2.581GiB / 3GiB
+verdandi-cdc-sink 0.04% 180.3MiB / 512MiB
+verdandi-cdc-standby 0.00% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.00% 249.1MiB / 768MiB
+T 1794704539
+verdandi-prot-oracle-tcps 0.00% 18.46MiB / 15.62GiB
+verdandi-cdc-mssql 2.54% 1.802GiB / 2.5GiB
+verdandi-cdc-mysql-replica 0.43% 728.6MiB / 768MiB
+verdandi-cdc-mysql 0.40% 742.6MiB / 768MiB
+verdandi-prot-oracle 1.43% 2.581GiB / 3GiB
+verdandi-cdc-sink 0.02% 180.3MiB / 512MiB
+verdandi-cdc-standby 0.01% 148.2MiB / 768MiB
+verdandi-cdc-primary 0.01% 249.1MiB / 768MiB

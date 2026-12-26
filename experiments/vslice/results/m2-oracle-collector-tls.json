@@ -1,0 +1,102 @@
+{
+ "source": "lot=83129 inspection=594843 defect=68216 mes_audit=111625",
+ "without": [],
+ "owned_before": {
+  "root": 0,
+  "pdb": 0
+ },
+ "initial_sync_s": 60.1,
+ "initial": {
+  "verify": {
+   "audit_txns": 901,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "oraclemes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 748829,
+   "sink_live_rows": 748259,
+   "sink_txns": 901,
+   "source_rows": 748259,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794544199425225200
+  },
+  "catch_up_s": 22.9
+ },
+ "kill": {
+  "verify": {
+   "audit_txns": 2102,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "oraclemes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 752383,
+   "sink_live_rows": 751045,
+   "sink_txns": 2102,
+   "source_rows": 751045,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794544261405860400
+  },
+  "catch_up_s": 21.7,
+  "starts": 2
+ },
+ "redo": {
+  "restart_scn": "4482649",
+  "oldest_online_scn": "4484157",
+  "verify": {
+   "audit_txns": 0,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "oraclemes",
+   "extra": 0,
+   "gap_resynced": 1,
+   "gaps": 1,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 1504492,
+   "sink_live_rows": 752073,
+   "sink_txns": 2102,
+   "source_rows": 752073,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794544372401015300
+  },
+  "catch_up_s": 23.9,
+  "coverage": "GAP_RESYNCED",
+  "states": "INITIAL_SNAPSHOT,GAP,GAP_RESYNCED"
+ },
+ "idle": {
+  "head": 4485157,
+  "cursor": 4484272,
+  "quiet": 4485157,
+  "reached_s": 3.9,
+  "via": "quiet",
+  "resume_before": "4485028",
+  "resume_after": "4485164"
+ },
+ "owned_after": {
+  "root": 0,
+  "pdb": 0
+ },
+ "checks": {
+  "read_only": true,
+  "initial_equal": true,
+  "kill_equal": true,
+  "redo_gap_resynced": true,
+  "idle_wait_reached": true,
+  "idle_resume_moved": true
+ },
+ "pass": true
+}

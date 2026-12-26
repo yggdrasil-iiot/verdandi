@@ -1,0 +1,17 @@
+{
+ "plan": "docs/PROTECTION-TEST-PLAN-v3.5-PG-20261024.md",
+ "freeze_commit": "92b1c9815c5419438a2ab76430bbe68c48cf1b85",
+ "schedule": "experiments/protect/schedule-v3.2-PG.json",
+ "schedule_canonical_sha256": "066108a425d29048043b20cac35453a32695cc4779b4582536705c943ae18ad5",
+ "frozen_constant": "066108a425d29048043b20cac35453a32695cc4779b4582536705c943ae18ad5",
+ "binaries": {
+  "eidos-cdc": "30f6d61ad007a3b469a24f661d1d84272f97d0fdd5757c48dfe3553e65bfcf2b",
+  "eidos-load": "123ed4f0409b91a7629d31ae35982e7019f5a51e43f875f50d79eb7393c3ccd1",
+  "eidos-cdc.exe": "91fe3d9015a6434f9cc40b99bd92f8890f3e7d65f77c93f15be0fc412549d0c3"
+ },
+ "go": "go version go1.26.4 windows/amd64",
+ "python": "3.13.5",
+ "scipy": "1.17.1",
+ "psutil": "7.2.2",
+ "unit_tests": "41 passed in 1.99s"
+}

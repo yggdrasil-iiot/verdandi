@@ -1,0 +1,5 @@
+﻿## 2026-11-17T03:58:48Z verdandi.ps1 check
+ok    kit files present
+ok    java 25 at C:/Program Files/Java/jdk-25.0.2/bin/java.exe
+FAIL  port 58202 is in use by PID 12384
+## exit 1 after 2 s

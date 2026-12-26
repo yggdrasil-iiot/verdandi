@@ -1,0 +1,72 @@
+# Docker Desktop logical-host model, shared WSL VM and PC.
+# Source native volumes are on the C: Docker VHD, physical disk0.
+# D: maps to physical disk1. Controller launches timed cases itself.
+services:
+  source_a:
+    image: postgres:16-alpine
+    cpuset: "0"
+    cpus: 1.0
+    mem_limit: 768m
+    environment: {POSTGRES_DB: eidosbench, POSTGRES_USER: postgres, POSTGRES_PASSWORD: eidos-bench-only}
+    command: ["postgres", "-c", "shared_preload_libraries=pg_stat_statements", "-c", "track_io_timing=on", "-c", "track_wal_io_timing=on"]
+    ports: ["127.0.0.1:55440:5432"]
+    volumes: ["source_a:/var/lib/postgresql/data"]
+    networks:
+      source_net:
+        aliases: ["db-a"]
+  source_b:
+    image: postgres:16-alpine
+    cpuset: "1"
+    cpus: 1.0
+    mem_limit: 768m
+    environment: {POSTGRES_DB: eidosbench, POSTGRES_USER: postgres, POSTGRES_PASSWORD: eidos-bench-only}
+    command: ["postgres", "-c", "shared_preload_libraries=pg_stat_statements", "-c", "track_io_timing=on", "-c", "track_wal_io_timing=on"]
+    ports: ["127.0.0.1:55441:5432"]
+    volumes: ["source_b:/var/lib/postgresql/data"]
+    networks:
+      source_net:
+        aliases: ["db-b"]
+  capture_a:
+    image: eidos-isolation:20261017
+    cpuset: "2,3"
+    cpus: 1.0
+    mem_limit: 512m
+    memswap_limit: 512m
+    environment:
+      EIDOS_PG: "Host=db-a;Database=eidosbench;Username=postgres;Password=eidos-bench-only;Pooling=false;Application Name=isolation-capture"
+    command: ["/app/eidos-cs", "probe", "capture", "/out", "45", "100", "200"]
+    volumes: ["D:/Eidos-Isolation-Bench-20261017/model/capture_a:/out"]
+    networks: [source_net]
+    profiles: ["capture"]
+  capture_b:
+    image: eidos-isolation:20261017
+    cpuset: "2,3"
+    cpus: 1.0
+    mem_limit: 512m
+    memswap_limit: 512m
+    environment:
+      EIDOS_PG: "Host=db-b;Database=eidosbench;Username=postgres;Password=eidos-bench-only;Pooling=false;Application Name=isolation-capture"
+    command: ["/app/eidos-cs", "probe", "capture", "/out", "45", "100", "200"]
+    volumes: ["D:/Eidos-Isolation-Bench-20261017/model/capture_b:/out"]
+    networks: [source_net]
+    profiles: ["capture"]
+  compute:
+    image: eidos-isolation:20261017
+    cpuset: "4,5"
+    cpus: 2.0
+    mem_limit: 1536m
+    memswap_limit: 1536m
+    network_mode: "none"
+    environment: {EIDOS_READ_ONLY: "1", JOIN_ROWS: "1000000", JOIN_MEMORY: "32MB", SORT_MEMORY: "128MB"}
+    command: ["/usr/bin/python3", "/worker.py"]
+    volumes:
+      - "D:/Eidos-Isolation-Bench-20261017/inputs:/inputs:ro"
+      - "D:/Eidos-Isolation-Bench-20261017/model/compute:/out"
+      - "./worker.py:/worker.py:ro"
+    profiles: ["compute"]
+networks:
+  source_net: {}
+volumes:
+  source_a: {}
+  source_b: {}
+

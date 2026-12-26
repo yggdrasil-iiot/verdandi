@@ -1,0 +1,37 @@
+{
+ "bundle": "experiments/protect/evidence/protect-oracle-restart-scn-20261115",
+ "line_endings": "LF",
+ "paths": "local user paths in observations/ replaced by <repo>, <home>; host, user and SID by <host>/<user>, <sid>",
+ "files": [
+  {
+   "path": "observations/host-containers.txt",
+   "bytes": 593,
+   "sha256": "aebd44cd42b2c4e7ef2050a234862a70938c2d9c8c39d0e2f3b1f0eb72bc7ad5"
+  },
+  {
+   "path": "observations/live-query-shape.txt",
+   "bytes": 336,
+   "sha256": "7e9c567314eca43236ea85eb87c5c41aa48a9fe7f4d182910b9964265eac663c"
+  },
+  {
+   "path": "observations/mock-cleanup.txt",
+   "bytes": 1423,
+   "sha256": "f475945b3b6db29d3a23109ca834f8c26775bf9fcfd7c4169f9a13bd3c55672e"
+  },
+  {
+   "path": "README.md",
+   "bytes": 1167,
+   "sha256": "eff29e5c00ecbe02127366b3bc3b0bcd76924ccd1950a03805da1282926a0c02"
+  },
+  {
+   "path": "scripts/bundle.py",
+   "bytes": 1602,
+   "sha256": "3bc9b6133f3ed20363f9365af7c91037f501e19ef72ea610fa2083440f03de73"
+  },
+  {
+   "path": "scripts/mock-cleanup.py",
+   "bytes": 5539,
+   "sha256": "e6fe5e53589b5df18f8dc0fecc454191732005b69077c5e5ec8cf8fc59b968da"
+  }
+ ]
+}

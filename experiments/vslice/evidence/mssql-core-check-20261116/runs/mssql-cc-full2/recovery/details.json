@@ -1,0 +1,358 @@
+{
+ "worker_kill": {
+  "id": "lot_trace-worker-kill",
+  "state": "SUCCEEDED",
+  "attempts": 2,
+  "equal_to_python": true
+ },
+ "controller_kill": {
+  "id": "yield-controller-kill",
+  "state": "SUCCEEDED",
+  "attempts": 2,
+  "equal_to_python": true,
+  "resubmit": "IDEMPOTENT"
+ },
+ "kills": {
+  "collector_kills": 3,
+  "verify": {
+   "audit_txns": 7501,
+   "audit_txns_not_in_stream": 0,
+   "differ": 0,
+   "engine": "mssqlmes",
+   "extra": 0,
+   "gap_resynced": 0,
+   "gaps": 0,
+   "history_mismatch": 0,
+   "history_orphans": 0,
+   "missing": 0,
+   "raw_changes": 1190008,
+   "sink_live_rows": 1187036,
+   "sink_txns": 7501,
+   "source_rows": 1187036,
+   "state_equal": true,
+   "type": "verify",
+   "utc": 1794807272252670000
+  },
+  "catch_up_seconds": 61.3,
+  "snapshots_taken_by_collector": 1,
+  "snapshot_states": [
+   "INITIAL_SNAPSHOT"
+  ],
+  "duplicates_skipped": 68,
+  "source_reads_after_initial_sync": {},
+  "source_log": {
+   "-|verdandi_capture|-": {
+    "statements": 92528,
+    "connections": 18,
+    "pooled_resets": 0,
+    "disconnects": 18,
+    "table_reads": 0,
+    "examples": [
+     "sp_statement_completed: SELECT MAX(start_lsn) FROM (SELECT TOP ( @P0 + 1) start_lsn FROM [verdandimes].cdc.lsn_time_mapping WHERE start_lsn >=  @P1 AND tran_id ",
+     "sp_statement_completed: FETCH API_CURSOR000000000000004B",
+     "sp_statement_completed: SELECT [verdandimes].sys.fn_cdc_increment_lsn( @P0 )"
+    ],
+    "errors": 6
+   },
+   "-|verdandi_monitor|-": {
+    "statements": 408,
+    "connections": 1,
+    "pooled_resets": 204,
+    "disconnects": 1,
+    "table_reads": 0,
+    "examples": [
+     "logout_cached: ",
+     "sql_statement_completed: SELECT CONVERT(varchar(22), MAX(start_lsn), 1), COUNT(*) FROM cdc.change_tables"
+    ]
+   }
+  }
+ },
+ "windows": {
+  "1": {
+   "seconds": 40.0,
+   "consumers": 1,
+   "all_succeeded_and_equal": true,
+   "source_log": {
+    "-|verdandi_capture|-": {
+     "statements": 1717,
+     "connections": 0,
+     "pooled_resets": 0,
+     "disconnects": 0,
+     "table_reads": 0,
+     "examples": [
+      "sp_statement_completed: SELECT MAX(start_lsn) FROM (SELECT TOP ( @P0 + 1) start_lsn FROM [verdandimes].cdc.lsn_time_mapping WHERE start_lsn >=  @P1 AND tran_id ",
+      "sp_statement_completed: FETCH API_CURSOR0000000000000079",
+      "sp_statement_completed: select @min_lsn = 0x00000000000000000000"
+     ]
+    },
+    "-|verdandi_monitor|-": {
+     "statements": 78,
+     "connections": 0,
+     "pooled_resets": 39,
+     "disconnects": 0,
+     "table_reads": 0,
+     "examples": [
+      "logout_cached: ",
+      "sql_statement_completed: SELECT CONVERT(varchar(22), MAX(start_lsn), 1), COUNT(*) FROM cdc.change_tables"
+     ]
+    }
+   },
+   "source_sessions": [
+    [
+     "",
+     "NT AUTHORITY\\NETWORK SERVICE",
+     "SQLAgent - Contained AG",
+     "1"
+    ],
+    [
+     "",
+     "NT AUTHORITY\\NETWORK SERVICE",
+     "SQLAgent - Email Logger",
+     "1"
+    ],
+    [
+     "",
+     "NT AUTHORITY\\NETWORK SERVICE",
+     "SQLAgent - Generic Refresher",
+     "1"
+    ],
+    [
+     "",
+     "NT AUTHORITY\\NETWORK SERVICE",
+     "SQLAgent - TSQL JobStep (Job 0x5C8413C035F9BF4DA4388644D94F6C2B : Step 2)",
+     "1"
+    ],
+    [
+     "",
+     "NT AUTHORITY\\NETWORK SERVICE",
+     "SQLAgent - TSQL JobStep (Job 0x6BD837C6190B9943BF752E7C47E83E9E : Step 2)",
+     "1"
+    ],
+    [
+     "",
+     "NT AUTHORITY\\SYSTEM",
+     "SQLServerCEIP",
+     "1"
+    ],
+    [
+     "",
+     "verdandi_capture",
+     "verdandi-intake",
+     "3"
+    ],
+    [
+     "",
+     "verdandi_monitor",
+     "go-mssqldb",
+     "1"
+    ]
+   ],
+   "logical_replication_senders": 3
+  },
+  "3": {
+   "seconds": 40.0,
+   "consumers": 3,
+   "all_succeeded_and_equal": true,
+   "source_log": {
+    "-|verdandi_capture|-": {
+     "statements": 1632,
+     "connections": 0,
+     "pooled_resets": 0,
+     "disconnects": 0,
+     "table_reads": 0,
+     "examples": [
+      "sp_statement_completed: SELECT MAX(start_lsn) FROM (SELECT TOP ( @P0 + 1) start_lsn FROM [verdandimes].cdc.lsn_time_mapping WHERE start_lsn >=  @P1 AND tran_id ",
+      "sp_statement_completed: FETCH API_CURSOR0000000000000079",
+      "sp_statement_completed: select @role = [sys].[fn_cdc_get_role](@capture_instance)"
+     ]
+    },
+    "-|verdandi_monitor|-": {
+     "statements": 78,
+     "connections": 0,
+     "pooled_resets": 39,
+     "disconnects": 0,
+     "table_reads": 0,
+     "examples": [
+      "logout_cached: ",
+      "sql_statement_completed: SELECT CONVERT(varchar(22), MAX(start_lsn), 1), COUNT(*) FROM cdc.change_tables"
+     ]
+    }
+   },
+   "source_sessions": [
+    [
+     "",
+     "NT AUTHORITY\\NETWORK SERVICE",
+     "SQLAgent - Contained AG",
+     "1"
+    ],
+    [
+     "",
+     "NT AUTHORITY\\NETWORK SERVICE",
+     "SQLAgent - Email Logger",
+     "1"
+    ],
+    [
+     "",
+     "NT AUTHORITY\\NETWORK SERVICE",
+     "SQLAgent - Generic Refresher",
+     "1"
+    ],
+    [
+     "",
+     "NT AUTHORITY\\NETWORK SERVICE",
+     "SQLAgent - TSQL JobStep (Job 0x5C8413C035F9BF4DA4388644D94F6C2B : Step 2)",
+     "1"
+    ],
+    [
+     "",
+     "NT AUTHORITY\\NETWORK SERVICE",
+     "SQLAgent - TSQL JobStep (Job 0x6BD837C6190B9943BF752E7C47E83E9E : Step 2)",
+     "1"
+    ],
+    [
+     "",
+     "NT AUTHORITY\\SYSTEM",
+     "SQLServerCEIP",
+     "1"
+    ],
+    [
+     "",
+     "verdandi_capture",
+     "verdandi-intake",
+     "3"
+    ],
+    [
+     "",
+     "verdandi_monitor",
+     "go-mssqldb",
+     "1"
+    ]
+   ],
+   "logical_replication_senders": 3
+  },
+  "6": {
+   "seconds": 40.0,
+   "consumers": 6,
+   "all_succeeded_and_equal": true,
+   "source_log": {
+    "-|verdandi_capture|-": {
+     "statements": 1648,
+     "connections": 0,
+     "pooled_resets": 0,
+     "disconnects": 0,
+     "table_reads": 0,
+     "examples": [
+      "sp_statement_completed: SELECT MAX(start_lsn) FROM (SELECT TOP ( @P0 + 1) start_lsn FROM [verdandimes].cdc.lsn_time_mapping WHERE start_lsn >=  @P1 AND tran_id ",
+      "sp_statement_completed: FETCH API_CURSOR0000000000000079",
+      "sp_statement_completed: select @min_lsn = 0x00000000000000000000"
+     ]
+    },
+    "-|verdandi_monitor|-": {
+     "statements": 78,
+     "connections": 0,
+     "pooled_resets": 39,
+     "disconnects": 0,
+     "table_reads": 0,
+     "examples": [
+      "logout_cached: ",
+      "sql_statement_completed: SELECT CONVERT(varchar(22), MAX(start_lsn), 1), COUNT(*) FROM cdc.change_tables"
+     ]
+    }
+   },
+   "source_sessions": [
+    [
+     "",
+     "NT AUTHORITY\\NETWORK SERVICE",
+     "SQLAgent - Contained AG",
+     "1"
+    ],
+    [
+     "",
+     "NT AUTHORITY\\NETWORK SERVICE",
+     "SQLAgent - Email Logger",
+     "1"
+    ],
+    [
+     "",
+     "NT AUTHORITY\\NETWORK SERVICE",
+     "SQLAgent - Generic Refresher",
+     "1"
+    ],
+    [
+     "",
+     "NT AUTHORITY\\NETWORK SERVICE",
+     "SQLAgent - TSQL JobStep (Job 0x5C8413C035F9BF4DA4388644D94F6C2B : Step 2)",
+     "1"
+    ],
+    [
+     "",
+     "NT AUTHORITY\\NETWORK SERVICE",
+     "SQLAgent - TSQL JobStep (Job 0x6BD837C6190B9943BF752E7C47E83E9E : Step 2)",
+     "1"
+    ],
+    [
+     "",
+     "NT AUTHORITY\\SYSTEM",
+     "SQLServerCEIP",
+     "1"
+    ],
+    [
+     "",
+     "verdandi_capture",
+     "verdandi-intake",
+     "3"
+    ],
+    [
+     "",
+     "verdandi_monitor",
+     "go-mssqldb",
+     "1"
+    ]
+   ],
+   "logical_replication_senders": 3
+  }
+ },
+ "reconciliation": {
+  "final": {
+   "equal": true,
+   "files_bad": 0,
+   "history_differ": 0,
+   "history_extra": 0,
+   "history_missing": 0,
+   "id": "000001020001c3700006-a5a859c6",
+   "position": "000001020001c3700006",
+   "rows": 1187036,
+   "source_differ": 0,
+   "source_extra": 0,
+   "source_missing": 0,
+   "type": "verify_cut",
+   "utc": 1794807629217375200
+  },
+  "recheck_equal": true,
+  "snapshots": 3
+ },
+ "offline": {
+  "source_ok": false,
+  "mode": "NORMAL",
+  "retained_position": "00000102:0001d0b8:0003",
+  "consumer": {
+   "id": "defect_pareto-offline",
+   "decision": "WITHIN_BUDGET",
+   "state": "SUCCEEDED",
+   "equal_to_python": true
+  },
+  "newer_than_retained": {
+   "required": "00000102:0001d0b8:0004",
+   "outcome": "REJECTED",
+   "reason": "NOT_YET_RETAINED",
+   "detail": "required 00000102:0001d0b8:0004, inputs at 00000102:0001c370:0006, retained up to 00000102:0001d0b8:0003"
+  },
+  "older_snapshot": {
+   "required": "00000102:0001c370:0006",
+   "snapshot": "00000102:00009b38:0004",
+   "outcome": "REJECTED",
+   "reason": "SNAPSHOT_OLDER_THAN_REQUIRED",
+   "detail": "required 00000102:0001c370:0006, inputs at 00000102:00009b38:0004, retained up to 00000102:0001d0b8:0003"
+  }
+ }
+}

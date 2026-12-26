@@ -1,0 +1,89 @@
+{"holder":"intake-vs_s2","reason":"initial sync","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794841856033000000}
+{"rate":20000.0,"reason":"LOCAL_BUDGET","governor_mode":"","after":"","type":"snapshot_permit_granted","utc":1794841856033000000}
+{"rows":98001,"rate":20000.0,"rows_per_s":19597,"type":"snapshot_progress","utc":1794841862840000000}
+{"rows":187716,"rate":20000.0,"rows_per_s":17925,"type":"snapshot_progress","utc":1794841867845000000}
+{"rows":287829,"rate":20000.0,"rows_per_s":20005,"type":"snapshot_progress","utc":1794841872850000000}
+{"rows":387932,"rate":20000.0,"rows_per_s":19998,"type":"snapshot_progress","utc":1794841877855000000}
+{"rows":488001,"rate":20000.0,"rows_per_s":19963,"type":"snapshot_progress","utc":1794841882868000000}
+{"rows":588320,"rate":20000.0,"rows_per_s":20041,"type":"snapshot_progress","utc":1794841887874000000}
+{"rows":688395,"rate":20000.0,"rows_per_s":19999,"type":"snapshot_progress","utc":1794841892878000000}
+{"rows":788509,"rate":20000.0,"rows_per_s":20000,"type":"snapshot_progress","utc":1794841897884000000}
+{"rows":888497,"rate":20000.0,"rows_per_s":19997,"type":"snapshot_progress","utc":1794841902884000000}
+{"state":"INITIAL_SNAPSHOT","point":"00000000000745be","rows":979791,"tombstoned":0,"reason":"initial sync","type":"resync","utc":1794841928351000000}
+{"holder":"intake-vs_s2","type":"snapshot_permit_released","utc":1794841928351000000}
+{"slot":"vs_s2","start":"49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-476606","type":"capture_started","utc":1794841928351000000}
+{"from":"0000000000076198","reason":"binlog purged: gtid_purged 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-483736 not within the restart set 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-483735 (cursor 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-483736)","type":"gap_detected","utc":1794842150960000000}
+{"holder":"intake-vs_s2","reason":"binlog purged: gtid_purged 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-483736 not within the restart set 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-483735 (cursor 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-483736)","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794842150961000000}
+{"rate":20000.0,"reason":"LOCAL_BUDGET","governor_mode":"","after":"","type":"snapshot_permit_granted","utc":1794842150961000000}
+{"rows":98566,"rate":20000.0,"rows_per_s":19702,"type":"snapshot_progress","utc":1794842157461000000}
+{"rows":189419,"rate":20000.0,"rows_per_s":18162,"type":"snapshot_progress","utc":1794842162463000000}
+{"rows":289429,"rate":20000.0,"rows_per_s":19997,"type":"snapshot_progress","utc":1794842167464000000}
+{"rows":389497,"rate":20000.0,"rows_per_s":20001,"type":"snapshot_progress","utc":1794842172467000000}
+{"rows":489604,"rate":20000.0,"rows_per_s":20001,"type":"snapshot_progress","utc":1794842177472000000}
+{"rows":589656,"rate":20000.0,"rows_per_s":19997,"type":"snapshot_progress","utc":1794842182476000000}
+{"rows":689704,"rate":20000.0,"rows_per_s":20003,"type":"snapshot_progress","utc":1794842187477000000}
+{"rows":789693,"rate":20000.0,"rows_per_s":19996,"type":"snapshot_progress","utc":1794842192478000000}
+{"rows":889777,"rate":20000.0,"rows_per_s":20010,"type":"snapshot_progress","utc":1794842197479000000}
+{"rows":989777,"rate":20000.0,"rows_per_s":19999,"type":"snapshot_progress","utc":1794842202479000000}
+{"point":"during_resync","n":1,"type":"fault_exit","utc":1794842233217000000}
+{"slot":"vs_s2","type":"unfinished_resync_restarted","utc":1794842236007000000}
+{"holder":"intake-vs_s2","reason":"resync restarted after crash","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794842236009000000}
+{"rate":20000.0,"reason":"LOCAL_BUDGET","governor_mode":"","after":"","type":"snapshot_permit_granted","utc":1794842236009000000}
+{"rows":96537,"rate":20000.0,"rows_per_s":19290,"type":"snapshot_progress","utc":1794842242800000000}
+{"rows":180987,"rate":20000.0,"rows_per_s":16872,"type":"snapshot_progress","utc":1794842247806000000}
+{"rows":281001,"rate":20000.0,"rows_per_s":19933,"type":"snapshot_progress","utc":1794842252823000000}
+{"rows":380582,"rate":20000.0,"rows_per_s":19907,"type":"snapshot_progress","utc":1794842257826000000}
+{"rows":480639,"rate":20000.0,"rows_per_s":20002,"type":"snapshot_progress","utc":1794842262828000000}
+{"rows":580633,"rate":20000.0,"rows_per_s":19997,"type":"snapshot_progress","utc":1794842267828000000}
+{"rows":680654,"rate":20000.0,"rows_per_s":20002,"type":"snapshot_progress","utc":1794842272829000000}
+{"rows":780475,"rate":20000.0,"rows_per_s":19945,"type":"snapshot_progress","utc":1794842277834000000}
+{"rows":876711,"rate":20000.0,"rows_per_s":19227,"type":"snapshot_progress","utc":1794842282839000000}
+{"rows":976777,"rate":20000.0,"rows_per_s":20012,"type":"snapshot_progress","utc":1794842287839000000}
+{"state":"GAP_RESYNCED","point":"0000000000076198","rows":996402,"tombstoned":0,"reason":"resync restarted after crash","type":"resync","utc":1794842343982000000}
+{"holder":"intake-vs_s2","type":"snapshot_permit_released","utc":1794842343982000000}
+{"slot":"vs_s2","start":"49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-483736","type":"capture_started","utc":1794842343982000000}
+{"holder":"intake-vs_s2","reason":"initial sync","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794845080698000000}
+{"rate":20000.0,"reason":"LOCAL_BUDGET","governor_mode":"","after":"","type":"snapshot_permit_granted","utc":1794845080698000000}
+{"rows":93001,"rate":20000.0,"rows_per_s":18559,"type":"snapshot_progress","utc":1794845088036000000}
+{"rows":180961,"rate":20000.0,"rows_per_s":17580,"type":"snapshot_progress","utc":1794845093040000000}
+{"rows":281001,"rate":20000.0,"rows_per_s":19946,"type":"snapshot_progress","utc":1794845098055000000}
+{"rows":381395,"rate":20000.0,"rows_per_s":20057,"type":"snapshot_progress","utc":1794845103061000000}
+{"rows":481422,"rate":20000.0,"rows_per_s":20001,"type":"snapshot_progress","utc":1794845108062000000}
+{"rows":581505,"rate":20000.0,"rows_per_s":20002,"type":"snapshot_progress","utc":1794845113065000000}
+{"rows":681511,"rate":20000.0,"rows_per_s":19998,"type":"snapshot_progress","utc":1794845118066000000}
+{"rows":781628,"rate":20000.0,"rows_per_s":20005,"type":"snapshot_progress","utc":1794845123071000000}
+{"rows":881725,"rate":20000.0,"rows_per_s":19997,"type":"snapshot_progress","utc":1794845128076000000}
+{"rows":981731,"rate":20000.0,"rows_per_s":20000,"type":"snapshot_progress","utc":1794845133077000000}
+{"state":"INITIAL_SNAPSHOT","point":"0000000000077e51","rows":1013541,"tombstoned":0,"reason":"initial sync","type":"resync","utc":1794845159969000000}
+{"holder":"intake-vs_s2","type":"snapshot_permit_released","utc":1794845159969000000}
+{"slot":"vs_s2","start":"49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-491089","type":"capture_started","utc":1794845159969000000}
+{"from":"0000000000079b9e","reason":"binlog purged: gtid_purged 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-498590 not within the restart set 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-498589 (cursor 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-498590)","type":"gap_detected","utc":1794845369528000000}
+{"holder":"intake-vs_s2","reason":"binlog purged: gtid_purged 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-498590 not within the restart set 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-498589 (cursor 49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-498590)","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794845369530000000}
+{"rate":20000.0,"reason":"LOCAL_BUDGET","governor_mode":"","after":"","type":"snapshot_permit_granted","utc":1794845369530000000}
+{"rows":98772,"rate":20000.0,"rows_per_s":19738,"type":"snapshot_progress","utc":1794845375824000000}
+{"rows":188636,"rate":20000.0,"rows_per_s":17957,"type":"snapshot_progress","utc":1794845380828000000}
+{"rows":288711,"rate":20000.0,"rows_per_s":20002,"type":"snapshot_progress","utc":1794845385831000000}
+{"rows":388824,"rate":20000.0,"rows_per_s":19999,"type":"snapshot_progress","utc":1794845390837000000}
+{"rows":488889,"rate":20000.0,"rows_per_s":20002,"type":"snapshot_progress","utc":1794845395840000000}
+{"rows":588908,"rate":20000.0,"rows_per_s":20001,"type":"snapshot_progress","utc":1794845400840000000}
+{"rows":689001,"rate":20000.0,"rows_per_s":19967,"type":"snapshot_progress","utc":1794845405853000000}
+{"rows":789001,"rate":20000.0,"rows_per_s":19993,"type":"snapshot_progress","utc":1794845410855000000}
+{"rows":889001,"rate":20000.0,"rows_per_s":19987,"type":"snapshot_progress","utc":1794845415858000000}
+{"rows":989329,"rate":20000.0,"rows_per_s":20052,"type":"snapshot_progress","utc":1794845420862000000}
+{"point":"during_resync","n":1,"type":"fault_exit","utc":1794845457407000000}
+{"slot":"vs_s2","type":"unfinished_resync_restarted","utc":1794845459270000000}
+{"holder":"intake-vs_s2","reason":"resync restarted after crash","local_rate":20000.0,"type":"snapshot_permit_wait","utc":1794845459271000000}
+{"rate":20000.0,"reason":"LOCAL_BUDGET","governor_mode":"","after":"","type":"snapshot_permit_granted","utc":1794845459272000000}
+{"rows":98001,"rate":20000.0,"rows_per_s":19592,"type":"snapshot_progress","utc":1794845466126000000}
+{"rows":183001,"rate":20000.0,"rows_per_s":16985,"type":"snapshot_progress","utc":1794845471131000000}
+{"rows":281001,"rate":20000.0,"rows_per_s":19542,"type":"snapshot_progress","utc":1794845476146000000}
+{"rows":381395,"rate":20000.0,"rows_per_s":20067,"type":"snapshot_progress","utc":1794845481149000000}
+{"rows":481428,"rate":20000.0,"rows_per_s":20001,"type":"snapshot_progress","utc":1794845486150000000}
+{"rows":581496,"rate":20000.0,"rows_per_s":19998,"type":"snapshot_progress","utc":1794845491154000000}
+{"rows":680347,"rate":20000.0,"rows_per_s":19770,"type":"snapshot_progress","utc":1794845496154000000}
+{"rows":780532,"rate":20000.0,"rows_per_s":20022,"type":"snapshot_progress","utc":1794845501158000000}
+{"rows":878987,"rate":20000.0,"rows_per_s":19691,"type":"snapshot_progress","utc":1794845506158000000}
+{"rows":974532,"rate":20000.0,"rows_per_s":19104,"type":"snapshot_progress","utc":1794845511159000000}
+{"state":"GAP_RESYNCED","point":"0000000000079b9e","rows":1031004,"tombstoned":0,"reason":"resync restarted after crash","type":"resync","utc":1794845570082000000}
+{"holder":"intake-vs_s2","type":"snapshot_permit_released","utc":1794845570082000000}
+{"slot":"vs_s2","start":"49b3f06b-deb4-11f1-b8b3-0242c0a81005:1-498590","type":"capture_started","utc":1794845570082000000}

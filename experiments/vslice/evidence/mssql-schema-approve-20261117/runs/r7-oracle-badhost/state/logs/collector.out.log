@@ -1,0 +1,4 @@
+{"columns":16,"out":"<rehearsal7>\\b\\oracle\\state\\run\\intake.properties","type":"schema_intake_config","utc":1794894972408168700,"version":1}
+{"approval_version":1,"memory_mib":768,"pid":19976,"type":"collector_job_started","utc":1794894972414085400}
+{"ssl_mode":"verify_identity","truststore":"<rehearsal7>\\oracle\\oracle-truststore.p12","type":"source_tls","utc":1794894972948000000}
+{"exit":1,"memory_mib":768,"peak_job_mib":426.50390625,"type":"collector_job_exit","utc":1794894974068101400}
